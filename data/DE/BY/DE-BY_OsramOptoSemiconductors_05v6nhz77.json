@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05v6nhz77",
+  "name": "Osram Opto Semiconductors",
+  "url": "http://www.osram-os.com/osram_os/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2849483/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2849483/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9663.a",
+      "url": "https://identifiers.org/grid:grid.9663.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406185165",
+      "url": "https://isni.org/isni/0000000406185165"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7107404",
+      "url": "https://www.wikidata.org/wiki/Q7107404"
+    }
+  ]
+}

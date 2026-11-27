@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04v9m3h35",
+  "name": "ARC Centre of Excellence for All-sky Astrophysics",
+  "alternateName": [
+    "CAASTRO"
+  ],
+  "url": "http://caastro.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2147714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2147714/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.494535.a",
+      "url": "https://identifiers.org/grid:grid.494535.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4653624",
+      "url": "https://www.wikidata.org/wiki/Q4653624"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020534",
+      "url": "https://doi.org/10.13039/501100020534"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CAASTRO"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05mmh0f86",
+      "name": "Australian Research Council"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0384j8v12",
+      "name": "The University of Sydney"
+    }
+  ]
+}

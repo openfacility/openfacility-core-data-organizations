@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05bhtvt77",
+  "name": "École Nationale d'Ingénieurs de Metz",
+  "alternateName": [
+    "ENIM"
+  ],
+  "url": "https://www.enim.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2994160/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2994160/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462895.4",
+      "url": "https://identifiers.org/grid:grid.462895.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105517349",
+      "url": "https://isni.org/isni/0000000105517349"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3578090",
+      "url": "https://www.wikidata.org/wiki/Q3578090"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ENIM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vfs2w97",
+      "name": "Université de Lorraine"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01nyrrx14",
+      "name": "Laboratoire d'Étude des Microstructures et de Mécanique des Matériaux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xykxd72",
+      "name": "Laboratoire de Génie Informatique, de Production et de Maintenance"
+    }
+  ]
+}

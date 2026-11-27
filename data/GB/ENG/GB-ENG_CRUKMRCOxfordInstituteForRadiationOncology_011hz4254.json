@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/011hz4254",
+  "name": "CRUK/MRC Oxford Institute for Radiation Oncology",
+  "alternateName": [
+    "Gray Institute for Radiation Oncology and Biology"
+  ],
+  "url": "http://www.radiationoncology.ox.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2640729/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2640729/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.415084.c",
+      "url": "https://identifiers.org/grid:grid.415084.c"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054225q67",
+      "name": "Cancer Research UK"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03x94j517",
+      "name": "Medical Research Council"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052gg0110",
+      "name": "University of Oxford"
+    }
+  ]
+}

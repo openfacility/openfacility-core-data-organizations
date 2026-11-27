@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05g6ben79",
+  "name": "Suzhou University of Technology",
+  "alternateName": [
+    "CIT",
+    "SZUT",
+    "Changshu Institute of Technology",
+    "Chángshúlǐgōng Dàxué",
+    "Suzhou Teachers’ College",
+    "常熟理工学院",
+    "苏州工学院"
+  ],
+  "url": "https://www.szut.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7283386/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7283386/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.459411.c",
+      "url": "https://identifiers.org/grid:grid.459411.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417610825",
+      "url": "https://isni.org/isni/0000000417610825"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5072128",
+      "url": "https://www.wikidata.org/wiki/Q5072128"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010820",
+      "url": "https://doi.org/10.13039/501100010820"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIT"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SZUT"
+    }
+  ]
+}

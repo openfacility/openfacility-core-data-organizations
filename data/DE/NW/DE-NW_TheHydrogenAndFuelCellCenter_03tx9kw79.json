@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03tx9kw79",
+  "name": "The Hydrogen and Fuel Cell Center",
+  "alternateName": [
+    "ZBT",
+    "The Zentrum für BrennstoffzellenTechnik"
+  ],
+  "url": "https://www.zbt.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2934691/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2934691/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.439222.c",
+      "url": "https://identifiers.org/grid:grid.439222.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30292704",
+      "url": "https://www.wikidata.org/wiki/Q30292704"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ZBT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04mz5ra38",
+      "name": "University of Duisburg-Essen"
+    }
+  ]
+}

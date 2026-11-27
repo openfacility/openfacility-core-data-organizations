@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/030ec4b63",
+  "name": "State Key Laboratory of Chemical Resource Engineering",
+  "alternateName": [
+    "State Key Laboratory of Chemical Resource Engineering, BUCT",
+    "化工资源有效利用全国重点实验室"
+  ],
+  "url": "https://gzs.buct.edu.cn/main.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011163",
+      "url": "https://doi.org/10.13039/501100011163"
+    }
+  ]
+}

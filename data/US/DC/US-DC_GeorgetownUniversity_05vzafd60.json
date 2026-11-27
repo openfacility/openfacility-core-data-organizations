@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05vzafd60",
+  "name": "Georgetown University",
+  "alternateName": [
+    "Universidad de Georgetown",
+    "Université de Georgetown"
+  ],
+  "url": "https://www.georgetown.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "1789",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.213910.8",
+      "url": "https://identifiers.org/grid:grid.213910.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119551644",
+      "url": "https://isni.org/isni/0000000119551644"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q333886",
+      "url": "https://www.wikidata.org/wiki/Q333886"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008064",
+      "url": "https://doi.org/10.13039/100008064"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045qf3j54",
+      "name": "Center for Security and Emerging Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029e47x73",
+      "name": "Georgetown University in Qatar"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035zrb927",
+      "name": "Georgetown Lombardi Comprehensive Cancer Center"
+    }
+  ]
+}

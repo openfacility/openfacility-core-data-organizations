@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02z2dfb58",
+  "name": "CeMM Research Center for Molecular Medicine",
+  "alternateName": [
+    "CeMM"
+  ],
+  "url": "http://www.cemm.oeaw.ac.at/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761369/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418729.1",
+      "url": "https://identifiers.org/grid:grid.418729.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403926802",
+      "url": "https://isni.org/isni/0000000403926802"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03anc3s24",
+      "name": "Austrian Academy of Sciences"
+    }
+  ]
+}

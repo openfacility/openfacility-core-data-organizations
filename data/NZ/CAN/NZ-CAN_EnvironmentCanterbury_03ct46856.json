@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ct46856",
+  "name": "Environment Canterbury",
+  "alternateName": [
+    "Canterbury Regional Council",
+    "ECan"
+  ],
+  "url": "https://www.ecan.govt.nz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2181133/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2181133/"
+      }
+    }
+  ],
+  "foundingDate": "1979",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.484113.b",
+      "url": "https://identifiers.org/grid:grid.484113.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000103117384",
+      "url": "https://isni.org/isni/0000000103117384"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5033686",
+      "url": "https://www.wikidata.org/wiki/Q5033686"
+    }
+  ]
+}

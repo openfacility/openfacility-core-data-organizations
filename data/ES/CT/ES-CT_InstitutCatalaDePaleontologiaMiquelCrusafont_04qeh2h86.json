@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04qeh2h86",
+  "name": "Institut Català de Paleontologia Miquel Crusafont",
+  "alternateName": [
+    "ICP",
+    "Instituto Catalán de Paleontología Miguel Crusafont"
+  ],
+  "url": "https://www.icp.cat",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3109402/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3109402/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452423.6",
+      "url": "https://identifiers.org/grid:grid.452423.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417624143",
+      "url": "https://isni.org/isni/0000000417624143"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bkbaq61",
+      "name": "CERCA Institution"
+    }
+  ]
+}

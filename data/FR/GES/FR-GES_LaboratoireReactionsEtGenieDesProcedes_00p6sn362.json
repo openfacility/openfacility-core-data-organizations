@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00p6sn362",
+  "name": "Laboratoire Réactions et Génie des Procédés",
+  "alternateName": [
+    "LRGP",
+    "UMR 7274",
+    "UMR CNRS 7274",
+    "UMR7274",
+    "Reactions and Chemical Engineering Laboratory"
+  ],
+  "url": "https://lrgp-nancy.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990999/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2990999/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463734.1",
+      "url": "https://identifiers.org/grid:grid.463734.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095630857",
+      "url": "https://isni.org/isni/0000000095630857"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262136",
+      "url": "https://www.wikidata.org/wiki/Q30262136"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LRGP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s19x989",
+      "name": "CNRS Ingénierie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vfs2w97",
+      "name": "Université de Lorraine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

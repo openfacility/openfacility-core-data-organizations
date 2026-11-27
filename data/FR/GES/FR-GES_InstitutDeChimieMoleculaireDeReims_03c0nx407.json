@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03c0nx407",
+  "name": "Institut de Chimie Moléculaire de Reims",
+  "alternateName": [
+    "ICMR",
+    "UMR 7312",
+    "UMR7312",
+    "Institute of Molecular Chemistry Reims"
+  ],
+  "url": "http://www.univ-reims.fr/site/laboratoire-labellise/icmr/presentation,9938,17756.html?",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2984114/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2984114/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462453.2",
+      "url": "https://identifiers.org/grid:grid.462453.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403856736",
+      "url": "https://isni.org/isni/0000000403856736"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICMR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cte4b68",
+      "name": "Institut de Chimie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hypw319",
+      "name": "Université de Reims Champagne-Ardenne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

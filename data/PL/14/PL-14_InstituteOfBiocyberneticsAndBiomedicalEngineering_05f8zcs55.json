@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05f8zcs55",
+  "name": "Institute of Biocybernetics and Biomedical Engineering",
+  "alternateName": [
+    "IBIB PAN",
+    "Instytut Biocybernetyki i Inżynierii Biomedycznej im. Macieja Nałęcza PAN"
+  ],
+  "url": "http://www.ibib.waw.pl/?lang=en&act=main",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418829.e",
+      "url": "https://identifiers.org/grid:grid.418829.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121972069",
+      "url": "https://isni.org/isni/0000000121972069"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBIB PAN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dr6c206",
+      "name": "Polish Academy of Sciences"
+    }
+  ]
+}

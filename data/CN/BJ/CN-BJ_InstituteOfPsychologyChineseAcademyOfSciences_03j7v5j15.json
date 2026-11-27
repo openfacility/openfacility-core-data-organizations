@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03j7v5j15",
+  "name": "Institute of Psychology, Chinese Academy of Sciences",
+  "alternateName": [
+    "IP",
+    "Institute of Psychology of Academia Sinica",
+    "中国科学院心理研究所"
+  ],
+  "url": "http://english.psych.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454868.3",
+      "url": "https://identifiers.org/grid:grid.454868.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417978574",
+      "url": "https://isni.org/isni/0000000417978574"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30297417",
+      "url": "https://www.wikidata.org/wiki/Q30297417"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014558",
+      "url": "https://doi.org/10.13039/501100014558"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ]
+}

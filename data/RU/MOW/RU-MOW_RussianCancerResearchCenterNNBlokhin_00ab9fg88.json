@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ab9fg88",
+  "name": "Russian Cancer Research Center NN Blokhin",
+  "alternateName": [
+    "Российский онкологический научный центр им. Н. Н. Блохина"
+  ],
+  "url": "https://www.ronc.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466904.9",
+      "url": "https://identifiers.org/grid:grid.466904.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16692656",
+      "url": "https://www.wikidata.org/wiki/Q16692656"
+    }
+  ]
+}

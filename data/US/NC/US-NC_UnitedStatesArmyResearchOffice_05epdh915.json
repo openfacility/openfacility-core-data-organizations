@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05epdh915",
+  "name": "United States Army Research Office",
+  "alternateName": [
+    "ARO",
+    "US ARO",
+    "U.S. Army Research Office",
+    "US Army Research Office"
+  ],
+  "url": "http://www.aro.army.mil/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4464368/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4464368/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507553.1",
+      "url": "https://identifiers.org/grid:grid.507553.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106725254",
+      "url": "https://isni.org/isni/0000000106725254"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q38808347",
+      "url": "https://www.wikidata.org/wiki/Q38808347"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100000183",
+      "url": "https://doi.org/10.13039/100000183"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ARO"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "US ARO"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/011hc8f90",
+      "name": "DEVCOM Army Research Laboratory"
+    }
+  ]
+}

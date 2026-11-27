@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043nxc105",
+  "name": "Universitat de València",
+  "alternateName": [
+    "UV",
+    "Universidad de Valencia",
+    "Universidade de Valencia",
+    "University of Valencia"
+  ],
+  "url": "https://www.uv.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2509954/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2509954/"
+      }
+    }
+  ],
+  "foundingDate": "1499",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5338.d",
+      "url": "https://identifiers.org/grid:grid.5338.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012173938X",
+      "url": "https://isni.org/isni/000000012173938X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q383568",
+      "url": "https://www.wikidata.org/wiki/Q383568"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003508",
+      "url": "https://doi.org/10.13039/501100003508"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UV"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01a631g06",
+      "name": "Centre d'Investigacions sobre Desertificació"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017xch102",
+      "name": "Instituto de Física Corpuscular"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jw4kp39",
+      "name": "Institute for Integrative Systems Biology"
+    }
+  ]
+}

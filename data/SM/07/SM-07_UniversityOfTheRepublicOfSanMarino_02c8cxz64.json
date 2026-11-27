@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02c8cxz64",
+  "name": "University of the Republic of San Marino",
+  "alternateName": [
+    "UNIRSM",
+    "Università degli Studi della Repubblica di San Marino"
+  ],
+  "url": "https://www.unirsm.sm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3168070/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3168070/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.445136.1",
+      "url": "https://identifiers.org/grid:grid.445136.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012202575X",
+      "url": "https://isni.org/isni/000000012202575X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q796723",
+      "url": "https://www.wikidata.org/wiki/Q796723"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNIRSM"
+    }
+  ]
+}

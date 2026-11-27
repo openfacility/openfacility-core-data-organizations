@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/019sbgd69",
+  "name": "Gdańsk Medical University",
+  "alternateName": [
+    "MUG",
+    "Gdański Uniwersytet Medyczny",
+    "Medical University of Gdansk"
+  ],
+  "url": "https://gumed.edu.pl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3099434/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3099434/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11451.30",
+      "url": "https://identifiers.org/grid:grid.11451.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105313426",
+      "url": "https://isni.org/isni/0000000105313426"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5529378",
+      "url": "https://www.wikidata.org/wiki/Q5529378"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010609",
+      "url": "https://doi.org/10.13039/501100010609"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MUG"
+    }
+  ]
+}

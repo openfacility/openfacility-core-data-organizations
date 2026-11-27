@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/046865y68",
+  "name": "Hanyang University",
+  "alternateName": [
+    "한양대학교"
+  ],
+  "url": "https://www.hanyang.ac.kr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835848/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835848/"
+      }
+    }
+  ],
+  "foundingDate": "1939",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.49606.3d",
+      "url": "https://identifiers.org/grid:grid.49606.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000113649317",
+      "url": "https://isni.org/isni/0000000113649317"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q40006",
+      "url": "https://www.wikidata.org/wiki/Q40006"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002380",
+      "url": "https://doi.org/10.13039/501100002380"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05tn05n57",
+      "name": "Hanyang University Medical Center"
+    }
+  ]
+}

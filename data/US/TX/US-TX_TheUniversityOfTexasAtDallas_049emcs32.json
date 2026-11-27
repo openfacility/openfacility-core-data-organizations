@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049emcs32",
+  "name": "The University of Texas at Dallas",
+  "alternateName": [
+    "UTD",
+    "UT Dallas",
+    "Universidad de Texas en Dallas",
+    "Université du texas à dallas"
+  ],
+  "url": "https://www.utdallas.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4722625/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4722625/"
+      }
+    }
+  ],
+  "foundingDate": "1876",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267323.1",
+      "url": "https://identifiers.org/grid:grid.267323.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121517939",
+      "url": "https://isni.org/isni/0000000121517939"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1781394",
+      "url": "https://www.wikidata.org/wiki/Q1781394"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012645",
+      "url": "https://doi.org/10.13039/501100012645"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UTD"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gek1696",
+      "name": "The University of Texas System"
+    }
+  ]
+}

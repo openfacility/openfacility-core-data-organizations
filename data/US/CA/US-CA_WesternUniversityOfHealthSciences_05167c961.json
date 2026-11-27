@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05167c961",
+  "name": "Western University of Health Sciences",
+  "alternateName": [
+    "WesternU"
+  ],
+  "url": "https://www.westernu.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5384170/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5384170/"
+      }
+    }
+  ],
+  "foundingDate": "1977",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.268203.d",
+      "url": "https://identifiers.org/grid:grid.268203.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404555679",
+      "url": "https://isni.org/isni/0000000404555679"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7988415",
+      "url": "https://www.wikidata.org/wiki/Q7988415"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017932",
+      "url": "https://doi.org/10.13039/100017932"
+    }
+  ]
+}

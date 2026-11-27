@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04eqxyk73",
+  "name": "Institute of Volcanology and Seismology",
+  "alternateName": [
+    "IVS FEB RAS",
+    "Institut Vulkanologii i Seysmologii DVO RAN",
+    "Институт вулканологии и сейсмологии"
+  ],
+  "url": "http://www.kscnet.ru/ivs/eng/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2122104/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2122104/"
+      }
+    }
+  ],
+  "foundingDate": "1906",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465510.3",
+      "url": "https://identifiers.org/grid:grid.465510.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406381430",
+      "url": "https://isni.org/isni/0000000406381430"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IVS FEB RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0554h7e84",
+      "name": "Department of Earth Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05t43vz03",
+      "name": "Far Eastern Branch of the Russian Academy of Sciences"
+    }
+  ]
+}

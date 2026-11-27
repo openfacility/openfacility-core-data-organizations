@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03zvyfv67",
+  "name": "Broadcom (Singapore)",
+  "alternateName": [
+    "Avago Technologies"
+  ],
+  "url": "https://www.broadcom.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1880252/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1880252/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.471117.5",
+      "url": "https://identifiers.org/grid:grid.471117.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28975962",
+      "url": "https://www.wikidata.org/wiki/Q28975962"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035gt5s03",
+      "name": "Broadcom (United States)"
+    }
+  ]
+}

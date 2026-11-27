@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05gt1vc06",
+  "name": "Howard University",
+  "alternateName": [
+    "Universidad Howard"
+  ],
+  "url": "https://howard.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "1867",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.257127.4",
+      "url": "https://identifiers.org/grid:grid.257127.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105474545",
+      "url": "https://isni.org/isni/0000000105474545"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1068752",
+      "url": "https://www.wikidata.org/wiki/Q1068752"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012365",
+      "url": "https://doi.org/10.13039/100012365"
+    }
+  ]
+}

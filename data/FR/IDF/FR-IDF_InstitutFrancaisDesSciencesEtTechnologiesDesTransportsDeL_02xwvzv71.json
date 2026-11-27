@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02xwvzv71",
+  "name": "Institut Français des Sciences et Technologies des Transports, de l'Aménagement et des Réseaux",
+  "alternateName": [
+    "IFSTTAR",
+    "French Institute of Science and Technology for Transport, Spatial Planning, Development and Networks"
+  ],
+  "url": "https://www.ifsttar.fr/accueil/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.249503.9",
+      "url": "https://identifiers.org/grid:grid.249503.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123228188",
+      "url": "https://isni.org/isni/0000000123228188"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3152297",
+      "url": "https://www.wikidata.org/wiki/Q3152297"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFSTTAR"
+    }
+  ]
+}

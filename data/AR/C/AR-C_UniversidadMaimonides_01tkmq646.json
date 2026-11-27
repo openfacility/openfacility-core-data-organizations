@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01tkmq646",
+  "name": "Universidad Maimónides",
+  "url": "https://www.maimonides.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3435910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3435910/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440480.c",
+      "url": "https://identifiers.org/grid:grid.440480.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093614204",
+      "url": "https://isni.org/isni/0000000093614204"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6156526",
+      "url": "https://www.wikidata.org/wiki/Q6156526"
+    }
+  ]
+}

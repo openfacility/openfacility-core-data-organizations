@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00cz47042",
+  "name": "National Museum of Natural History",
+  "alternateName": [
+    "NMNH"
+  ],
+  "url": "https://naturalhistory.si.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "1910",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.453560.1",
+      "url": "https://identifiers.org/grid:grid.453560.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121927591",
+      "url": "https://isni.org/isni/0000000121927591"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q148554",
+      "url": "https://www.wikidata.org/wiki/Q148554"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006271",
+      "url": "https://doi.org/10.13039/100006271"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NMNH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01pp8nd67",
+      "name": "Smithsonian Institution"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05b8c0r92",
+      "name": "Laboratories of Analytical Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kw44c30",
+      "name": "NOAA National Systematics Laboratory"
+    }
+  ]
+}

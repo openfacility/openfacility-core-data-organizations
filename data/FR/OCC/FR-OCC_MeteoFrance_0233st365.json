@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0233st365",
+  "name": "Météo-France",
+  "url": "http://www.meteofrance.com/accueil",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2972315/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2972315/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.30390.39",
+      "url": "https://identifiers.org/grid:grid.30390.39"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121837107",
+      "url": "https://isni.org/isni/0000000121837107"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004rej139",
+      "name": "Centre National de Recherches Météorologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wsemq03",
+      "name": "Laboratoire de l'Atmosphère et des Cyclones"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qdgbw61",
+      "name": "Service des Avions Français Instrumentés pour la Recherche en Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05mv3tj33",
+      "name": "Observatoire des Sciences de l'Univers de la Réunion"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0518tra10",
+      "name": "UAR Data Terra"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030syve83",
+      "name": "Observatoire Midi-Pyrénées"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vte9x46",
+      "name": "Observatoire des Sciences de l'Univers de Grenoble"
+    }
+  ]
+}

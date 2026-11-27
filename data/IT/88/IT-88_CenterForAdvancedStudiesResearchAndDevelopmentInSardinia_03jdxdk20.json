@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jdxdk20",
+  "name": "Center for Advanced Studies Research and Development in Sardinia",
+  "alternateName": [
+    "CRS4",
+    "Centro di Ricerca, Sviluppo e Studi Superiori in Sardegna"
+  ],
+  "url": "https://www.crs4.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2523675/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2523675/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426317.5",
+      "url": "https://identifiers.org/grid:grid.426317.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406466602",
+      "url": "https://isni.org/isni/0000000406466602"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3648907",
+      "url": "https://www.wikidata.org/wiki/Q3648907"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CRS4"
+    }
+  ]
+}

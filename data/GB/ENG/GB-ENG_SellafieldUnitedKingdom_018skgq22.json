@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/018skgq22",
+  "name": "Sellafield (United Kingdom)",
+  "alternateName": [
+    "Windscale"
+  ],
+  "url": "https://www.gov.uk/government/organisations/sellafield-ltd",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2653775/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2653775/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.438090.6",
+      "url": "https://identifiers.org/grid:grid.438090.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30291977",
+      "url": "https://www.wikidata.org/wiki/Q30291977"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100024137",
+      "url": "https://doi.org/10.13039/100024137"
+    }
+  ]
+}

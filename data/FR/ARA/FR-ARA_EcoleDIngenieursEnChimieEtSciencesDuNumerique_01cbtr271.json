@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01cbtr271",
+  "name": "École d'Ingénieurs en Chimie et Sciences du Numérique",
+  "alternateName": [
+    "CPE Lyon",
+    "École Supérieure de Chimie Physique Électronique de Lyon"
+  ],
+  "url": "https://www.cpe.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2996944/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2968254/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2968254/"
+      }
+    }
+  ],
+  "foundingDate": "1883",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435458.b",
+      "url": "https://identifiers.org/grid:grid.435458.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088669008",
+      "url": "https://isni.org/isni/0000000088669008"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10178",
+      "url": "https://www.wikidata.org/wiki/Q10178"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03kfjwy31",
+      "name": "Laboratoire d'Automatique, de Génie des Procédés et de Génie Pharmaceutique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gj33s30",
+      "name": "Institut de Chimie et Biochimie Moléculaires et Supramoléculaires"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04jsk0b74",
+      "name": "Institut des Nanotechnologies de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0028p8r67",
+      "name": "Laboratoire Hubert Curien"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/026m44z54",
+      "name": "Laboratoire Nanotechnologies et Nanosystèmes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02f6tst70",
+      "name": "Catalyse, Polymérisation, Procédés et Matériaux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qxkb614",
+      "name": "Centre de Spectrométrie de la Doua"
+    }
+  ]
+}

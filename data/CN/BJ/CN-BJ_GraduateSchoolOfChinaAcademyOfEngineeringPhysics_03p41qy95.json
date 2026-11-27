@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03p41qy95",
+  "name": "Graduate School of China Academy of Engineering Physics",
+  "alternateName": [
+    "GSCAEP",
+    "中物院研究生院"
+  ],
+  "url": "https://gscaep.ac.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q47526979",
+      "url": "https://www.wikidata.org/wiki/Q47526979"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GSCAEP"
+    }
+  ]
+}

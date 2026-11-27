@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0420db125",
+  "name": "Rockefeller University",
+  "alternateName": [
+    "Universidad Rockefeller"
+  ],
+  "url": "https://www.rockefeller.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5128581/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5128581/"
+      }
+    }
+  ],
+  "foundingDate": "1901",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.134907.8",
+      "url": "https://identifiers.org/grid:grid.134907.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121661519",
+      "url": "https://isni.org/isni/0000000121661519"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q270272",
+      "url": "https://www.wikidata.org/wiki/Q270272"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012007",
+      "url": "https://doi.org/10.13039/100012007"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04er32z07",
+      "name": "Rockefeller University Press"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0263t7p64",
+      "name": "Chan Zuckerberg Biohub New York"
+    }
+  ]
+}

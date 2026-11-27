@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05jqhfh02",
+  "name": "Beam Therapeutics (United States)",
+  "url": "https://beamtx.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4931972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4931972/"
+      }
+    }
+  ],
+  "foundingDate": "2017",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511072.0",
+      "url": "https://identifiers.org/grid:grid.511072.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000502597960",
+      "url": "https://isni.org/isni/0000000502597960"
+    }
+  ]
+}

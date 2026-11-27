@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01xe86309",
+  "name": "Instituto Nacional de Pesquisas da Amazônia",
+  "alternateName": [
+    "INPA",
+    "National Institute of Amazonian Research"
+  ],
+  "url": "https://www.gov.br/inpa/pt-br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3663517/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3663517/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419220.c",
+      "url": "https://identifiers.org/grid:grid.419220.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404270577",
+      "url": "https://isni.org/isni/0000000404270577"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1636101",
+      "url": "https://www.wikidata.org/wiki/Q1636101"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007188",
+      "url": "https://doi.org/10.13039/501100007188"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INPA"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043wmc583",
+  "name": "Institut de Génomique Fonctionnelle",
+  "alternateName": [
+    "IGF",
+    "Institute for Functional Genomics",
+    "UMR 5203",
+    "UMR5203",
+    "Institute of Functional Genomics"
+  ],
+  "url": "https://www.igf.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992166/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992166/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461890.2",
+      "url": "https://identifiers.org/grid:grid.461890.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403832080",
+      "url": "https://isni.org/isni/0000000403832080"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30261344",
+      "url": "https://www.wikidata.org/wiki/Q30261344"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IGF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rydyx93",
+      "name": "Institut des Sciences Biologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051escj72",
+      "name": "Université de Montpellier"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ts9pr54",
+      "name": "Montpellier GenomiX"
+    }
+  ]
+}

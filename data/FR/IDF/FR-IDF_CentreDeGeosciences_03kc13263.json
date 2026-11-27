@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kc13263",
+  "name": "Centre de Géosciences",
+  "alternateName": [
+    "Geosciences and Geoengineering Research Department",
+    "Mines Paris, PSL University, Centre for geosciences and geoengineering",
+    "Mines Paris, Université PSL, Centre de Géosciences"
+  ],
+  "url": "http://www.geosciences.mines-paristech.fr/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3018074/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3018074/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463798.7",
+      "url": "https://identifiers.org/grid:grid.463798.7"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00dcrfk74",
+      "name": "ARMINES"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04y8cs423",
+      "name": "École Nationale Supérieure des Mines de Paris"
+    }
+  ]
+}

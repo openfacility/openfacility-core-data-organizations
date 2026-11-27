@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0162z8b04",
+  "name": "Idaho State University",
+  "alternateName": [
+    "ISU",
+    "Universidad Estatal de Idaho",
+    "Université d'État d'idaho"
+  ],
+  "url": "https://www.isu.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5604045/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5604045/"
+      }
+    }
+  ],
+  "foundingDate": "1901",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.257296.d",
+      "url": "https://identifiers.org/grid:grid.257296.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369027",
+      "url": "https://isni.org/isni/0000000419369027"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1656608",
+      "url": "https://www.wikidata.org/wiki/Q1656608"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009839",
+      "url": "https://doi.org/10.13039/100009839"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISU"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04vg4w365",
+  "name": "Loughborough University",
+  "alternateName": [
+    "Prifysgol Loughborough"
+  ],
+  "url": "https://www.lboro.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643567/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643567/"
+      }
+    }
+  ],
+  "foundingDate": "1909",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6571.5",
+      "url": "https://identifiers.org/grid:grid.6571.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368542",
+      "url": "https://isni.org/isni/0000000419368542"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1434547",
+      "url": "https://www.wikidata.org/wiki/Q1434547"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000857",
+      "url": "https://doi.org/10.13039/501100000857"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05xqxa525",
+      "name": "NIHR Leicester Biomedical Research Centre"
+    }
+  ]
+}

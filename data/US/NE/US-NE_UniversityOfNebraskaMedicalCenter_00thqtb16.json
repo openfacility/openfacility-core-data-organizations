@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00thqtb16",
+  "name": "University of Nebraska Medical Center",
+  "alternateName": [
+    "UNMC",
+    "Centro Médico de la Universidad de Nebraska"
+  ],
+  "url": "https://www.unmc.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5074472/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5074472/"
+      }
+    }
+  ],
+  "foundingDate": "1880",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266813.8",
+      "url": "https://identifiers.org/grid:grid.266813.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106664105",
+      "url": "https://isni.org/isni/0000000106664105"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7895888",
+      "url": "https://www.wikidata.org/wiki/Q7895888"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006518",
+      "url": "https://doi.org/10.13039/100006518"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNMC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0238rvs44",
+      "name": "University of Nebraska System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02b8e6n56",
+      "name": "Central States Center for Agricultural Safety and Health"
+    }
+  ]
+}

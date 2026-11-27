@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03sj9b840",
+  "name": "EOSC Association",
+  "alternateName": [
+    "EOSC",
+    "EOSC-A",
+    "European Open Science Cloud",
+    "European Open Science Cloud Association"
+  ],
+  "url": "http://www.eosc.eu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2800866/"
+      }
+    }
+  ],
+  "foundingDate": "2020",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q125499293",
+      "url": "https://www.wikidata.org/wiki/Q125499293"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EOSC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EOSC-A"
+    }
+  ]
+}

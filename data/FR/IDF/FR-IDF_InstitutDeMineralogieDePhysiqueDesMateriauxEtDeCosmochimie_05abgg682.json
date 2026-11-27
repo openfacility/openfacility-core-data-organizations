@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05abgg682",
+  "name": "Institut de minéralogie, de physique des matériaux et de cosmochimie",
+  "alternateName": [
+    "IMPMC",
+    "Institut de Minéralogie et de Physique des Milieux Condensés",
+    "Institute of Mineralogy, Materials Physics and Cosmochemistry",
+    "UMR 7590",
+    "UMR7590"
+  ],
+  "url": "https://impmc.sorbonne-universite.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462475.6",
+      "url": "https://identifiers.org/grid:grid.462475.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406448455",
+      "url": "https://isni.org/isni/0000000406448455"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16964697",
+      "url": "https://www.wikidata.org/wiki/Q16964697"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMPMC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00z54nq84",
+      "name": "Institut de Physique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05q3vnk25",
+      "name": "Institut de Recherche pour le Développement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wkt5x30",
+      "name": "Muséum national d'Histoire naturelle"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

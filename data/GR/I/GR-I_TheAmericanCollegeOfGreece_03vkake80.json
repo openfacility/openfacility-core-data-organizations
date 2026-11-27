@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03vkake80",
+  "name": "The American College of Greece",
+  "alternateName": [
+    "ACG",
+    "American College of Greece",
+    "Collège américain de grèce"
+  ],
+  "url": "https://www.acg.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/264371/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/264371/"
+      }
+    }
+  ],
+  "foundingDate": "1875",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461970.d",
+      "url": "https://identifiers.org/grid:grid.461970.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122160572",
+      "url": "https://isni.org/isni/0000000122160572"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2983711",
+      "url": "https://www.wikidata.org/wiki/Q2983711"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ACG"
+    }
+  ]
+}

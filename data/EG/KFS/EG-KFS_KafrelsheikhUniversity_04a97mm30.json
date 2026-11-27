@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04a97mm30",
+  "name": "Kafrelsheikh University",
+  "alternateName": [
+    "جامعة كفر الشيخ"
+  ],
+  "url": "https://kfs.edu.eg",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/354502/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/354502/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411978.2",
+      "url": "https://identifiers.org/grid:grid.411978.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405783577",
+      "url": "https://isni.org/isni/0000000405783577"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4115998",
+      "url": "https://www.wikidata.org/wiki/Q4115998"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017405",
+      "url": "https://doi.org/10.13039/100017405"
+    }
+  ]
+}

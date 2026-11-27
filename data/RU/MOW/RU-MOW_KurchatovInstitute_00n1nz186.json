@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00n1nz186",
+  "name": "Kurchatov Institute",
+  "alternateName": [
+    "Laboratory No. 2 of the USSR Academy of Sciences",
+    "National Research Centre Kurchatov Institute",
+    "Курчатовский институт"
+  ],
+  "url": "https://nrcki.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1943",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.18919.38",
+      "url": "https://identifiers.org/grid:grid.18919.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406204151",
+      "url": "https://isni.org/isni/0000000406204151"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1794356",
+      "url": "https://www.wikidata.org/wiki/Q1794356"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01wp2jz98",
+      "name": "European X-Ray Free-Electron Laser"
+    }
+  ]
+}

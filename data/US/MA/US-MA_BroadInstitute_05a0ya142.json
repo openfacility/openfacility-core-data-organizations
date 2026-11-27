@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05a0ya142",
+  "name": "Broad Institute",
+  "alternateName": [
+    "Broad Institute of MIT and Harvard",
+    "Eli and Edythe L. Broad Institute of MIT and Harvard",
+    "El Instituto Broad"
+  ],
+  "url": "http://www.broadinstitute.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4931972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4931972/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.66859.34",
+      "url": "https://identifiers.org/grid:grid.66859.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405461623",
+      "url": "https://isni.org/isni/0000000405461623"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4971893",
+      "url": "https://www.wikidata.org/wiki/Q4971893"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100013114",
+      "url": "https://doi.org/10.13039/100013114"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tm9b530",
+      "name": "Stanley Center for Psychiatric Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02p827605",
+      "name": "Klarman Cell Observatory"
+    }
+  ]
+}

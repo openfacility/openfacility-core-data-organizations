@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/051wgfj58",
+  "name": "Institute of Biological, Environmental and Rural Sciences",
+  "alternateName": [
+    "IBERS"
+  ],
+  "url": "https://www.aber.ac.uk/en/ibers/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657782/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2657782/"
+      }
+    }
+  ],
+  "foundingDate": "1919",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.493538.0",
+      "url": "https://identifiers.org/grid:grid.493538.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012222015X",
+      "url": "https://isni.org/isni/000000012222015X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6039940",
+      "url": "https://www.wikidata.org/wiki/Q6039940"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBERS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015m2p889",
+      "name": "Aberystwyth University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cwqg982",
+      "name": "Biotechnology and Biological Sciences Research Council"
+    }
+  ]
+}

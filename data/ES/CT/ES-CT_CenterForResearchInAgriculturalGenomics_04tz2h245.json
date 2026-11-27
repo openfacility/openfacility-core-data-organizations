@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04tz2h245",
+  "name": "Center for Research in Agricultural Genomics",
+  "alternateName": [
+    "CRAG",
+    "CRAG-CERCA",
+    "Centre de Recerca en Agrigenomica",
+    "Centre de Recerca en Agrigenòmica"
+  ],
+  "url": "https://www.cragenomica.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3128760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3128760/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423637.7",
+      "url": "https://identifiers.org/grid:grid.423637.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417635862",
+      "url": "https://isni.org/isni/0000000417635862"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5059855",
+      "url": "https://www.wikidata.org/wiki/Q5059855"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CRAG"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CRAG-CERCA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bkbaq61",
+      "name": "CERCA Institution"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/012zh9h13",
+      "name": "Institute of Agrifood Research and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021018s57",
+      "name": "Universitat de Barcelona"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052g8jq94",
+      "name": "Universitat Autònoma de Barcelona"
+    }
+  ]
+}

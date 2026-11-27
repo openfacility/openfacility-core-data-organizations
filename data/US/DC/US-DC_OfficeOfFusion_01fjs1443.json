@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01fjs1443",
+  "name": "Office of Fusion",
+  "alternateName": [
+    "OF",
+    "US DOE Office of Fusion",
+    "US Department of Energy Office of Fusion"
+  ],
+  "url": "https://www.energy.gov/fusion-energy",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "2025",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q138844048",
+      "url": "https://www.wikidata.org/wiki/Q138844048"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bj3aw27",
+      "name": "United States Department of Energy"
+    }
+  ]
+}

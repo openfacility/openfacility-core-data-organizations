@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/045sc8e83",
+  "name": "Federal Research Centre «Fundamentals of Biotechnology» of the Russian Academy of Sciences",
+  "alternateName": [
+    "Federal Center Research Fundamentals of Biotechnology",
+    "Research Center of Biotechnology RAS",
+    "Федеральный исследовательский центр Фундаментальные основы биотехнологии",
+    "Федеральный исследовательский центр «Фундаментальные основы биотехнологии»"
+  ],
+  "url": "https://www.fbras.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465959.2",
+      "url": "https://identifiers.org/grid:grid.465959.2"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038rjvd86",
+      "name": "Department of Biological Sciences"
+    }
+  ]
+}

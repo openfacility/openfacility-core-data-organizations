@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05trd4x28",
+  "name": "University of Trento",
+  "alternateName": [
+    "Università degli Studi di Trento",
+    "Universität Trient",
+    "Université de Trente"
+  ],
+  "url": "https://unitn.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3165243/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11696.39",
+      "url": "https://identifiers.org/grid:grid.11696.39"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370351",
+      "url": "https://isni.org/isni/0000000419370351"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q930528",
+      "url": "https://www.wikidata.org/wiki/Q930528"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004004",
+      "url": "https://doi.org/10.13039/501100004004"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kcgyj43",
+      "name": "The Microsoft Research - University of Trento Centre for Computational and Systems Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00nhs3j29",
+      "name": "Istituto Nazionale di Fisica Nucleare, Trento Institute for Fundamental Physics And Applications"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01pdam362",
+  "name": "Institute for Solid State Physics and Optics",
+  "alternateName": [
+    "SZFI",
+    "SZFKI",
+    "HUN-REN Wigner FK SZFI",
+    "HUN-REN Wigner Fizikai Kutatókozpont Szilardtestfizikai és Optikai Intézet",
+    "Institute for Solid State Physics and Optics, HUN-REN Wigner RCP",
+    "Institute for Solid State Physics and Optics, HUN-REN Wigner Research Centre for Physics",
+    "MTA Szilárdtestfizikai Kutatóintézet",
+    "MTA Szilárdtestfizikai és Optikai Kutatóintéze",
+    "Szilárdtestfizikai Kutatóintézet",
+    "Szilárdtestfizikai és Optikai Intézet"
+  ],
+  "url": "https://wigner.hu/en/institute-solid-state-physics-and-optics",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3054643/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3054643/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419115.9",
+      "url": "https://identifiers.org/grid:grid.419115.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SZFI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SZFKI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035dsb084",
+      "name": "HUN-REN Wigner Research Centre for Physics"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006hf6230",
+  "name": "University of Twente",
+  "alternateName": [
+    "Universiteit Twente"
+  ],
+  "url": "https://www.utwente.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2756071/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2756071/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6214.1",
+      "url": "https://identifiers.org/grid:grid.6214.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403998953",
+      "url": "https://isni.org/isni/0000000403998953"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1547084",
+      "url": "https://www.wikidata.org/wiki/Q1547084"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001834",
+      "url": "https://doi.org/10.13039/501100001834"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02n9d1732",
+      "name": "Max Planck University of Twente Center for Complex Fluid Dynamics"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00yfbr841",
+  "name": "Hôpital Armand-Trousseau",
+  "alternateName": [
+    "Armand-Trousseau Hospital",
+    "Hôpital d'enfants Armand Trousseau"
+  ],
+  "url": "http://trousseau.aphp.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1901",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413776.0",
+      "url": "https://identifiers.org/grid:grid.413776.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419371098",
+      "url": "https://isni.org/isni/0000000419371098"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3145133",
+      "url": "https://www.wikidata.org/wiki/Q3145133"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pg5jh14",
+      "name": "Assistance Publique – Hôpitaux de Paris"
+    }
+  ]
+}

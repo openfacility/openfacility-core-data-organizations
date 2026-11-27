@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03nd63441",
+  "name": "The Christie Hospital",
+  "url": "http://www.christie.nhs.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643123/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643123/"
+      }
+    }
+  ],
+  "foundingDate": "1887",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.415720.5",
+      "url": "https://identifiers.org/grid:grid.415720.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403998363",
+      "url": "https://isni.org/isni/0000000403998363"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q60740130",
+      "url": "https://www.wikidata.org/wiki/Q60740130"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v9efr22",
+      "name": "The Christie NHS Foundation Trust"
+    }
+  ]
+}

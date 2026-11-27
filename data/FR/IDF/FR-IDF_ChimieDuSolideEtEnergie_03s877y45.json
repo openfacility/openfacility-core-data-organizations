@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03s877y45",
+  "name": "Chimie du Solide et Energie",
+  "alternateName": [
+    "CSE",
+    "UMR 8260",
+    "UMR8260",
+    "Solid State Chemistry And Energy Lab"
+  ],
+  "url": "https://solid-state-chemistry-energy-lab.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503148.b",
+      "url": "https://identifiers.org/grid:grid.503148.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51784468",
+      "url": "https://www.wikidata.org/wiki/Q51784468"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CSE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04ex24z53",
+      "name": "Collège de France"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tnvnq52",
+      "name": "Délégation Paris B"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

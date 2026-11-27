@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/017wvtq80",
+  "name": "University of Patras",
+  "alternateName": [
+    "Panepistímio Patrón",
+    "Université de patras",
+    "Πανεπιστήμιο Πατρών"
+  ],
+  "url": "https://www.upatras.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/255683/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/254315/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/254315/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11047.33",
+      "url": "https://identifiers.org/grid:grid.11047.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405765395",
+      "url": "https://isni.org/isni/0000000405765395"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1462246",
+      "url": "https://www.wikidata.org/wiki/Q1462246"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009043",
+      "url": "https://doi.org/10.13039/100009043"
+    }
+  ]
+}

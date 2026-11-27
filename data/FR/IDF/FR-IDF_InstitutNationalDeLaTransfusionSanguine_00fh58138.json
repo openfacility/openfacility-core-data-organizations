@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00fh58138",
+  "name": "Institut National de la Transfusion Sanguine",
+  "alternateName": [
+    "INTS",
+    "National Institute of Blood Transfusion"
+  ],
+  "url": "http://www.ints.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418485.4",
+      "url": "https://identifiers.org/grid:grid.418485.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406441202",
+      "url": "https://isni.org/isni/0000000406441202"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006311",
+      "url": "https://doi.org/10.13039/501100006311"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INTS"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048cbmc89",
+      "name": "Biologie intégrée du globule rouge et de l'Erythropoïèse"
+    }
+  ]
+}

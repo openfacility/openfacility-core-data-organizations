@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05r5t3g74",
+  "name": "China National Silk Museum",
+  "alternateName": [
+    "CNSM",
+    "中国丝绸博物馆"
+  ],
+  "url": "http://www.chinasilkmuseum.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808926/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1808926/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.499913.f",
+      "url": "https://identifiers.org/grid:grid.499913.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q569019",
+      "url": "https://www.wikidata.org/wiki/Q569019"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNSM"
+    }
+  ]
+}

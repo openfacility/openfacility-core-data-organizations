@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040h76494",
+  "name": "Manipal University Jaipur",
+  "alternateName": [
+    "MUJ"
+  ],
+  "url": "https://jaipur.manipal.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269515/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1269515/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446612475",
+      "url": "https://isni.org/isni/0000000446612475"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q17071873",
+      "url": "https://www.wikidata.org/wiki/Q17071873"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MUJ"
+    }
+  ]
+}

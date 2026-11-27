@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/010mf0m52",
+  "name": "Department for Transport",
+  "alternateName": [
+    "DfT"
+  ],
+  "url": "https://www.gov.uk/government/organisations/department-for-transport",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420385.8",
+      "url": "https://identifiers.org/grid:grid.420385.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122863665",
+      "url": "https://isni.org/isni/0000000122863665"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2982287",
+      "url": "https://www.wikidata.org/wiki/Q2982287"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012356",
+      "url": "https://doi.org/10.13039/100012356"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DfT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05wnh3t63",
+      "name": "Government of the United Kingdom"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vwv291",
+      "name": "Driver and Vehicle Licensing Agency"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015e5sp16",
+      "name": "Highways England"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kw2hj64",
+      "name": "Maritime and Coastguard Agency"
+    }
+  ]
+}

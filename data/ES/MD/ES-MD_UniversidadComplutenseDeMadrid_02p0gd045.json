@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02p0gd045",
+  "name": "Universidad Complutense de Madrid",
+  "alternateName": [
+    "UCM",
+    "Universidad de Madrid",
+    "Complutense University of Madrid",
+    "Madrilgo Complutense Unibertsitatea",
+    "Universidade Complutense de Madrid"
+  ],
+  "url": "https://www.ucm.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3117735/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3117735/"
+      }
+    }
+  ],
+  "foundingDate": "1293",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4795.f",
+      "url": "https://identifiers.org/grid:grid.4795.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121577667",
+      "url": "https://isni.org/isni/0000000121577667"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q219694",
+      "url": "https://www.wikidata.org/wiki/Q219694"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002911",
+      "url": "https://doi.org/10.13039/501100002911"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xw5ev35",
+      "name": "ORFEO-CINQA Research Network"
+    }
+  ]
+}

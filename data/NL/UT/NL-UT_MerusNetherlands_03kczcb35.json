@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kczcb35",
+  "name": "Merus (Netherlands)",
+  "url": "https://merus.nl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745912/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2745912/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509672.f",
+      "url": "https://identifiers.org/grid:grid.509672.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406466573",
+      "url": "https://isni.org/isni/0000000406466573"
+    }
+  ]
+}

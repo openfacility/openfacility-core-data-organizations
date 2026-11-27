@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ab0zs98",
+  "name": "Laboratoire de Mathématiques d'Orsay",
+  "alternateName": [
+    "LMO",
+    "Laboratoire de Mathématiques d’Orsay",
+    "UMR 8628",
+    "UMR8628",
+    "Mathematics Laboratory of Orsay"
+  ],
+  "url": "https://www.imo.universite-paris-saclay.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2989204/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2989204/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463900.8",
+      "url": "https://identifiers.org/grid:grid.463900.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403689704",
+      "url": "https://isni.org/isni/0000000403689704"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LMO"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/051f3f740",
+  "name": "Écologie et Biologie des Interactions",
+  "alternateName": [
+    "EBI",
+    "UMR 7267",
+    "UMR7267",
+    "Ecology and Biology of Interactions"
+  ],
+  "url": "https://ebi.labo.univ-poitiers.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2986495/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2986495/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473801.9",
+      "url": "https://identifiers.org/grid:grid.473801.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404521049",
+      "url": "https://isni.org/isni/0000000404521049"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30267160",
+      "url": "https://www.wikidata.org/wiki/Q30267160"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EBI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q76b368",
+      "name": "CNRS Écologie & Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xhy8q59",
+      "name": "Université de Poitiers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

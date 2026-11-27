@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00g04a530",
+  "name": "Instituto de Física del Sur",
+  "alternateName": [
+    "IFISUR"
+  ],
+  "url": "http://www.ifisur-conicet.gob.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3865086/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3865086/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.499225.1",
+      "url": "https://identifiers.org/grid:grid.499225.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q54914587",
+      "url": "https://www.wikidata.org/wiki/Q54914587"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFISUR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03efzvv60",
+      "name": "Centro Científico Tecnológico - Bahía Blanca"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028crwz56",
+      "name": "Universidad Nacional del Sur"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040af2s02",
+  "name": "University of Helsinki",
+  "alternateName": [
+    "UH",
+    "Helsingfors Universitet",
+    "Helsingin Yliopisto"
+  ],
+  "url": "https://www.helsinki.fi/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/658225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/658225/"
+      }
+    }
+  ],
+  "foundingDate": "1640",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7737.4",
+      "url": "https://identifiers.org/grid:grid.7737.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404102071",
+      "url": "https://isni.org/isni/0000000404102071"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28695",
+      "url": "https://www.wikidata.org/wiki/Q28695"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007797",
+      "url": "https://doi.org/10.13039/100007797"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UH"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03tcx6c30",
+      "name": "Finnish Museum of Natural History"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kph4940",
+      "name": "Helsinki Institute for Information Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x2x1522",
+      "name": "Helsinki Institute of Physics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030sbze61",
+      "name": "Institute for Molecular Medicine Finland"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xpj5302",
+      "name": "National Consumer Research Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018bh0m68",
+      "name": "HiLIFE – Elämäntieteiden Instituutti"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qr6jw57",
+      "name": "National Library of Finland"
+    }
+  ]
+}

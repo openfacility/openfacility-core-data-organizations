@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01tyv8576",
+  "name": "Institute of Biophysics",
+  "alternateName": [
+    "IBP",
+    "Beijing Experimental Biology Institute",
+    "中国科学院生物物理研究所"
+  ],
+  "url": "http://english.ibp.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418856.6",
+      "url": "https://identifiers.org/grid:grid.418856.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417925640",
+      "url": "https://isni.org/isni/0000000417925640"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6039949",
+      "url": "https://www.wikidata.org/wiki/Q6039949"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014974",
+      "url": "https://doi.org/10.13039/501100014974"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048wy7h78",
+      "name": "State Key Laboratory of Brain and Cognitive Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03twns208",
+      "name": "State Key Laboratory of Biomacromolecules"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02tg2vb79",
+      "name": "IBP-Sinovac Joint Laboratory of Cutting-edge Technologies and Vaccine & Drug Development"
+    }
+  ]
+}

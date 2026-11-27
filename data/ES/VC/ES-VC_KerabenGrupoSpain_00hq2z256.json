@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00hq2z256",
+  "name": "Keraben Grupo (Spain)",
+  "url": "http://www.kerabengrupo.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2513180/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2513180/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435732.4",
+      "url": "https://identifiers.org/grid:grid.435732.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30290242",
+      "url": "https://www.wikidata.org/wiki/Q30290242"
+    }
+  ]
+}

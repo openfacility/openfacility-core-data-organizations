@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03n6nwv02",
+  "name": "Universidad Politécnica de Madrid",
+  "alternateName": [
+    "UPM",
+    "Polytechnic University of Madrid",
+    "Technical University of Madrid",
+    "Universidade Politécnica de Madrid",
+    "Universitat Politècnica de Madrid"
+  ],
+  "url": "https://www.upm.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3117735/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3117735/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5690.a",
+      "url": "https://identifiers.org/grid:grid.5690.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121512978",
+      "url": "https://isni.org/isni/0000000121512978"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q25864",
+      "url": "https://www.wikidata.org/wiki/Q25864"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003759",
+      "url": "https://doi.org/10.13039/501100003759"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02wh02235",
+      "name": "Centre for Automation and Robotics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01vhjs264",
+      "name": "Reference Center for Research, Development and Innovation in ATM"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04rbss527",
+      "name": "Banco de Germoplasma Vegetal de la UPM \"César Gómez Campo\""
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hcf7151",
+      "name": "Information Processing and Telecommunications Center"
+    }
+  ]
+}

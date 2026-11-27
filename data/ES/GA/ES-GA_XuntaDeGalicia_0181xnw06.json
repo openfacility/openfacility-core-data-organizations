@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0181xnw06",
+  "name": "Xunta de Galicia",
+  "url": "http://www.xunta.es/portada",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3109642/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3109642/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.439220.e",
+      "url": "https://identifiers.org/grid:grid.439220.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123254490",
+      "url": "https://isni.org/isni/0000000123254490"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1779601",
+      "url": "https://www.wikidata.org/wiki/Q1779601"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010801",
+      "url": "https://doi.org/10.13039/501100010801"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03gq5rs15",
+      "name": "Consellería de Cultura, Educación, Formación Profesional e Universidades"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ae13b94",
+      "name": "Instituto de Estudios Gallegos Padre Sarmiento"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/012spbn33",
+  "name": "National Museum of Western Art",
+  "alternateName": [
+    "NMWA",
+    "国立西洋美術館"
+  ],
+  "url": "http://www.nmwa.go.jp/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472135.6",
+      "url": "https://identifiers.org/grid:grid.472135.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123760449",
+      "url": "https://isni.org/isni/0000000123760449"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NMWA"
+    }
+  ]
+}

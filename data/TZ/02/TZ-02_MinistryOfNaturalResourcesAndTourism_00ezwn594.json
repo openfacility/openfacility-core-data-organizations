@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ezwn594",
+  "name": "Ministry of Natural Resources and Tourism",
+  "alternateName": [
+    "Ministry of Tourism and Agriculture",
+    "Wizara ya Maliasili na Utalii"
+  ],
+  "url": "http://www.mnrt.go.tz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/160263/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/160263/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463472.0",
+      "url": "https://identifiers.org/grid:grid.463472.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403675118",
+      "url": "https://isni.org/isni/0000000403675118"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10970174",
+      "url": "https://www.wikidata.org/wiki/Q10970174"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005913",
+      "url": "https://doi.org/10.13039/501100005913"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04sv7km52",
+      "name": "Tanzania Wildlife Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03z6rzn36",
+      "name": "Ngorongoro Conservation Area Authority"
+    }
+  ]
+}

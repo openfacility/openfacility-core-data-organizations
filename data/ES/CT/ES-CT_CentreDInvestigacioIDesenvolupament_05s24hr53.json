@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05s24hr53",
+  "name": "Centre d’Investigació i Desenvolupament",
+  "alternateName": [
+    "CID"
+  ],
+  "url": "http://www.cid.csic.es/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3128760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3128760/"
+      }
+    }
+  ],
+  "foundingDate": "1940",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420192.c",
+      "url": "https://identifiers.org/grid:grid.420192.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417942555",
+      "url": "https://isni.org/isni/0000000417942555"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30282413",
+      "url": "https://www.wikidata.org/wiki/Q30282413"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CID"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/027taah18",
+  "name": "Czech Academy of Sciences, Institute of Scientific Instruments",
+  "alternateName": [
+    "ÚPT AV ČR",
+    "Czech Acad Sci, Inst Sci Instruments",
+    "Institute of Scientific Instruments",
+    "Institute of Scientific Instruments of the Czech Academy of Sciences",
+    "Ústav přístrojové techniky AV ČR",
+    "Ústav přístrojové techniky AV ČR, v. v. i.",
+    "Ústav přístrojové techniky AV ČR, veřejná výzkumná instituce"
+  ],
+  "url": "http://www.isibrno.cz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3078610/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3078610/"
+      }
+    }
+  ],
+  "foundingDate": "1957",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.438850.2",
+      "url": "https://identifiers.org/grid:grid.438850.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404287459",
+      "url": "https://isni.org/isni/0000000404287459"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11087719",
+      "url": "https://www.wikidata.org/wiki/Q11087719"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ÚPT AV ČR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053avzc18",
+      "name": "Czech Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00defv642",
+      "name": "National Research Infrastructure for Biological and Medical Imaging"
+    }
+  ]
+}

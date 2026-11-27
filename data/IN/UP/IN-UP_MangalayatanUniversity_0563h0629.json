@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0563h0629",
+  "name": "Mangalayatan University",
+  "alternateName": [
+    "मंगलायतन युनिवर्सिटी"
+  ],
+  "url": "https://www.mangalayatan.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1279017/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1279017/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449073.d",
+      "url": "https://identifiers.org/grid:grid.449073.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417688980",
+      "url": "https://isni.org/isni/0000000417688980"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6748691",
+      "url": "https://www.wikidata.org/wiki/Q6748691"
+    }
+  ]
+}

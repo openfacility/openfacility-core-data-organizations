@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035pkj773",
+  "name": "Ştefan cel Mare University of Suceava",
+  "alternateName": [
+    "Universitatea \"Ștefan cel Mare\" din Suceava",
+    "University of Suceava",
+    "Universitatea Ștefan cel Mare din Suceava"
+  ],
+  "url": "https://usv.ro",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/665850/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/665850/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12056.30",
+      "url": "https://identifiers.org/grid:grid.12056.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121636372",
+      "url": "https://isni.org/isni/0000000121636372"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q653439",
+      "url": "https://www.wikidata.org/wiki/Q653439"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020629",
+      "url": "https://doi.org/10.13039/100020629"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04h1q4c89",
+  "name": "Applied Materials (United States)",
+  "url": "http://www.appliedmaterials.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5393015/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5393015/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.455223.7",
+      "url": "https://identifiers.org/grid:grid.455223.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406316970",
+      "url": "https://isni.org/isni/0000000406316970"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q621610",
+      "url": "https://www.wikidata.org/wiki/Q621610"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007309",
+      "url": "https://doi.org/10.13039/100007309"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ejpyv46",
+      "name": "Applied Materials (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01425vp67",
+      "name": "Applied Materials (Israel)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01c4r0z03",
+      "name": "Applied Materials (Singapore)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006471y50",
+      "name": "Applied Materials (United Kingdom)"
+    }
+  ]
+}

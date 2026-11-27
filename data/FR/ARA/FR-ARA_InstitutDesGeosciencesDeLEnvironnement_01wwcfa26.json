@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01wwcfa26",
+  "name": "Institut des Géosciences de l'Environnement",
+  "alternateName": [
+    "IGE",
+    "UMR 5001",
+    "UMR5001",
+    "Institute of Environmental Geosciences"
+  ],
+  "url": "http://www.ige-grenoble.fr/?lang=fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2978317/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2978317/"
+      }
+    }
+  ],
+  "foundingDate": "2017",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503237.0",
+      "url": "https://identifiers.org/grid:grid.503237.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q52604595",
+      "url": "https://www.wikidata.org/wiki/Q52604595"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IGE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04px4e658",
+      "name": "Délégation Alpes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rx3b187",
+      "name": "Université Grenoble Alpes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05sbt2524",
+      "name": "Institut polytechnique de Grenoble"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kdfz702",
+      "name": "Institut National des Sciences de l'Univers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05q3vnk25",
+      "name": "Institut de Recherche pour le Développement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vte9x46",
+      "name": "Observatoire des Sciences de l'Univers de Grenoble"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    }
+  ]
+}

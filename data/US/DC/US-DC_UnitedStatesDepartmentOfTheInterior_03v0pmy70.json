@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03v0pmy70",
+  "name": "United States Department of the Interior",
+  "alternateName": [
+    "DOI",
+    "Departamento del Interior de los Estados Unidos",
+    "Département de l'intérieur des États-unis"
+  ],
+  "url": "https://www.doi.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "1849",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.239134.e",
+      "url": "https://identifiers.org/grid:grid.239134.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106623477",
+      "url": "https://isni.org/isni/0000000106623477"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q608427",
+      "url": "https://www.wikidata.org/wiki/Q608427"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100000201",
+      "url": "https://doi.org/10.13039/100000201"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DOI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rcrvv70",
+      "name": "Government of the United States of America"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01sy5zn44",
+      "name": "Bureau of Land Management"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/044zqqy65",
+      "name": "National Park Service"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ezrrm21",
+      "name": "United States Bureau of Reclamation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04k7dar27",
+      "name": "United States Fish and Wildlife Service"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035a68863",
+      "name": "United States Geological Survey"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ccbtk93",
+      "name": "Joint Fire Science Program"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/007y4yn38",
+      "name": "Bureau of Indian Affairs"
+    }
+  ]
+}

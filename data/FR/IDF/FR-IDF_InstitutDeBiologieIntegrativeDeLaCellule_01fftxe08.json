@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01fftxe08",
+  "name": "Institut de Biologie Intégrative de la Cellule",
+  "alternateName": [
+    "I2BC",
+    "I2BC Institute",
+    "UMR 9198",
+    "UMR9198",
+    "Institute of Integrative Biology of the Cell"
+  ],
+  "url": "https://www.i2bc.paris-saclay.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3016078/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3016078/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462411.4",
+      "url": "https://identifiers.org/grid:grid.462411.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474747238",
+      "url": "https://isni.org/isni/0000000474747238"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30261453",
+      "url": "https://www.wikidata.org/wiki/Q30261453"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "I2BC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01yvj5k91",
+      "name": "Direction de la Recherche Fondamentale"
+    }
+  ]
+}

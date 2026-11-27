@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/055qtnk39",
+  "name": "DMG Mori (United Kingdom)",
+  "alternateName": [
+    "Mori Seiki Co., Ltd"
+  ],
+  "url": "https://uk.dmgmori.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2652221/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2652221/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.505551.1",
+      "url": "https://identifiers.org/grid:grid.505551.1"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02fnq0s83",
+      "name": "DMG Mori (Japan)"
+    }
+  ]
+}

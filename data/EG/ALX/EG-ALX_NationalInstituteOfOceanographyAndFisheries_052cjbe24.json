@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/052cjbe24",
+  "name": "National Institute of Oceanography and Fisheries",
+  "alternateName": [
+    "NIOF",
+    "Alexandria Institute of Hydrobiology"
+  ],
+  "url": "http://www.niof.sci.eg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/361058/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/361058/"
+      }
+    }
+  ],
+  "foundingDate": "1924",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419615.e",
+      "url": "https://identifiers.org/grid:grid.419615.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404047762",
+      "url": "https://isni.org/isni/0000000404047762"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002388",
+      "url": "https://doi.org/10.13039/501100002388"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIOF"
+    }
+  ]
+}

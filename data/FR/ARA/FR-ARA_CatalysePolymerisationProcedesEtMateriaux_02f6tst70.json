@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02f6tst70",
+  "name": "Catalyse, Polymérisation, Procédés et Matériaux",
+  "alternateName": [
+    "CP2M",
+    "Catalysis, Polymerisation, Process and Materials Laboratory",
+    "Catalysis, Polymerization, Processes and Materials",
+    "Laboratoire Catalyse, Polymérisation, Procédés et Matériaux",
+    "UMR 5128",
+    "UMR5128",
+    "Catalysis, Polymerisation, Process and Materials"
+  ],
+  "url": "https://www.cp2m.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2968254/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2968254/"
+      }
+    }
+  ],
+  "foundingDate": "2021",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q123032839",
+      "url": "https://www.wikidata.org/wiki/Q123032839"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CP2M"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cbtr271",
+      "name": "École d'Ingénieurs en Chimie et Sciences du Numérique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029brtt94",
+      "name": "Lyon 1 Université"
+    }
+  ]
+}

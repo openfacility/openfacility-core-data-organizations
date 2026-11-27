@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00qe7f485",
+  "name": "Télécom Lille",
+  "alternateName": [
+    "Télécom Lille 1"
+  ],
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2998324/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2998324/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3512094",
+      "url": "https://www.wikidata.org/wiki/Q3512094"
+    }
+  ]
+}

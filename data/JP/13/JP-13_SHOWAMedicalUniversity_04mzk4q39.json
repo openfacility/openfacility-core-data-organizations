@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mzk4q39",
+  "name": "SHOWA Medical University",
+  "alternateName": [
+    "Showa University",
+    "Shōwa Daigaku",
+    "しょうわいかだいがく",
+    "昭和大学",
+    "昭和医科大学"
+  ],
+  "url": "http://www.showa-u.ac.jp/en/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1928",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410714.7",
+      "url": "https://identifiers.org/grid:grid.410714.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088643422",
+      "url": "https://isni.org/isni/0000000088643422"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7503109",
+      "url": "https://www.wikidata.org/wiki/Q7503109"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019268",
+      "url": "https://doi.org/10.13039/100019268"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02pj0sq60",
+      "name": "SHOWA Medical University Medical Institute of Developmental Disabilities Research"
+    }
+  ]
+}

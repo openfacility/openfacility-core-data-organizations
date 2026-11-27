@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/050mac570",
+  "name": "National Institute of Chemistry",
+  "alternateName": [
+    "KI",
+    "NIC",
+    "Kemijski inštitut"
+  ],
+  "url": "https://www.ki.si",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3196359/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3196359/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454324.0",
+      "url": "https://identifiers.org/grid:grid.454324.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106610844",
+      "url": "https://isni.org/isni/0000000106610844"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q12793602",
+      "url": "https://www.wikidata.org/wiki/Q12793602"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIC"
+    }
+  ]
+}

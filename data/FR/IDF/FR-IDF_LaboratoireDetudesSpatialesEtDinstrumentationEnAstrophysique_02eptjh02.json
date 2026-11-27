@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02eptjh02",
+  "name": "Laboratoire d’études spatiales et d’instrumentation en astrophysique",
+  "alternateName": [
+    "LESIA",
+    "Laboratory of Space Studies and Instrumentation in Astrophysics",
+    "UMR 8109",
+    "UMR8109"
+  ],
+  "url": "https://www.lesia.obspm.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2994144/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2994144/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482824.0",
+      "url": "https://identifiers.org/grid:grid.482824.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403708434",
+      "url": "https://isni.org/isni/0000000403708434"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30274423",
+      "url": "https://www.wikidata.org/wiki/Q30274423"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LESIA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kdfz702",
+      "name": "Institut National des Sciences de l'Univers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029nkcm90",
+      "name": "Observatoire de Paris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05f82e368",
+      "name": "Université Paris Cité"
+    }
+  ]
+}

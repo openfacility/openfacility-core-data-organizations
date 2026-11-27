@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01g1xae87",
+  "name": "KBR (United States)",
+  "alternateName": [
+    "Kellogg Brown & Root"
+  ],
+  "url": "https://kbr.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4699066/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4699066/"
+      }
+    }
+  ],
+  "foundingDate": "1901",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.481680.3",
+      "url": "https://identifiers.org/grid:grid.481680.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406348729",
+      "url": "https://isni.org/isni/0000000406348729"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q596499",
+      "url": "https://www.wikidata.org/wiki/Q596499"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mww6988",
+      "name": "KBR (United Kingdom)"
+    }
+  ]
+}

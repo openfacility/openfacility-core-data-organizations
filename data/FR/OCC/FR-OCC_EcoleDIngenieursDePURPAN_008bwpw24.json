@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/008bwpw24",
+  "name": "Ecole d'Ingénieurs de PURPAN",
+  "alternateName": [
+    "ESAP",
+    "EI PURPAN",
+    "Purpan Engineering School"
+  ],
+  "url": "https://www.purpan.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2972315/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2972315/"
+      }
+    }
+  ],
+  "foundingDate": "1919",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466448.c",
+      "url": "https://identifiers.org/grid:grid.466448.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011908541X",
+      "url": "https://isni.org/isni/000000011908541X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3577767",
+      "url": "https://www.wikidata.org/wiki/Q3577767"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ESAP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ahyrz84",
+      "name": "Université de Toulouse"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033p9g875",
+      "name": "Institut National Polytechnique de Toulouse"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0111a5077",
+      "name": "Toxicologie Alimentaire"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bs6ge88",
+      "name": "Physiologie Pathologie et Génétique Végétales"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tg4md27",
+      "name": "Oxydation, Conservation, Caractérisation & Innovation des Aliments"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01sjmsj73",
+      "name": "AGroécologie, Innovations, teRritoires"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04wa4se75",
+      "name": "Dynamiques et écologie des paysages agriforestiers"
+    }
+  ]
+}

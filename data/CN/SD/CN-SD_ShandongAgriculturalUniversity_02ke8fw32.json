@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ke8fw32",
+  "name": "Shandong Agricultural University",
+  "alternateName": [
+    "SDAU",
+    "Shāndōng Nóngyè Dàxué",
+    "山东农业大学"
+  ],
+  "url": "http://www.sdau.edu.cn/esdau/ver2011/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1793724/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1793724/"
+      }
+    }
+  ],
+  "foundingDate": "1906",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440622.6",
+      "url": "https://identifiers.org/grid:grid.440622.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094824676",
+      "url": "https://isni.org/isni/0000000094824676"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7487918",
+      "url": "https://www.wikidata.org/wiki/Q7487918"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004306",
+      "url": "https://doi.org/10.13039/501100004306"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SDAU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04axhqr63",
+      "name": "State Key Laboratory of Crop Biology"
+    }
+  ]
+}

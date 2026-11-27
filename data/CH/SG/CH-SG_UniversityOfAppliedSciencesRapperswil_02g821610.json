@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02g821610",
+  "name": "University of Applied Sciences Rapperswil",
+  "alternateName": [
+    "HSR",
+    "Hochschule für Technik Rapperswil"
+  ],
+  "url": "https://www.hsr.ch/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659099/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659099/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507560.1",
+      "url": "https://identifiers.org/grid:grid.507560.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000087851297",
+      "url": "https://isni.org/isni/0000000087851297"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1622219",
+      "url": "https://www.wikidata.org/wiki/Q1622219"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HSR"
+    }
+  ]
+}

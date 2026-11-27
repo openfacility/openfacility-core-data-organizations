@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/009xwd568",
+  "name": "University of the Free State",
+  "alternateName": [
+    "UFS",
+    "Universiteit van die Vrystaat",
+    "Yunivesithi ya Freistata"
+  ],
+  "url": "https://www.ufs.ac.za",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1018725/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1018725/"
+      }
+    }
+  ],
+  "foundingDate": "1904",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412219.d",
+      "url": "https://identifiers.org/grid:grid.412219.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012284638X",
+      "url": "https://isni.org/isni/000000012284638X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1678733",
+      "url": "https://www.wikidata.org/wiki/Q1678733"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004765",
+      "url": "https://doi.org/10.13039/501100004765"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFS"
+    }
+  ]
+}

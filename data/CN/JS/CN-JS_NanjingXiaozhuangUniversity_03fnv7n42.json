@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03fnv7n42",
+  "name": "Nanjing Xiaozhuang University",
+  "alternateName": [
+    "南京晓庄学院"
+  ],
+  "url": "http://www.njxzc.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1799962/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1799962/"
+      }
+    }
+  ],
+  "foundingDate": "1927",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440845.9",
+      "url": "https://identifiers.org/grid:grid.440845.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417980981",
+      "url": "https://isni.org/isni/0000000417980981"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10906846",
+      "url": "https://www.wikidata.org/wiki/Q10906846"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008842",
+      "url": "https://doi.org/10.13039/501100008842"
+    }
+  ]
+}

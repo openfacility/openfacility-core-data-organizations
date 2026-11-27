@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mgfev69",
+  "name": "Instituto Nazionale Tumori Regina Elena",
+  "alternateName": [
+    "Regina Elena Institute",
+    "Regina Elena National Cancer Institute"
+  ],
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169070/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3169070/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417605073",
+      "url": "https://isni.org/isni/0000000417605073"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tfzc498",
+      "name": "Istituti di Ricovero e Cura a Carattere Scientifico"
+    }
+  ]
+}

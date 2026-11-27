@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kkfk814",
+  "name": "University of Jijel",
+  "alternateName": [
+    "Université Mohamed Seddik Ben Yahia",
+    "جامعة جيجل"
+  ],
+  "url": "https://www.univ-jijel.dz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2492913/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2492913/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440477.4",
+      "url": "https://identifiers.org/grid:grid.440477.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000008557533X",
+      "url": "https://isni.org/isni/000000008557533X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551600",
+      "url": "https://www.wikidata.org/wiki/Q3551600"
+    }
+  ]
+}

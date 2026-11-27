@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02a2kzf50",
+  "name": "Hospital Clínic de Barcelona",
+  "alternateName": [
+    "Hospital Clinic of Barcelona"
+  ],
+  "url": "https://www.clinicbarcelona.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3128760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3128760/"
+      }
+    }
+  ],
+  "foundingDate": "1906",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410458.c",
+      "url": "https://identifiers.org/grid:grid.410458.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000096359413",
+      "url": "https://isni.org/isni/0000000096359413"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2371388",
+      "url": "https://www.wikidata.org/wiki/Q2371388"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031015",
+      "url": "https://doi.org/10.13039/100031015"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041gvmd67",
+      "name": "Fundació de Recerca Clínic Barcelona-Institut d’Investigacions Biomèdiques August Pi i Sunyer"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00sfd8n43",
+      "name": "Consorci d’Atenció Primària de Salut Barcelona Esquerra"
+    }
+  ]
+}

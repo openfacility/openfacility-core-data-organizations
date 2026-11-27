@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02112mb03",
+  "name": "Ospedale Filippo Del Ponte Varese",
+  "alternateName": [
+    "Filippo Del Ponte Hospital"
+  ],
+  "url": "http://www.ospedalivarese.net/ospedali/delponte-varese/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164699/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3164699/"
+      }
+    }
+  ],
+  "foundingDate": "1866",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417217.6",
+      "url": "https://identifiers.org/grid:grid.417217.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q19369275",
+      "url": "https://www.wikidata.org/wiki/Q19369275"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s6h0431",
+      "name": "Ospedale di Circolo e Fondazione Macchi"
+    }
+  ]
+}

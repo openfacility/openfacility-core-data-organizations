@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00v1gf193",
+  "name": "Centro de Investigación en Ciencia Aplicada y Tecnología Avanzada, Unidad Altamira",
+  "alternateName": [
+    "CICATA",
+    "CICATA Altamira",
+    "CICATA-IPN Altamira"
+  ],
+  "url": "https://www.cicataaltamira.ipn.mx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3533005/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3533005/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CICATA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059sp8j34",
+      "name": "Instituto Politécnico Nacional"
+    }
+  ]
+}

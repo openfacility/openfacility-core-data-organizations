@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03v76x132",
+  "name": "Yale University",
+  "alternateName": [
+    "Collegiate School",
+    "Yale College",
+    "Universidad Yale"
+  ],
+  "url": "https://www.yale.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4839366/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4839366/"
+      }
+    }
+  ],
+  "foundingDate": "1701",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.47100.32",
+      "url": "https://identifiers.org/grid:grid.47100.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368710",
+      "url": "https://isni.org/isni/0000000419368710"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q49112",
+      "url": "https://www.wikidata.org/wiki/Q49112"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100005326",
+      "url": "https://doi.org/10.13039/100005326"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004x7d471",
+      "name": "Center for Light Energy Activated Redox Processes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03db5ay71",
+      "name": "Yale Peabody Museum"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04jddh448",
+      "name": "Tropical Resources Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0263t7p64",
+      "name": "Chan Zuckerberg Biohub New York"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/046q6xz26",
+      "name": "Paul Mellon Centre"
+    }
+  ]
+}

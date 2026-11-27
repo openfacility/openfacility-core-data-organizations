@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01zqcg218",
+  "name": "Kyung Hee University",
+  "alternateName": [
+    "경희대학교"
+  ],
+  "url": "http://www.kyunghee.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835848/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835848/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.289247.2",
+      "url": "https://identifiers.org/grid:grid.289247.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121717818",
+      "url": "https://isni.org/isni/0000000121717818"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q496536",
+      "url": "https://www.wikidata.org/wiki/Q496536"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002597",
+      "url": "https://doi.org/10.13039/501100002597"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jnds476",
+      "name": "Kyung Hee University Healthcare System"
+    }
+  ]
+}

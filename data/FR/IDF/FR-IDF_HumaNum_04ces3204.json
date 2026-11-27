@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ces3204",
+  "name": "Huma-Num",
+  "alternateName": [
+    "Huma-Num: la TGIR des humanités numériques",
+    "Humanités Numériques",
+    "UAR 3598",
+    "UAR3598"
+  ],
+  "url": "https://www.huma-num.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51781719",
+      "url": "https://www.wikidata.org/wiki/Q51781719"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035xkbk20",
+      "name": "Aix-Marseille Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cd48p72",
+      "name": "Établissement public Campus Condorcet"
+    }
+  ]
+}

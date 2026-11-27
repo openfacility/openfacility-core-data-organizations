@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04hke8425",
+  "name": "Laboratoire de Biologie du Développement de Villefranche-sur-Mer",
+  "alternateName": [
+    "LBDV",
+    "UMR 7009",
+    "UMR7009",
+    "Villefranche-sur-mer Developmental Biology Laboratory"
+  ],
+  "url": "https://lbdv.imev-mer.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2968749/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2968749/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463888.9",
+      "url": "https://identifiers.org/grid:grid.463888.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404525939",
+      "url": "https://isni.org/isni/0000000404525939"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262270",
+      "url": "https://www.wikidata.org/wiki/Q30262270"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LBDV"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rydyx93",
+      "name": "Institut des Sciences Biologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jpad840",
+      "name": "Institut de la Mer de Villefranche"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

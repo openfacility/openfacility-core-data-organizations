@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001br4864",
+  "name": "Biomedtech Facilities",
+  "alternateName": [
+    "UAR 2009/US 36",
+    "UAR2009/US36",
+    "UMS 2009",
+    "US36"
+  ],
+  "url": "https://biomedicale.u-paris.fr/biomedtech-facilities/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2019",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05f82e368",
+      "name": "Université Paris Cité"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

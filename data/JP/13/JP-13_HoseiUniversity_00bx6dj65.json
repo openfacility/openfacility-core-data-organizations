@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00bx6dj65",
+  "name": "Hosei University",
+  "alternateName": [
+    "Hōsei daigaku",
+    "法政大学"
+  ],
+  "url": "http://www.hosei.ac.jp/english/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1880",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.257114.4",
+      "url": "https://identifiers.org/grid:grid.257114.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417621436",
+      "url": "https://isni.org/isni/0000000417621436"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1323040",
+      "url": "https://www.wikidata.org/wiki/Q1323040"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007791",
+      "url": "https://doi.org/10.13039/100007791"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04axs9862",
+      "name": "Nogami Memorial Noh Theatre Research Institute, Hosei University"
+    }
+  ]
+}

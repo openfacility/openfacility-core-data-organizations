@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02qcq7v36",
+  "name": "Istituto Zooprofilattico Sperimentale della Lombardia e dell'Emilia Romagna \"Bruno Ubertini\"",
+  "alternateName": [
+    "IZSLER"
+  ],
+  "url": "https://www.izsler.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181554/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3181554/"
+      }
+    }
+  ],
+  "foundingDate": "1907",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419583.2",
+      "url": "https://identifiers.org/grid:grid.419583.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417571598",
+      "url": "https://isni.org/isni/0000000417571598"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IZSLER"
+    }
+  ]
+}

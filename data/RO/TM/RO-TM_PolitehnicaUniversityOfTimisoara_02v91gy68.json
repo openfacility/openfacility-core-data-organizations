@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02v91gy68",
+  "name": "Politehnica University of Timisoara",
+  "alternateName": [
+    "UPT",
+    "Polytechnic University of Timişoara",
+    "Universitatea Politehnica din Timișoara",
+    "Universitatea Politehnica Timișoara"
+  ],
+  "url": "https://www.upt.ro",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/665087/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/665087/"
+      }
+    }
+  ],
+  "foundingDate": "1920",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6992.4",
+      "url": "https://identifiers.org/grid:grid.6992.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000111480861",
+      "url": "https://isni.org/isni/0000000111480861"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1475126",
+      "url": "https://www.wikidata.org/wiki/Q1475126"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007424",
+      "url": "https://doi.org/10.13039/501100007424"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPT"
+    }
+  ]
+}

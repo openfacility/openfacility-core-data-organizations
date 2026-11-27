@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/020wjcq07",
+  "name": "Shibaura Institute of Technology",
+  "alternateName": [
+    "Shibaura Kōgyō Daigaku",
+    "芝浦工業大学"
+  ],
+  "url": "https://www.shibaura-it.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419152.a",
+      "url": "https://identifiers.org/grid:grid.419152.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101664675",
+      "url": "https://isni.org/isni/0000000101664675"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4614615",
+      "url": "https://www.wikidata.org/wiki/Q4614615"
+    }
+  ]
+}

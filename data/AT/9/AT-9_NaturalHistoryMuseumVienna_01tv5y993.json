@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01tv5y993",
+  "name": "Natural History Museum Vienna",
+  "alternateName": [
+    "NHMW",
+    "Naturhistorisches Museum Wien"
+  ],
+  "url": "https://www.nhm-wien.ac.at",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761369/"
+      }
+    }
+  ],
+  "foundingDate": "1872",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425585.b",
+      "url": "https://identifiers.org/grid:grid.425585.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122596528",
+      "url": "https://isni.org/isni/0000000122596528"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q688704",
+      "url": "https://www.wikidata.org/wiki/Q688704"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NHMW"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02g5env92",
+      "name": "Kulturpool"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051k6m669",
+      "name": "Central Research Laboratories"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05gpjak05",
+      "name": "Open Scientific Collections Austria"
+    }
+  ]
+}

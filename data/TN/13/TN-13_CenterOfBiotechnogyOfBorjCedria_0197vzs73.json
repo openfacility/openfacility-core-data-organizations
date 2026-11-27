@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0197vzs73",
+  "name": "Center of Biotechnogy of Borj Cédria",
+  "alternateName": [
+    "CBBC",
+    "Centre de Biotechnologie de Borj Cédria"
+  ],
+  "url": "http://www.cbbc.rnrt.tn/index.php?choix=1&lang=en#",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2470588/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2470588/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463166.0",
+      "url": "https://identifiers.org/grid:grid.463166.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000464800138",
+      "url": "https://isni.org/isni/0000000464800138"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CBBC"
+    }
+  ]
+}

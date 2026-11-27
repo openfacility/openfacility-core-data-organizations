@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/059fqnc42",
+  "name": "Glenn Research Center",
+  "alternateName": [
+    "GRC",
+    "LeRC",
+    "Flight Propulsion Research Laboratory",
+    "John H. Glenn Research Center",
+    "Lewis Research Center"
+  ],
+  "url": "http://www.nasa.gov/centers/glenn/home/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5150529/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5150529/"
+      }
+    }
+  ],
+  "foundingDate": "1942",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419077.c",
+      "url": "https://identifiers.org/grid:grid.419077.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406376607",
+      "url": "https://isni.org/isni/0000000406376607"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q618728",
+      "url": "https://www.wikidata.org/wiki/Q618728"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006193",
+      "url": "https://doi.org/10.13039/100006193"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GRC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LeRC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027ka1x80",
+      "name": "National Aeronautics and Space Administration"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057xcp713",
+      "name": "Neil A. Armstrong Test Facility"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02z0mvz29",
+      "name": "NASA Safety Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02e36tk84",
+      "name": "Ohio Aerospace Institute"
+    }
+  ]
+}

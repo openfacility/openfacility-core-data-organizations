@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05gwtvp11",
+  "name": "Nuclear Research Institute Rez (Czechia)",
+  "alternateName": [
+    "NRI",
+    "UJV Řež",
+    "Ústav Jaderného Výzkumu Řež"
+  ],
+  "url": "https://www.ujv.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3074686/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3074686/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4278.9",
+      "url": "https://identifiers.org/grid:grid.4278.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107282096",
+      "url": "https://isni.org/isni/0000000107282096"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NRI"
+    }
+  ]
+}

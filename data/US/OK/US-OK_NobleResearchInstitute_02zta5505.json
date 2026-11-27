@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02zta5505",
+  "name": "Noble Research Institute",
+  "alternateName": [
+    "Samuel Roberts Noble Foundation"
+  ],
+  "url": "https://www.noble.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4529469/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4529469/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419447.b",
+      "url": "https://identifiers.org/grid:grid.419447.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403705663",
+      "url": "https://isni.org/isni/0000000403705663"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012050",
+      "url": "https://doi.org/10.13039/100012050"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003hyqr30",
+  "name": "École nationale supérieure Louis-Lumière",
+  "alternateName": [
+    "ENS Louis-Lumière"
+  ],
+  "url": "https://www.ens-louis-lumiere.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2980916/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2980916/"
+      }
+    }
+  ],
+  "foundingDate": "1926",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404506762",
+      "url": "https://isni.org/isni/0000000404506762"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q273466",
+      "url": "https://www.wikidata.org/wiki/Q273466"
+    }
+  ]
+}

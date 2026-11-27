@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00t08q103",
+  "name": "Nuvalent, Inc. (United States)",
+  "alternateName": [
+    "Nuvalent",
+    "Nuvalent, Inc."
+  ],
+  "url": "https://nuvalent.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4931972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4931972/"
+      }
+    }
+  ],
+  "foundingDate": "2017",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000509758413",
+      "url": "https://isni.org/isni/0000000509758413"
+    }
+  ]
+}

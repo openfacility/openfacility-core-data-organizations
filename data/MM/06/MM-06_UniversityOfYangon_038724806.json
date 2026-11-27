@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038724806",
+  "name": "University of Yangon",
+  "alternateName": [
+    "Rangoon Arts and Sciences University",
+    "Rangoon College",
+    "Rangoon University",
+    "ရန်ကုန်တက္ကသိုလ်"
+  ],
+  "url": "https://www.uy.edu.mm/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1298824/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1298824/"
+      }
+    }
+  ],
+  "foundingDate": "1878",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440502.7",
+      "url": "https://identifiers.org/grid:grid.440502.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000111181335",
+      "url": "https://isni.org/isni/0000000111181335"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1185947",
+      "url": "https://www.wikidata.org/wiki/Q1185947"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mg3nk07",
+  "name": "San Diego Supercomputer Center",
+  "alternateName": [
+    "SDSC"
+  ],
+  "url": "http://www.sdsc.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5391811/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5391811/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419957.7",
+      "url": "https://identifiers.org/grid:grid.419957.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3947008",
+      "url": "https://www.wikidata.org/wiki/Q3947008"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016353",
+      "url": "https://doi.org/10.13039/100016353"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SDSC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0168r3w48",
+      "name": "University of California San Diego"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01m10e879",
+      "name": "OpenTopography"
+    }
+  ]
+}

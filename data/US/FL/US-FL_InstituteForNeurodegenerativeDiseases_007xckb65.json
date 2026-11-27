@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/007xckb65",
+  "name": "Institute for Neurodegenerative Diseases",
+  "alternateName": [
+    "IND",
+    "Institute for Neurodegenerative Diseases (IND) Florida"
+  ],
+  "url": "https://ind.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4148411/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4148411/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IND"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ycs5538",
+      "name": "Parkinson's Research and Education Foundation"
+    }
+  ]
+}

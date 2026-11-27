@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041nas322",
+  "name": "University of Bonn",
+  "alternateName": [
+    "Rheinische Friedrich-Wilhelms-Universität Bonn"
+  ],
+  "url": "https://www.uni-bonn.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2946447/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2946447/"
+      }
+    }
+  ],
+  "foundingDate": "1818",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10388.32",
+      "url": "https://identifiers.org/grid:grid.10388.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122403300",
+      "url": "https://isni.org/isni/0000000122403300"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q152171",
+      "url": "https://www.wikidata.org/wiki/Q152171"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008131",
+      "url": "https://doi.org/10.13039/501100008131"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054zhq066",
+      "name": "Bonn Aachen International Center for Information Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05pb4em20",
+      "name": "Bonn-Cologne Graduate School of Physics and Astronomy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hyd8090",
+      "name": "Institut für Medizinische Biometrie, Informatik und Epidemiologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040d99j97",
+      "name": "Institute of Science and Ethics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/032n1tr36",
+      "name": "Hausdorff Center for Mathematics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04s11ea33",
+      "name": "Lamarr Institute for Machine Learning and Artificial Intelligence"
+    }
+  ]
+}

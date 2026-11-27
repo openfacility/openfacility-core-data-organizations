@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03s5z5x70",
+  "name": "Institut des Sciences Analytiques",
+  "alternateName": [
+    "ISA",
+    "UMR 5280",
+    "UMR5280",
+    "Institute of Analytical Sciences"
+  ],
+  "url": "https://isa-lyon.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2968254/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2968254/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.493282.6",
+      "url": "https://identifiers.org/grid:grid.493282.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403742720",
+      "url": "https://isni.org/isni/0000000403742720"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029brtt94",
+      "name": "Lyon 1 Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cte4b68",
+      "name": "Institut de Chimie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

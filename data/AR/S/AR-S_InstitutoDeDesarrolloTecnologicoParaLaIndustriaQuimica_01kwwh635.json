@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01kwwh635",
+  "name": "Instituto de Desarrollo Tecnológico para la Industria Química",
+  "alternateName": [
+    "INTEC"
+  ],
+  "url": "https://intec.conicet.gov.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3836277/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3836277/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473284.e",
+      "url": "https://identifiers.org/grid:grid.473284.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403870087",
+      "url": "https://isni.org/isni/0000000403870087"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30266858",
+      "url": "https://www.wikidata.org/wiki/Q30266858"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INTEC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vet424",
+      "name": "Centro Científico Tecnológico - Santa Fe"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pt8r998",
+      "name": "Universidad Nacional del Litoral"
+    }
+  ]
+}

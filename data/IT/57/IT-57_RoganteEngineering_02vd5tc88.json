@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02vd5tc88",
+  "name": "Rogante Engineering",
+  "alternateName": [
+    "Rogante Engineering Office",
+    "Studio d'Ingegneria Rogante"
+  ],
+  "url": "https://www.roganteengineering.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170102/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3170102/"
+      }
+    }
+  ],
+  "foundingDate": "1984"
+}

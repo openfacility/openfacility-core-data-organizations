@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03hhbk905",
+  "name": "Lloyd's Register (United Kingdom)",
+  "alternateName": [
+    "LR",
+    "Lloyd's Register Group Limited",
+    "Lloyd's Register Group Ltd"
+  ],
+  "url": "https://www.lr.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "1760",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009319",
+      "url": "https://doi.org/10.13039/501100009319"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LR"
+    }
+  ]
+}

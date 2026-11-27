@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02qp3tb03",
+  "name": "Mayo Clinic",
+  "alternateName": [
+    "Mayo Clinic in Rochester, Minnesota",
+    "Clínica Mayo"
+  ],
+  "url": "https://www.mayoclinic.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5043473/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5043473/"
+      }
+    }
+  ],
+  "foundingDate": "1889",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.66875.3a",
+      "url": "https://identifiers.org/grid:grid.66875.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040459167X",
+      "url": "https://isni.org/isni/000000040459167X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1130172",
+      "url": "https://www.wikidata.org/wiki/Q1130172"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100000871",
+      "url": "https://doi.org/10.13039/100000871"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03jp40720",
+      "name": "Mayo Clinic in Arizona"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03zzw1w08",
+      "name": "Mayo Clinic in Florida"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02zzw8g45",
+      "name": "Mayo Clinic Health System"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/012wxv498",
+      "name": "Mayo Clinic Comprehensive Cancer Center (Minnesota)"
+    }
+  ]
+}

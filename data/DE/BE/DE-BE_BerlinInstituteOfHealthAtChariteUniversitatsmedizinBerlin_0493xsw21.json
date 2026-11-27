@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0493xsw21",
+  "name": "Berlin Institute of Health at Charité - Universitätsmedizin Berlin",
+  "alternateName": [
+    "BIH",
+    "Berlin Institute for Health Research",
+    "Berliner Institut für Gesundheitsforschung"
+  ],
+  "url": "https://www.bihealth.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2950159/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2950159/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.484013.a",
+      "url": "https://identifiers.org/grid:grid.484013.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q19835368",
+      "url": "https://www.wikidata.org/wiki/Q19835368"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100017268",
+      "url": "https://doi.org/10.13039/501100017268"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BIH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001w7jn25",
+      "name": "Charité – Universitätsmedizin Berlin"
+    }
+  ]
+}

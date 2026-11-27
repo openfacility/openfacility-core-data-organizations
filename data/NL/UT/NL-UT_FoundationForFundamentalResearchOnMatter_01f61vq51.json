@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01f61vq51",
+  "name": "Foundation For Fundamental Research On Matter",
+  "alternateName": [
+    "FOM"
+  ],
+  "url": "http://www.fom.nl/live/english/home.pag",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745912/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2745912/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.135060.1",
+      "url": "https://identifiers.org/grid:grid.135060.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090407066",
+      "url": "https://isni.org/isni/0000000090407066"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001712",
+      "url": "https://doi.org/10.13039/501100001712"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FOM"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/002cp4060",
+  "name": "Assistance Publique Hôpitaux de Marseille",
+  "alternateName": [
+    "AP-HM",
+    "Marseille Public University Hospital System"
+  ],
+  "url": "https://fr.ap-hm.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2995469/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2995469/"
+      }
+    }
+  ],
+  "foundingDate": "1753",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414336.7",
+      "url": "https://identifiers.org/grid:grid.414336.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104071584",
+      "url": "https://isni.org/isni/0000000104071584"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AP-HM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035xkbk20",
+      "name": "Aix-Marseille Université"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029a4pp87",
+      "name": "Hôpital Nord"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0338wkj94",
+      "name": "Hôpital Sainte-Marguerite"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00th3sv06",
+      "name": "Hôpital Salvator"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s7v8q53",
+      "name": "Hôpital de la Conception"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jrr4320",
+      "name": "Hôpital de la Timone"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0068ff141",
+      "name": "Méditerranée Infection Foundation"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03cx6bg69",
+  "name": "National Technical University of Athens",
+  "alternateName": [
+    "NTUA",
+    "Athens Polytechnic",
+    "National Metsovian Polytechnic",
+    "Ethnicon Metsovion Polytechnion",
+    "École polytechnique d'athènes",
+    "Εθνικό Μετσόβιο Πολυτεχνείο"
+  ],
+  "url": "https://www.ntua.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/264371/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/264371/"
+      }
+    }
+  ],
+  "foundingDate": "1836",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4241.3",
+      "url": "https://identifiers.org/grid:grid.4241.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121859808",
+      "url": "https://isni.org/isni/0000000121859808"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1640726",
+      "url": "https://www.wikidata.org/wiki/Q1640726"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018960",
+      "url": "https://doi.org/10.13039/501100018960"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NTUA"
+    }
+  ]
+}

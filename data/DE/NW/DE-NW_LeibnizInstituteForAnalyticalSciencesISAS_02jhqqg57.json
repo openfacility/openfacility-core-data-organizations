@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jhqqg57",
+  "name": "Leibniz Institute for Analytical Sciences - ISAS",
+  "alternateName": [
+    "ISAS",
+    "Institut für Spektrochemie und Angewandte Spektroskopie",
+    "Leibniz-Institut für Analytische Wissenschaften - ISAS"
+  ],
+  "url": "https://www.isas.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2935517/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2935517/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419243.9",
+      "url": "https://identifiers.org/grid:grid.419243.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404929407",
+      "url": "https://isni.org/isni/0000000404929407"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n6r0e97",
+      "name": "Leibniz Association"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01j8e0j24",
+  "name": "California State University, San Marcos",
+  "alternateName": [
+    "CSUSM",
+    "Cal State San Marcos"
+  ],
+  "url": "https://www.csusm.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5392368/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5392368/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.253566.1",
+      "url": "https://identifiers.org/grid:grid.253566.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098947796",
+      "url": "https://isni.org/isni/0000000098947796"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q624691",
+      "url": "https://www.wikidata.org/wiki/Q624691"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007789",
+      "url": "https://doi.org/10.13039/100007789"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CSUSM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020qm1538",
+      "name": "California State University System"
+    }
+  ]
+}

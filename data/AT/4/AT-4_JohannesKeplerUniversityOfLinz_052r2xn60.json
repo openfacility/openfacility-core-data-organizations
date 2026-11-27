@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/052r2xn60",
+  "name": "Johannes Kepler University of Linz",
+  "alternateName": [
+    "JKU",
+    "Johannes Kepler Universität Linz"
+  ],
+  "url": "https://www.jku.at",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2772400/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2772400/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9970.7",
+      "url": "https://identifiers.org/grid:grid.9970.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119415140",
+      "url": "https://isni.org/isni/0000000119415140"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q682739",
+      "url": "https://www.wikidata.org/wiki/Q682739"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031307",
+      "url": "https://doi.org/10.13039/100031307"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JKU"
+    }
+  ]
+}

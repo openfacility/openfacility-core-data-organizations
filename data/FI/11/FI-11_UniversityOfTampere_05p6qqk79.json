@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05p6qqk79",
+  "name": "University of Tampere",
+  "alternateName": [
+    "UTA",
+    "Universitatis Tamperensis",
+    "Tammerfors universitet",
+    "Tampereen yliopisto"
+  ],
+  "url": "http://www.uta.fi/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/634963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/634963/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5509.9",
+      "url": "https://identifiers.org/grid:grid.5509.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123146254",
+      "url": "https://isni.org/isni/0000000123146254"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1544881",
+      "url": "https://www.wikidata.org/wiki/Q1544881"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UTA"
+    }
+  ]
+}

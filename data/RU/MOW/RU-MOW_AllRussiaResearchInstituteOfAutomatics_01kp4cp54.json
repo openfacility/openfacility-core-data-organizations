@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01kp4cp54",
+  "name": "All Russia Research Institute of Automatics",
+  "alternateName": [
+    "FSUE VNIIA",
+    "Dukhov Automatics Research Institute",
+    "Науково-дослідний інститут автоматики та енергетики"
+  ],
+  "url": "http://www.vniia.ru/eng/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472660.1",
+      "url": "https://identifiers.org/grid:grid.472660.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4127504",
+      "url": "https://www.wikidata.org/wiki/Q4127504"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FSUE VNIIA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0560q5470",
+      "name": "Rosatom (Russia)"
+    }
+  ]
+}

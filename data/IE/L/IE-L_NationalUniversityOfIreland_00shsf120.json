@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00shsf120",
+  "name": "National University of Ireland",
+  "alternateName": [
+    "NUI",
+    "Ollscoil na hÉireann"
+  ],
+  "url": "https://www.nui.ie/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2964574/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2964574/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9344.a",
+      "url": "https://identifiers.org/grid:grid.9344.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040488240X",
+      "url": "https://isni.org/isni/000000040488240X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1860208",
+      "url": "https://www.wikidata.org/wiki/Q1860208"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009770",
+      "url": "https://doi.org/10.13039/100009770"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NUI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03bea9k73",
+      "name": "Ollscoil na Gaillimhe – University of Galway"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048nfjm95",
+      "name": "National University of Ireland, Maynooth"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03265fv13",
+      "name": "University College Cork"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05m7pjf47",
+      "name": "University College Dublin"
+    }
+  ]
+}

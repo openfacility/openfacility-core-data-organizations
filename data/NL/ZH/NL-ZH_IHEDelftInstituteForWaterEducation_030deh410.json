@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/030deh410",
+  "name": "IHE Delft Institute for Water Education",
+  "alternateName": [
+    "International Institute for Hydraulic and Environmental Engineering",
+    "UNESCO-IHE",
+    "UNESCO-IHE Institute for Water Education"
+  ],
+  "url": "https://www.un-ihe.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2757345/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2757345/"
+      }
+    }
+  ],
+  "foundingDate": "1957",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420326.1",
+      "url": "https://identifiers.org/grid:grid.420326.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406245658",
+      "url": "https://isni.org/isni/0000000406245658"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q834678",
+      "url": "https://www.wikidata.org/wiki/Q834678"
+    }
+  ]
+}

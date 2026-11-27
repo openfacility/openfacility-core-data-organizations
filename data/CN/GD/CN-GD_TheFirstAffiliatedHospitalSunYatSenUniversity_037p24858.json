@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/037p24858",
+  "name": "The First Affiliated Hospital, Sun Yat-sen University",
+  "alternateName": [
+    "Affiliated Hospital of Guangdong Public Institution of Medicine",
+    "First Affiliated Hospital of Sun Yat-Sen University",
+    "First Affiliated Hospital, Sun Yat-sen University",
+    "Sun Yat-sen University First Affiliated Hospital",
+    "Zhongshan Hospital",
+    "中山大学附属第一医院"
+  ],
+  "url": "https://www.fahsysu.org.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809858/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1809858/"
+      }
+    }
+  ],
+  "foundingDate": "1910",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412615.5",
+      "url": "https://identifiers.org/grid:grid.412615.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000418036239",
+      "url": "https://isni.org/isni/0000000418036239"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10875263",
+      "url": "https://www.wikidata.org/wiki/Q10875263"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010108",
+      "url": "https://doi.org/10.13039/501100010108"
+    }
+  ]
+}

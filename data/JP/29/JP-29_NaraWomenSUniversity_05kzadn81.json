@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05kzadn81",
+  "name": "Nara Women's University",
+  "alternateName": [
+    "NWU",
+    "Nara Joshi Daigaku",
+    "Nara Joshi Kōtō Shihan Gakkō",
+    "Nara Advanced Teachers College for Women",
+    "奈良女子大学"
+  ],
+  "url": "http://www.nara-wu.ac.jp/index-e.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1855612/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1855612/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.174568.9",
+      "url": "https://identifiers.org/grid:grid.174568.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100593836",
+      "url": "https://isni.org/isni/0000000100593836"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1148082",
+      "url": "https://www.wikidata.org/wiki/Q1148082"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NWU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/031qjq193",
+      "name": "Nara National Institute of Higher Education and Research"
+    }
+  ]
+}

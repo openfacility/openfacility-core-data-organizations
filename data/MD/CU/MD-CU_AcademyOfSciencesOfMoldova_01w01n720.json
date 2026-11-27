@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01w01n720",
+  "name": "Academy of Sciences of Moldova",
+  "alternateName": [
+    "ASM",
+    "Academia de Științe a Moldovei",
+    "Академия наук Молдавии"
+  ],
+  "url": "https://www.asm.md/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/618426/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/618426/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418098.c",
+      "url": "https://identifiers.org/grid:grid.418098.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123148989",
+      "url": "https://isni.org/isni/0000000123148989"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1338761",
+      "url": "https://www.wikidata.org/wiki/Q1338761"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010140",
+      "url": "https://doi.org/10.13039/100010140"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ASM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01a3sz723",
+      "name": "Centrul de Proiecte Internaţionale"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04hzk8845",
+      "name": "Institute of Chemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0112bn567",
+      "name": "Institute of Ecology and Geography"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vtb6v32",
+      "name": "Institute of Educational Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00fy4at53",
+      "name": "Institute of Mathematics and Computer Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00kakgh93",
+      "name": "Institute of Microbiology and Biotechnology"
+    }
+  ]
+}

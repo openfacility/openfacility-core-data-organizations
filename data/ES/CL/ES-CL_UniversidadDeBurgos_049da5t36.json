@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049da5t36",
+  "name": "Universidad de Burgos",
+  "alternateName": [
+    "UBU",
+    "University of Burgos"
+  ],
+  "url": "https://www.ubu.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3127461/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3127461/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.23520.36",
+      "url": "https://identifiers.org/grid:grid.23520.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000085691592",
+      "url": "https://isni.org/isni/0000000085691592"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1510657",
+      "url": "https://www.wikidata.org/wiki/Q1510657"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019629",
+      "url": "https://doi.org/10.13039/100019629"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UBU"
+    }
+  ]
+}

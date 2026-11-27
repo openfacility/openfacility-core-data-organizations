@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/031h48w98",
+  "name": "AMS (Germany)",
+  "alternateName": [
+    "Austriamicrosystems AG"
+  ],
+  "url": "http://ams.com/eng",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424134.4",
+      "url": "https://identifiers.org/grid:grid.424134.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30338482",
+      "url": "https://www.wikidata.org/wiki/Q30338482"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vz6gs79",
+      "name": "AMS (Austria)"
+    }
+  ]
+}

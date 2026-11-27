@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00h52n341",
+  "name": "Changchun Institute of Applied Chemistry",
+  "alternateName": [
+    "CIAC",
+    "Northeast Industrial Institute",
+    "中国科学院长春应用化学研究所"
+  ],
+  "url": "http://english.ciac.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2038180/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2038180/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.453213.2",
+      "url": "https://identifiers.org/grid:grid.453213.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417932912",
+      "url": "https://isni.org/isni/0000000417932912"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002838",
+      "url": "https://doi.org/10.13039/501100002838"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIAC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vy7se14",
+      "name": "State Key Laboratory of Polymer Physics and Chemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jjdbb85",
+      "name": "State Key Laboratory of Electroanalytical Chemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03en4sq15",
+      "name": "State Key Laboratory of Rare Earth Resources Utilization"
+    }
+  ]
+}

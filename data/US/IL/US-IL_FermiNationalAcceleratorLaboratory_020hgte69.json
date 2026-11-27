@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/020hgte69",
+  "name": "Fermi National Accelerator Laboratory",
+  "alternateName": [
+    "Fermilab",
+    "National Accelerator Laboratory",
+    "U.S. Department of Energy Office of Science Fermi National Accelerator Laboratory",
+    "United States Department of Energy Office of Science Fermi National Accelerator Laboratory"
+  ],
+  "url": "https://www.fnal.gov",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4884192/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4884192/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417851.e",
+      "url": "https://identifiers.org/grid:grid.417851.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106750679",
+      "url": "https://isni.org/isni/0000000106750679"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q337641",
+      "url": "https://www.wikidata.org/wiki/Q337641"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006230",
+      "url": "https://doi.org/10.13039/100006230"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mmn6b08",
+      "name": "Office of Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02j58f715",
+      "name": "Fermi Research Alliance"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0415p6x27",
+      "name": "Fermilab Accelerator Complex"
+    }
+  ]
+}

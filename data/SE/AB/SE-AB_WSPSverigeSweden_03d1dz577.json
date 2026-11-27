@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03d1dz577",
+  "name": "WSP Sverige (Sweden)",
+  "url": "http://www.wsp-pb.com/en/WSP-Sweden/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673730/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673730/"
+      }
+    }
+  ],
+  "foundingDate": "1938",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.438662.d",
+      "url": "https://identifiers.org/grid:grid.438662.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405120271",
+      "url": "https://isni.org/isni/0000000405120271"
+    }
+  ]
+}

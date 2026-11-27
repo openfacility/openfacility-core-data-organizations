@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05vc7qy59",
+  "name": "Savannah River National Laboratory",
+  "alternateName": [
+    "SRNL",
+    "Office of Environmental Management Savannah River National Laboratory",
+    "United States Department of Energy Office of Environmental Management Savannah River National Laboratory"
+  ],
+  "url": "https://www.srnl.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4569067/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4569067/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.451247.1",
+      "url": "https://identifiers.org/grid:grid.451247.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403674086",
+      "url": "https://isni.org/isni/0000000403674086"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7427872",
+      "url": "https://www.wikidata.org/wiki/Q7427872"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011663",
+      "url": "https://doi.org/10.13039/100011663"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SRNL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00km40770",
+      "name": "Office of Environmental Management"
+    }
+  ]
+}

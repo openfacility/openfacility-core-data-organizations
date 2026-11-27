@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03613d656",
+  "name": "Brno University of Technology",
+  "alternateName": [
+    "BUT",
+    "VUT",
+    "Vysoké Učení Technické v Brně",
+    "Vysoké učení technické v Brně"
+  ],
+  "url": "https://www.vut.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3078610/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3078610/"
+      }
+    }
+  ],
+  "foundingDate": "1899",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4994.0",
+      "url": "https://identifiers.org/grid:grid.4994.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101180988",
+      "url": "https://isni.org/isni/0000000101180988"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1122171",
+      "url": "https://www.wikidata.org/wiki/Q1122171"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004585",
+      "url": "https://doi.org/10.13039/501100004585"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BUT"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VUT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004fpq690",
+      "name": "CzechNanoLab Research Infrastructure"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00defv642",
+      "name": "National Research Infrastructure for Biological and Medical Imaging"
+    }
+  ]
+}

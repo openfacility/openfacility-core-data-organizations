@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00t4vnv68",
+  "name": "IRCCS Azienda Ospedliero-Universitaria di Bologna Policlinico di Sant'Orsola",
+  "alternateName": [
+    "AOUBO",
+    "Azienda ospedaliero-universitaria Policlinico Sant’Orsola Malpighi",
+    "Policlinico S.Orsola - Malpighi",
+    "Policlinico di Sant'Orsola",
+    "Sant’Orsola-Malpighi Polyclinic"
+  ],
+  "url": "https://www.aosp.bo.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181928/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3181928/"
+      }
+    }
+  ],
+  "foundingDate": "1592",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412311.4",
+      "url": "https://identifiers.org/grid:grid.412311.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3907279",
+      "url": "https://www.wikidata.org/wiki/Q3907279"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AOUBO"
+    }
+  ]
+}

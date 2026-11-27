@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00vcj2z66",
+  "name": "Royal Ontario Museum",
+  "alternateName": [
+    "ROM",
+    "Musée royal de l'Ontario"
+  ],
+  "url": "https://www.rom.on.ca/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6167865/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6167865/"
+      }
+    }
+  ],
+  "foundingDate": "1912",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421647.2",
+      "url": "https://identifiers.org/grid:grid.421647.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121979375",
+      "url": "https://isni.org/isni/0000000121979375"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q649250",
+      "url": "https://www.wikidata.org/wiki/Q649250"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100014614",
+      "url": "https://doi.org/10.13039/100014614"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ROM"
+    }
+  ]
+}

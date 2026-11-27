@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00mdktx17",
+  "name": "Mosteiro dos Jerónimos",
+  "url": "https://www.patrimoniocultural.gov.pt/publicacao/mosteiro-dos-jeronimos/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2267057/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2267057/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406076786",
+      "url": "https://isni.org/isni/0000000406076786"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q272781",
+      "url": "https://www.wikidata.org/wiki/Q272781"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kmtwp90",
+      "name": "Government of Portugal"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01nm6em79",
+  "name": "Philogen (Italy)",
+  "url": "https://www.philogen.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3166548/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3166548/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425468.9",
+      "url": "https://identifiers.org/grid:grid.425468.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30284961",
+      "url": "https://www.wikidata.org/wiki/Q30284961"
+    }
+  ]
+}

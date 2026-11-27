@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038mj2660",
+  "name": "OST - Ostschweizer Fachhochschule",
+  "alternateName": [
+    "Eastern Switzerland University of Applied Sciences",
+    "Eastern Switzerland University of Applied Sciences (OST)",
+    "Ostschweizer Fachhochschule OST"
+  ],
+  "url": "https://www.ost.ch",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659099/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659099/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510272.3",
+      "url": "https://identifiers.org/grid:grid.510272.3"
+    }
+  ]
+}

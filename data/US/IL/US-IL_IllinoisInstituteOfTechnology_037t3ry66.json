@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/037t3ry66",
+  "name": "Illinois Institute of Technology",
+  "alternateName": [
+    "IIT",
+    "Illinois Tech",
+    "Institut de technologie de l'illinois",
+    "Instituto de Tecnología de Illinois"
+  ],
+  "url": "https://www.iit.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4887398/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4887398/"
+      }
+    }
+  ],
+  "foundingDate": "1890",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.62813.3e",
+      "url": "https://identifiers.org/grid:grid.62813.3e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367806",
+      "url": "https://isni.org/isni/0000000419367806"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q659706",
+      "url": "https://www.wikidata.org/wiki/Q659706"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012792",
+      "url": "https://doi.org/10.13039/100012792"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IIT"
+    }
+  ]
+}

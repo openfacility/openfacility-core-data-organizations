@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02nwg5t34",
+  "name": "University of the West of England",
+  "alternateName": [
+    "UWE",
+    "UWE Bristol",
+    "Prifysgol Gorllewin Lloegr"
+  ],
+  "url": "https://www.uwe.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2654675/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2654675/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6518.a",
+      "url": "https://identifiers.org/grid:grid.6518.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120345266",
+      "url": "https://isni.org/isni/0000000120345266"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2002520",
+      "url": "https://www.wikidata.org/wiki/Q2002520"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001318",
+      "url": "https://doi.org/10.13039/501100001318"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UWE"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020jfw620",
+      "name": "Hartpury University"
+    }
+  ]
+}

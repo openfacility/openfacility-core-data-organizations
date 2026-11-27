@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00htrxv69",
+  "name": "Azienda Socio Sanitaria Territoriale Grande Ospedale Metropolitano Niguarda",
+  "alternateName": [
+    "ASST Grande Ospedale Metropolitano Niguarda",
+    "Azienda Ospedaliera Niguarda Ca Granda",
+    "Niguarda Hospital",
+    "Ospedale Niguarda Ca Granda"
+  ],
+  "url": "https://www.ospedaleniguarda.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173435/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3173435/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416200.1",
+      "url": "https://identifiers.org/grid:grid.416200.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3886620",
+      "url": "https://www.wikidata.org/wiki/Q3886620"
+    }
+  ]
+}

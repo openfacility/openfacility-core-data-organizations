@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00r2r5k05",
+  "name": "University of West Attica",
+  "alternateName": [
+    "UniWA",
+    "Πανεπιστήμιο Δυτικής Αττικής"
+  ],
+  "url": "https://www.uniwa.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/264371/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/264371/"
+      }
+    }
+  ],
+  "foundingDate": "2018",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.499377.7",
+      "url": "https://identifiers.org/grid:grid.499377.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000472229074",
+      "url": "https://isni.org/isni/0000000472229074"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50359480",
+      "url": "https://www.wikidata.org/wiki/Q50359480"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021718",
+      "url": "https://doi.org/10.13039/501100021718"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UniWA"
+    }
+  ]
+}

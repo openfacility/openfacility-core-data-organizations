@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0005w8d69",
+  "name": "Università di Camerino",
+  "alternateName": [
+    "UNICAM",
+    "University of Camerino",
+    "Università degli Studi di Camerino",
+    "Universität Camerino",
+    "Université de camerino"
+  ],
+  "url": "https://www.unicam.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181094/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3181094/"
+      }
+    }
+  ],
+  "foundingDate": "1336",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5602.1",
+      "url": "https://identifiers.org/grid:grid.5602.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097456549",
+      "url": "https://isni.org/isni/0000000097456549"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q676817",
+      "url": "https://www.wikidata.org/wiki/Q676817"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010739",
+      "url": "https://doi.org/10.13039/501100010739"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNICAM"
+    }
+  ]
+}

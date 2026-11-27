@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02zv7ne49",
+  "name": "South Australian Museum",
+  "url": "https://www.samuseum.sa.gov.au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2078025/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2078025/"
+      }
+    }
+  ],
+  "foundingDate": "1856",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.437963.c",
+      "url": "https://identifiers.org/grid:grid.437963.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121581922",
+      "url": "https://isni.org/isni/0000000121581922"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2546445",
+      "url": "https://www.wikidata.org/wiki/Q2546445"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009375",
+      "url": "https://doi.org/10.13039/100009375"
+    }
+  ]
+}

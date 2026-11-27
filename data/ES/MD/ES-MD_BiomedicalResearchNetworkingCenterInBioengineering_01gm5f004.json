@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01gm5f004",
+  "name": "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine",
+  "alternateName": [
+    "CIBER-BBN",
+    "Centro de Investigación Biomédica en Red en Bioingeniería, Biomateriales y Nanomedicina"
+  ],
+  "url": "https://www.ciber-bbn.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3117735/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3117735/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.429738.3",
+      "url": "https://identifiers.org/grid:grid.429738.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041763291X",
+      "url": "https://isni.org/isni/000000041763291X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005053",
+      "url": "https://doi.org/10.13039/501100005053"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIBER-BBN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02g87qh62",
+      "name": "Centro de Investigación Biomédica en Red"
+    }
+  ]
+}

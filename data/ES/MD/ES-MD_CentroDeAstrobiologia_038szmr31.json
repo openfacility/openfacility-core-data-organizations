@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038szmr31",
+  "name": "Centro de Astrobiología",
+  "alternateName": [
+    "CAB",
+    "Center for Astrobiology"
+  ],
+  "url": "https://cab.inta-csic.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3107784/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3107784/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462011.0",
+      "url": "https://identifiers.org/grid:grid.462011.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121990769",
+      "url": "https://isni.org/isni/0000000121990769"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CAB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02m44ak47",
+      "name": "Instituto Nacional de Técnica Aeroespacial"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    }
+  ]
+}

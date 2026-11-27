@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ty2a548",
+  "name": "Idaho National Laboratory",
+  "alternateName": [
+    "INL",
+    "Office of Nuclear Energy Idaho National Laboratory",
+    "United States Department of Energy Office of Nuclear Energy Idaho National Laboratory",
+    "Laboratoire national de l'idaho",
+    "Laboratorio Nacional de Idaho"
+  ],
+  "url": "https://www.inl.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5596475/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5596475/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417824.c",
+      "url": "https://identifiers.org/grid:grid.417824.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100207392",
+      "url": "https://isni.org/isni/0000000100207392"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1314158",
+      "url": "https://www.wikidata.org/wiki/Q1314158"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011660",
+      "url": "https://doi.org/10.13039/100011660"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01h5tnr73",
+      "name": "Battelle"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05tj7dm33",
+      "name": "Office of Nuclear Energy"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03c7p2r39",
+      "name": "Nuclear Science User Facilities"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qywr187",
+      "name": "Nuclear Energy University Program"
+    }
+  ]
+}

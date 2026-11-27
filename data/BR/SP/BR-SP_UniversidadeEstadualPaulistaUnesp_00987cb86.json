@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00987cb86",
+  "name": "Universidade Estadual Paulista (Unesp)",
+  "alternateName": [
+    "UNESP",
+    "Universidade Estadual Paulista",
+    "São Paulo State University",
+    "Universidad Estatal Paulista",
+    "Universidade Estadual Paulista \"Júlio de Mesquita Filho\""
+  ],
+  "url": "https://www2.unesp.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3448439/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3448439/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410543.7",
+      "url": "https://identifiers.org/grid:grid.410543.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012188478X",
+      "url": "https://isni.org/isni/000000012188478X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1817137",
+      "url": "https://www.wikidata.org/wiki/Q1817137"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009568",
+      "url": "https://doi.org/10.13039/501100009568"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNESP"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022b8mr96",
+      "name": "Fundação para o Desenvolvimento da UNESP"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03me10b26",
+      "name": "Unesp de Marília"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03p7bap06",
+      "name": "Instituto de Biociências, Letras e Ciências Exatas, câmpus de São José do Rio Preto"
+    }
+  ]
+}

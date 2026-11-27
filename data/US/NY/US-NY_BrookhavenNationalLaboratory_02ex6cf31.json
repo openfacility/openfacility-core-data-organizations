@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ex6cf31",
+  "name": "Brookhaven National Laboratory",
+  "alternateName": [
+    "BNL",
+    "Office of Science Brookhaven National Laboratory",
+    "United States Department of Energy Office of Science Brookhaven National Laboratory"
+  ],
+  "url": "https://www.bnl.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5142042/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5142042/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.202665.5",
+      "url": "https://identifiers.org/grid:grid.202665.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121884229",
+      "url": "https://isni.org/isni/0000000121884229"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q585777",
+      "url": "https://www.wikidata.org/wiki/Q585777"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006231",
+      "url": "https://doi.org/10.13039/100006231"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BNL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05434fs92",
+      "name": "Brookhaven Science Associates"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mmn6b08",
+      "name": "Office of Science"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05db1vq90",
+      "name": "RIKEN BNL Research Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q47ea17",
+      "name": "National Synchrotron Light Source II"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0580dnq61",
+      "name": "Accelerator Test Facility"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035xqz322",
+      "name": "Center for Functional Nanomaterials"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kjy2z57",
+      "name": "Relativistic Heavy Ion Collider"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/002h4ry72",
+      "name": "Co-design Center for Quantum Advantage"
+    }
+  ]
+}

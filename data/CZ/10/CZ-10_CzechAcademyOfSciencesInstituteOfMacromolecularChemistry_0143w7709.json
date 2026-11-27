@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0143w7709",
+  "name": "Czech Academy of Sciences, Institute of Macromolecular Chemistry",
+  "alternateName": [
+    "ÚMCH AV ČR",
+    "Czech Acad Sci, Inst Macromol Chem",
+    "Institute of Macromolecular Chemistry CAS",
+    "Institute of Macromolecular Chemistry of the Czech Academy of Sciences",
+    "Ústav makromolekulární chemie AV ČR",
+    "Ústav makromolekulární chemie AV ČR, v. v. i.",
+    "Ústav makromolekulární chemie AV ČR, veřejná výzkumná instituce"
+  ],
+  "url": "https://www.imc.cas.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3067696/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3067696/"
+      }
+    }
+  ],
+  "foundingDate": "1940",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424999.b",
+      "url": "https://identifiers.org/grid:grid.424999.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106676325",
+      "url": "https://isni.org/isni/0000000106676325"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30254726",
+      "url": "https://www.wikidata.org/wiki/Q30254726"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ÚMCH AV ČR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053avzc18",
+      "name": "Czech Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xsmz457",
+      "name": "Czech National Node to the European Infrastructure for Translational Medicine"
+    }
+  ]
+}

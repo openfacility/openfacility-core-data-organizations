@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038792a28",
+  "name": "Instituto de Tecnología Química",
+  "alternateName": [
+    "ITQ",
+    "Institute of Chemical Technology"
+  ],
+  "url": "https://itq.upv-csic.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2509954/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2509954/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466825.b",
+      "url": "https://identifiers.org/grid:grid.466825.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000418047165",
+      "url": "https://isni.org/isni/0000000418047165"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017204",
+      "url": "https://doi.org/10.13039/100017204"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ITQ"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01460j859",
+      "name": "Universitat Politècnica de València"
+    }
+  ]
+}

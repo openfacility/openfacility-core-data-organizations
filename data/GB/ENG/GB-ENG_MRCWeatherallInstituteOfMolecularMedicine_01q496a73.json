@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01q496a73",
+  "name": "MRC Weatherall Institute of Molecular Medicine",
+  "alternateName": [
+    "MRC WIMM"
+  ],
+  "url": "http://www.imm.ox.ac.uk/home",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2640729/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2640729/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421962.a",
+      "url": "https://identifiers.org/grid:grid.421962.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406414431",
+      "url": "https://isni.org/isni/0000000406414431"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MRC WIMM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03x94j517",
+      "name": "Medical Research Council"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052gg0110",
+      "name": "University of Oxford"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kcpr174",
+      "name": "MRC Human Immunology Unit"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02khxwt12",
+      "name": "MRC Molecular Haematology Unit"
+    }
+  ]
+}

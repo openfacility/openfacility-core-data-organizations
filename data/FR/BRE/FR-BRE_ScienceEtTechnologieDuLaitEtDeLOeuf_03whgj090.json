@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03whgj090",
+  "name": "Science et Technologie du Lait et de l'Oeuf",
+  "alternateName": [
+    "STLO",
+    "Laboratoire Science & technologie du Lait & de l'œuf",
+    "Science and Technology of Milk and Eggs"
+  ],
+  "url": "https://stlo.rennes.hub.inrae.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2983990/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2983990/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470510.7",
+      "url": "https://identifiers.org/grid:grid.470510.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446715167",
+      "url": "https://isni.org/isni/0000000446715167"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "STLO"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dkyve95",
+      "name": "L'Institut Agro"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jzs4815",
+  "name": "A. N. Nesmeyanov Institute of Organoelement Compounds",
+  "alternateName": [
+    "INEOS RAS",
+    "Federal State Institution of Science Institute of Organoelement Compounds. AN Nesmeyanova Russian Academy of Sciences",
+    "Федеральное государственное бюджетное учреждение науки Институт элементоорганических соединений им. А.Н.Несмеянова Российской академии наук"
+  ],
+  "url": "https://ineos.ac.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.431939.5",
+      "url": "https://identifiers.org/grid:grid.431939.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404046786",
+      "url": "https://isni.org/isni/0000000404046786"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4201858",
+      "url": "https://www.wikidata.org/wiki/Q4201858"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INEOS RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059tqvg48",
+      "name": "Department of Chemistry and Material Sciences"
+    }
+  ]
+}

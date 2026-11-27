@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01nmyfr60",
+  "name": "USC Norris Comprehensive Cancer Center",
+  "alternateName": [
+    "Keck Hospital of USC Norris Comprehensive Cancer Center",
+    "USC Norris Cancer Hospital",
+    "University of Southern California Norris Comprehensive Cancer Center"
+  ],
+  "url": "https://uscnorriscancer.usc.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5368361/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5368361/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.488628.8",
+      "url": "https://identifiers.org/grid:grid.488628.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404548671",
+      "url": "https://isni.org/isni/0000000404548671"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q43896650",
+      "url": "https://www.wikidata.org/wiki/Q43896650"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017192",
+      "url": "https://doi.org/10.13039/100017192"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rq8ck58",
+      "name": "Keck Hospital of USC"
+    }
+  ]
+}

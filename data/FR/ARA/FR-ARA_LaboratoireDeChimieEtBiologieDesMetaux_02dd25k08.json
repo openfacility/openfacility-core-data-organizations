@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02dd25k08",
+  "name": "Laboratoire de Chimie et Biologie des Métaux",
+  "alternateName": [
+    "LCBM",
+    "UMR 5249",
+    "UMR5249"
+  ],
+  "url": "https://www.cbm-lab.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3014728/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3014728/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462960.f",
+      "url": "https://identifiers.org/grid:grid.462960.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403840427",
+      "url": "https://isni.org/isni/0000000403840427"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30261613",
+      "url": "https://www.wikidata.org/wiki/Q30261613"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LCBM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cte4b68",
+      "name": "Institut de Chimie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rx3b187",
+      "name": "Université Grenoble Alpes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00byxdz40",
+      "name": "Institut de Recherche Interdisciplinaire de Grenoble"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

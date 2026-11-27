@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00w7whj55",
+  "name": "Berliner Hochschule für Technik",
+  "alternateName": [
+    "BHT",
+    "Berlin University of Applied Sciences",
+    "Berlin University of Applied Sciences and Technology",
+    "Beuth Hochschule für Technik Berlin",
+    "Beuth University of Applied Sciences",
+    "Technische Fachhochschule Berlin"
+  ],
+  "url": "https://www.bht-berlin.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2950159/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2950159/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440921.a",
+      "url": "https://identifiers.org/grid:grid.440921.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097388195",
+      "url": "https://isni.org/isni/0000000097388195"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q851413",
+      "url": "https://www.wikidata.org/wiki/Q851413"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BHT"
+    }
+  ]
+}

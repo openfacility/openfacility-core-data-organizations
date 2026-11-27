@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03d0p2685",
+  "name": "Helmholtz Centre for Infection Research",
+  "alternateName": [
+    "GBF",
+    "HZI",
+    "German Research Centre for Biotechnology",
+    "Gesellschaft für Biotechnologische Forschung",
+    "Helmholtz-Zentrum für Infektionsforschung"
+  ],
+  "url": "https://www.helmholtz-hzi.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2945024/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2945024/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7490.a",
+      "url": "https://identifiers.org/grid:grid.7490.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012238295X",
+      "url": "https://isni.org/isni/000000012238295X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1603242",
+      "url": "https://www.wikidata.org/wiki/Q1603242"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GBF"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HZI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0281dp749",
+      "name": "Helmholtz Association of German Research Centres"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04s99xz91",
+      "name": "Centre for Individualised Infection Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/042dsac10",
+      "name": "Helmholtz Institute for Pharmaceutical Research Saarland"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02a98s891",
+      "name": "Helmholtz Institute for RNA-based Infection Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fhwda97",
+      "name": "Centre for Structural Systems Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bya8j72",
+      "name": "Center for Experimental and Clinical Infection Research"
+    }
+  ]
+}

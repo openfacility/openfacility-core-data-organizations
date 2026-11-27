@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/013355g38",
+  "name": "Dalle Molle Institute for Artificial Intelligence Research",
+  "alternateName": [
+    "IDSIA",
+    "Istituto Dalle Molle di Studi sull'Intelligenza Artificiale"
+  ],
+  "url": "http://www.idsia.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659836/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659836/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469945.3",
+      "url": "https://identifiers.org/grid:grid.469945.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000086425392",
+      "url": "https://isni.org/isni/0000000086425392"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5211467",
+      "url": "https://www.wikidata.org/wiki/Q5211467"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IDSIA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ep8g269",
+      "name": "University of Applied Sciences and Arts of Southern Switzerland"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03c4atk17",
+      "name": "Università della Svizzera italiana"
+    }
+  ]
+}

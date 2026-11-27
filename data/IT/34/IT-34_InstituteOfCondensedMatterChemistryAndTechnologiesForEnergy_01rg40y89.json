@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01rg40y89",
+  "name": "Institute of Condensed Matter Chemistry and Technologies for Energy",
+  "alternateName": [
+    "ICMATE",
+    "Istituto di Chimica della Materia Condensata e di Tecnologie per l'Energia"
+  ],
+  "url": "http://www.icmate.cnr.it/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171728/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3171728/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.494519.4",
+      "url": "https://identifiers.org/grid:grid.494519.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q47525087",
+      "url": "https://www.wikidata.org/wiki/Q47525087"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICMATE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

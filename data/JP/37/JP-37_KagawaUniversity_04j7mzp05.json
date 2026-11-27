@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04j7mzp05",
+  "name": "Kagawa University",
+  "alternateName": [
+    "Kagawa Daigaku",
+    "香川大学"
+  ],
+  "url": "https://www.kagawa-u.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1851100/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1851100/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.258331.e",
+      "url": "https://identifiers.org/grid:grid.258331.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000008662309X",
+      "url": "https://isni.org/isni/000000008662309X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1069400",
+      "url": "https://www.wikidata.org/wiki/Q1069400"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015075",
+      "url": "https://doi.org/10.13039/100015075"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033sspj46",
+      "name": "Kagawa University Hospital"
+    }
+  ]
+}

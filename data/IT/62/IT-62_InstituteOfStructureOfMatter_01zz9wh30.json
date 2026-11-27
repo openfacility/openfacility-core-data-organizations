@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01zz9wh30",
+  "name": "Institute of Structure of Matter",
+  "alternateName": [
+    "CNR-ISM",
+    "ISM",
+    "Istituto di Struttura della Materia"
+  ],
+  "url": "http://www.ism.cnr.it/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169070/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3169070/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472712.5",
+      "url": "https://identifiers.org/grid:grid.472712.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNR-ISM"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

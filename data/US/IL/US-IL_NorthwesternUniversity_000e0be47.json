@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/000e0be47",
+  "name": "Northwestern University",
+  "alternateName": [
+    "NU"
+  ],
+  "url": "https://www.northwestern.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4891382/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4891382/"
+      }
+    }
+  ],
+  "foundingDate": "1851",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.16753.36",
+      "url": "https://identifiers.org/grid:grid.16753.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122993507",
+      "url": "https://isni.org/isni/0000000122993507"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q309350",
+      "url": "https://www.wikidata.org/wiki/Q309350"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007059",
+      "url": "https://doi.org/10.13039/100007059"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004x7d471",
+      "name": "Center for Light Energy Activated Redox Processes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rncr820",
+      "name": "International Institute for Nanotechnology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014nxkk19",
+      "name": "Chan Zuckerberg Biohub Chicago"
+    }
+  ]
+}

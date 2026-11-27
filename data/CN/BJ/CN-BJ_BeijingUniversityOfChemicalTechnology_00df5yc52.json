@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00df5yc52",
+  "name": "Beijing University of Chemical Technology",
+  "alternateName": [
+    "BUCT",
+    "Běijīng Huàgōng Dàxué",
+    "北京化工大学"
+  ],
+  "url": "https://www.buct.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.48166.3d",
+      "url": "https://identifiers.org/grid:grid.48166.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099318406",
+      "url": "https://isni.org/isni/0000000099318406"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2496210",
+      "url": "https://www.wikidata.org/wiki/Q2496210"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007302",
+      "url": "https://doi.org/10.13039/501100007302"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BUCT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04t3b2655",
+      "name": "State Key Laboratory of Organic-Inorganic Composite Materials"
+    }
+  ]
+}

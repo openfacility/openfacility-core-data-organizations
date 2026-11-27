@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02c3vg160",
+  "name": "Fukui Prefectural University",
+  "alternateName": [
+    "FPU",
+    "福井県立大学"
+  ],
+  "url": "https://www.fpu.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1863985/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1863985/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411756.0",
+      "url": "https://identifiers.org/grid:grid.411756.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4845464",
+      "url": "https://www.wikidata.org/wiki/Q4845464"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100032856",
+      "url": "https://doi.org/10.13039/100032856"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FPU"
+    }
+  ]
+}

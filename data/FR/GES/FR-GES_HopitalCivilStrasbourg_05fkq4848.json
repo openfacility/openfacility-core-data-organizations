@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05fkq4848",
+  "name": "Hôpital Civil, Strasbourg",
+  "url": "http://www.chru-strasbourg.fr/Hopital-civil",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2973783/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2973783/"
+      }
+    }
+  ],
+  "foundingDate": "1119",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413866.e",
+      "url": "https://identifiers.org/grid:grid.413866.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089286711",
+      "url": "https://isni.org/isni/0000000089286711"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3145261",
+      "url": "https://www.wikidata.org/wiki/Q3145261"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bckew43",
+      "name": "Hôpitaux Universitaires de Strasbourg"
+    }
+  ]
+}

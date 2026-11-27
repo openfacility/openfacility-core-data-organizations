@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03a6a0a65",
+  "name": "Universidade do Oeste de Santa Catarina",
+  "alternateName": [
+    "UNOESC"
+  ],
+  "url": "https://www.unoesc.edu.br/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3459869/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3459869/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412292.e",
+      "url": "https://identifiers.org/grid:grid.412292.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404177532",
+      "url": "https://isni.org/isni/0000000404177532"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551699",
+      "url": "https://www.wikidata.org/wiki/Q3551699"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNOESC"
+    }
+  ]
+}

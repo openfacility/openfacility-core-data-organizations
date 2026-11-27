@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02hgay921",
+  "name": "High Meadows Environmental Institute",
+  "alternateName": [
+    "HMEI",
+    "High Meadows Environmental Institute at Princeton University",
+    "Princeton Environmental Institute"
+  ],
+  "url": "https://environment.princeton.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5102922/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5102922/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020601",
+      "url": "https://doi.org/10.13039/100020601"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HMEI"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00btzwk36",
+  "name": "Josep Carreras Leukaemia Research Institute",
+  "alternateName": [
+    "IJC",
+    "IJC-CERCA"
+  ],
+  "url": "http://www.carrerasresearch.org/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3128760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3128760/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.429289.c",
+      "url": "https://identifiers.org/grid:grid.429289.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30287826",
+      "url": "https://www.wikidata.org/wiki/Q30287826"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020618",
+      "url": "https://doi.org/10.13039/501100020618"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IJC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IJC-CERCA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bkbaq61",
+      "name": "CERCA Institution"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03e1n9x27",
+      "name": "Fundación Josep Carreras Contra la Leucemia"
+    }
+  ]
+}

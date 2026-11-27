@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0288swk05",
+  "name": "Maj Institute of Pharmacology",
+  "alternateName": [
+    "IF PAN",
+    "Instytut Farmakologii im. Jerzego Maja Polskiej Akademii Nauk"
+  ],
+  "url": "http://www.if-pan.krakow.pl/ifpan_ww/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3094802/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3094802/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418903.7",
+      "url": "https://identifiers.org/grid:grid.418903.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122278271",
+      "url": "https://isni.org/isni/0000000122278271"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008725",
+      "url": "https://doi.org/10.13039/501100008725"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IF PAN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dr6c206",
+      "name": "Polish Academy of Sciences"
+    }
+  ]
+}

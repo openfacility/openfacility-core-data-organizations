@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05c2qg481",
+  "name": "ParisTech",
+  "alternateName": [
+    "Paris Institute of Technology",
+    "Institut des Sciences et Technologies de Paris"
+  ],
+  "url": "https://paristech.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472667.6",
+      "url": "https://identifiers.org/grid:grid.472667.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406415178",
+      "url": "https://isni.org/isni/0000000406415178"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1344278",
+      "url": "https://www.wikidata.org/wiki/Q1344278"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018pp1107",
+      "name": "Arts et Métiers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05q65zh81",
+      "name": "Chimie ParisTech - PSL"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03zx86w41",
+      "name": "ESPCI Paris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04y8cs423",
+      "name": "École Nationale Supérieure des Mines de Paris"
+    }
+  ]
+}

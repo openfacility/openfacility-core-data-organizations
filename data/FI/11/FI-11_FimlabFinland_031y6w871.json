@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/031y6w871",
+  "name": "Fimlab (Finland)",
+  "alternateName": [
+    "Fimlab Laboratoriot"
+  ],
+  "url": "https://fimlab.fi/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/634963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/634963/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511163.1",
+      "url": "https://identifiers.org/grid:grid.511163.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405184910",
+      "url": "https://isni.org/isni/0000000405184910"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q65231751",
+      "url": "https://www.wikidata.org/wiki/Q65231751"
+    }
+  ]
+}

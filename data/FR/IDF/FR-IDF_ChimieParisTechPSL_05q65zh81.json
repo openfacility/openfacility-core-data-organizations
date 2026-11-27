@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05q65zh81",
+  "name": "Chimie ParisTech - PSL",
+  "alternateName": [
+    "ENSCP",
+    "Chimie Paris",
+    "Chimie ParisTech",
+    "National Chemical Engineering Institute in Paris",
+    "École nationale supérieure de chimie de Paris"
+  ],
+  "url": "https://www.chimieparistech.psl.eu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1896",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418677.b",
+      "url": "https://identifiers.org/grid:grid.418677.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000009519117X",
+      "url": "https://isni.org/isni/000000009519117X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2963665",
+      "url": "https://www.wikidata.org/wiki/Q2963665"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ENSCP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05c2qg481",
+      "name": "ParisTech"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059fn5f50",
+      "name": "Fédération de Recherche PhotoVoltaïque"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s6m8n84",
+      "name": "Institut de Recherche de Chimie Paris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03k1e4r14",
+      "name": "Unité de Technologies Chimiques et Biologiques pour la Santé"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04ef65y11",
+      "name": "Institut de Chimie Moléculaire de Paris : organique, inorganique et biologique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052jxdr90",
+      "name": "Institut Photovoltaïque d’Île-de-France"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jh4dv79",
+      "name": "Institute of Chemistry for Life and Health Sciences"
+    }
+  ]
+}

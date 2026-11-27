@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01sfm2718",
+  "name": "China Pharmaceutical University",
+  "alternateName": [
+    "CPU",
+    "中国药科大学"
+  ],
+  "url": "https://www.cpu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1799962/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1799962/"
+      }
+    }
+  ],
+  "foundingDate": "1936",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.254147.1",
+      "url": "https://identifiers.org/grid:grid.254147.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097767793",
+      "url": "https://isni.org/isni/0000000097767793"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5099853",
+      "url": "https://www.wikidata.org/wiki/Q5099853"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002857",
+      "url": "https://doi.org/10.13039/501100002857"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CPU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01as92r37",
+      "name": "State Key Laboratory of Natural Medicine"
+    }
+  ]
+}

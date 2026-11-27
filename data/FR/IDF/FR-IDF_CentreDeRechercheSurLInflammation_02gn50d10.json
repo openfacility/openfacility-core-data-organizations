@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02gn50d10",
+  "name": "Centre de Recherche sur l'Inflammation",
+  "alternateName": [
+    "CRI",
+    "EMR 8252",
+    "EMR8252",
+    "U 1149",
+    "U1149",
+    "UMRS 1149",
+    "UMRS1149",
+    "Center for Research on Inflammation"
+  ],
+  "url": "https://cri1149.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462374.0",
+      "url": "https://identifiers.org/grid:grid.462374.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406206317",
+      "url": "https://isni.org/isni/0000000406206317"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30261444",
+      "url": "https://www.wikidata.org/wiki/Q30261444"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rydyx93",
+      "name": "Institut des Sciences Biologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05f82e368",
+      "name": "Université Paris Cité"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

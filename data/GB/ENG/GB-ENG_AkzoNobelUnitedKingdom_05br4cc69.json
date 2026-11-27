@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05br4cc69",
+  "name": "AkzoNobel (United Kingdom)",
+  "url": "https://www.akzonobel.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424944.b",
+      "url": "https://identifiers.org/grid:grid.424944.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449088090",
+      "url": "https://isni.org/isni/0000000449088090"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017ctmv39",
+      "name": "AkzoNobel (Netherlands)"
+    }
+  ]
+}

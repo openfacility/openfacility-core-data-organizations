@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00we1pa83",
+  "name": "Instituto de Novas Tecnologias",
+  "alternateName": [
+    "INOV",
+    "Inov Inesc Inovação"
+  ],
+  "url": "http://www.inov.pt/index_e.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2267057/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2267057/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464691.8",
+      "url": "https://identifiers.org/grid:grid.464691.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INOV"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033wn8m60",
+      "name": "Institute for Systems Engineering and Computers"
+    }
+  ]
+}

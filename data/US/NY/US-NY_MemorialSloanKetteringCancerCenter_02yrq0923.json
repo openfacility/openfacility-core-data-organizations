@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02yrq0923",
+  "name": "Memorial Sloan Kettering Cancer Center",
+  "alternateName": [
+    "MSK",
+    "MSKCC",
+    "New York Cancer Hospital"
+  ],
+  "url": "https://www.mskcc.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5128581/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5128581/"
+      }
+    }
+  ],
+  "foundingDate": "1884",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.51462.34",
+      "url": "https://identifiers.org/grid:grid.51462.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121719952",
+      "url": "https://isni.org/isni/0000000121719952"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1808012",
+      "url": "https://www.wikidata.org/wiki/Q1808012"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007052",
+      "url": "https://doi.org/10.13039/100007052"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MSK"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MSKCC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ke8g602",
+      "name": "Ralph Lauren Center for Cancer Care and Prevention"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058vbqy78",
+      "name": "Louis V. Gerstner, Jr. Graduate School of Biomedical Sciences"
+    }
+  ]
+}

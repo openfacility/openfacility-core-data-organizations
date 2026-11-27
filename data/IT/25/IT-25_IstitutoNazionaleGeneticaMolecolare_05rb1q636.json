@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05rb1q636",
+  "name": "Istituto Nazionale Genetica Molecolare",
+  "alternateName": [
+    "INGM"
+  ],
+  "url": "https://ingm.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173435/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3173435/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428717.f",
+      "url": "https://identifiers.org/grid:grid.428717.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000418029805",
+      "url": "https://isni.org/isni/0000000418029805"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INGM"
+    }
+  ]
+}

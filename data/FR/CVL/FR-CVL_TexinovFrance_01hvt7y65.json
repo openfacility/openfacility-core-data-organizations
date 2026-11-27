@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01hvt7y65",
+  "name": "Texinov (France)",
+  "alternateName": [
+    "MDB Texinov"
+  ],
+  "url": "https://www.texinov.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2972191/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2972191/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425536.3",
+      "url": "https://identifiers.org/grid:grid.425536.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30284997",
+      "url": "https://www.wikidata.org/wiki/Q30284997"
+    }
+  ]
+}

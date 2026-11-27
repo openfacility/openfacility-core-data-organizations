@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03hass884",
+  "name": "Ernst Ruska Centre",
+  "alternateName": [
+    "ERC",
+    "Ernst Ruska-Centre (ER-C) for Microscopy and Spectroscopy with Electrons",
+    "Ernst Ruska-Centrum"
+  ],
+  "url": "https://er-c.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2894553/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2894553/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.483325.b",
+      "url": "https://identifiers.org/grid:grid.483325.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5395128",
+      "url": "https://www.wikidata.org/wiki/Q5395128"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ERC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02nv7yv05",
+      "name": "Forschungszentrum Jülich"
+    }
+  ]
+}

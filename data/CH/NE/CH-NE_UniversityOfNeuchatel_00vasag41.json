@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00vasag41",
+  "name": "University of Neuchâtel",
+  "alternateName": [
+    "Universität Neuenburg",
+    "Université de Neuchâtel"
+  ],
+  "url": "https://unine.ch",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659496/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659496/"
+      }
+    }
+  ],
+  "foundingDate": "1838",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10711.36",
+      "url": "https://identifiers.org/grid:grid.10711.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122977718",
+      "url": "https://isni.org/isni/0000000122977718"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q541548",
+      "url": "https://www.wikidata.org/wiki/Q541548"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005353",
+      "url": "https://doi.org/10.13039/501100005353"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034w84t89",
+      "name": "International Centre for Sports Studies"
+    }
+  ]
+}

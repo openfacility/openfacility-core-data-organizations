@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05v9jqt67",
+  "name": "South China Agricultural University",
+  "alternateName": [
+    "SCAU",
+    "South China Agricultural College",
+    "华南农业大学"
+  ],
+  "url": "https://scau.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809858/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1809858/"
+      }
+    }
+  ],
+  "foundingDate": "1909",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.20561.30",
+      "url": "https://identifiers.org/grid:grid.20561.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095465767",
+      "url": "https://isni.org/isni/0000000095465767"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7566809",
+      "url": "https://www.wikidata.org/wiki/Q7566809"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012601",
+      "url": "https://doi.org/10.13039/501100012601"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SCAU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049r5zb56",
+      "name": "State Key Laboratory For Conservation and Utilization of Subtropical Agro-Bioresources"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03afyq371",
+      "name": "Zhujiang College of South China Agricultural University"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0417sdw47",
+  "name": "Korea Basic Science Institute",
+  "alternateName": [
+    "KBSI",
+    "한국기초과학지원연구원"
+  ],
+  "url": "https://www.kbsi.re.kr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835235/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835235/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410885.0",
+      "url": "https://identifiers.org/grid:grid.410885.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091495707",
+      "url": "https://isni.org/isni/0000000091495707"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q12622929",
+      "url": "https://www.wikidata.org/wiki/Q12622929"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003716",
+      "url": "https://doi.org/10.13039/501100003716"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KBSI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058rymf81",
+      "name": "National Research Council of Science and Technology"
+    }
+  ]
+}

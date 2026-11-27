@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/023xgd207",
+  "name": "Hôpital Lyon Sud",
+  "alternateName": [
+    "CHLS",
+    "Centre Hospitalier Lyon Sud"
+  ],
+  "url": "https://www.chu-lyon.fr/hopital-lyon-sud",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2987314/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2987314/"
+      }
+    }
+  ],
+  "foundingDate": "1867",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411430.3",
+      "url": "https://identifiers.org/grid:grid.411430.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000102882594",
+      "url": "https://isni.org/isni/0000000102882594"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2945675",
+      "url": "https://www.wikidata.org/wiki/Q2945675"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CHLS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01502ca60",
+      "name": "Hospices Civils de Lyon"
+    }
+  ]
+}

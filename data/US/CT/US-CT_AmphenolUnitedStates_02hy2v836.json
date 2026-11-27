@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02hy2v836",
+  "name": "Amphenol (United States)",
+  "url": "http://www.amphenol.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7257422/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4845056/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4845056/"
+      }
+    }
+  ],
+  "foundingDate": "1932",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.480005.9",
+      "url": "https://identifiers.org/grid:grid.480005.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446699312",
+      "url": "https://isni.org/isni/0000000446699312"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q474621",
+      "url": "https://www.wikidata.org/wiki/Q474621"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zeqh491",
+      "name": "Amphenol (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04e8gf053",
+      "name": "Amphenol (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048kt6872",
+      "name": "Amphenol (United Kingdom)"
+    }
+  ]
+}

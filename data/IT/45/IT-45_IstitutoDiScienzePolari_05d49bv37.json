@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05d49bv37",
+  "name": "Istituto di Scienze Polari",
+  "alternateName": [
+    "ISP",
+    "ISP-CNR",
+    "Institute of Polar Sciences"
+  ],
+  "url": "https://www.isp.cnr.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175005/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3175005/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000484970433",
+      "url": "https://isni.org/isni/0000000484970433"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q105387354",
+      "url": "https://www.wikidata.org/wiki/Q105387354"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISP"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISP-CNR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

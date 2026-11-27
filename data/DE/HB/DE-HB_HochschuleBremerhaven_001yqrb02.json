@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001yqrb02",
+  "name": "Hochschule Bremerhaven",
+  "alternateName": [
+    "University of Applied Sciences Bremerhaven"
+  ],
+  "url": "https://www.hs-bremerhaven.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2944368/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2944368/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461640.1",
+      "url": "https://identifiers.org/grid:grid.461640.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110876522",
+      "url": "https://isni.org/isni/0000000110876522"
+    }
+  ]
+}

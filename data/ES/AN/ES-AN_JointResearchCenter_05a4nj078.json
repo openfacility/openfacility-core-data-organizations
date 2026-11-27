@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05a4nj078",
+  "name": "Joint Research Center",
+  "alternateName": [
+    "JRC-Seville",
+    "Centro Común de Investigación"
+  ],
+  "url": "https://ec.europa.eu/jrc/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2510911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2510911/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.489350.3",
+      "url": "https://identifiers.org/grid:grid.489350.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50035834",
+      "url": "https://www.wikidata.org/wiki/Q50035834"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04j5wtv36",
+      "name": "Directorate-General Joint Research Centre"
+    }
+  ]
+}

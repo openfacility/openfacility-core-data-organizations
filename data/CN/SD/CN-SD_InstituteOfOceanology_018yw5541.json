@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/018yw5541",
+  "name": "Institute of Oceanology",
+  "alternateName": [
+    "IOCAS",
+    "中国科学院海洋研究所"
+  ],
+  "url": "http://english.qdio.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1797929/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1797929/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454850.8",
+      "url": "https://identifiers.org/grid:grid.454850.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417925587",
+      "url": "https://isni.org/isni/0000000417925587"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30297406",
+      "url": "https://www.wikidata.org/wiki/Q30297406"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010554",
+      "url": "https://doi.org/10.13039/501100010554"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IOCAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ]
+}

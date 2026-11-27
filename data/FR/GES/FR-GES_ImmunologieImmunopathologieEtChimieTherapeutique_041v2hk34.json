@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041v2hk34",
+  "name": "Immunologie, Immunopathologie et Chimie Thérapeutique",
+  "alternateName": [
+    "I2CT",
+    "UPR 3572",
+    "UPR3572"
+  ],
+  "url": "https://ibmc.cnrs.fr/laboratoire/i2ct/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2973783/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2973783/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463871.f",
+      "url": "https://identifiers.org/grid:grid.463871.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "I2CT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rydyx93",
+      "name": "Institut des Sciences Biologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pg6eq24",
+      "name": "Université de Strasbourg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

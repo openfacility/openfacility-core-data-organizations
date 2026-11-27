@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00r8amq78",
+  "name": "LIttoral ENvironnement et Sociétés",
+  "alternateName": [
+    "LIENSs",
+    "UMR LIENSs",
+    "LIttoral, ENvironment and Societies",
+    "LIttoral, ENvironment and Societies (LIENSs)",
+    "LIttoral, ENvironnement et Sociétés",
+    "UMR 7266",
+    "UMR LIttoral ENvironnement et Sociétés",
+    "UMR7266"
+  ],
+  "url": "https://lienss.univ-larochelle.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3006787/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3006787/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464164.5",
+      "url": "https://identifiers.org/grid:grid.464164.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040385903X",
+      "url": "https://isni.org/isni/000000040385903X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LIENSs"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMR LIENSs"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04mv1z119",
+      "name": "La Rochelle Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

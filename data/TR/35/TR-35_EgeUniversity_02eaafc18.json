@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02eaafc18",
+  "name": "Ege University",
+  "alternateName": [
+    "Ege Universiteti",
+    "Ege Üniversitesi"
+  ],
+  "url": "https://ege.edu.tr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/311046/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/311046/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8302.9",
+      "url": "https://identifiers.org/grid:grid.8302.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110922592",
+      "url": "https://isni.org/isni/0000000110922592"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1297001",
+      "url": "https://www.wikidata.org/wiki/Q1297001"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003010",
+      "url": "https://doi.org/10.13039/501100003010"
+    }
+  ]
+}

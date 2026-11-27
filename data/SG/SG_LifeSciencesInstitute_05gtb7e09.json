@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05gtb7e09",
+  "name": "Life Sciences Institute",
+  "alternateName": [
+    "LSI",
+    "Life Sciences Institute, National University of Singapore"
+  ],
+  "url": "https://www.nus.edu.sg/lsi/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1880252/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1880252/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LSI"
+    }
+  ]
+}

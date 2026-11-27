@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/015vtcw98",
+  "name": "Laboratoire de Tribologie et Dynamique des Systèmes",
+  "alternateName": [
+    "LTDS",
+    "UMR 5513",
+    "UMR5513",
+    "Tribology and Systems Dynamics Laboratory"
+  ],
+  "url": "https://ltds.ec-lyon.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3020392/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2970456/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3020392/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462749.a",
+      "url": "https://identifiers.org/grid:grid.462749.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121733017",
+      "url": "https://isni.org/isni/0000000121733017"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3214487",
+      "url": "https://www.wikidata.org/wiki/Q3214487"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LTDS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05s6rge65",
+      "name": "École Centrale de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05r0ccb59",
+      "name": "École Nationale des Travaux Publics de l'État"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

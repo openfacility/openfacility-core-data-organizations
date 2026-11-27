@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03av75f26",
+  "name": "Max Planck Institute for Multidisciplinary Sciences",
+  "alternateName": [
+    "MPINAT",
+    "Max Planck Institut für Multidisziplinäre Naturwissenschaften"
+  ],
+  "url": "https://www.mpinat.mpg.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2918632/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2918632/"
+      }
+    }
+  ],
+  "foundingDate": "2022",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MPINAT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ]
+}

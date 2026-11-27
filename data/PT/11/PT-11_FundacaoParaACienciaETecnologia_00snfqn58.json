@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00snfqn58",
+  "name": "Fundação para a Ciência e Tecnologia",
+  "alternateName": [
+    "FCT",
+    "Foundation for Science and Technology of Portugal",
+    "Fundação para a Ciência e a Tecnologia de Portugal",
+    "Portuguese Foundation for Science and Technology",
+    "Foundation for Science and Technology",
+    "Fundação para a Ciência e a Tecnologia"
+  ],
+  "url": "https://www.fct.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2267057/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2267057/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.22919.31",
+      "url": "https://identifiers.org/grid:grid.22919.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121699189",
+      "url": "https://isni.org/isni/0000000121699189"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5509000",
+      "url": "https://www.wikidata.org/wiki/Q5509000"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001871",
+      "url": "https://doi.org/10.13039/501100001871"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FCT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045b9pr88",
+      "name": "Ministry of Science Technology and Higher Education"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043ft3840",
+      "name": "Centre for Research in Anthropology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00fem8f23",
+      "name": "Rede Nacional de Espectrometria de Massa"
+    }
+  ]
+}

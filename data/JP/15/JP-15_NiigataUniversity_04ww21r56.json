@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ww21r56",
+  "name": "Niigata University",
+  "alternateName": [
+    "Niigata daigaku",
+    "新潟大学"
+  ],
+  "url": "https://www.niigata-u.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1855431/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1855431/"
+      }
+    }
+  ],
+  "foundingDate": "1870",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.260975.f",
+      "url": "https://identifiers.org/grid:grid.260975.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106715144",
+      "url": "https://isni.org/isni/0000000106715144"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q267111",
+      "url": "https://www.wikidata.org/wiki/Q267111"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012833",
+      "url": "https://doi.org/10.13039/100012833"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05khfzs73",
+      "name": "Research Institute for Natural Hazards and Disaster Recovery, Niigata University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hy9c257",
+      "name": "Brain Research Institute, Niigata University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04yxvgr16",
+      "name": "Niigata University Asian Link Research Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035bdjh33",
+      "name": "Big Data Activation Research Center, Niigata University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00m5aj831",
+      "name": "Sado Island Center for Ecological Sustainability, Niigata University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015ss0418",
+      "name": "Sakeology Center, Niigata University"
+    }
+  ]
+}

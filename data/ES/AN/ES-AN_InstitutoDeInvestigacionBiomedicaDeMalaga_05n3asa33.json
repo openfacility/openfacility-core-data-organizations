@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05n3asa33",
+  "name": "Instituto de Investigación Biomédica de Málaga",
+  "alternateName": [
+    "IBIMA"
+  ],
+  "url": "https://ibima.eu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2514256/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2514256/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452525.1",
+      "url": "https://identifiers.org/grid:grid.452525.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBIMA"
+    }
+  ]
+}

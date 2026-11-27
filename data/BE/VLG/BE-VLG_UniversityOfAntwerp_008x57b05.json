@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/008x57b05",
+  "name": "University of Antwerp",
+  "alternateName": [
+    "UAntwerp",
+    "Universiteit Antwerpen",
+    "Universität Antwerpen",
+    "Université d'Anvers"
+  ],
+  "url": "https://www.uantwerpen.be/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2803138/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2803138/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5284.b",
+      "url": "https://identifiers.org/grid:grid.5284.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107903681",
+      "url": "https://isni.org/isni/0000000107903681"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q175241",
+      "url": "https://www.wikidata.org/wiki/Q175241"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007660",
+      "url": "https://doi.org/10.13039/501100007660"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hm4a331",
+      "name": "Antwerp Management School"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041x7eh14",
+      "name": "VIB-UAntwerp Center for Molecular Neurology"
+    }
+  ]
+}

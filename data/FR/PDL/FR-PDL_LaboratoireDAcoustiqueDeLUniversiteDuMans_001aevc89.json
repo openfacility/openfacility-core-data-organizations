@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001aevc89",
+  "name": "Laboratoire d'Acoustique de l'Université du Mans",
+  "alternateName": [
+    "LAUM",
+    "UMR 6613",
+    "UMR6613"
+  ],
+  "url": "http://laum.univ-lemans.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3003603/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3003603/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51785486",
+      "url": "https://www.wikidata.org/wiki/Q51785486"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LAUM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01mtcc283",
+      "name": "Le Mans Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04nx9ps90",
+      "name": "École Supérieure d'Électronique de l'Ouest"
+    }
+  ]
+}

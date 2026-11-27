@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03y7q9t39",
+  "name": "University of Canterbury",
+  "alternateName": [
+    "Canterbury College",
+    "Te Whare Wānanga o Waitaha"
+  ],
+  "url": "https://www.canterbury.ac.nz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2192362/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2192362/"
+      }
+    }
+  ],
+  "foundingDate": "1873",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21006.35",
+      "url": "https://identifiers.org/grid:grid.21006.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121794063",
+      "url": "https://isni.org/isni/0000000121794063"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q432475",
+      "url": "https://www.wikidata.org/wiki/Q432475"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008414",
+      "url": "https://doi.org/10.13039/100008414"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05p61mv27",
+      "name": "The Dodd-Walls Centre for Photonic and Quantum Technologies"
+    }
+  ]
+}

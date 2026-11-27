@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05szaq822",
+  "name": "Giresun University",
+  "alternateName": [
+    "Giresun Üniversitesi"
+  ],
+  "url": "https://giresun.edu.tr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/746881/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/746881/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411709.a",
+      "url": "https://identifiers.org/grid:grid.411709.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403993319",
+      "url": "https://isni.org/isni/0000000403993319"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q12809694",
+      "url": "https://www.wikidata.org/wiki/Q12809694"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017218",
+      "url": "https://doi.org/10.13039/100017218"
+    }
+  ]
+}

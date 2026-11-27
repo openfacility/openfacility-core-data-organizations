@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022hq6c49",
+  "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Bari",
+  "alternateName": [
+    "INFN-BA",
+    "INFN Bari",
+    "INFN Bari Division",
+    "INFN Sezione di Bari",
+    "National Institute for Nuclear Physics, Bari Division"
+  ],
+  "url": "https://www.ba.infn.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182351/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3182351/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470190.b",
+      "url": "https://identifiers.org/grid:grid.470190.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30265272",
+      "url": "https://www.wikidata.org/wiki/Q30265272"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INFN-BA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005ta0471",
+      "name": "Istituto Nazionale di Fisica Nucleare"
+    }
+  ]
+}

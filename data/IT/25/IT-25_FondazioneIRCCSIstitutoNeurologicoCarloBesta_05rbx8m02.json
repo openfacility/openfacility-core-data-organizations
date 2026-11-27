@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05rbx8m02",
+  "name": "Fondazione IRCCS Istituto Neurologico Carlo Besta",
+  "alternateName": [
+    "IRCCS Istituto Neurologico Carlo Besta",
+    "Istituto Neurologico Carlo Besta",
+    "Carlo Besta Neurological Institute"
+  ],
+  "url": "https://www.istituto-besta.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173435/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3173435/"
+      }
+    }
+  ],
+  "foundingDate": "1918",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417894.7",
+      "url": "https://identifiers.org/grid:grid.417894.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107075492",
+      "url": "https://isni.org/isni/0000000107075492"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008088",
+      "url": "https://doi.org/10.13039/501100008088"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tfzc498",
+      "name": "Istituti di Ricovero e Cura a Carattere Scientifico"
+    }
+  ]
+}

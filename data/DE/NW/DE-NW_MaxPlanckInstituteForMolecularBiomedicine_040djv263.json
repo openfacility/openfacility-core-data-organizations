@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040djv263",
+  "name": "Max Planck Institute for Molecular Biomedicine",
+  "alternateName": [
+    "Max-Planck-Institut für Molekulare Biomedizin"
+  ],
+  "url": "http://www.mpi-muenster.mpg.de/2377/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867543/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867543/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461801.a",
+      "url": "https://identifiers.org/grid:grid.461801.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404919305",
+      "url": "https://isni.org/isni/0000000404919305"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1407910",
+      "url": "https://www.wikidata.org/wiki/Q1407910"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ]
+}

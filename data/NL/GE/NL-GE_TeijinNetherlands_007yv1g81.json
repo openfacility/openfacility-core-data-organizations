@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/007yv1g81",
+  "name": "Teijin (Netherlands)",
+  "alternateName": [
+    "Teijin Twaron"
+  ],
+  "url": "https://www.teijinaramid.com/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759661/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2759661/"
+      }
+    }
+  ],
+  "foundingDate": "1982",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.497373.d",
+      "url": "https://identifiers.org/grid:grid.497373.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041797870X",
+      "url": "https://isni.org/isni/000000041797870X"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038kxkq33",
+      "name": "Teijin (Japan)"
+    }
+  ]
+}

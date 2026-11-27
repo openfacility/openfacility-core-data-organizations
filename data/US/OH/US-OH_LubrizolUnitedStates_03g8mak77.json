@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03g8mak77",
+  "name": "Lubrizol (United States)",
+  "alternateName": [
+    "Lubrizol",
+    "Lubrizol Advanced Materials, Inc."
+  ],
+  "url": "https://www.lubrizol.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5176759/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5176759/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007036",
+      "url": "https://doi.org/10.13039/100007036"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03kp1tb17",
+      "name": "Lubrizol Life Science Health (United States)"
+    }
+  ]
+}

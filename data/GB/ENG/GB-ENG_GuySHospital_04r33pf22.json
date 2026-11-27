@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04r33pf22",
+  "name": "Guy's Hospital",
+  "url": "https://www.guysandstthomas.nhs.uk/patients-and-visitors/getting-here/travel-guys.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "1721",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.239826.4",
+      "url": "https://identifiers.org/grid:grid.239826.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040391895X",
+      "url": "https://isni.org/isni/000000040391895X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q777039",
+      "url": "https://www.wikidata.org/wiki/Q777039"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00j161312",
+      "name": "Guy's and St Thomas' NHS Foundation Trust"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n0k5m85",
+      "name": "King's College Hospital NHS Foundation Trust"
+    }
+  ]
+}

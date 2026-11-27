@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ew38b77",
+  "name": "University of Bielsko-Biała",
+  "alternateName": [
+    "Akademia Techniczno-Humanistyczna w Bielsku-Białej"
+  ],
+  "url": "https://www.ubb.edu.pl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3103402/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3103402/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.431808.6",
+      "url": "https://identifiers.org/grid:grid.431808.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121077451",
+      "url": "https://isni.org/isni/0000000121077451"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2399398",
+      "url": "https://www.wikidata.org/wiki/Q2399398"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014412",
+      "url": "https://doi.org/10.13039/501100014412"
+    }
+  ]
+}

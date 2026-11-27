@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0039d5757",
+  "name": "Universidade Federal de Goiás",
+  "alternateName": [
+    "UFG",
+    "Federal University of Goiás"
+  ],
+  "url": "https://ufg.br/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3462377/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3462377/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411195.9",
+      "url": "https://identifiers.org/grid:grid.411195.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121925801",
+      "url": "https://isni.org/isni/0000000121925801"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7894375",
+      "url": "https://www.wikidata.org/wiki/Q7894375"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005742",
+      "url": "https://doi.org/10.13039/501100005742"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFG"
+    }
+  ]
+}

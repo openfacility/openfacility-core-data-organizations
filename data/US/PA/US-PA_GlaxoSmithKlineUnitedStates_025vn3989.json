@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/025vn3989",
+  "name": "GlaxoSmithKline (United States)",
+  "alternateName": [
+    "GSK"
+  ],
+  "url": "http://us.gsk.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4560349/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4560349/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418019.5",
+      "url": "https://identifiers.org/grid:grid.418019.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403934335",
+      "url": "https://isni.org/isni/0000000403934335"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29123157",
+      "url": "https://www.wikidata.org/wiki/Q29123157"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GSK"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xsqw823",
+      "name": "GlaxoSmithKline (United Kingdom)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bthtp68",
+      "name": "Corixa Corporation"
+    }
+  ]
+}

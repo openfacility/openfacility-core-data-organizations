@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01wrng808",
+  "name": "Groupe d’Étude de la Matière Condensée",
+  "alternateName": [
+    "GEMaC",
+    "GEMaC laboratory",
+    "Group of Study of Condensed Matter",
+    "Laboratoire GEMaC",
+    "UMR 8635",
+    "UMR8635"
+  ],
+  "url": "https://www.gemac.uvsq.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2969679/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2969679/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463882.3",
+      "url": "https://identifiers.org/grid:grid.463882.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404523570",
+      "url": "https://isni.org/isni/0000000404523570"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262264",
+      "url": "https://www.wikidata.org/wiki/Q30262264"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GEMaC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00z54nq84",
+      "name": "Institut de Physique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03mkjjy25",
+      "name": "Université de Versailles Saint-Quentin-en-Yvelines"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01a8wgs29",
+  "name": "Straumann (Switzerland)",
+  "url": "https://www.straumann.com/group/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661604/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661604/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.481766.a",
+      "url": "https://identifiers.org/grid:grid.481766.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098040502",
+      "url": "https://isni.org/isni/0000000098040502"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q664481",
+      "url": "https://www.wikidata.org/wiki/Q664481"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gh98d15",
+      "name": "Straumann (Sweden)"
+    }
+  ]
+}

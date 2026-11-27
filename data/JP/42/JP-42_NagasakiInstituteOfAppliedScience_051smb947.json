@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/051smb947",
+  "name": "Nagasaki Institute of Applied Science",
+  "alternateName": [
+    "Nagasaki Sōgou Kagaku Daigaku",
+    "長崎総合科学大学"
+  ],
+  "url": "https://nias.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856177/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1856177/"
+      }
+    }
+  ],
+  "foundingDate": "1942",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.444367.6",
+      "url": "https://identifiers.org/grid:grid.444367.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098535396",
+      "url": "https://isni.org/isni/0000000098535396"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6958610",
+      "url": "https://www.wikidata.org/wiki/Q6958610"
+    }
+  ]
+}

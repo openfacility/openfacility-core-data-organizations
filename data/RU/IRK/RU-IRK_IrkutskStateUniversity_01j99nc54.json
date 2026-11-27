@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01j99nc54",
+  "name": "Irkutsk State University",
+  "alternateName": [
+    "ISU",
+    "Иркутский государственный университет"
+  ],
+  "url": "https://isu.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2023469/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2023469/"
+      }
+    }
+  ],
+  "foundingDate": "1918",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.18101.39",
+      "url": "https://identifiers.org/grid:grid.18101.39"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000112289807",
+      "url": "https://isni.org/isni/0000000112289807"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q670649",
+      "url": "https://www.wikidata.org/wiki/Q670649"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100018756",
+      "url": "https://doi.org/10.13039/100018756"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISU"
+    }
+  ]
+}

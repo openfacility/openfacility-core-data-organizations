@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01c74sd89",
+  "name": "STMicroelectronics (France)",
+  "alternateName": [
+    "ST"
+  ],
+  "url": "http://www.st.com/content/st_com/en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992017/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992017/"
+      }
+    }
+  ],
+  "foundingDate": "1957",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6625.7",
+      "url": "https://identifiers.org/grid:grid.6625.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406234115",
+      "url": "https://isni.org/isni/0000000406234115"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29123664",
+      "url": "https://www.wikidata.org/wiki/Q29123664"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ST"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wm3b005",
+      "name": "STMicroelectronics (Switzerland)"
+    }
+  ]
+}

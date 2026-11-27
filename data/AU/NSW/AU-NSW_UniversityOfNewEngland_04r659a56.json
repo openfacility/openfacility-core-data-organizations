@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04r659a56",
+  "name": "University of New England",
+  "alternateName": [
+    "UNE",
+    "New England University College of the University of Sydney"
+  ],
+  "url": "https://www.une.edu.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2177671/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2177671/"
+      }
+    }
+  ],
+  "foundingDate": "1938",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1020.3",
+      "url": "https://identifiers.org/grid:grid.1020.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367371",
+      "url": "https://isni.org/isni/0000000419367371"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1814435",
+      "url": "https://www.wikidata.org/wiki/Q1814435"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001772",
+      "url": "https://doi.org/10.13039/501100001772"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNE"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0238awh09",
+      "name": "UNE Partnerships (Australia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0475fva64",
+      "name": "Applied Agricultural Remote Sensing Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hm9j517",
+      "name": "SiMERR National Research Centre"
+    }
+  ]
+}

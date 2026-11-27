@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01rw3qm79",
+  "name": "Hanoi University of Mining and Geology",
+  "alternateName": [
+    "HUMG",
+    "Trường Đại học Mỏ - Địa chất Hà Nội",
+    "Trường Đại học Mỏ - Địa chất"
+  ],
+  "url": "https://humg.edu.vn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1581130/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1581130/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440780.f",
+      "url": "https://identifiers.org/grid:grid.440780.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040470390X",
+      "url": "https://isni.org/isni/000000040470390X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10829093",
+      "url": "https://www.wikidata.org/wiki/Q10829093"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015684",
+      "url": "https://doi.org/10.13039/100015684"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HUMG"
+    }
+  ]
+}

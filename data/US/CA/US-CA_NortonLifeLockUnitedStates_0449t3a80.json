@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0449t3a80",
+  "name": "NortonLifeLock (United States)",
+  "alternateName": [
+    "Symantec"
+  ],
+  "url": "https://www.nortonlifelock.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5375480/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5317058/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5317058/"
+      }
+    }
+  ],
+  "foundingDate": "1982",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.467601.2",
+      "url": "https://identifiers.org/grid:grid.467601.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000103066927",
+      "url": "https://isni.org/isni/0000000103066927"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q677085",
+      "url": "https://www.wikidata.org/wiki/Q677085"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100004732",
+      "url": "https://doi.org/10.13039/100004732"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0114r0003",
+      "name": "NortonLifeLock (Ireland)"
+    }
+  ]
+}

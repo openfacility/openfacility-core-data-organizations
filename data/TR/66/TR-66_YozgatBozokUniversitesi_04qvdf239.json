@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04qvdf239",
+  "name": "Yozgat Bozok Üniversitesi",
+  "alternateName": [
+    "Bozok Universitesi",
+    "Bozok University",
+    "Yozgat Bozok University"
+  ],
+  "url": "https://www.bozok.edu.tr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/296562/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/296562/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411743.4",
+      "url": "https://identifiers.org/grid:grid.411743.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403698360",
+      "url": "https://isni.org/isni/0000000403698360"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6085866",
+      "url": "https://www.wikidata.org/wiki/Q6085866"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006564",
+      "url": "https://doi.org/10.13039/501100006564"
+    }
+  ]
+}

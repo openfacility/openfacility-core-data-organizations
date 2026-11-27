@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0471cyx86",
+  "name": "Microbiologie de l’alimentation au service de la santé",
+  "alternateName": [
+    "MICALIS",
+    "Institut Micalis",
+    "Micalis Institute"
+  ],
+  "url": "https://www.micalis.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2989204/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3012165/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2989204/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462293.8",
+      "url": "https://identifiers.org/grid:grid.462293.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405220627",
+      "url": "https://isni.org/isni/0000000405220627"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MICALIS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kbmgc12",
+      "name": "AgroParisTech"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    }
+  ]
+}

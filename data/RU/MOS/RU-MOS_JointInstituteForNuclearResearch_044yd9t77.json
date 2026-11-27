@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/044yd9t77",
+  "name": "Joint Institute for Nuclear Research",
+  "alternateName": [
+    "JINR",
+    "ОИЯИ",
+    "Объединённый институт ядерных исследований"
+  ],
+  "url": "https://www.jinr.ru/main-en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/564719/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/564719/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.33762.33",
+      "url": "https://identifiers.org/grid:grid.33762.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406204119",
+      "url": "https://isni.org/isni/0000000406204119"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q259517",
+      "url": "https://www.wikidata.org/wiki/Q259517"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003822",
+      "url": "https://doi.org/10.13039/501100003822"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JINR"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ОИЯИ"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01jr3y717",
+  "name": "Ohio University",
+  "alternateName": [
+    "Universidad de Ohio",
+    "Université de l'ohio"
+  ],
+  "url": "https://www.ohio.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4505542/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4505542/"
+      }
+    }
+  ],
+  "foundingDate": "1804",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.20627.31",
+      "url": "https://identifiers.org/grid:grid.20627.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106687841",
+      "url": "https://isni.org/isni/0000000106687841"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1075339",
+      "url": "https://www.wikidata.org/wiki/Q1075339"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008076",
+      "url": "https://doi.org/10.13039/100008076"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0561zqn56",
+      "name": "University System of Ohio"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006hbbw23",
+      "name": "Ohio University Eastern"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05fxqx152",
+      "name": "Ohio University Chillicothe"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039eaqm23",
+      "name": "Ohio University Southern"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03kf4rc21",
+      "name": "Ohio University Lancaster"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05qv7ha25",
+      "name": "Ohio University Zanesville"
+    }
+  ]
+}

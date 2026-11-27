@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/009cyjs32",
+  "name": "SK Innovation (South Korea)",
+  "alternateName": [
+    "SK Innovation Co",
+    "SK Innovation Co., Ltd.",
+    "SK Innovation",
+    "에스케이이노베이션 주식회사"
+  ],
+  "url": "https://www.skinnovation.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835848/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835848/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020801",
+      "url": "https://doi.org/10.13039/100020801"
+    }
+  ]
+}

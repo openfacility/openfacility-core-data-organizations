@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03evg0379",
+  "name": "Higher Institute of Technologies and Applied Sciences",
+  "alternateName": [
+    "InSTEC",
+    "Instituto Superior de Tecnologías y Ciencias Aplicadas"
+  ],
+  "url": "http://www.instec.cu/index.php/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3553478/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3553478/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473338.8",
+      "url": "https://identifiers.org/grid:grid.473338.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404525517",
+      "url": "https://isni.org/isni/0000000404525517"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5758189",
+      "url": "https://www.wikidata.org/wiki/Q5758189"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "InSTEC"
+    }
+  ]
+}

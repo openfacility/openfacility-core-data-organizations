@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0072zz521",
+  "name": "University of Massachusetts Amherst",
+  "alternateName": [
+    "UMass Amherst",
+    "Universidad de Massachusetts Amherst",
+    "Université du massachusetts à amherst"
+  ],
+  "url": "https://www.umass.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4929023/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4929022/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4929022/"
+      }
+    }
+  ],
+  "foundingDate": "1863",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266683.f",
+      "url": "https://identifiers.org/grid:grid.266683.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121665835",
+      "url": "https://isni.org/isni/0000000121665835"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15142",
+      "url": "https://www.wikidata.org/wiki/Q15142"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008975",
+      "url": "https://doi.org/10.13039/100008975"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0260j1g46",
+      "name": "University of Massachusetts System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04wdrdw47",
+      "name": "Massachusetts Geological Survey"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034ywsh12",
+      "name": "Northeast Climate Adaptation Science Center"
+    }
+  ]
+}

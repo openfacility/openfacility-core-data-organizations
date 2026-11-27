@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03sx84n71",
+  "name": "Teagasc - The Irish Agriculture and Food Development Authority",
+  "alternateName": [
+    "Teagasc"
+  ],
+  "url": "https://www.teagasc.ie",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2965768/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2965768/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6435.4",
+      "url": "https://identifiers.org/grid:grid.6435.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000115129569",
+      "url": "https://isni.org/isni/0000000115129569"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3516684",
+      "url": "https://www.wikidata.org/wiki/Q3516684"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001604",
+      "url": "https://doi.org/10.13039/501100001604"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03e3wdx72",
+      "name": "Ashtown Food Research Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/007p5a069",
+      "name": "Moorepark Food Research Centre"
+    }
+  ]
+}

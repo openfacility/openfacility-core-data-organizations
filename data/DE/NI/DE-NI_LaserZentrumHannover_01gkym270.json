@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01gkym270",
+  "name": "Laser Zentrum Hannover",
+  "alternateName": [
+    "LZH"
+  ],
+  "url": "https://www.lzh.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2910831/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2910831/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425376.1",
+      "url": "https://identifiers.org/grid:grid.425376.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000114983253",
+      "url": "https://isni.org/isni/0000000114983253"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LZH"
+    }
+  ]
+}

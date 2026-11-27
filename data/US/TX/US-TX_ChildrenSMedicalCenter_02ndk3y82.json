@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ndk3y82",
+  "name": "Children's Medical Center",
+  "url": "https://www.childrens.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4684888/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4684888/"
+      }
+    }
+  ],
+  "foundingDate": "1913",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414196.f",
+      "url": "https://identifiers.org/grid:grid.414196.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403938416",
+      "url": "https://isni.org/isni/0000000403938416"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5098157",
+      "url": "https://www.wikidata.org/wiki/Q5098157"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012422",
+      "url": "https://doi.org/10.13039/100012422"
+    }
+  ]
+}

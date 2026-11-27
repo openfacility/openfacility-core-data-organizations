@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04140qr77",
+  "name": "Institut quantique",
+  "alternateName": [
+    "IQ",
+    "Institut quantique de l'Université de Sherbrooke",
+    "Institut quantique of Sherbrooke University",
+    "Institut quantique of the Université de Sherbrooke"
+  ],
+  "url": "https://www.usherbrooke.ca/iq/fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6146143/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6146143/"
+      }
+    }
+  ],
+  "foundingDate": "2016",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IQ"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00kybxq39",
+      "name": "Université de Sherbrooke"
+    }
+  ]
+}

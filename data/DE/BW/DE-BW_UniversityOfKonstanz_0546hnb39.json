@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0546hnb39",
+  "name": "University of Konstanz",
+  "alternateName": [
+    "Universität Konstanz"
+  ],
+  "url": "https://www.uni-konstanz.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2885679/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2885679/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9811.1",
+      "url": "https://identifiers.org/grid:grid.9811.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106587699",
+      "url": "https://isni.org/isni/0000000106587699"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q835440",
+      "url": "https://www.wikidata.org/wiki/Q835440"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010583",
+      "url": "https://doi.org/10.13039/501100010583"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030dhdf69",
+      "name": "Institute of Cell Biology and Immunology Thurgau"
+    }
+  ]
+}

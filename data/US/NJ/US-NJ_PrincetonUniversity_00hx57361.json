@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00hx57361",
+  "name": "Princeton University",
+  "alternateName": [
+    "College of New Jersey",
+    "Universidad de Princeton",
+    "Université de princeton"
+  ],
+  "url": "https://www.princeton.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5102922/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5102922/"
+      }
+    }
+  ],
+  "foundingDate": "1746",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.16750.35",
+      "url": "https://identifiers.org/grid:grid.16750.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120975006",
+      "url": "https://isni.org/isni/0000000120975006"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q21578",
+      "url": "https://www.wikidata.org/wiki/Q21578"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006734",
+      "url": "https://doi.org/10.13039/100006734"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00k551w06",
+      "name": "Center for Discrete Mathematics and Theoretical Computer Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vn1ts68",
+      "name": "Princeton Plasma Physics Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05sg23t46",
+      "name": "National Spherical Torus Experiment – Upgrade"
+    }
+  ]
+}

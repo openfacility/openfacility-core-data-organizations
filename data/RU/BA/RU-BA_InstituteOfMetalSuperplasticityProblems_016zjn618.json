@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016zjn618",
+  "name": "Institute of Metal Superplasticity Problems",
+  "alternateName": [
+    "IMSP",
+    "Federal State Institution of Science Institute of metal superplasticity problems of the Russian Academy of Sciences ( USC RAS )",
+    "Институт проблем сверхпластичности металлов РАН"
+  ],
+  "url": "http://www.imsp.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/479561/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/479561/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465406.5",
+      "url": "https://identifiers.org/grid:grid.465406.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403978426",
+      "url": "https://isni.org/isni/0000000403978426"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMSP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kknxr83",
+      "name": "Department of Energy, Engineering, Mechanics and Control Processes"
+    }
+  ]
+}

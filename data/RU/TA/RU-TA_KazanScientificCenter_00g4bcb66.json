@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00g4bcb66",
+  "name": "Kazan Scientific Center",
+  "alternateName": [
+    "KSC RAS",
+    "Federal State Institution of Science, Kazan Scientific Center RAS",
+    "Казанский научный центр РАН"
+  ],
+  "url": "http://www.knc.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/551487/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/551487/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.467113.6",
+      "url": "https://identifiers.org/grid:grid.467113.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4207805",
+      "url": "https://www.wikidata.org/wiki/Q4207805"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KSC RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rbd6k73",
+      "name": "Regional Research Centres"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006knem90",
+      "name": "Tatar Scientific Research Institute of Agrochemistry and Soil Science"
+    }
+  ]
+}

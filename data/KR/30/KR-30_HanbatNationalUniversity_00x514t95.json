@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00x514t95",
+  "name": "Hanbat National University",
+  "alternateName": [
+    "한밭대학교"
+  ],
+  "url": "https://hanbat.ac.kr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835235/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835235/"
+      }
+    }
+  ],
+  "foundingDate": "1927",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411956.e",
+      "url": "https://identifiers.org/grid:grid.411956.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406479796",
+      "url": "https://isni.org/isni/0000000406479796"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q482669",
+      "url": "https://www.wikidata.org/wiki/Q482669"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002483",
+      "url": "https://doi.org/10.13039/501100002483"
+    }
+  ]
+}

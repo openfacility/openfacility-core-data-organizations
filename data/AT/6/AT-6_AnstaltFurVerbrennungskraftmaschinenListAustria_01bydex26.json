@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01bydex26",
+  "name": "Anstalt für Verbrennungskraftmaschinen List (Austria)",
+  "alternateName": [
+    "AVL"
+  ],
+  "url": "https://www.avl.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2778067/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2778067/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.75499.36",
+      "url": "https://identifiers.org/grid:grid.75499.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010691432X",
+      "url": "https://isni.org/isni/000000010691432X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q300157",
+      "url": "https://www.wikidata.org/wiki/Q300157"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009598",
+      "url": "https://doi.org/10.13039/501100009598"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AVL"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030akyn67",
+      "name": "Piezocryst (Austria)"
+    }
+  ]
+}

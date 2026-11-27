@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ajt3179",
+  "name": "Hutchison/MRC Research Centre",
+  "url": "http://www.hutchison-mrc.cam.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2653941/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2653941/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417867.b",
+      "url": "https://identifiers.org/grid:grid.417867.b"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03x94j517",
+      "name": "Medical Research Council"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013meh722",
+      "name": "University of Cambridge"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015nth639",
+      "name": "MRC Cancer Unit"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01azzms13",
+  "name": "Universitat de Miguel Hernández d'Elx",
+  "alternateName": [
+    "UMH",
+    "UNIVERSITAS Miguel Hernández",
+    "Miguel Hernández University of Elche",
+    "Universidad Miguel Hernández de Elche"
+  ],
+  "url": "https://www.umh.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2518559/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2518559/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.26811.3c",
+      "url": "https://identifiers.org/grid:grid.26811.3c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105864893",
+      "url": "https://isni.org/isni/0000000105864893"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q24676",
+      "url": "https://www.wikidata.org/wiki/Q24676"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020619",
+      "url": "https://doi.org/10.13039/100020619"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMH"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/000nhpy59",
+      "name": "Instituto de Neurociencias"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00zmnkx60",
+      "name": "Instituto de Investigación Sanitaria y Biomédica de Alicante (ISABIAL)"
+    }
+  ]
+}

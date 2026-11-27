@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05803vc71",
+  "name": "State Key Laboratory of Chemical Engineering",
+  "alternateName": [
+    "化学工程联合国家重点实验室"
+  ],
+  "url": "http://sklpre.zju.edu.cn/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808926/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1808926/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.486402.c",
+      "url": "https://identifiers.org/grid:grid.486402.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011308",
+      "url": "https://doi.org/10.13039/501100011308"
+    }
+  ]
+}

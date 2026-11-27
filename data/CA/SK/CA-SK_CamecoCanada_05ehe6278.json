@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ehe6278",
+  "name": "Cameco (Canada)",
+  "alternateName": [
+    "Canadian Mining and Energy Corporation"
+  ],
+  "url": "http://www.cameco.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6141256/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6141256/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410433.1",
+      "url": "https://identifiers.org/grid:grid.410433.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404991454",
+      "url": "https://isni.org/isni/0000000404991454"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1028449",
+      "url": "https://www.wikidata.org/wiki/Q1028449"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010594",
+      "url": "https://doi.org/10.13039/100010594"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059e0mb30",
+      "name": "Cameco (Germany)"
+    }
+  ]
+}

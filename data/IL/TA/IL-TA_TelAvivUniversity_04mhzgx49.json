@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mhzgx49",
+  "name": "Tel Aviv University",
+  "alternateName": [
+    "TAU",
+    "جامعة تل أبيب"
+  ],
+  "url": "https://english.tau.ac.il/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293397/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/293397/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12136.37",
+      "url": "https://identifiers.org/grid:grid.12136.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370546",
+      "url": "https://isni.org/isni/0000000419370546"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q319239",
+      "url": "https://www.wikidata.org/wiki/Q319239"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004375",
+      "url": "https://doi.org/10.13039/501100004375"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TAU"
+    }
+  ]
+}

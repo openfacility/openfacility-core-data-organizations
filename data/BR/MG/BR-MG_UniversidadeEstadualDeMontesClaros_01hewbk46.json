@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01hewbk46",
+  "name": "Universidade Estadual de Montes Claros",
+  "alternateName": [
+    "State University of Montes Claros",
+    "Unimontes",
+    "Montes Claros State University",
+    "Universidad Estatal de Montes Claros"
+  ],
+  "url": "https://unimontes.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3456814/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3456814/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412322.4",
+      "url": "https://identifiers.org/grid:grid.412322.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403843767",
+      "url": "https://isni.org/isni/0000000403843767"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10387812",
+      "url": "https://www.wikidata.org/wiki/Q10387812"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100018218",
+      "url": "https://doi.org/10.13039/100018218"
+    }
+  ]
+}

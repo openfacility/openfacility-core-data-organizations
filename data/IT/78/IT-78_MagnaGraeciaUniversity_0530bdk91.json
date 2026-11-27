@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0530bdk91",
+  "name": "Magna Graecia University",
+  "alternateName": [
+    "Università degli studi Magna Græcia di Catanzaro"
+  ],
+  "url": "https://web.unicz.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2525059/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2525059/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411489.1",
+      "url": "https://identifiers.org/grid:grid.411489.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121682547",
+      "url": "https://isni.org/isni/0000000121682547"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q266537",
+      "url": "https://www.wikidata.org/wiki/Q266537"
+    }
+  ]
+}

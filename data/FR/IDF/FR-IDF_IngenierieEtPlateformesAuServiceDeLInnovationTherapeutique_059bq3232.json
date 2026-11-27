@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/059bq3232",
+  "name": "Ingénierie et Plateformes au Service de l'Innovation Thérapeutique",
+  "alternateName": [
+    "IPSIT",
+    "UAR3679",
+    "Paris-Saclay Institute of Therapeutic Innovation"
+  ],
+  "url": "https://www.ipsit.universite-paris-saclay.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2989204/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2989204/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q109614610",
+      "url": "https://www.wikidata.org/wiki/Q109614610"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPSIT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    }
+  ]
+}

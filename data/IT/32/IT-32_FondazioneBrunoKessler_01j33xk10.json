@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01j33xk10",
+  "name": "Fondazione Bruno Kessler",
+  "alternateName": [
+    "FBK",
+    "Bruno Kessler Institute",
+    "Fondazione B. Kessler",
+    "Istituto Trentino di Cultura",
+    "Trentino Institute of Culture",
+    "Bruno Kessler Foundation"
+  ],
+  "url": "https://www.fbk.eu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3165243/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11469.3b",
+      "url": "https://identifiers.org/grid:grid.11469.3b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097800901",
+      "url": "https://isni.org/isni/0000000097800901"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003978",
+      "url": "https://doi.org/10.13039/501100003978"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FBK"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ndxg996",
+      "name": "FBK Center for Digital Industry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04495fg81",
+      "name": "FBK Center for Digital Society"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03jxfq309",
+      "name": "FBK Center for Cybersecurity"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ht84z23",
+      "name": "FBK Center for Digital Health & Wellbeing"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040f2g624",
+      "name": "FBK Center for Health Emergencies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017hcdj75",
+      "name": "FBK Center for Sensors & Devices"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01v3nxw09",
+      "name": "FBK Center for Sustainable Energy"
+    }
+  ]
+}

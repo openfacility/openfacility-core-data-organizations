@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/057n96m12",
+  "name": "Zanardi Fonderie (Italy)",
+  "url": "https://zanardifonderie.com/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173408/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3173408/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434258.c",
+      "url": "https://identifiers.org/grid:grid.434258.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30256529",
+      "url": "https://www.wikidata.org/wiki/Q30256529"
+    }
+  ]
+}

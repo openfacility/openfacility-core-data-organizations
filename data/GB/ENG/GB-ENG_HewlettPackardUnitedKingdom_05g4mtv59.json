@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05g4mtv59",
+  "name": "Hewlett-Packard (United Kingdom)",
+  "alternateName": [
+    "HP"
+  ],
+  "url": "http://www8.hp.com/uk/en/home.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2655009/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2655009/"
+      }
+    }
+  ],
+  "foundingDate": "1939",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.25690.38",
+      "url": "https://identifiers.org/grid:grid.25690.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406126384",
+      "url": "https://isni.org/isni/0000000406126384"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30258833",
+      "url": "https://www.wikidata.org/wiki/Q30258833"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059rn9488",
+      "name": "Hewlett-Packard (United States)"
+    }
+  ]
+}

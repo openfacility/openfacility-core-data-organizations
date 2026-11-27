@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0151pre75",
+  "name": "European Space Resources Innovation Centre",
+  "alternateName": [
+    "ESRIC"
+  ],
+  "url": "https://www.esric.lu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2960596/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2960596/"
+      }
+    }
+  ],
+  "foundingDate": "2020",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q110779838",
+      "url": "https://www.wikidata.org/wiki/Q110779838"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ESRIC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01t178j62",
+      "name": "Luxembourg Institute of Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wd9za21",
+      "name": "European Space Agency"
+    }
+  ]
+}

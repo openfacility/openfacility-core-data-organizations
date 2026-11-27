@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/047yhep71",
+  "name": "Institute of Microbiology",
+  "alternateName": [
+    "IMCAS",
+    "中国科学院微生物研究所"
+  ],
+  "url": "http://english.im.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.458488.d",
+      "url": "https://identifiers.org/grid:grid.458488.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406271442",
+      "url": "https://isni.org/isni/0000000406271442"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q9384259",
+      "url": "https://www.wikidata.org/wiki/Q9384259"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021831",
+      "url": "https://doi.org/10.13039/501100021831"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMCAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0517e3842",
+      "name": "State Key Laboratory of Microbial Resources"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zfc7m08",
+      "name": "State Key Laboratory of Mycology"
+    }
+  ]
+}

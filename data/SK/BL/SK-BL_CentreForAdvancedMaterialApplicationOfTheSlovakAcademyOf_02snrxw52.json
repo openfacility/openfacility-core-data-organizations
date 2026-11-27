@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02snrxw52",
+  "name": "Centre for Advanced Material Application of the Slovak Academy of Sciences",
+  "alternateName": [
+    "CEMEA",
+    "Centre for Advanced Material Application SAS",
+    "Centre of Excellence for Advanced Materials Application",
+    "Centrum pre využitie pokročilých materiálov SAV",
+    "Centrum pre využitie pokročilých materiálov SAV, v.v.i.",
+    "Centrum pre využitie pokročilých materiálov SAV, verejná výskumná inštitúcia",
+    "Centrum pre využitie pokročilých materiálov Slovenskej akadémie vied"
+  ],
+  "url": "https://cemea.sav.sk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3060972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3060972/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.492622.9",
+      "url": "https://identifiers.org/grid:grid.492622.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEMEA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h7qq074",
+      "name": "Slovak Academy of Sciences"
+    }
+  ]
+}

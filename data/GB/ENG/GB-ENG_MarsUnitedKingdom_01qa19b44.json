@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01qa19b44",
+  "name": "Mars (United Kingdom)",
+  "url": "http://www.mars.com/uk/en/index.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2637627/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2637627/"
+      }
+    }
+  ],
+  "foundingDate": "1911",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435741.0",
+      "url": "https://identifiers.org/grid:grid.435741.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405974939",
+      "url": "https://isni.org/isni/0000000405974939"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29123751",
+      "url": "https://www.wikidata.org/wiki/Q29123751"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028vrr082",
+      "name": "Mars (United States)"
+    }
+  ]
+}

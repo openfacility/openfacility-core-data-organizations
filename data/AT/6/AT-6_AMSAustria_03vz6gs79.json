@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03vz6gs79",
+  "name": "AMS (Austria)",
+  "alternateName": [
+    "Austriamicrosystems AG"
+  ],
+  "url": "http://ams.com/eng",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2762714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2762714/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424047.1",
+      "url": "https://identifiers.org/grid:grid.424047.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q477875",
+      "url": "https://www.wikidata.org/wiki/Q477875"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05c4twb82",
+      "name": "AMS (Finland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/031h48w98",
+      "name": "AMS (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/008hf2578",
+      "name": "AMS (Singapore)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033eygk88",
+      "name": "AMS (Slovenia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013acqk67",
+      "name": "AMS (United Kingdom)"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05htk5m33",
+  "name": "Hunan University",
+  "alternateName": [
+    "Húnán Dàxué",
+    "湖南大学"
+  ],
+  "url": "https://www.hnu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1815577/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1815577/"
+      }
+    }
+  ],
+  "foundingDate": "976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.67293.39",
+      "url": "https://identifiers.org/grid:grid.67293.39"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q649868",
+      "url": "https://www.wikidata.org/wiki/Q649868"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003824",
+      "url": "https://doi.org/10.13039/501100003824"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02xrb7c43",
+      "name": "State Key Laboratory of Advanced Design and Manufacturing of Automobile Body"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vg20182",
+      "name": "State Key Laboratory of Chemobiosensing and Chemometrics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kvtff09",
+      "name": "National Supercomputing Changsha Center"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04kcn2w48",
+  "name": "Eisenmann (Germany)",
+  "url": "https://www.eisenmann.com/de.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2947444/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2947444/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434441.2",
+      "url": "https://identifiers.org/grid:grid.434441.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30256671",
+      "url": "https://www.wikidata.org/wiki/Q30256671"
+    }
+  ]
+}

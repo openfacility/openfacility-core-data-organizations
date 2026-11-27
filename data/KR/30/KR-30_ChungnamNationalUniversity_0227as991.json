@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0227as991",
+  "name": "Chungnam National University",
+  "alternateName": [
+    "CNU",
+    "충남대학교"
+  ],
+  "url": "https://cnu.ac.kr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835235/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835235/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.254230.2",
+      "url": "https://identifiers.org/grid:grid.254230.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107226377",
+      "url": "https://isni.org/isni/0000000107226377"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q489488",
+      "url": "https://www.wikidata.org/wiki/Q489488"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002462",
+      "url": "https://doi.org/10.13039/501100002462"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04353mq94",
+      "name": "Chungnam National University Hospital"
+    }
+  ]
+}

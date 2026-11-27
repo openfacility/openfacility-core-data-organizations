@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/014nnvj65",
+  "name": "TH Köln - University of Applied Sciences",
+  "alternateName": [
+    "Technische Hochschule Köln",
+    "TH Köln"
+  ],
+  "url": "https://www.th-koeln.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2886242/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2886242/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434092.8",
+      "url": "https://identifiers.org/grid:grid.434092.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110096139",
+      "url": "https://isni.org/isni/0000000110096139"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q54166",
+      "url": "https://www.wikidata.org/wiki/Q54166"
+    }
+  ]
+}

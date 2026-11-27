@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/036c9yv20",
+  "name": "University of Kansas Medical Center",
+  "alternateName": [
+    "KUMC",
+    "KU Med",
+    "KU Medical Center"
+  ],
+  "url": "https://www.kumc.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4273837/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4273837/"
+      }
+    }
+  ],
+  "foundingDate": "1906",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412016.0",
+      "url": "https://identifiers.org/grid:grid.412016.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121776375",
+      "url": "https://isni.org/isni/0000000121776375"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006727",
+      "url": "https://doi.org/10.13039/100006727"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KUMC"
+    }
+  ]
+}

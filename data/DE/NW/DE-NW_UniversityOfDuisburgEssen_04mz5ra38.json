@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mz5ra38",
+  "name": "University of Duisburg-Essen",
+  "alternateName": [
+    "Universität Duisburg-Essen"
+  ],
+  "url": "https://www.uni-due.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2928810/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2928810/"
+      }
+    }
+  ],
+  "foundingDate": "1654",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5718.b",
+      "url": "https://identifiers.org/grid:grid.5718.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121875445",
+      "url": "https://isni.org/isni/0000000121875445"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q696757",
+      "url": "https://www.wikidata.org/wiki/Q696757"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008349",
+      "url": "https://doi.org/10.13039/501100008349"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003kk8e92",
+      "name": "Deutsches Textilforschungszentrum Nord-West"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04hbw4m86",
+      "name": "Institut für Energie- und Umwelttechnik"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01z1qnm06",
+      "name": "Institute for Advanced Study in the Humanities Essen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00e8ed254",
+      "name": "Rhein-Ruhr Institut für Sozialforschung und Politikberatung"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03tx9kw79",
+      "name": "The Hydrogen and Fuel Cell Center"
+    }
+  ]
+}

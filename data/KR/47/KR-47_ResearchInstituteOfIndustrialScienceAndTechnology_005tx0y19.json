@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/005tx0y19",
+  "name": "Research Institute of Industrial Science and Technology",
+  "alternateName": [
+    "RIST"
+  ],
+  "url": "http://www.rist.re.kr/eng/class/intro/intro_01.jsp?floc=1",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1839071/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1839071/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464658.d",
+      "url": "https://identifiers.org/grid:grid.464658.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106042189",
+      "url": "https://isni.org/isni/0000000106042189"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RIST"
+    }
+  ]
+}

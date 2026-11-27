@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05a353079",
+  "name": "Centre Hospitalier Universitaire Vaudois",
+  "alternateName": [
+    "CHUV",
+    "Lausanne University Hospital",
+    "University Hospital of Lausanne"
+  ],
+  "url": "https://www.chuv.ch",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659994/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659994/"
+      }
+    }
+  ],
+  "foundingDate": "1236",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8515.9",
+      "url": "https://identifiers.org/grid:grid.8515.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104234662",
+      "url": "https://isni.org/isni/0000000104234662"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2945783",
+      "url": "https://www.wikidata.org/wiki/Q2945783"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006392",
+      "url": "https://doi.org/10.13039/501100006392"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CHUV"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03egrq064",
+      "name": "Hôpital Nestlé"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022vd9g66",
+      "name": "Hôpital Orthopédique de la Suisse Romande"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/024009532",
+      "name": "Hôpital de Beaumont"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vqmez57",
+      "name": "Hôpital de Cery"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05d9rr978",
+      "name": "Hôpital de l'enfance"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03kwyfa97",
+      "name": "Swiss Cancer Center Léman"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03grgv984",
+      "name": "University Centre of Legal Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ts7z477",
+      "name": "Institute of Radiation Physics"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00fv61j67",
+  "name": "MRC Laboratory for Molecular Cell Biology",
+  "alternateName": [
+    "MRC LMCB"
+  ],
+  "url": "http://www.ucl.ac.uk/lmcb/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.415971.f",
+      "url": "https://identifiers.org/grid:grid.415971.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406058588",
+      "url": "https://isni.org/isni/0000000406058588"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30280718",
+      "url": "https://www.wikidata.org/wiki/Q30280718"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MRC LMCB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03x94j517",
+      "name": "Medical Research Council"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jx3x895",
+      "name": "University College London"
+    }
+  ]
+}

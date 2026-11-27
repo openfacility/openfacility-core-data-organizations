@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/052d1a351",
+  "name": "Museum für Naturkunde",
+  "alternateName": [
+    "MfN",
+    "Museum für Naturkunde - Leibniz-Institut für Evolutions- und Biodiversitätsforschung",
+    "Museum für Naturkunde - Leibniz Institute for Evolution and Biodiversity Science"
+  ],
+  "url": "http://www.naturkundemuseum-berlin.de/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2950159/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2950159/"
+      }
+    }
+  ],
+  "foundingDate": "1810",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.422371.1",
+      "url": "https://identifiers.org/grid:grid.422371.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122939957",
+      "url": "https://isni.org/isni/0000000122939957"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q233098",
+      "url": "https://www.wikidata.org/wiki/Q233098"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MfN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n6r0e97",
+      "name": "Leibniz Association"
+    }
+  ]
+}

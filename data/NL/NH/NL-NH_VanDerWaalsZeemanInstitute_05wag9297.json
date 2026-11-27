@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05wag9297",
+  "name": "Van der Waals-Zeeman Institute",
+  "alternateName": [
+    "WZI"
+  ],
+  "url": "https://iop.uva.nl/wzi/wzi.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759794/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2759794/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WZI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hxzy361",
+      "name": "Institute of Physics"
+    }
+  ]
+}

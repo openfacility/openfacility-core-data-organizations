@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jqp6d56",
+  "name": "University of Applied Sciences Upper Austria",
+  "alternateName": [
+    "FH OÖ",
+    "Fachhochschule Oberösterreich"
+  ],
+  "url": "https://fh-ooe.at/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761524/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761524/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425174.1",
+      "url": "https://identifiers.org/grid:grid.425174.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405218674",
+      "url": "https://isni.org/isni/0000000405218674"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FH OÖ"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04z4wmb81",
+  "name": "North China University of Science and Technology",
+  "alternateName": [
+    "Hebei United University",
+    "华北理工大学"
+  ],
+  "url": "http://international.ncst.edu.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1793346/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1793346/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440734.0",
+      "url": "https://identifiers.org/grid:grid.440734.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107070296",
+      "url": "https://isni.org/isni/0000000107070296"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7054811",
+      "url": "https://www.wikidata.org/wiki/Q7054811"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009008",
+      "url": "https://doi.org/10.13039/501100009008"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050teh445",
+      "name": "Qinggong College, North China University of Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0369baa50",
+      "name": "North China University of Science and Technology Jitang College"
+    }
+  ]
+}

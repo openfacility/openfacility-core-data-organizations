@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03db5ay71",
+  "name": "Yale Peabody Museum",
+  "alternateName": [
+    "Peabody Museum of Natural History"
+  ],
+  "url": "https://peabody.yale.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4839366/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4839366/"
+      }
+    }
+  ],
+  "foundingDate": "1866",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121679241",
+      "url": "https://isni.org/isni/0000000121679241"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q122945",
+      "url": "https://www.wikidata.org/wiki/Q122945"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020596",
+      "url": "https://doi.org/10.13039/100020596"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v76x132",
+      "name": "Yale University"
+    }
+  ]
+}

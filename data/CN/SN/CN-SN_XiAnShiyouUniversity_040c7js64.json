@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040c7js64",
+  "name": "Xi'an Shiyou University",
+  "alternateName": [
+    "XSYU",
+    "Xi'an Petroleum Institute",
+    "Xi'an Petroleum University",
+    "西安石油大学"
+  ],
+  "url": "https://www.xsyu.edu.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790630/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790630/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440727.2",
+      "url": "https://identifiers.org/grid:grid.440727.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010608387X",
+      "url": "https://isni.org/isni/000000010608387X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q8044031",
+      "url": "https://www.wikidata.org/wiki/Q8044031"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011999",
+      "url": "https://doi.org/10.13039/501100011999"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "XSYU"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00z1h3j87",
+  "name": "GlaxoSmithKline (France)",
+  "alternateName": [
+    "GSK"
+  ],
+  "url": "http://fr.gsk.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2968861/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2968861/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.476503.3",
+      "url": "https://identifiers.org/grid:grid.476503.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100236425",
+      "url": "https://isni.org/isni/0000000100236425"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30269125",
+      "url": "https://www.wikidata.org/wiki/Q30269125"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GSK"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xsqw823",
+      "name": "GlaxoSmithKline (United Kingdom)"
+    }
+  ]
+}

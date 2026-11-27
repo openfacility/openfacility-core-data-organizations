@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0295epx19",
+  "name": "Fuchs (Germany)",
+  "alternateName": [
+    "Fuchs Petrolub"
+  ],
+  "url": "http://www.fuchs-germany.com/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2873891/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2873891/"
+      }
+    }
+  ],
+  "foundingDate": "1931",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434582.c",
+      "url": "https://identifiers.org/grid:grid.434582.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q878404",
+      "url": "https://www.wikidata.org/wiki/Q878404"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qf21777",
+      "name": "Fuchs (United Kingdom)"
+    }
+  ]
+}

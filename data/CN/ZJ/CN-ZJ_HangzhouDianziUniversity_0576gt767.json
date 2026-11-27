@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0576gt767",
+  "name": "Hangzhou Dianzi University",
+  "alternateName": [
+    "HDU",
+    "Hangzhou Institute of Electrical Engineering",
+    "Hángzhōu diànzǐ kējì dàxué",
+    "杭州电子科技大学"
+  ],
+  "url": "https://www.hdu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808926/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1808926/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411963.8",
+      "url": "https://identifiers.org/grid:grid.411963.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098046672",
+      "url": "https://isni.org/isni/0000000098046672"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11102606",
+      "url": "https://www.wikidata.org/wiki/Q11102606"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003467",
+      "url": "https://doi.org/10.13039/501100003467"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HDU"
+    }
+  ]
+}

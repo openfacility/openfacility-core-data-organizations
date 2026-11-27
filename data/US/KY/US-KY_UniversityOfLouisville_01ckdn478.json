@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ckdn478",
+  "name": "University of Louisville",
+  "alternateName": [
+    "Universidad de Louisville",
+    "Université de louisville"
+  ],
+  "url": "https://louisville.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4299276/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4299276/"
+      }
+    }
+  ],
+  "foundingDate": "1798",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266623.5",
+      "url": "https://identifiers.org/grid:grid.266623.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121131622",
+      "url": "https://isni.org/isni/0000000121131622"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1317143",
+      "url": "https://www.wikidata.org/wiki/Q1317143"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007924",
+      "url": "https://doi.org/10.13039/100007924"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0230wyg61",
+      "name": "Cardiovascular Innovation Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jqq4q44",
+      "name": "Kentucky IDeA Networks of Biomedical Research Excellence"
+    }
+  ]
+}

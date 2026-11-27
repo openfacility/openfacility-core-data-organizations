@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0242cby63",
+  "name": "L. N. Gumilyov Eurasian National University",
+  "alternateName": [
+    "ENU",
+    "Eurasian National University",
+    "Евразийский национальный университет имени Л. Н. Гумилёва",
+    "Еуразия ұлттық университеті"
+  ],
+  "url": "https://www.enu.kz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1526273/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1526273/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.55380.3b",
+      "url": "https://identifiers.org/grid:grid.55380.3b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403985415",
+      "url": "https://isni.org/isni/0000000403985415"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q127745",
+      "url": "https://www.wikidata.org/wiki/Q127745"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ENU"
+    }
+  ]
+}

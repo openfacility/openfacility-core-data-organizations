@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ax13658",
+  "name": "Barkatullah University",
+  "alternateName": [
+    "BU",
+    "Bhopal University"
+  ],
+  "url": "https://www.bubhopal.ac.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275841/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1275841/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411530.2",
+      "url": "https://identifiers.org/grid:grid.411530.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106943745",
+      "url": "https://isni.org/isni/0000000106943745"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4860912",
+      "url": "https://www.wikidata.org/wiki/Q4860912"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006428",
+      "url": "https://doi.org/10.13039/501100006428"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BU"
+    }
+  ]
+}

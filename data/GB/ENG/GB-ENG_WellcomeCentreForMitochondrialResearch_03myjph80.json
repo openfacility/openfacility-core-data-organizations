@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03myjph80",
+  "name": "Wellcome Centre for Mitochondrial Research",
+  "alternateName": [
+    "Wellcome Trust Centre for Mitochondrial Research"
+  ],
+  "url": "http://www.newcastle-mitochondria.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2641673/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2641673/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450004.5",
+      "url": "https://identifiers.org/grid:grid.450004.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040598458X",
+      "url": "https://isni.org/isni/000000040598458X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013372",
+      "url": "https://doi.org/10.13039/501100013372"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01kj2bm70",
+      "name": "Newcastle University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029chgv08",
+      "name": "Wellcome Trust"
+    }
+  ]
+}

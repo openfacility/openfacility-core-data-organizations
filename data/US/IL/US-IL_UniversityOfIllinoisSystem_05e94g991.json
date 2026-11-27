@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05e94g991",
+  "name": "University of Illinois System",
+  "alternateName": [
+    "Universidad de Illinois",
+    "Université de l'illinois"
+  ],
+  "url": "https://www.uillinois.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4914570/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4914570/"
+      }
+    }
+  ],
+  "foundingDate": "1867",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411030.7",
+      "url": "https://identifiers.org/grid:grid.411030.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000114006524",
+      "url": "https://isni.org/isni/0000000114006524"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1145814",
+      "url": "https://www.wikidata.org/wiki/Q1145814"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010443",
+      "url": "https://doi.org/10.13039/100010443"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047426m28",
+      "name": "University of Illinois Urbana-Champaign"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02mpq6x41",
+      "name": "University of Illinois Chicago"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0126qma51",
+      "name": "University of Illinois at Springfield"
+    }
+  ]
+}

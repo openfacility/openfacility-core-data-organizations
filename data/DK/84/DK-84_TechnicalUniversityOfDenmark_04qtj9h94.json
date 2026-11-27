@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04qtj9h94",
+  "name": "Technical University of Denmark",
+  "alternateName": [
+    "DTU",
+    "Danmarks Tekniske Universitet",
+    "Dänemarks Technische Universität"
+  ],
+  "url": "https://dtu.dk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2618468/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2618468/"
+      }
+    }
+  ],
+  "foundingDate": "1829",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5170.3",
+      "url": "https://identifiers.org/grid:grid.5170.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121818870",
+      "url": "https://isni.org/isni/0000000121818870"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1269766",
+      "url": "https://www.wikidata.org/wiki/Q1269766"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005192",
+      "url": "https://doi.org/10.13039/501100005192"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DTU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020hmha06",
+      "name": "Nordic Laboratory for Luminescence Dating"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cyz3n15",
+      "name": "DTU Space"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049nfwr75",
+  "name": "JFE Steel Corporation (Japan)",
+  "alternateName": [
+    "JFE Steel",
+    "JFE Steel Corporation",
+    "JFEスチール株式会社"
+  ],
+  "url": "https://www.jfe-steel.co.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11225718",
+      "url": "https://www.wikidata.org/wiki/Q11225718"
+    }
+  ]
+}

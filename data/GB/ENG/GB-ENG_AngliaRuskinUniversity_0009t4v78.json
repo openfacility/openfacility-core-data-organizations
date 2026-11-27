@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0009t4v78",
+  "name": "Anglia Ruskin University",
+  "alternateName": [
+    "ARU",
+    "Anglia Polytechnic University",
+    "Anglia Ruskin University Higher Education Corporation",
+    "Prifysgol Anglia Ruskin"
+  ],
+  "url": "https://www.aru.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2653941/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2653941/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5115.0",
+      "url": "https://identifiers.org/grid:grid.5115.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122995510",
+      "url": "https://isni.org/isni/0000000122995510"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q540751",
+      "url": "https://www.wikidata.org/wiki/Q540751"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010330",
+      "url": "https://doi.org/10.13039/100010330"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ARU"
+    }
+  ]
+}

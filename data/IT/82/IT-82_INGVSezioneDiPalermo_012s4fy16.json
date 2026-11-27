@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/012s4fy16",
+  "name": "INGV Sezione di Palermo",
+  "alternateName": [
+    "INGV-PA",
+    "Istituto Nazionale di Geofisica e Vulcanologia Sezione di Palermo",
+    "National Institute of Geophysics and Volcanology, Palermo Section"
+  ],
+  "url": "https://www.pa.ingv.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2523920/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2523920/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417609576",
+      "url": "https://isni.org/isni/0000000417609576"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INGV-PA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qps9a02",
+      "name": "Istituto Nazionale di Geofisica e Vulcanologia"
+    }
+  ]
+}

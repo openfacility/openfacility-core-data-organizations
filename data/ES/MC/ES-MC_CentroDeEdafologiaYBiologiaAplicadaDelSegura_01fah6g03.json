@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01fah6g03",
+  "name": "Centro de Edafología y Biología Aplicada del Segura",
+  "alternateName": [
+    "CEBAS",
+    "CEBAS-CSIC",
+    "Center for Applied Soil Science and Biology of the Segura"
+  ],
+  "url": "http://www.cebas.csic.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2513416/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2513416/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418710.b",
+      "url": "https://identifiers.org/grid:grid.418710.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106654425",
+      "url": "https://isni.org/isni/0000000106654425"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30281834",
+      "url": "https://www.wikidata.org/wiki/Q30281834"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEBAS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEBAS-CSIC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    }
+  ]
+}

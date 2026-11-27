@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/033jcqk26",
+  "name": "National Archives",
+  "alternateName": [
+    "TNA",
+    "Yr Archifau Cenedlaethol"
+  ],
+  "url": "http://www.nationalarchives.gov.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2645740/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2645740/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421611.1",
+      "url": "https://identifiers.org/grid:grid.421611.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q392703",
+      "url": "https://www.wikidata.org/wiki/Q392703"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000668",
+      "url": "https://doi.org/10.13039/501100000668"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TNA"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03rvn3n08",
+  "name": "Łukasiewicz Research Network – PORT Polish Center for Technology Development",
+  "alternateName": [
+    "PORT",
+    "Sieć Badawcza Łukasiewicz – PORT Polski Ośrodek Rozwoju Technologii"
+  ],
+  "url": "https://www.port.org.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3081368/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3081368/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510509.8",
+      "url": "https://identifiers.org/grid:grid.510509.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q97371596",
+      "url": "https://www.wikidata.org/wiki/Q97371596"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PORT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036f4sz05",
+      "name": "Łukasiewicz Research Network"
+    }
+  ]
+}

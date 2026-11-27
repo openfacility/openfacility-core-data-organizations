@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05snbjh64",
+  "name": "Zoological Institute",
+  "alternateName": [
+    "Federal State Institution of Science Zoological Institute of the Russian Academy of Sciences ( SPbNTs RAS )",
+    "Zoological Museum of the Zoological Institute of the Russian Academy of Sciences",
+    "Федеральное государственное бюджетное учреждение науки Зоологический институт Российской академии наук"
+  ],
+  "url": "https://www.zin.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "1931",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.439287.3",
+      "url": "https://identifiers.org/grid:grid.439287.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123147601",
+      "url": "https://isni.org/isni/0000000123147601"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4193891",
+      "url": "https://www.wikidata.org/wiki/Q4193891"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038rjvd86",
+      "name": "Department of Biological Sciences"
+    }
+  ]
+}

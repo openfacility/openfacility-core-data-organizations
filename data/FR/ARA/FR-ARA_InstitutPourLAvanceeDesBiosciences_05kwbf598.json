@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05kwbf598",
+  "name": "Institut pour l'avancée des biosciences",
+  "alternateName": [
+    "IAB",
+    "Institut Albert Bonniot",
+    "UMR 5309",
+    "UMR5309",
+    "Institute for Advanced Biosciences"
+  ],
+  "url": "https://iab-grenoble.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3014728/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3006131/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3006131/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418110.d",
+      "url": "https://identifiers.org/grid:grid.418110.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406420153",
+      "url": "https://isni.org/isni/0000000406420153"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q19407044",
+      "url": "https://www.wikidata.org/wiki/Q19407044"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IAB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041rhpw39",
+      "name": "Centre Hospitalier Universitaire de Grenoble"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04px4e658",
+      "name": "Délégation Alpes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037hby126",
+      "name": "Établissement Français du Sang"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rx3b187",
+      "name": "Université Grenoble Alpes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

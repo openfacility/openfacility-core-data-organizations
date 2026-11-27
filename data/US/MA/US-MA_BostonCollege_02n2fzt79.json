@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02n2fzt79",
+  "name": "Boston College",
+  "alternateName": [
+    "BC"
+  ],
+  "url": "https://www.bc.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4930956/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4932957/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4932957/"
+      }
+    }
+  ],
+  "foundingDate": "1863",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.208226.c",
+      "url": "https://identifiers.org/grid:grid.208226.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404447053",
+      "url": "https://isni.org/isni/0000000404447053"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q49118",
+      "url": "https://www.wikidata.org/wiki/Q49118"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100005303",
+      "url": "https://doi.org/10.13039/100005303"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BC"
+    }
+  ]
+}

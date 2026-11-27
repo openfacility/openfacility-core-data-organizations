@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jp3w522",
+  "name": "Institute of Electronic Materials Technology",
+  "alternateName": [
+    "ITME",
+    "Instytut Technologii Materiałów Elektronicznych"
+  ],
+  "url": "http://www.itme.edu.pl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "foundingDate": "1979",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425113.0",
+      "url": "https://identifiers.org/grid:grid.425113.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106692165",
+      "url": "https://isni.org/isni/0000000106692165"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ITME"
+    }
+  ]
+}

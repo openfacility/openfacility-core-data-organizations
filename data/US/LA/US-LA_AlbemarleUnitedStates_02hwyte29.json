@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02hwyte29",
+  "name": "Albemarle (United States)",
+  "url": "https://www.albemarle.com/Home-3.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4315588/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4315588/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.471067.3",
+      "url": "https://identifiers.org/grid:grid.471067.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406186918",
+      "url": "https://isni.org/isni/0000000406186918"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q127074",
+      "url": "https://www.wikidata.org/wiki/Q127074"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/032g1nc88",
+      "name": "Albemarle (Belgium)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kz8hh27",
+      "name": "Albemarle (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045cwqd08",
+      "name": "Albemarle (Netherlands)"
+    }
+  ]
+}

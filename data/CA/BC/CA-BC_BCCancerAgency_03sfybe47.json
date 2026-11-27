@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03sfybe47",
+  "name": "BC Cancer Agency",
+  "alternateName": [
+    "BCCA"
+  ],
+  "url": "https://www.bccancer.bc.ca/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6173331/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6173331/"
+      }
+    }
+  ],
+  "foundingDate": "1938",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.248762.d",
+      "url": "https://identifiers.org/grid:grid.248762.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107023000",
+      "url": "https://isni.org/isni/0000000107023000"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4835275",
+      "url": "https://www.wikidata.org/wiki/Q4835275"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005614",
+      "url": "https://doi.org/10.13039/501100005614"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BCCA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0119c5y95",
+      "name": "BC Cancer – Prince George (Centre for the North)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05xdc5h64",
+      "name": "BC Cancer – Kelowna"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rh4z082",
+      "name": "BC Cancer – Victoria"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00tw9j478",
+      "name": "BC Cancer – Surrey"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hj69r50",
+      "name": "Terry Fox Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05tenva18",
+      "name": "BC Cancer Research Institute"
+    }
+  ]
+}

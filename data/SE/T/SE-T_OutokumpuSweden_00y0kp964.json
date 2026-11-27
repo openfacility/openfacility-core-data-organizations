@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00y0kp964",
+  "name": "Outokumpu (Sweden)",
+  "alternateName": [
+    "OTK"
+  ],
+  "url": "https://www.outokumpu.com/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2717884/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2717884/"
+      }
+    }
+  ],
+  "foundingDate": "1910",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.432113.6",
+      "url": "https://identifiers.org/grid:grid.432113.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30254946",
+      "url": "https://www.wikidata.org/wiki/Q30254946"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OTK"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ffb7n67",
+      "name": "Outokumpu (Finland)"
+    }
+  ]
+}

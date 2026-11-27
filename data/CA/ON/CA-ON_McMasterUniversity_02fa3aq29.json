@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02fa3aq29",
+  "name": "McMaster University",
+  "url": "https://www.mcmaster.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5969782/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5969782/"
+      }
+    }
+  ],
+  "foundingDate": "1887",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.25073.33",
+      "url": "https://identifiers.org/grid:grid.25073.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368227",
+      "url": "https://isni.org/isni/0000000419368227"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q632891",
+      "url": "https://www.wikidata.org/wiki/Q632891"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009776",
+      "url": "https://doi.org/10.13039/100009776"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05wagd980",
+      "name": "National Collaborating Centre for Methods and Tools"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006y3gs95",
+      "name": "CanChild Centre for Childhood-onset Disability Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02wrg5061",
+      "name": "Canadian Longitudinal Study on Aging"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053905274",
+      "name": "Michael G. DeGroote Institute for Infectious Disease Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028rst924",
+      "name": "Michael G. DeGroote Cochrane Canada Centre"
+    }
+  ]
+}

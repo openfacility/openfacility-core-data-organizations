@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/047g8vk19",
+  "name": "Erciyes University",
+  "alternateName": [
+    "Erciyes Üniversitesi",
+    "Ərciyəs Universiteti"
+  ],
+  "url": "https://erciyes.edu.tr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/308464/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/308464/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411739.9",
+      "url": "https://identifiers.org/grid:grid.411739.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123312603",
+      "url": "https://isni.org/isni/0000000123312603"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4810943",
+      "url": "https://www.wikidata.org/wiki/Q4810943"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003062",
+      "url": "https://doi.org/10.13039/501100003062"
+    }
+  ]
+}

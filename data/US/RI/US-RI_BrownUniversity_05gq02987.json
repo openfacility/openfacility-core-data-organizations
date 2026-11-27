@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05gq02987",
+  "name": "Brown University",
+  "alternateName": [
+    "Universidad Brown"
+  ],
+  "url": "https://www.brown.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5224151/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5224151/"
+      }
+    }
+  ],
+  "foundingDate": "1764",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.40263.33",
+      "url": "https://identifiers.org/grid:grid.40263.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369094",
+      "url": "https://isni.org/isni/0000000419369094"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q49114",
+      "url": "https://www.wikidata.org/wiki/Q49114"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006418",
+      "url": "https://doi.org/10.13039/100006418"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04jrbrj58",
+      "name": "Rhode Island Space Grant Consortium"
+    }
+  ]
+}

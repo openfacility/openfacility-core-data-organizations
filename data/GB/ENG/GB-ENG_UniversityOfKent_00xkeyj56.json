@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00xkeyj56",
+  "name": "University of Kent",
+  "alternateName": [
+    "University of Kent at Canterbury"
+  ],
+  "url": "https://www.kent.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2653877/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2653877/"
+      }
+    }
+  ],
+  "foundingDate": "1965",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9759.2",
+      "url": "https://identifiers.org/grid:grid.9759.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122322818",
+      "url": "https://isni.org/isni/0000000122322818"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1516684",
+      "url": "https://www.wikidata.org/wiki/Q1516684"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001316",
+      "url": "https://doi.org/10.13039/501100001316"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049p9j193",
+      "name": "Kent and Medway Medical School"
+    }
+  ]
+}

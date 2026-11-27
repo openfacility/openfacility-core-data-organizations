@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mxxkb11",
+  "name": "Universidad de Cádiz",
+  "alternateName": [
+    "UCA",
+    "Universitat de Cadis",
+    "University of Cádiz"
+  ],
+  "url": "https://www.uca.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2520600/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2520600/"
+      }
+    }
+  ],
+  "foundingDate": "1979",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7759.c",
+      "url": "https://identifiers.org/grid:grid.7759.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000103580096",
+      "url": "https://isni.org/isni/0000000103580096"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2000065",
+      "url": "https://www.wikidata.org/wiki/Q2000065"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008723",
+      "url": "https://doi.org/10.13039/501100008723"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCA"
+    }
+  ]
+}

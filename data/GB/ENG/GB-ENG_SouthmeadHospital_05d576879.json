@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05d576879",
+  "name": "Southmead Hospital",
+  "url": "http://www.nbt.nhs.uk/our-hospitals/southmead-hospital",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2654675/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2654675/"
+      }
+    }
+  ],
+  "foundingDate": "1902",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416201.0",
+      "url": "https://identifiers.org/grid:grid.416201.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404171173",
+      "url": "https://isni.org/isni/0000000404171173"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7570900",
+      "url": "https://www.wikidata.org/wiki/Q7570900"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054vvq170",
+      "name": "Bristol NHS Foundation Trust"
+    }
+  ]
+}

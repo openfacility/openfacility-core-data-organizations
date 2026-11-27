@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0453v4r20",
+  "name": "University of Puerto Rico at Río Piedras",
+  "alternateName": [
+    "UPR-RP",
+    "Universidad de Puerto Rico, Recinto de Río Piedras"
+  ],
+  "url": "http://www.uprrp.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4568127/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4568127/"
+      }
+    }
+  ],
+  "foundingDate": "1903",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.280412.d",
+      "url": "https://identifiers.org/grid:grid.280412.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370378",
+      "url": "https://isni.org/isni/0000000419370378"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7896167",
+      "url": "https://www.wikidata.org/wiki/Q7896167"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPR-RP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02yg0nm07",
+      "name": "University of Puerto Rico System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00krzbm55",
+      "name": "Luquillo Long Term Ecological Research"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/004swtw80",
+  "name": "Instituto de Catálisis y Petroleoquímica",
+  "alternateName": [
+    "ICP",
+    "Institute of Catalysis and Petrochemistry"
+  ],
+  "url": "https://icp.csic.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3117735/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3117735/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418900.4",
+      "url": "https://identifiers.org/grid:grid.418900.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000418043922",
+      "url": "https://isni.org/isni/0000000418043922"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30281904",
+      "url": "https://www.wikidata.org/wiki/Q30281904"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    }
+  ]
+}

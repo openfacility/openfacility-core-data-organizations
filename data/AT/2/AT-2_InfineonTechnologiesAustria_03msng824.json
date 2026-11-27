@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03msng824",
+  "name": "Infineon Technologies (Austria)",
+  "url": "http://www.infineon.com/cms/austria/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2762372/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2762372/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425032.2",
+      "url": "https://identifiers.org/grid:grid.425032.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404502112",
+      "url": "https://isni.org/isni/0000000404502112"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29002333",
+      "url": "https://www.wikidata.org/wiki/Q29002333"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005kw6t15",
+      "name": "Infineon Technologies (Germany)"
+    }
+  ]
+}

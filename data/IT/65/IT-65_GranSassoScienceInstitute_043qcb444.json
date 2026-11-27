@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043qcb444",
+  "name": "Gran Sasso Science Institute",
+  "alternateName": [
+    "GSSI",
+    "INFN-GSSI",
+    "INFN Gran Sasso Science Institute"
+  ],
+  "url": "https://www.gssi.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175121/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3175121/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466750.6",
+      "url": "https://identifiers.org/grid:grid.466750.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000460052566",
+      "url": "https://isni.org/isni/0000000460052566"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16561696",
+      "url": "https://www.wikidata.org/wiki/Q16561696"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014350",
+      "url": "https://doi.org/10.13039/501100014350"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GSSI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INFN-GSSI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005ta0471",
+      "name": "Istituto Nazionale di Fisica Nucleare"
+    }
+  ]
+}

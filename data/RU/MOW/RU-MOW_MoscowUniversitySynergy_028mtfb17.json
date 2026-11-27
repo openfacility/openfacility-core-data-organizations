@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/028mtfb17",
+  "name": "Moscow University «Synergy»",
+  "alternateName": [
+    "Moscow University of Industry and Finance",
+    "Synergy",
+    "Synergy University",
+    "Московский финансово-промышленный университет Синергия",
+    "Университет «Синергия»",
+    "Non-state private educational institution of higher education «Moscow University «Synergy»",
+    "Московский университет «Синергия»",
+    "Негосударственное образовательное частное учреждение высшего образования «Московский университет «Синергия»"
+  ],
+  "url": "https://synergyuniversity.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449572.9",
+      "url": "https://identifiers.org/grid:grid.449572.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000464415627",
+      "url": "https://isni.org/isni/0000000464415627"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4304319",
+      "url": "https://www.wikidata.org/wiki/Q4304319"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034ee3t09",
+      "name": "Synergy University Dubai"
+    }
+  ]
+}

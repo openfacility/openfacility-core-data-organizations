@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03vrj4p82",
+  "name": "Federal University of São João del-Rei",
+  "alternateName": [
+    "UFSJ",
+    "Universidade Federal de São João del-Rei"
+  ],
+  "url": "https://ufsj.edu.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3448879/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3448879/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428481.3",
+      "url": "https://identifiers.org/grid:grid.428481.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000115163599",
+      "url": "https://isni.org/isni/0000000115163599"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q593710",
+      "url": "https://www.wikidata.org/wiki/Q593710"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020987",
+      "url": "https://doi.org/10.13039/501100020987"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFSJ"
+    }
+  ]
+}

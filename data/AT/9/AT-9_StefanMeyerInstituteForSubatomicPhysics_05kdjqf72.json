@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05kdjqf72",
+  "name": "Stefan Meyer Institute for Subatomic Physics",
+  "alternateName": [
+    "SMI",
+    "Stefan-Meyer-Institut"
+  ],
+  "url": "http://www.oeaw.ac.at/smi/home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761369/"
+      }
+    }
+  ],
+  "foundingDate": "1910",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.475784.d",
+      "url": "https://identifiers.org/grid:grid.475784.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095325705",
+      "url": "https://isni.org/isni/0000000095325705"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30268499",
+      "url": "https://www.wikidata.org/wiki/Q30268499"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SMI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03anc3s24",
+      "name": "Austrian Academy of Sciences"
+    }
+  ]
+}

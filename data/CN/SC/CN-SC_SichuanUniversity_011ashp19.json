@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/011ashp19",
+  "name": "Sichuan University",
+  "alternateName": [
+    "SCU",
+    "Sìchuān Dàxué",
+    "四川大学"
+  ],
+  "url": "https://scu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1815286/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1815286/"
+      }
+    }
+  ],
+  "foundingDate": "1740",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.13291.38",
+      "url": "https://identifiers.org/grid:grid.13291.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000108071581",
+      "url": "https://isni.org/isni/0000000108071581"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2281517",
+      "url": "https://www.wikidata.org/wiki/Q2281517"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004912",
+      "url": "https://doi.org/10.13039/501100004912"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SCU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040nggs60",
+      "name": "West China Medical Center of Sichuan University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00x43yy22",
+      "name": "State Key Laboratory of Biotherapy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pvqk557",
+      "name": "State Key Laboratory of Oral Diseases"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02169wb20",
+      "name": "State Key Laboratory of Hydraulics and Mountain River Engineering"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rbzhv36",
+      "name": "State Key Laboratory of Polymer Materials Engineering"
+    }
+  ]
+}

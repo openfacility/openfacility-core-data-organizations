@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016r60a96",
+  "name": "NOVASiC (France)",
+  "url": "http://www.novasic.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3005081/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3005081/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.436670.0",
+      "url": "https://identifiers.org/grid:grid.436670.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30290915",
+      "url": "https://www.wikidata.org/wiki/Q30290915"
+    }
+  ]
+}

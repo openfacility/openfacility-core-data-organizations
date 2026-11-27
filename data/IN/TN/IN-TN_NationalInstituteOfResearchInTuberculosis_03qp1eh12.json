@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03qp1eh12",
+  "name": "National Institute of Research in Tuberculosis",
+  "alternateName": [
+    "NIRT",
+    "Tuberculosis Chemotherapy Centre"
+  ],
+  "url": "https://www.nirt.res.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264527/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1264527/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417330.2",
+      "url": "https://identifiers.org/grid:grid.417330.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417676138",
+      "url": "https://isni.org/isni/0000000417676138"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q18128555",
+      "url": "https://www.wikidata.org/wiki/Q18128555"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015988",
+      "url": "https://doi.org/10.13039/501100015988"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIRT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0492wrx28",
+      "name": "Indian Council of Medical Research"
+    }
+  ]
+}

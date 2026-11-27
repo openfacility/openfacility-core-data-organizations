@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0057ax056",
+  "name": "King Mongkut's University of Technology Thonburi",
+  "alternateName": [
+    "KMUTT",
+    "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี"
+  ],
+  "url": "https://www.kmutt.ac.th",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1609350/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1609350/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412151.2",
+      "url": "https://identifiers.org/grid:grid.412151.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089219789",
+      "url": "https://isni.org/isni/0000000089219789"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q476521",
+      "url": "https://www.wikidata.org/wiki/Q476521"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004705",
+      "url": "https://doi.org/10.13039/501100004705"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KMUTT"
+    }
+  ]
+}

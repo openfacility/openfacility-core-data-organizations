@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006rjbv46",
+  "name": "Laboratory for Laser Energetics",
+  "alternateName": [
+    "LLE",
+    "URLLE",
+    "Laboratory for Laser Energetics, University of Rochester",
+    "UR Laboratory for Laser Energetics"
+  ],
+  "url": "https://www.lle.rochester.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5134086/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5134086/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121116211",
+      "url": "https://isni.org/isni/0000000121116211"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6467294",
+      "url": "https://www.wikidata.org/wiki/Q6467294"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LLE"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "URLLE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022kthw22",
+      "name": "University of Rochester"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04tsk2644",
+  "name": "Ruhr University Bochum",
+  "alternateName": [
+    "RUB",
+    "Ruhr University of Bochum",
+    "Ruhr-Universitaet Bochum",
+    "Ruhr-University Bochum",
+    "Ruhr-Universität Bochum"
+  ],
+  "url": "https://www.ruhr-uni-bochum.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2947416/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2947416/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5570.7",
+      "url": "https://identifiers.org/grid:grid.5570.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040490981X",
+      "url": "https://isni.org/isni/000000040490981X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q309948",
+      "url": "https://www.wikidata.org/wiki/Q309948"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006254",
+      "url": "https://doi.org/10.13039/501100006254"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RUB"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01z1qnm06",
+      "name": "Institute for Advanced Study in the Humanities Essen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03jqa2c59",
+      "name": "Institute for Prevention and Occupational Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ra13635",
+      "name": "Digital Humanities Center"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03taz7m60",
+  "name": "University of Southern California",
+  "alternateName": [
+    "USC",
+    "Universidad del Sur de California",
+    "Université de Californie du Sud"
+  ],
+  "url": "https://usc.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5368361/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5368361/"
+      }
+    }
+  ],
+  "foundingDate": "1880",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.42505.36",
+      "url": "https://identifiers.org/grid:grid.42505.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121566853",
+      "url": "https://isni.org/isni/0000000121566853"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4614",
+      "url": "https://www.wikidata.org/wiki/Q4614"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006034",
+      "url": "https://doi.org/10.13039/100006034"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0230s3k26",
+      "name": "METRANS Transportation Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0444fnd49",
+      "name": "University of Southern California Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hjhvn29",
+      "name": "USC Institute for Creative Technologies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001zwgm84",
+      "name": "NSF CI Compass"
+    }
+  ]
+}

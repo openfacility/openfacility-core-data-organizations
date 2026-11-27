@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ap2av50",
+  "name": "Max Planck Institute of Neurobiology",
+  "alternateName": [
+    "MPIN",
+    "Max-Planck-Institut für Neurobiologie"
+  ],
+  "url": "http://www.neuro.mpg.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2873111/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2873111/"
+      }
+    }
+  ],
+  "foundingDate": "1917",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.429510.b",
+      "url": "https://identifiers.org/grid:grid.429510.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404918548",
+      "url": "https://isni.org/isni/0000000404918548"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1471785",
+      "url": "https://www.wikidata.org/wiki/Q1471785"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MPIN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ]
+}

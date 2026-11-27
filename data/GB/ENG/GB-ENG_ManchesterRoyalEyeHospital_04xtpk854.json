@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04xtpk854",
+  "name": "Manchester Royal Eye Hospital",
+  "url": "http://www.cmft.nhs.uk/royal-eye",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643123/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643123/"
+      }
+    }
+  ],
+  "foundingDate": "1814",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416375.2",
+      "url": "https://identifiers.org/grid:grid.416375.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406412866",
+      "url": "https://isni.org/isni/0000000406412866"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6747495",
+      "url": "https://www.wikidata.org/wiki/Q6747495"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00he80998",
+      "name": "Manchester University NHS Foundation Trust"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05x3jck08",
+      "name": "University Hospitals Plymouth NHS Trust"
+    }
+  ]
+}

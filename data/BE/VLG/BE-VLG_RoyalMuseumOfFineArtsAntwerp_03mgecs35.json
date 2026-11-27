@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03mgecs35",
+  "name": "Royal Museum of Fine Arts Antwerp",
+  "alternateName": [
+    "KMSKA",
+    "Koninklijk Museum voor Schone Kunsten Antwerpen",
+    "Musée Royal des Beaux-Arts Anvers"
+  ],
+  "url": "https://kmska.be",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2803138/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2803138/"
+      }
+    }
+  ],
+  "foundingDate": "1810",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406085287",
+      "url": "https://isni.org/isni/0000000406085287"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1471477",
+      "url": "https://www.wikidata.org/wiki/Q1471477"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KMSKA"
+    }
+  ]
+}

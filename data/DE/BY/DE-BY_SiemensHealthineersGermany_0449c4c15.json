@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0449c4c15",
+  "name": "Siemens Healthineers (Germany)",
+  "alternateName": [
+    "Siemens Healthcare",
+    "Siemens Healthineers",
+    "Siemens Healthineers AG"
+  ],
+  "url": "https://www.siemens-healthineers.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2925910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2925910/"
+      }
+    }
+  ],
+  "foundingDate": "1847",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.481749.7",
+      "url": "https://identifiers.org/grid:grid.481749.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405524145",
+      "url": "https://isni.org/isni/0000000405524145"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q472451",
+      "url": "https://www.wikidata.org/wiki/Q472451"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011699",
+      "url": "https://doi.org/10.13039/501100011699"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0285jcy55",
+      "name": "Siemens Healthineers (Australia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054962n91",
+      "name": "Siemens Healthineers (United States)"
+    }
+  ]
+}

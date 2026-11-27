@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05exke706",
+  "name": "Laboratoire Biologie à Grande Échelle",
+  "alternateName": [
+    "BGE",
+    "Large Scale Biology Laboratory"
+  ],
+  "url": "http://big.cea.fr/drf/big/english/BGE",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3014728/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3014728/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503265.7",
+      "url": "https://identifiers.org/grid:grid.503265.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000044686789X",
+      "url": "https://isni.org/isni/000000044686789X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51780104",
+      "url": "https://www.wikidata.org/wiki/Q51780104"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BGE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0530j9m17",
+      "name": "Délégation Régionale Auvergne-Rhône-Alpes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rx3b187",
+      "name": "Université Grenoble Alpes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02aj0kh94",
+      "name": "Université Joseph Fourier"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00byxdz40",
+      "name": "Institut de Recherche Interdisciplinaire de Grenoble"
+    }
+  ]
+}

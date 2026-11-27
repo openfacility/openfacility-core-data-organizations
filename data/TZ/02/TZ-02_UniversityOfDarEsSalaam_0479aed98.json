@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0479aed98",
+  "name": "University of Dar es Salaam",
+  "alternateName": [
+    "UDSM",
+    "Chuo Kikuu cha Dar es Salaam",
+    "جامعة دار السلام"
+  ],
+  "url": "https://www.udsm.ac.tz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/160263/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/160263/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8193.3",
+      "url": "https://identifiers.org/grid:grid.8193.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406480244",
+      "url": "https://isni.org/isni/0000000406480244"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q557597",
+      "url": "https://www.wikidata.org/wiki/Q557597"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012907",
+      "url": "https://doi.org/10.13039/100012907"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UDSM"
+    }
+  ]
+}

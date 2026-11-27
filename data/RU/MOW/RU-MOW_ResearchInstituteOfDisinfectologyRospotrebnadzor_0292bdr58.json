@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0292bdr58",
+  "name": "Research Institute of Disinfectology Rospotrebnadzor",
+  "alternateName": [
+    "NIID",
+    "NIIPTID",
+    "Federal Budgetary Research Institution \"Research Institute of Disinfectology\" of Rospotrebnadzor",
+    "Scientific Research Institute of Preventive Toxicology and Disinfection",
+    "Научно-исследовательский институт дезинфектологии Роспотребнадзора"
+  ],
+  "url": "http://www.niid.ru/a",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1933",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.495061.f",
+      "url": "https://identifiers.org/grid:grid.495061.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIID"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIIPTID"
+    }
+  ]
+}

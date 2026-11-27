@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01cawbq05",
+  "name": "Qatar Foundation",
+  "alternateName": [
+    "QF",
+    "Qatar Foundation for Education, Science and Community Development",
+    "مؤسسة قطر"
+  ],
+  "url": "https://www.qf.org.qa",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/290030/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/290030/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418818.c",
+      "url": "https://identifiers.org/grid:grid.418818.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105162170",
+      "url": "https://isni.org/isni/0000000105162170"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1575900",
+      "url": "https://www.wikidata.org/wiki/Q1575900"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007458",
+      "url": "https://doi.org/10.13039/100007458"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "QF"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02d983k79",
+      "name": "Equine Veterinary Medical Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03axtnh73",
+      "name": "Qatar Green Building Council"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jv93662",
+      "name": "Qatar National Library"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01svaqq28",
+      "name": "Qatar National Research Fund"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ctqg407",
+      "name": "HEC Paris in Qatar"
+    }
+  ]
+}

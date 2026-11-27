@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0569qgz98",
+  "name": "Meiko (Germany)",
+  "alternateName": [
+    "Meiko Maschinenbau"
+  ],
+  "url": "https://www.meiko.info/en/our-company/the-meiko-group/the-meiko-group/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2857798/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2857798/"
+      }
+    }
+  ],
+  "foundingDate": "1927",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509768.5",
+      "url": "https://identifiers.org/grid:grid.509768.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q22101774",
+      "url": "https://www.wikidata.org/wiki/Q22101774"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00m2evs52",
+      "name": "Meiko (United Kingdom)"
+    }
+  ]
+}

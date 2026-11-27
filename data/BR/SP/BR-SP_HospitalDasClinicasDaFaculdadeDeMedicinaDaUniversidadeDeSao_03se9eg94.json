@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03se9eg94",
+  "name": "Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo",
+  "alternateName": [
+    "Hospital das Clínicas da FMUSP",
+    "University of São Paulo Faculty of Medicine Clinics Hospital"
+  ],
+  "url": "http://www.hc.fm.usp.br/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3448439/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3448439/"
+      }
+    }
+  ],
+  "foundingDate": "1944",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411074.7",
+      "url": "https://identifiers.org/grid:grid.411074.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122972036",
+      "url": "https://isni.org/isni/0000000122972036"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5908682",
+      "url": "https://www.wikidata.org/wiki/Q5908682"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00q3jak84",
+      "name": "Instituto do Coração - HCFMUSP"
+    }
+  ]
+}

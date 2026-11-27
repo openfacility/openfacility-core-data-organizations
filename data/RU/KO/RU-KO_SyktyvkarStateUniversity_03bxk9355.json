@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03bxk9355",
+  "name": "Syktyvkar State University",
+  "alternateName": [
+    "SyktSU",
+    "Syktyvkar State University named after Pitirim Sorokin",
+    "Сыктывкарский государственный университет"
+  ],
+  "url": "http://syktsu.ru/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/485239/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/485239/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.446183.c",
+      "url": "https://identifiers.org/grid:grid.446183.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000109427519",
+      "url": "https://isni.org/isni/0000000109427519"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1991809",
+      "url": "https://www.wikidata.org/wiki/Q1991809"
+    }
+  ]
+}

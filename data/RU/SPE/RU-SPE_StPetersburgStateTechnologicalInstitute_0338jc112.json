@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0338jc112",
+  "name": "St. Petersburg State Technological Institute",
+  "alternateName": [
+    "Imperator's Petersburg Institute of Technology",
+    "Leningrad Lensoviet Institute of Technology",
+    "Saint Petersburg State Institute of Technology",
+    "Saint Petersburg State Technical University",
+    "Санкт-Петербургский государственный технологический институт"
+  ],
+  "url": "https://spbti.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "1828",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.437869.7",
+      "url": "https://identifiers.org/grid:grid.437869.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404974945",
+      "url": "https://isni.org/isni/0000000404974945"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2654435",
+      "url": "https://www.wikidata.org/wiki/Q2654435"
+    }
+  ]
+}

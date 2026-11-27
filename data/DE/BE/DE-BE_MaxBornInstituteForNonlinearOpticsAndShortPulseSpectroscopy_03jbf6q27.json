@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jbf6q27",
+  "name": "Max-Born-Institute for Nonlinear Optics and Short Pulse Spectroscopy",
+  "alternateName": [
+    "MBI",
+    "Max-Born-Institut für Nichtlineare Optik und Kurzzeitspektroskopie"
+  ],
+  "url": "https://mbi-berlin.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2950159/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2950159/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419569.6",
+      "url": "https://identifiers.org/grid:grid.419569.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000085103594",
+      "url": "https://isni.org/isni/0000000085103594"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MBI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n6r0e97",
+      "name": "Leibniz Association"
+    }
+  ]
+}

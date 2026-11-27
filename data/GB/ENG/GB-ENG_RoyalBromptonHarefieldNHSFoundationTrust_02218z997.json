@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02218z997",
+  "name": "Royal Brompton & Harefield NHS Foundation Trust",
+  "url": "http://www.rbht.nhs.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "1847",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421662.5",
+      "url": "https://identifiers.org/grid:grid.421662.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092165443",
+      "url": "https://isni.org/isni/0000000092165443"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q17019348",
+      "url": "https://www.wikidata.org/wiki/Q17019348"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012147",
+      "url": "https://doi.org/10.13039/100012147"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fwa4t58",
+      "name": "Harefield Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cv4n034",
+      "name": "Royal Brompton Hospital"
+    }
+  ]
+}

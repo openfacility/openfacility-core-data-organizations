@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02xyaf767",
+  "name": "Transnational University Limburg",
+  "alternateName": [
+    "tUL"
+  ],
+  "url": "http://www.tul.edu/default.asp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2799412/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2799412/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.495423.d",
+      "url": "https://identifiers.org/grid:grid.495423.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q54628876",
+      "url": "https://www.wikidata.org/wiki/Q54628876"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "tUL"
+    }
+  ]
+}

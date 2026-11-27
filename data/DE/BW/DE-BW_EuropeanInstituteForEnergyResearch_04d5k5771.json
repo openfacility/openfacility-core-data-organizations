@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04d5k5771",
+  "name": "European Institute for Energy Research",
+  "alternateName": [
+    "EIfER",
+    "Europäisches Institut für Energieforschung"
+  ],
+  "url": "https://www.eifer.kit.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2892794/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2892794/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.33623.37",
+      "url": "https://identifiers.org/grid:grid.33623.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040585454X",
+      "url": "https://isni.org/isni/000000040585454X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30279559",
+      "url": "https://www.wikidata.org/wiki/Q30279559"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EIfER"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04t3en479",
+      "name": "Karlsruhe Institute of Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wb8xz10",
+      "name": "Électricité de France (France)"
+    }
+  ]
+}

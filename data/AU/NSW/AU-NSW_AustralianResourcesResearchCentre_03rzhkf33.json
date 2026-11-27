@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03rzhkf33",
+  "name": "Australian Resources Research Centre",
+  "alternateName": [
+    "ARRC"
+  ],
+  "url": "http://www.arrc.net.au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2161608/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2161608/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.483321.f",
+      "url": "https://identifiers.org/grid:grid.483321.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406448615",
+      "url": "https://isni.org/isni/0000000406448615"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ARRC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qn8fb07",
+      "name": "Commonwealth Scientific and Industrial Research Organisation"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048cbmc89",
+  "name": "Biologie intégrée du globule rouge et de l'Erythropoïèse",
+  "alternateName": [
+    "Biologie Intégrée du Globule Rouge",
+    "Integrated Biology of the Red Cell",
+    "U 1134",
+    "U1134",
+    "UMRS 1134",
+    "UMRS1134"
+  ],
+  "url": "http://www.u1134.inserm.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503416.5",
+      "url": "https://identifiers.org/grid:grid.503416.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404037142",
+      "url": "https://isni.org/isni/0000000404037142"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51781862",
+      "url": "https://www.wikidata.org/wiki/Q51781862"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00fh58138",
+      "name": "Institut National de la Transfusion Sanguine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ezvft90",
+      "name": "Laboratory of Excellence GR-Ex"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05f82e368",
+      "name": "Université Paris Cité"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005ypkf75",
+      "name": "University of Reunion Island"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ryfmr77",
+      "name": "Université des Antilles"
+    }
+  ]
+}

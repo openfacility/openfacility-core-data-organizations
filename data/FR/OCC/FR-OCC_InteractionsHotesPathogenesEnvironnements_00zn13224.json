@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00zn13224",
+  "name": "Interactions Hôtes-Pathogènes-Environnements",
+  "alternateName": [
+    "IHPE",
+    "UMR 5244",
+    "UMR5244"
+  ],
+  "url": "https://ihpe.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2987914/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2987914/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q52606249",
+      "url": "https://www.wikidata.org/wiki/Q52606249"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IHPE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03am2jy38",
+      "name": "Université de Perpignan"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051escj72",
+      "name": "Université de Montpellier"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/044jxhp58",
+      "name": "Ifremer"
+    }
+  ]
+}

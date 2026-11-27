@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006gksa02",
+  "name": "Universidad de Oviedo",
+  "alternateName": [
+    "UO",
+    "Universidá d'Uviéu",
+    "University of Oviedo"
+  ],
+  "url": "https://www.uniovi.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3114711/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3114711/"
+      }
+    }
+  ],
+  "foundingDate": "1574",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10863.3c",
+      "url": "https://identifiers.org/grid:grid.10863.3c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121646351",
+      "url": "https://isni.org/isni/0000000121646351"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2303432",
+      "url": "https://www.wikidata.org/wiki/Q2303432"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006382",
+      "url": "https://doi.org/10.13039/501100006382"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UO"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xw5ev35",
+      "name": "ORFEO-CINQA Research Network"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cp22d42",
+      "name": "Instituto Mixto de Investigación en Biodiversidad"
+    }
+  ]
+}

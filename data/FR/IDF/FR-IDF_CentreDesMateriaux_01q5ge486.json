@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01q5ge486",
+  "name": "Centre des Matériaux",
+  "alternateName": [
+    "MAT",
+    "Centre Pierre-Marie Fourt",
+    "Centre des Matériaux Pierre-Marie-Fourt",
+    "UMR 7633",
+    "UMR7633",
+    "Centre for material sciences",
+    "Mines Paris, PSL University, Centre for material sciences (MAT)",
+    "Mines Paris, Université PSL, Centre des Matériaux (MAT)"
+  ],
+  "url": "http://www.mat.mines-paristech.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3019256/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3019256/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463817.f",
+      "url": "https://identifiers.org/grid:grid.463817.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403701427",
+      "url": "https://isni.org/isni/0000000403701427"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MAT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00dcrfk74",
+      "name": "ARMINES"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s19x989",
+      "name": "CNRS Ingénierie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04y8cs423",
+      "name": "École Nationale Supérieure des Mines de Paris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

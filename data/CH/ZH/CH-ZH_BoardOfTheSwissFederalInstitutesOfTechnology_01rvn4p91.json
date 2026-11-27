@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01rvn4p91",
+  "name": "Board of the Swiss Federal Institutes of Technology",
+  "alternateName": [
+    "ETH Domain",
+    "Conseil des Écoles Polytechniques Fédérales",
+    "Rat der Eidgenössischen Technischen Hochschulen"
+  ],
+  "url": "https://ethrat.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657896/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2657896/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.451538.e",
+      "url": "https://identifiers.org/grid:grid.451538.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3515551",
+      "url": "https://www.wikidata.org/wiki/Q3515551"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020899",
+      "url": "https://doi.org/10.13039/501100020899"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05a28rw58",
+      "name": "ETH Zurich"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03eh3y714",
+      "name": "Paul Scherrer Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bs5yc70",
+      "name": "Swiss Federal Institute for Forest, Snow and Landscape Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pc48d59",
+      "name": "Swiss Federal Institute of Aquatic Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02x681a42",
+      "name": "Swiss Federal Laboratories for Materials Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s376052",
+      "name": "École Polytechnique Fédérale de Lausanne"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01vrxpt40",
+  "name": "Laboratoire de Mécanique, Modélisation & Procédés Propres",
+  "alternateName": [
+    "M2P2",
+    "UMR 7340",
+    "UMR7340"
+  ],
+  "url": "http://www.m2p2.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2995469/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2995469/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503313.7",
+      "url": "https://identifiers.org/grid:grid.503313.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403854343",
+      "url": "https://isni.org/isni/0000000403854343"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51781266",
+      "url": "https://www.wikidata.org/wiki/Q51781266"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "M2P2"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035xkbk20",
+      "name": "Aix-Marseille Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040baw385",
+      "name": "Centrale Méditerranée"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s19x989",
+      "name": "CNRS Ingénierie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

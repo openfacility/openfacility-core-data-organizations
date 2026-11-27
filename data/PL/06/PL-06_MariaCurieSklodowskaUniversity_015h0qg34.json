@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/015h0qg34",
+  "name": "Maria Curie-Skłodowska University",
+  "alternateName": [
+    "UMCS",
+    "Uniwersytet Marii Curie-Skłodowskiej",
+    "Uniwersytet Marii Curie-Skłodowskiej w Lublinie"
+  ],
+  "url": "https://www.umcs.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/765876/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/765876/"
+      }
+    }
+  ],
+  "foundingDate": "1944",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.29328.32",
+      "url": "https://identifiers.org/grid:grid.29328.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419371303",
+      "url": "https://isni.org/isni/0000000419371303"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1613719",
+      "url": "https://www.wikidata.org/wiki/Q1613719"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016232",
+      "url": "https://doi.org/10.13039/501100016232"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMCS"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/037xbgq12",
+  "name": "Health Research Institute of the Balearic Islands",
+  "alternateName": [
+    "IdISBa",
+    "Balearic Islands Health Research Institute",
+    "Health Research Institute of Palma",
+    "Institut d'Investigació Sanitària de Palma",
+    "Instituto de Investigación Sanitaria de Palma",
+    "Palma Research Institute",
+    "Institut d'Investigació Sanitària Illes Balears",
+    "Instituto de Investigación Sanitaria Illes Balears"
+  ],
+  "url": "http://www.idisba.es/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2512989/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2512989/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507085.f",
+      "url": "https://identifiers.org/grid:grid.507085.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q77082467",
+      "url": "https://www.wikidata.org/wiki/Q77082467"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IdISBa"
+    }
+  ]
+}

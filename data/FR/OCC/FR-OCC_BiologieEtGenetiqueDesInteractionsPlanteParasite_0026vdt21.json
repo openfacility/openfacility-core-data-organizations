@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0026vdt21",
+  "name": "Biologie et Génétique des Interactions Plante-Parasite",
+  "alternateName": [
+    "BGPI",
+    "Biology and Genetics of Plant-Pathogen Interactions"
+  ],
+  "url": "http://umr-bgpi.cirad.fr/index-uk.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992166/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992166/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465538.9",
+      "url": "https://identifiers.org/grid:grid.465538.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30263345",
+      "url": "https://www.wikidata.org/wiki/Q30263345"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BGPI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kpkpg04",
+      "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rnk6m14",
+      "name": "Institut Agro Montpellier"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    }
+  ]
+}

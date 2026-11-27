@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02mph9k76",
+  "name": "Laboratoire de Physique Théorique et Hautes Energies",
+  "alternateName": [
+    "LPTHE",
+    "Laboratory of Theoretical and High Energy Physics",
+    "UMR 7589",
+    "UMR7589"
+  ],
+  "url": "https://www.lpthe.jussieu.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463942.e",
+      "url": "https://identifiers.org/grid:grid.463942.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403698598",
+      "url": "https://isni.org/isni/0000000403698598"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262318",
+      "url": "https://www.wikidata.org/wiki/Q30262318"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LPTHE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00z54nq84",
+      "name": "Institut de Physique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

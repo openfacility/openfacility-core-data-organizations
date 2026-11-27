@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05aspc753",
+  "name": "Mario Negri Institute for Pharmacological Research",
+  "alternateName": [
+    "Instituto di Ricerche Farmacologiche Mario Negri"
+  ],
+  "url": "https://www.marionegri.it/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173435/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3173435/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4527.4",
+      "url": "https://identifiers.org/grid:grid.4527.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106678902",
+      "url": "https://isni.org/isni/0000000106678902"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3803751",
+      "url": "https://www.wikidata.org/wiki/Q3803751"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015974",
+      "url": "https://doi.org/10.13039/100015974"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tfzc498",
+      "name": "Istituti di Ricovero e Cura a Carattere Scientifico"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qd3xc93",
+      "name": "Mario Negri Sud Foundation"
+    }
+  ]
+}

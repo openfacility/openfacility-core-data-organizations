@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04kbvxz10",
+  "name": "Biocor Institute",
+  "alternateName": [
+    "Biocor Instituto"
+  ],
+  "url": "http://www.biocor.com.br/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3456147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3456147/"
+      }
+    }
+  ],
+  "foundingDate": "1984",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418318.7",
+      "url": "https://identifiers.org/grid:grid.418318.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404917342",
+      "url": "https://isni.org/isni/0000000404917342"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30281666",
+      "url": "https://www.wikidata.org/wiki/Q30281666"
+    }
+  ]
+}

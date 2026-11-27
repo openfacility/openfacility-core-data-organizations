@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/007ctn309",
+  "name": "Protochips (United States)",
+  "url": "https://www.protochips.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4480285/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4480285/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.505113.3",
+      "url": "https://identifiers.org/grid:grid.505113.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417979198",
+      "url": "https://isni.org/isni/0000000417979198"
+    }
+  ]
+}

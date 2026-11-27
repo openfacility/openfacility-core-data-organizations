@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/018rbtf37",
+  "name": "Tianjin University of Science and Technology",
+  "alternateName": [
+    "Tiānjīn Kējì Dàxué",
+    "天津科技大学"
+  ],
+  "url": "https://tust.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1792947/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1792947/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413109.e",
+      "url": "https://identifiers.org/grid:grid.413109.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097356249",
+      "url": "https://isni.org/isni/0000000097356249"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4467975",
+      "url": "https://www.wikidata.org/wiki/Q4467975"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004712",
+      "url": "https://doi.org/10.13039/501100004712"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00y9yvy68",
+      "name": "State Key Laboratory of Food Nutrition and Safety"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0489gab80",
+  "name": "Leibniz Institute for High Performance Microelectronics",
+  "alternateName": [
+    "IHP",
+    "Innovations for High Performance Microelectronics",
+    "Institute for Semiconductor Physics",
+    "Leibniz-Institut für innovative Mikroelektronik"
+  ],
+  "url": "https://www.ihp-microelectronics.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2925535/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2925535/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424874.9",
+      "url": "https://identifiers.org/grid:grid.424874.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101426781",
+      "url": "https://isni.org/isni/0000000101426781"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q829654",
+      "url": "https://www.wikidata.org/wiki/Q829654"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IHP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n6r0e97",
+      "name": "Leibniz Association"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/011aa4g29",
+  "name": "Sami Shamoon College of Engineering",
+  "alternateName": [
+    "SCE",
+    "Negev Academic College of Engineering",
+    "המכללה האקדמית להנדסה ע\"ש סָמִי שַמְעוּן"
+  ],
+  "url": "https://www.sce.ac.il/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/295530/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/295629/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/295530/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.437709.e",
+      "url": "https://identifiers.org/grid:grid.437709.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406049884",
+      "url": "https://isni.org/isni/0000000406049884"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16128755",
+      "url": "https://www.wikidata.org/wiki/Q16128755"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SCE"
+    }
+  ]
+}

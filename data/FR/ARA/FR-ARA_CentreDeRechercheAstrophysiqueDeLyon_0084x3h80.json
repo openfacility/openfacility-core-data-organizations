@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0084x3h80",
+  "name": "Centre de Recherche Astrophysique de Lyon",
+  "alternateName": [
+    "CRAL",
+    "UMR CRAL",
+    "Centre de Recherche Astronomique de Lyon",
+    "UMR 5574",
+    "UMR5574",
+    "Centre for Astronomical Reseach of Lyon"
+  ],
+  "url": "https://cral.univ-lyon1.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2996944/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2996944/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463848.5",
+      "url": "https://identifiers.org/grid:grid.463848.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121551811",
+      "url": "https://isni.org/isni/0000000121551811"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2945393",
+      "url": "https://www.wikidata.org/wiki/Q2945393"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CRAL"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMR CRAL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029brtt94",
+      "name": "Lyon 1 Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zmssz18",
+      "name": "École Normale Supérieure de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ffthz36",
+      "name": "Fédération de recherche André-Marie Ampère"
+    }
+  ]
+}

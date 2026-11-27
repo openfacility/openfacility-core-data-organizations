@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xy1nn52",
+  "name": "Multiscale Bioimaging",
+  "alternateName": [
+    "MBExC",
+    "EXC 2067: Multiscale Bioimaging: from Molecular Machines to Networks of Excitable Cells"
+  ],
+  "url": "https://mbexc.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2918632/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2918632/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q96756740",
+      "url": "https://www.wikidata.org/wiki/Q96756740"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MBExC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01y9bpm73",
+      "name": "University of Göttingen"
+    }
+  ]
+}

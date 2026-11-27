@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0026qcv83",
+  "name": "BeDimensional (Italy)",
+  "url": "https://www.bedimensional.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176219/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3176219/"
+      }
+    }
+  ],
+  "foundingDate": "2016",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510615.6",
+      "url": "https://identifiers.org/grid:grid.510615.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q82741271",
+      "url": "https://www.wikidata.org/wiki/Q82741271"
+    }
+  ]
+}

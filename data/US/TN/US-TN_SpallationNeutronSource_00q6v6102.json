@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00q6v6102",
+  "name": "Spallation Neutron Source",
+  "alternateName": [
+    "ORNL SNS",
+    "SNS",
+    "Oak Ridge National Laboratory Spallation Neutron Source",
+    "U.S. Department of Energy Office of Science Oak Ridge National Laboratory Spallation Neutron Source",
+    "United States Department of Energy Office of Science Oak Ridge National Laboratory Spallation Neutron Source"
+  ],
+  "url": "https://neutrons.ornl.gov/sns",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4646571/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4646571/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7573015",
+      "url": "https://www.wikidata.org/wiki/Q7573015"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ORNL SNS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SNS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qz5mb56",
+      "name": "Oak Ridge National Laboratory"
+    }
+  ]
+}

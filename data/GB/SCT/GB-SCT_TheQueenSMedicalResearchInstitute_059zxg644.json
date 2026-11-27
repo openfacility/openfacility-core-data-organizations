@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/059zxg644",
+  "name": "The Queen's Medical Research Institute",
+  "alternateName": [
+    "QMRI"
+  ],
+  "url": "http://www.ed.ac.uk/schools-departments/medicine-vet-medicine/about/little-france/qmri",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2650225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2650225/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511172.1",
+      "url": "https://identifiers.org/grid:grid.511172.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040613128X",
+      "url": "https://isni.org/isni/000000040613128X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q101046429",
+      "url": "https://www.wikidata.org/wiki/Q101046429"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "QMRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01nrxwf90",
+      "name": "University of Edinburgh"
+    }
+  ]
+}

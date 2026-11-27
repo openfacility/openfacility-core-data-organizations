@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04c3k8v21",
+  "name": "Unidade em Ciências Biomoleculares Aplicadas",
+  "alternateName": [
+    "UCIBIO",
+    "Unidade de Ciências Biomoleculares Aplicadas",
+    "Applied Molecular Biosciences Unit"
+  ],
+  "url": "https://ucibio.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2267057/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2267057/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015621",
+      "url": "https://doi.org/10.13039/501100015621"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCIBIO"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02xankh89",
+      "name": "Universidade Nova de Lisboa"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043pwc612",
+      "name": "Universidade do Porto"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00a7n7g54",
+  "name": "Deutsches Museum",
+  "alternateName": [
+    "Deutsches Museum von Meisterwerken der Naturwissenschaft und Technik",
+    "German Museum of Masterpieces of Science and Technology",
+    "German Museum"
+  ],
+  "url": "https://www.deutsches-museum.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "foundingDate": "1903",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424220.2",
+      "url": "https://identifiers.org/grid:grid.424220.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404924948",
+      "url": "https://isni.org/isni/0000000404924948"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q131617",
+      "url": "https://www.wikidata.org/wiki/Q131617"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021849",
+      "url": "https://doi.org/10.13039/501100021849"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n6r0e97",
+      "name": "Leibniz Association"
+    }
+  ]
+}

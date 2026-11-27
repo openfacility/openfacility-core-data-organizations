@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ew43640",
+  "name": "Center for Excellence in Molecular Plant Sciences",
+  "alternateName": [
+    "CEMPS",
+    "Institute of Plant Physiology and Ecology",
+    "中国科学院植物生理生态研究所",
+    "命科學研究院分子植物科學卓越創新中心",
+    "命科学研究院分子植物科学卓越创新中心"
+  ],
+  "url": "http://www.sippe.ac.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1796236/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507734.2",
+      "url": "https://identifiers.org/grid:grid.507734.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000096943193",
+      "url": "https://isni.org/isni/0000000096943193"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEMPS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/011hecd67",
+      "name": "National Center for Gene Research"
+    }
+  ]
+}

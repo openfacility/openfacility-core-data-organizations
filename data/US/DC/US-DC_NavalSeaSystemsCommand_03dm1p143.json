@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03dm1p143",
+  "name": "Naval Sea Systems Command",
+  "alternateName": [
+    "NAVSEA"
+  ],
+  "url": "http://www.navsea.navy.mil/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462643.1",
+      "url": "https://identifiers.org/grid:grid.462643.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406187179",
+      "url": "https://isni.org/isni/0000000406187179"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6981916",
+      "url": "https://www.wikidata.org/wiki/Q6981916"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010465",
+      "url": "https://doi.org/10.13039/100010465"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NAVSEA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ar0mv07",
+      "name": "United States Department of the Navy"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03d4ecn10",
+      "name": "Naval Surface Warfare Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bnxa153",
+      "name": "Naval Undersea Warfare Center"
+    }
+  ]
+}

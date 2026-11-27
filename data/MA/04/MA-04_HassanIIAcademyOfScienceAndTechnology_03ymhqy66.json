@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ymhqy66",
+  "name": "Hassan II Academy of Science and Technology",
+  "alternateName": [
+    "Académie Hassan II des Sciences et Techniques"
+  ],
+  "url": "http://www.academie.hassan2.sciences.ma/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2538475/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2538475/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454118.d",
+      "url": "https://identifiers.org/grid:grid.454118.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000477658759",
+      "url": "https://isni.org/isni/0000000477658759"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003476",
+      "url": "https://doi.org/10.13039/501100003476"
+    }
+  ]
+}

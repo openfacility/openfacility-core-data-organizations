@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001n7ee52",
+  "name": "Institut de Chimie des Milieux et des Matériaux de Poitiers",
+  "alternateName": [
+    "IC2MP",
+    "Poitiers Institute of Chemistry: Materials and Natural Resources",
+    "UMR 7285",
+    "UMR7285",
+    "Poitiers Chemistry Institute Materials and Natural Resources"
+  ],
+  "url": "https://ic2mp.labo.univ-poitiers.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2986495/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2986495/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462045.1",
+      "url": "https://identifiers.org/grid:grid.462045.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119583996",
+      "url": "https://isni.org/isni/0000000119583996"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3151983",
+      "url": "https://www.wikidata.org/wiki/Q3151983"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IC2MP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cte4b68",
+      "name": "Institut de Chimie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xhy8q59",
+      "name": "Université de Poitiers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

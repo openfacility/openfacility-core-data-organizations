@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03e278q38",
+  "name": "Vinci (France)",
+  "url": "https://www.vinci.com/vinci.nsf/en/index.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2982235/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990970/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2990970/"
+      }
+    }
+  ],
+  "foundingDate": "1899",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424208.8",
+      "url": "https://identifiers.org/grid:grid.424208.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405670070",
+      "url": "https://isni.org/isni/0000000405670070"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1475312",
+      "url": "https://www.wikidata.org/wiki/Q1475312"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006513",
+      "url": "https://doi.org/10.13039/501100006513"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04p5w4d81",
+      "name": "Vinci (Czechia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bshdg19",
+      "name": "Vinci (Slovakia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00z299818",
+      "name": "Vinci (United Kingdom)"
+    }
+  ]
+}

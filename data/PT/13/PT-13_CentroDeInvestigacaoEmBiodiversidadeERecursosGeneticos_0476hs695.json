@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0476hs695",
+  "name": "Centro de Investigação em Biodiversidade e Recursos Genéticos",
+  "alternateName": [
+    "CIBIO",
+    "UP CIBIO",
+    "CIBIO – Research Centre in Biodiversity and Genetic Resources - InBIO Associate Laboratory",
+    "Universidade do Porto Centro de Investigação em Biodiversidade e Recursos Genéticos",
+    "Research Centre in Biodiversity and Genetic Resources"
+  ],
+  "url": "https://cibio.up.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2735943/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2735943/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459281951",
+      "url": "https://isni.org/isni/0000000459281951"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIBIO"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UP CIBIO"
+    }
+  ]
+}

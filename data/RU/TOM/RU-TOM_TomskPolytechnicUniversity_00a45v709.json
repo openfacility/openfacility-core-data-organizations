@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00a45v709",
+  "name": "Tomsk Polytechnic University",
+  "alternateName": [
+    "TPU",
+    "Томский политехнический университет"
+  ],
+  "url": "https://tpu.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1489425/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1489425/"
+      }
+    }
+  ],
+  "foundingDate": "1896",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.27736.37",
+      "url": "https://identifiers.org/grid:grid.27736.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093211499",
+      "url": "https://isni.org/isni/0000000093211499"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1466666",
+      "url": "https://www.wikidata.org/wiki/Q1466666"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012934",
+      "url": "https://doi.org/10.13039/100012934"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TPU"
+    }
+  ]
+}

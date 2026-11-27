@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05gnv4a66",
+  "name": "Fraunhofer Institute for Silicate Research",
+  "alternateName": [
+    "ISC",
+    "Fraunhofer ISC",
+    "Fraunhofer-Institut für Silicatforschung"
+  ],
+  "url": "http://www.isc.fraunhofer.de/inside-and-on-top-material-solutions-by-isc/?L=1",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2805615/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2805615/"
+      }
+    }
+  ],
+  "foundingDate": "1926",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424644.4",
+      "url": "https://identifiers.org/grid:grid.424644.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040495360X",
+      "url": "https://isni.org/isni/000000040495360X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1355787",
+      "url": "https://www.wikidata.org/wiki/Q1355787"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hkkdn48",
+      "name": "Fraunhofer-Gesellschaft"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s7vm534",
+      "name": "Fraunhofer Research Institution for Materials Recycling and Resource Strategies IWKS"
+    }
+  ]
+}

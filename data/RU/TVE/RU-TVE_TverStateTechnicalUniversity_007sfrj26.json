@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/007sfrj26",
+  "name": "Tver State Technical University",
+  "alternateName": [
+    "TvSTU",
+    "Тверской государственный технический университет"
+  ],
+  "url": "https://tstu.tver.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/480060/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/480060/"
+      }
+    }
+  ],
+  "foundingDate": "1922",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.446151.3",
+      "url": "https://identifiers.org/grid:grid.446151.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010569066X",
+      "url": "https://isni.org/isni/000000010569066X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4453264",
+      "url": "https://www.wikidata.org/wiki/Q4453264"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TvSTU"
+    }
+  ]
+}

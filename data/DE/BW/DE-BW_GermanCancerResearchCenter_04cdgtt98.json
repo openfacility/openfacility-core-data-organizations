@@ -1,0 +1,103 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04cdgtt98",
+  "name": "German Cancer Research Center",
+  "alternateName": [
+    "DKFZ",
+    "Deutsches Krebsforschungszentrum"
+  ],
+  "url": "https://www.dkfz.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2907911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2907911/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7497.d",
+      "url": "https://identifiers.org/grid:grid.7497.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404920584",
+      "url": "https://isni.org/isni/0000000404920584"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q449325",
+      "url": "https://www.wikidata.org/wiki/Q449325"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008658",
+      "url": "https://doi.org/10.13039/100008658"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DKFZ"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0281dp749",
+      "name": "Helmholtz Association of German Research Centres"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05x8b4491",
+      "name": "DKFZ-ZMBH Alliance"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015wgw417",
+      "name": "Heidelberger Institut für Radioonkologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cypar22",
+      "name": "Hopp Children's Cancer Center Heidelberg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zy07c70",
+      "name": "Nationales Centrum für Tumorerkrankungen Dresden"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054qg2939",
+      "name": "Helmholtz Institute for Translational Oncology Mainz"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/024sq8w11",
+      "name": "German Cancer Research Center (DKFZ) Dresden"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01txwsw02",
+      "name": "National Center for Tumor Diseases"
+    }
+  ]
+}

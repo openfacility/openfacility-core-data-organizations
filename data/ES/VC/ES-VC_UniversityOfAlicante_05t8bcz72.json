@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05t8bcz72",
+  "name": "University of Alicante",
+  "alternateName": [
+    "UA",
+    "Universidad de Alicante",
+    "Universitat d'Alacant"
+  ],
+  "url": "https://www.ua.es/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2521978/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2521978/"
+      }
+    }
+  ],
+  "foundingDate": "1979",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5268.9",
+      "url": "https://identifiers.org/grid:grid.5268.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121681800",
+      "url": "https://isni.org/isni/0000000121681800"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2037040",
+      "url": "https://www.wikidata.org/wiki/Q2037040"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009092",
+      "url": "https://doi.org/10.13039/100009092"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xw5ev35",
+      "name": "ORFEO-CINQA Research Network"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00zmnkx60",
+      "name": "Instituto de Investigación Sanitaria y Biomédica de Alicante (ISABIAL)"
+    }
+  ]
+}

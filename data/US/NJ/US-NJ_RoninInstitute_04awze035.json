@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04awze035",
+  "name": "Ronin Institute",
+  "alternateName": [
+    "Ronin Institute for Independent Scholarship"
+  ],
+  "url": "http://ronininstitute.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5101334/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5101334/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.488092.f",
+      "url": "https://identifiers.org/grid:grid.488092.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000485116423",
+      "url": "https://isni.org/isni/0000000485116423"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q27207785",
+      "url": "https://www.wikidata.org/wiki/Q27207785"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/002xnzp34",
+  "name": "Rostov State Transport University",
+  "alternateName": [
+    "Rostov Institute of Railway Engineers",
+    "Ростовский государственный университет путей сообщения"
+  ],
+  "url": "http://www.rgups.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/501175/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/501175/"
+      }
+    }
+  ],
+  "foundingDate": "1929",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.445722.2",
+      "url": "https://identifiers.org/grid:grid.445722.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121782265",
+      "url": "https://isni.org/isni/0000000121782265"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4398496",
+      "url": "https://www.wikidata.org/wiki/Q4398496"
+    }
+  ]
+}

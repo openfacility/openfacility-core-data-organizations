@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02tfv4t78",
+  "name": "Corning (United States)",
+  "alternateName": [
+    "Corning Glass Works"
+  ],
+  "url": "http://www.corning.com/in/en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5113760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5113760/"
+      }
+    }
+  ],
+  "foundingDate": "1851",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417796.a",
+      "url": "https://identifiers.org/grid:grid.417796.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5842736",
+      "url": "https://www.wikidata.org/wiki/Q5842736"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008280",
+      "url": "https://doi.org/10.13039/100008280"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02e1bds08",
+      "name": "Corning (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xs70477",
+      "name": "Corning (Israel)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04asmh688",
+      "name": "Corning (South Korea)"
+    }
+  ]
+}

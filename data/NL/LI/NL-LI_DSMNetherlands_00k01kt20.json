@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00k01kt20",
+  "name": "DSM (Netherlands)",
+  "alternateName": [
+    "Royal DSM"
+  ],
+  "url": "http://www.dsm.com/corporate/home.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2754652/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2754652/"
+      }
+    }
+  ],
+  "foundingDate": "1902",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10760.30",
+      "url": "https://identifiers.org/grid:grid.10760.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000111089942",
+      "url": "https://isni.org/isni/0000000111089942"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q902650",
+      "url": "https://www.wikidata.org/wiki/Q902650"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022615",
+      "url": "https://doi.org/10.13039/501100022615"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01j7tpx52",
+      "name": "DSM (Austria)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052v1k340",
+      "name": "DSM (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xqxbt36",
+      "name": "DSM (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01wtq2m33",
+      "name": "DSM (India)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01vyraz80",
+      "name": "DSM (Sweden)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01fgq8278",
+      "name": "DSM (Switzerland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03j3jr069",
+      "name": "DSM (United States)"
+    }
+  ]
+}

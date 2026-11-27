@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0060xzr04",
+  "name": "Bioénergétique et Ingénierie des Protéines",
+  "alternateName": [
+    "BIP",
+    "UMR 7281",
+    "UMR7281",
+    "Bioenergetics and Protein Engineering"
+  ],
+  "url": "https://bip.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2995469/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2995469/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463780.e",
+      "url": "https://identifiers.org/grid:grid.463780.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403693826",
+      "url": "https://isni.org/isni/0000000403693826"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BIP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035xkbk20",
+      "name": "Aix-Marseille Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rydyx93",
+      "name": "Institut des Sciences Biologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

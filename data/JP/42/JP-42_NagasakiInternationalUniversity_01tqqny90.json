@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01tqqny90",
+  "name": "Nagasaki International University",
+  "alternateName": [
+    "Nagasaki Kokusai Daigaku",
+    "長崎国際大学"
+  ],
+  "url": "http://www1.niu.ac.jp/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856177/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1856177/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411871.a",
+      "url": "https://identifiers.org/grid:grid.411871.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406475488",
+      "url": "https://isni.org/isni/0000000406475488"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6958613",
+      "url": "https://www.wikidata.org/wiki/Q6958613"
+    }
+  ]
+}

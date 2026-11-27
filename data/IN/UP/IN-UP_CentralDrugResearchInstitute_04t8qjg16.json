@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04t8qjg16",
+  "name": "Central Drug Research Institute",
+  "alternateName": [
+    "CDRI",
+    "केन्द्रीय औषधि अनुसंधान संस्थान",
+    "కేంద్రీయ ఔషధ పరిశోధనా సంస్థ"
+  ],
+  "url": "http://www.cdriindia.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264733/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1264733/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418363.b",
+      "url": "https://identifiers.org/grid:grid.418363.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405066543",
+      "url": "https://isni.org/isni/0000000405066543"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3633045",
+      "url": "https://www.wikidata.org/wiki/Q3633045"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004507",
+      "url": "https://doi.org/10.13039/501100004507"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CDRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021wm7p51",
+      "name": "Council of Scientific and Industrial Research"
+    }
+  ]
+}

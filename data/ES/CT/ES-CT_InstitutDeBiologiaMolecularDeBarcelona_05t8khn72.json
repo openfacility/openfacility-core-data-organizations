@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05t8khn72",
+  "name": "Institut de Biologia Molecular de Barcelona",
+  "alternateName": [
+    "IBMB",
+    "Institute of Molecular Biology of Barcelona",
+    "Molecular Biology Institute of Barcelona"
+  ],
+  "url": "https://www.ibmb.csic.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3128760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3128760/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428973.3",
+      "url": "https://identifiers.org/grid:grid.428973.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417579848",
+      "url": "https://isni.org/isni/0000000417579848"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30287565",
+      "url": "https://www.wikidata.org/wiki/Q30287565"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBMB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    }
+  ]
+}

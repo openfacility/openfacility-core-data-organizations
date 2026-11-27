@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01b78mz79",
+  "name": "Universidade Federal de Santa Maria",
+  "alternateName": [
+    "UFSM",
+    "Federal University of Santa Maria",
+    "Universidad Federal de Santa María"
+  ],
+  "url": "https://www.ufsm.br/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3450083/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3450083/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411239.c",
+      "url": "https://identifiers.org/grid:grid.411239.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122846531",
+      "url": "https://isni.org/isni/0000000122846531"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3790133",
+      "url": "https://www.wikidata.org/wiki/Q3790133"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007337",
+      "url": "https://doi.org/10.13039/501100007337"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFSM"
+    }
+  ]
+}

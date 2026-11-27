@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00097mb19",
+  "name": "Japan Science and Technology Agency",
+  "alternateName": [
+    "JST",
+    "Japanese Science and Technology Agency",
+    "Science and Technology Agency of Japan",
+    "科学技術振興機構"
+  ],
+  "url": "https://www.jst.go.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419082.6",
+      "url": "https://identifiers.org/grid:grid.419082.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122850987",
+      "url": "https://isni.org/isni/0000000122850987"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11595927",
+      "url": "https://www.wikidata.org/wiki/Q11595927"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002241",
+      "url": "https://doi.org/10.13039/501100002241"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JST"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048rj2z13",
+      "name": "Ministry of Education, Culture, Sports, Science and Technology"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/056cwrs58",
+      "name": "Japan Link Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wjvma62",
+      "name": "Research Institute of Science and Technology for Society"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02kq26x23",
+  "name": "Hellenic Open University",
+  "alternateName": [
+    "Université ouverte de grèce",
+    "Ελληνικό Ανοικτό Πανεπιστήμιο"
+  ],
+  "url": "http://www.eap.gr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/255683/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/255683/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.55939.33",
+      "url": "https://identifiers.org/grid:grid.55939.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406222659",
+      "url": "https://isni.org/isni/0000000406222659"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3035299",
+      "url": "https://www.wikidata.org/wiki/Q3035299"
+    }
+  ]
+}

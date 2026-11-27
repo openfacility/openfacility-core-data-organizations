@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00b6h1f45",
+  "name": "Commonwealth Computer Research (United States)",
+  "alternateName": [
+    "CCRi "
+  ],
+  "url": "http://www.ccri.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4752031/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4752031/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.455342.1",
+      "url": "https://identifiers.org/grid:grid.455342.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CCRi "
+    }
+  ]
+}

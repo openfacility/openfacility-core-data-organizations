@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://w3id.org/fifi/ORGANIZATIONS-CATALOG",
+  "@type": "DataCatalog",
+  "additionalType": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q43229"
+    }
+  ],
+  "name": "OpenFacility organizations",
+  "description": "The organizations that the records of the store reference, kept once for every facility (source organizations): full ROR records. Each one belongs to the catalogue through the record of its catalogue-local node ORGANIZATIONS-ORG-<ROR id> (schema:sameAs the ROR IRI).",
+  "isBasedOn": [
+    {
+      "@id": "https://ror.org/"
+    }
+  ],
+  "publisher": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02550n020",
+      "name": "European Synchrotron Radiation Facility"
+    }
+  ]
+}

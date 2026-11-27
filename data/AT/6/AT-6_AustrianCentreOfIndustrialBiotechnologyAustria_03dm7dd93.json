@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03dm7dd93",
+  "name": "Austrian Centre of Industrial Biotechnology (Austria)",
+  "alternateName": [
+    "ACIB"
+  ],
+  "url": "https://www.acib.at",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2778067/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2778067/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.432147.7",
+      "url": "https://identifiers.org/grid:grid.432147.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405914434",
+      "url": "https://isni.org/isni/0000000405914434"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30254974",
+      "url": "https://www.wikidata.org/wiki/Q30254974"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006106",
+      "url": "https://doi.org/10.13039/501100006106"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ACIB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00d7xrm67",
+      "name": "Graz University of Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01faaaf77",
+      "name": "University of Graz"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054pv6659",
+      "name": "Universität Innsbruck"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057ff4y42",
+      "name": "BOKU University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049bdss47",
+      "name": "Joanneum Research"
+    }
+  ]
+}

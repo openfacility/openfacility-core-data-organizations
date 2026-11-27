@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xvt9f17",
+  "name": "Leiden University Medical Center",
+  "alternateName": [
+    "LUMC",
+    "Leids Universitair Medisch Centrum"
+  ],
+  "url": "https://www.lumc.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751773/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2751773/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10419.3d",
+      "url": "https://identifiers.org/grid:grid.10419.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089452978",
+      "url": "https://isni.org/isni/0000000089452978"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2406409",
+      "url": "https://www.wikidata.org/wiki/Q2406409"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005039",
+      "url": "https://doi.org/10.13039/501100005039"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LUMC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cm10r73",
+      "name": "Jon J van Rood Centre for Clinical Transfusion Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02xmm1048",
+      "name": "Willem-Alexander Kinderziekenhuis"
+    }
+  ]
+}

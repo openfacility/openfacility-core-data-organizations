@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04nytyj38",
+  "name": "Shanghai Institute of Microsystem and Information Technology",
+  "alternateName": [
+    "SIMIT",
+    "Shanghai Institute of Metallurgy",
+    "中国科学院上海微系统与信息技术研究所"
+  ],
+  "url": "http://english.sim.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1796236/"
+      }
+    }
+  ],
+  "foundingDate": "1928",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.458459.1",
+      "url": "https://identifiers.org/grid:grid.458459.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417925798",
+      "url": "https://isni.org/isni/0000000417925798"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021160",
+      "url": "https://doi.org/10.13039/501100021160"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SIMIT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qg56n75",
+      "name": "State Key Laboratory of Transducer Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05axz5g38",
+      "name": "State Key Laboratory of Functional Materials for Informatics"
+    }
+  ]
+}

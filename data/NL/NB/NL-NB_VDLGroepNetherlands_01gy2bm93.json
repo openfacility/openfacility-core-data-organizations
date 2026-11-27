@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01gy2bm93",
+  "name": "VDL Groep (Netherlands)",
+  "alternateName": [
+    "Metaalindustrie en Constructiewerkplaats P. van der Leegte"
+  ],
+  "url": "http://www.vdlgroep.com/nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2756253/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2756253/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.491500.9",
+      "url": "https://identifiers.org/grid:grid.491500.9"
+    }
+  ]
+}

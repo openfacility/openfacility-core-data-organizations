@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0240rwx68",
+  "name": "Neuroscience Institute",
+  "alternateName": [
+    "IN",
+    "Istituto di Neuroscienze"
+  ],
+  "url": "http://www.in.cnr.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170647/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3170647/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418879.b",
+      "url": "https://identifiers.org/grid:grid.418879.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417589800",
+      "url": "https://isni.org/isni/0000000417589800"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30282147",
+      "url": "https://www.wikidata.org/wiki/Q30282147"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

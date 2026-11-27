@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/052q58629",
+  "name": "Institute for Advanced Energy Technologies",
+  "alternateName": [
+    "CNR ITAE",
+    "ITAE",
+    "Institute of Chemical Methods and Processes for the Transformation and Storage of Energy",
+    "Nicola Giordano\" Institute for Advanced Energy Technologies",
+    "Istituto di Tecnologie Avanzate per l'Energia \"Nicola Giordano\""
+  ],
+  "url": "http://www.itae.cnr.it/?lingua=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2524170/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2524170/"
+      }
+    }
+  ],
+  "foundingDate": "1980",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472497.b",
+      "url": "https://identifiers.org/grid:grid.472497.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417617568",
+      "url": "https://isni.org/isni/0000000417617568"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNR ITAE"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ITAE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

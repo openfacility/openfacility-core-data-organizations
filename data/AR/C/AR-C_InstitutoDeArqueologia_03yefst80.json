@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03yefst80",
+  "name": "Instituto de Arqueología",
+  "alternateName": [
+    "IA",
+    "Instituto de Arqueología de la Facultad de Filosofía y Letras de la Universidad de Buenos Aires",
+    "Instituto de Arqueología de la Universidad de Buenos Aires"
+  ],
+  "url": "https://arqueologia.institutos.filo.uba.ar",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3435910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3435910/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q52575621",
+      "url": "https://www.wikidata.org/wiki/Q52575621"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0081fs513",
+      "name": "Universidad de Buenos Aires"
+    }
+  ]
+}

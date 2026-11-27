@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ss88z23",
+  "name": "Kagoshima University",
+  "alternateName": [
+    "Kagoshima Daigaku",
+    "かごしまだいがく",
+    "鹿児島大学"
+  ],
+  "url": "https://www.kagoshima-u.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1860827/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1860827/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.258333.c",
+      "url": "https://identifiers.org/grid:grid.258333.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000111671801",
+      "url": "https://isni.org/isni/0000000111671801"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q335924",
+      "url": "https://www.wikidata.org/wiki/Q335924"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008702",
+      "url": "https://doi.org/10.13039/100008702"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03gv4pa48",
+      "name": "Joint Research Center for Human Retrovirus Infection, Kagoshima University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bgn1z16",
+      "name": "International Center for Island Studies, Kagoshima University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mmct743",
+      "name": "Center for Advanced Science Research and Promotion, Kagoshima University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04th98w08",
+      "name": "Kagoshima University Museum"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03szygz89",
+      "name": "Research and Education Center for Natural Hazards, Kagoshima University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05xgymj38",
+      "name": "Research Center for Archaeology, Kagoshima University"
+    }
+  ]
+}

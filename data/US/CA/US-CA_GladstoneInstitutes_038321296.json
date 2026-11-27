@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038321296",
+  "name": "Gladstone Institutes",
+  "alternateName": [
+    "J. David Gladstone Institutes"
+  ],
+  "url": "https://gladstone.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5391959/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5391959/"
+      }
+    }
+  ],
+  "foundingDate": "1979",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.249878.8",
+      "url": "https://identifiers.org/grid:grid.249878.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405727110",
+      "url": "https://isni.org/isni/0000000405727110"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5566337",
+      "url": "https://www.wikidata.org/wiki/Q5566337"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008072",
+      "url": "https://doi.org/10.13039/100008072"
+    }
+  ]
+}

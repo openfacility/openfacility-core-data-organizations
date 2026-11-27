@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003y2cj37",
+  "name": "Q Chem (United States)",
+  "url": "http://www.q-chem.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5383777/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5383777/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.281414.a",
+      "url": "https://identifiers.org/grid:grid.281414.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q106563350",
+      "url": "https://www.wikidata.org/wiki/Q106563350"
+    }
+  ]
+}

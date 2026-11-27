@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03zdwsf69",
+  "name": "University of Rostock",
+  "alternateName": [
+    "Rostock University",
+    "Universitaet Rostock",
+    "Universität Rostock"
+  ],
+  "url": "https://www.uni-rostock.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2844588/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2844588/"
+      }
+    }
+  ],
+  "foundingDate": "1419",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10493.3f",
+      "url": "https://identifiers.org/grid:grid.10493.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121858338",
+      "url": "https://isni.org/isni/0000000121858338"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q159895",
+      "url": "https://www.wikidata.org/wiki/Q159895"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012688",
+      "url": "https://doi.org/10.13039/501100012688"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04enhpe73",
+      "name": "Leibniz Institute of Atmospheric Physics at the Rostock University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0098syn68",
+      "name": "Rostocker Zentrum zur Erforschung des Demografischen Wandels"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03f6gyn67",
+      "name": "Leibniz-WissenschaftsCampus Phosphorforschung Rostock"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03g4sde39",
+  "name": "Scania (Sweden)",
+  "alternateName": [
+    "AB Scania-Vabis"
+  ],
+  "url": "https://www.scania.com/world/#/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2676176/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2676176/"
+      }
+    }
+  ],
+  "foundingDate": "1891",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.437707.0",
+      "url": "https://identifiers.org/grid:grid.437707.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095127485",
+      "url": "https://isni.org/isni/0000000095127485"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q219960",
+      "url": "https://www.wikidata.org/wiki/Q219960"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018893",
+      "url": "https://doi.org/10.13039/501100018893"
+    }
+  ]
+}

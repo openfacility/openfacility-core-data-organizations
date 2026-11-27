@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/047aswc67",
+  "name": "National Center for Genetic Engineering and Biotechnology",
+  "alternateName": [
+    "BIOTEC"
+  ],
+  "url": "http://www.biotec.or.th/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1607983/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1607983/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419250.b",
+      "url": "https://identifiers.org/grid:grid.419250.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406172161",
+      "url": "https://isni.org/isni/0000000406172161"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6895429",
+      "url": "https://www.wikidata.org/wiki/Q6895429"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011057",
+      "url": "https://doi.org/10.13039/501100011057"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BIOTEC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vy95b61",
+      "name": "National Science and Technology Development Agency"
+    }
+  ]
+}

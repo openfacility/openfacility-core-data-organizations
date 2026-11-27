@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00f2yqf98",
+  "name": "Medizinische Hochschule Hannover",
+  "alternateName": [
+    "MHH",
+    "Med. HS Hannover",
+    "Hannover Medical School"
+  ],
+  "url": "https://www.mhh.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2910831/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2910831/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10423.34",
+      "url": "https://identifiers.org/grid:grid.10423.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123428921",
+      "url": "https://isni.org/isni/0000000123428921"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q911561",
+      "url": "https://www.wikidata.org/wiki/Q911561"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005624",
+      "url": "https://doi.org/10.13039/501100005624"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MHH"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04s99xz91",
+      "name": "Centre for Individualised Infection Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fhwda97",
+      "name": "Centre for Structural Systems Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bya8j72",
+      "name": "Center for Experimental and Clinical Infection Research"
+    }
+  ]
+}

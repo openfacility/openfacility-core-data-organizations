@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02v5bgz72",
+  "name": "Groupe Hospitalier Cochin - Port-Royal, Hôtel-Dieu, Broca - La Collégiale",
+  "alternateName": [
+    "CHU La Collégiale",
+    "Groupe Hospitalier Hôpitaux Universitaires Paris Centre"
+  ],
+  "url": "http://hopitaux-paris-centre.aphp.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510332.6",
+      "url": "https://identifiers.org/grid:grid.510332.6"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pg5jh14",
+      "name": "Assistance Publique – Hôpitaux de Paris"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01m11mf96",
+      "name": "Hôpital Broca"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ph8tk69",
+      "name": "Hôpital Cochin"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03jmjy508",
+      "name": "Hôtel-Dieu de Paris"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ckrc057",
+  "name": "Norsk Hydro (Sweden)",
+  "alternateName": [
+    "Hydro"
+  ],
+  "url": "https://www.hydro.com/sv-SE/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2663293/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2663293/"
+      }
+    }
+  ],
+  "foundingDate": "1905",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.437874.b",
+      "url": "https://identifiers.org/grid:grid.437874.b"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vx93323",
+      "name": "Norsk Hydro (Norway)"
+    }
+  ]
+}

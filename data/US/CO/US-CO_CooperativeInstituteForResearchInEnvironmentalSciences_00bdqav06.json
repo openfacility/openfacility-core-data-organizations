@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00bdqav06",
+  "name": "Cooperative Institute for Research in Environmental Sciences",
+  "alternateName": [
+    "CIRES"
+  ],
+  "url": "https://cires.colorado.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5574991/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5574991/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464551.7",
+      "url": "https://identifiers.org/grid:grid.464551.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404503000",
+      "url": "https://isni.org/isni/0000000404503000"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2996588",
+      "url": "https://www.wikidata.org/wiki/Q2996588"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017536",
+      "url": "https://doi.org/10.13039/100017536"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIRES"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kgve346",
+      "name": "NOAA Oceanic and Atmospheric Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ttsq026",
+      "name": "University of Colorado Boulder"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00bxr0z07",
+      "name": "National Snow and Ice Data Center"
+    }
+  ]
+}

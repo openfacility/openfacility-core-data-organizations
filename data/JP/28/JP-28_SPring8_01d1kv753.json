@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01d1kv753",
+  "name": "SPring-8",
+  "alternateName": [
+    "Super Photon Ring – 8 GeV",
+    "国立研究開発法人理化学研究所放射光科学研究センター"
+  ],
+  "url": "http://www.spring8.or.jp/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1852831/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1852831/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472717.0",
+      "url": "https://identifiers.org/grid:grid.472717.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1737264",
+      "url": "https://www.wikidata.org/wiki/Q1737264"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xjv7358",
+      "name": "Japan Synchrotron Radiation Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01sjwvz98",
+      "name": "RIKEN"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jqtg033",
+  "name": "Institute for Energy Technology",
+  "alternateName": [
+    "IFA",
+    "IFE",
+    "Institutt for Energiteknikk"
+  ],
+  "url": "https://ife.no/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3147465/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3147465/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12112.31",
+      "url": "https://identifiers.org/grid:grid.12112.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012150111X",
+      "url": "https://isni.org/isni/000000012150111X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1777633",
+      "url": "https://www.wikidata.org/wiki/Q1777633"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFE"
+    }
+  ]
+}

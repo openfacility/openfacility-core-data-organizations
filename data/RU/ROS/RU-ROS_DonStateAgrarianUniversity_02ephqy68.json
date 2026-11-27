@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ephqy68",
+  "name": "Don State Agrarian University",
+  "alternateName": [
+    "Don Agricultural Institute",
+    "Don SAU",
+    "Донской государственный аграрный университет"
+  ],
+  "url": "http://www.dongau.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/501175/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/501175/"
+      }
+    }
+  ],
+  "foundingDate": "1840",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.445312.5",
+      "url": "https://identifiers.org/grid:grid.445312.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089569156",
+      "url": "https://isni.org/isni/0000000089569156"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4166430",
+      "url": "https://www.wikidata.org/wiki/Q4166430"
+    }
+  ]
+}

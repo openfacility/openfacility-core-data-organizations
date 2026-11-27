@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xxb2f26",
+  "name": "Génétique, Génomique Fonctionnelle et Biotechnologies",
+  "alternateName": [
+    "UMR 1078",
+    "UMR1078",
+    "Genetics, Functional Genomics and Biotechnology"
+  ],
+  "url": "https://www.univ-brest.fr/umr1078/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3030300/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3030300/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.512075.4",
+      "url": "https://identifiers.org/grid:grid.512075.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403730754",
+      "url": "https://isni.org/isni/0000000403730754"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51784392",
+      "url": "https://www.wikidata.org/wiki/Q51784392"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03evbwn87",
+      "name": "Centre Hospitalier Régional Universitaire de Brest"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qa4rf46",
+      "name": "Délégation Régionale Grand Ouest"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037hby126",
+      "name": "Établissement Français du Sang"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0372th171",
+      "name": "Université de Bretagne Occidentale"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05p7z7s64",
+  "name": "Centro Interdisciplinar de Investigação Marinha e Ambiental",
+  "alternateName": [
+    "CIIMAR",
+    "Centro Interdisciplinar de Investigacao Marinha e Ambiental",
+    "Interdisciplinary Centre of Marine and Environmental Research"
+  ],
+  "url": "https://www.ciimar.up.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2735943/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2735943/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q62117218",
+      "url": "https://www.wikidata.org/wiki/Q62117218"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016996",
+      "url": "https://doi.org/10.13039/501100016996"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIIMAR"
+    }
+  ]
+}

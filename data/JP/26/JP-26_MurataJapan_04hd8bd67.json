@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04hd8bd67",
+  "name": "Murata (Japan)",
+  "alternateName": [
+    "Kabushiki-gaisha Murata Seisakusho",
+    "株式会社村田製作所"
+  ],
+  "url": "http://www.murata.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1857910/"
+      }
+    }
+  ],
+  "foundingDate": "1944",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.471199.3",
+      "url": "https://identifiers.org/grid:grid.471199.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403965211",
+      "url": "https://isni.org/isni/0000000403965211"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q613325",
+      "url": "https://www.wikidata.org/wiki/Q613325"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008662",
+      "url": "https://doi.org/10.13039/501100008662"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01thjgt98",
+      "name": "Murata (Finland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001rww263",
+      "name": "Murata (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rz5qz78",
+      "name": "Murata (United States)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022c1xk47",
+  "name": "Honda (Germany)",
+  "url": "https://global.honda/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2925533/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2925533/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420749.c",
+      "url": "https://identifiers.org/grid:grid.420749.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30282734",
+      "url": "https://www.wikidata.org/wiki/Q30282734"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03jzay846",
+      "name": "Honda (Japan)"
+    }
+  ]
+}

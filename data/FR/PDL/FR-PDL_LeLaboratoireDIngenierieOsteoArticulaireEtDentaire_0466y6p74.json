@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0466y6p74",
+  "name": "Le Laboratoire d'Ingénierie Ostéo-Articulaire et Dentaire",
+  "alternateName": [
+    "LIOAD"
+  ],
+  "url": "http://lioad.nantes.inserm.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990969/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2990969/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503206.2",
+      "url": "https://identifiers.org/grid:grid.503206.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51779719",
+      "url": "https://www.wikidata.org/wiki/Q51779719"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LIOAD"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05c1qsg97",
+      "name": "Centre Hospitalier Universitaire de Nantes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qa4rf46",
+      "name": "Délégation Régionale Grand Ouest"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05q0ncs32",
+      "name": "Oniris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03gnr7b55",
+      "name": "Nantes Université"
+    }
+  ]
+}

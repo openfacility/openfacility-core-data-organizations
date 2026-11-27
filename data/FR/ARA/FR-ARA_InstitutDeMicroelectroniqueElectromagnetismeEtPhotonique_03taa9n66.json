@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03taa9n66",
+  "name": "Institut de Microélectronique, Electromagnétisme et Photonique",
+  "alternateName": [
+    "IMEP-LAHC",
+    "Institut de Microélectronique, Électromagnétisme et Photonique et le LAboratoire d'Hyperfréquences et de Caractérisation"
+  ],
+  "url": "http://imep-lahc.grenoble-inp.fr/welcome/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3014728/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3014728/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462157.3",
+      "url": "https://identifiers.org/grid:grid.462157.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403828823",
+      "url": "https://isni.org/isni/0000000403828823"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMEP-LAHC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05sbt2524",
+      "name": "Institut polytechnique de Grenoble"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s19x989",
+      "name": "CNRS Ingénierie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04gqg1a07",
+      "name": "Université Savoie Mont Blanc"
+    }
+  ]
+}

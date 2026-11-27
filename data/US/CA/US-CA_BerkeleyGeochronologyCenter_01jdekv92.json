@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01jdekv92",
+  "name": "Berkeley Geochronology Center",
+  "alternateName": [
+    "BGC"
+  ],
+  "url": "http://www.bgc.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5327684/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5327684/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.272976.f",
+      "url": "https://identifiers.org/grid:grid.272976.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4892021",
+      "url": "https://www.wikidata.org/wiki/Q4892021"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BGC"
+    }
+  ]
+}

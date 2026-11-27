@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02g87qh62",
+  "name": "Centro de Investigación Biomédica en Red",
+  "alternateName": [
+    "CIBER"
+  ],
+  "url": "https://www.ciberisciii.es/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3117735/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3117735/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.512890.7",
+      "url": "https://identifiers.org/grid:grid.512890.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIBER"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ca2c886",
+      "name": "Instituto de Salud Carlos III"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0119pby33",
+      "name": "Centro de Investigación Biomédica en Red de Enfermedades Respiratorias"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050q0kv47",
+      "name": "Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04j0sev46",
+      "name": "Centro de Investigación Biomédica en Red de Fragilidad y Envejecimiento Saludable"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gm5f004",
+      "name": "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine"
+    }
+  ]
+}

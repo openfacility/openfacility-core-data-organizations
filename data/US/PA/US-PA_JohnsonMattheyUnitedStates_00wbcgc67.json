@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wbcgc67",
+  "name": "Johnson Matthey (United States)",
+  "url": "https://matthey.com/about-us/contact-us",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5218270/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5218270/"
+      }
+    }
+  ],
+  "foundingDate": "1817",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423534.7",
+      "url": "https://identifiers.org/grid:grid.423534.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404136108",
+      "url": "https://isni.org/isni/0000000404136108"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28971965",
+      "url": "https://www.wikidata.org/wiki/Q28971965"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01411sx56",
+      "name": "Johnson Matthey (United Kingdom)"
+    }
+  ]
+}

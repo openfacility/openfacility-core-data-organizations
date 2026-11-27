@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/023qc4a07",
+  "name": "Hubrecht Institute for Developmental Biology and Stem Cell Research",
+  "alternateName": [
+    "Hubrecht-Instituut"
+  ],
+  "url": "https://www.hubrecht.eu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745912/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2745912/"
+      }
+    }
+  ],
+  "foundingDate": "1917",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419927.0",
+      "url": "https://identifiers.org/grid:grid.419927.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094713191",
+      "url": "https://isni.org/isni/0000000094713191"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021800",
+      "url": "https://doi.org/10.13039/501100021800"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043c0p156",
+      "name": "Royal Netherlands Academy of Arts and Sciences"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0008xqs48",
+  "name": "Institut d'Investigació Biomédica de Bellvitge",
+  "alternateName": [
+    "IDIBELL",
+    "IDIBELL-CERCA",
+    "Bellvitge Biomedical Research Institute"
+  ],
+  "url": "https://idibell.cat/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3128760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3128760/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418284.3",
+      "url": "https://identifiers.org/grid:grid.418284.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404272257",
+      "url": "https://isni.org/isni/0000000404272257"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IDIBELL"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IDIBELL-CERCA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01nv2xf68",
+      "name": "Ajuntament de L’Hospitalet"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00epner96",
+      "name": "Bellvitge University Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00t4w1v80",
+      "name": "Hospital de Viladecans"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01j1eb875",
+      "name": "Institut Català d'Oncologia"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021018s57",
+      "name": "Universitat de Barcelona"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bkbaq61",
+      "name": "CERCA Institution"
+    }
+  ]
+}

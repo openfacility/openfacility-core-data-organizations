@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04fttyv97",
+  "name": "University of Arkansas at Little Rock",
+  "alternateName": [
+    "UALR",
+    "Université de l'arkansas à little rock"
+  ],
+  "url": "https://ualr.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4119403/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4119403/"
+      }
+    }
+  ],
+  "foundingDate": "1927",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.265960.e",
+      "url": "https://identifiers.org/grid:grid.265960.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104225627",
+      "url": "https://isni.org/isni/0000000104225627"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q500154",
+      "url": "https://www.wikidata.org/wiki/Q500154"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UALR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vvhh982",
+      "name": "University of Arkansas System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hjnwv43",
+      "name": "Arkansas Space Grant Consortium"
+    }
+  ]
+}

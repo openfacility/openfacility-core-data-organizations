@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gr4te78",
+  "name": "Marquette University",
+  "alternateName": [
+    "Universidad Marquette"
+  ],
+  "url": "https://www.marquette.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5263045/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5263045/"
+      }
+    }
+  ],
+  "foundingDate": "1881",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.259670.f",
+      "url": "https://identifiers.org/grid:grid.259670.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123693143",
+      "url": "https://isni.org/isni/0000000123693143"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q188370",
+      "url": "https://www.wikidata.org/wiki/Q188370"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012793",
+      "url": "https://doi.org/10.13039/100012793"
+    }
+  ]
+}

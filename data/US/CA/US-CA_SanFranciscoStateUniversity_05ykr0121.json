@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ykr0121",
+  "name": "San Francisco State University",
+  "alternateName": [
+    "SFSU",
+    "California State University, San Francisco",
+    "San Francisco State",
+    "San Francisco State College",
+    "San Francisco State Normal School",
+    "San Francisco State Teachers College",
+    "Universidad Estatal de San Francisco",
+    "Université d'État de san francisco"
+  ],
+  "url": "https://www.sfsu.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5391959/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5391959/"
+      }
+    }
+  ],
+  "foundingDate": "1899",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.263091.f",
+      "url": "https://identifiers.org/grid:grid.263091.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106792318",
+      "url": "https://isni.org/isni/0000000106792318"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1256981",
+      "url": "https://www.wikidata.org/wiki/Q1256981"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006747",
+      "url": "https://doi.org/10.13039/100006747"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SFSU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020qm1538",
+      "name": "California State University System"
+    }
+  ]
+}

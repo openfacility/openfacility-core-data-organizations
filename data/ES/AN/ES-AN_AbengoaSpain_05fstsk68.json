@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05fstsk68",
+  "name": "Abengoa (Spain)",
+  "alternateName": [
+    "Abengoa, S.A."
+  ],
+  "url": "https://www.coxabengoa.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2510911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2510911/"
+      }
+    }
+  ],
+  "foundingDate": "1941",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423540.4",
+      "url": "https://identifiers.org/grid:grid.423540.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446538316",
+      "url": "https://isni.org/isni/0000000446538316"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q319039",
+      "url": "https://www.wikidata.org/wiki/Q319039"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008028",
+      "url": "https://doi.org/10.13039/501100008028"
+    }
+  ]
+}

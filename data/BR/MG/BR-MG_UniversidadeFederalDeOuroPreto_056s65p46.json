@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/056s65p46",
+  "name": "Universidade Federal de Ouro Preto",
+  "alternateName": [
+    "UFOP",
+    "Federal University of Ouro Preto"
+  ],
+  "url": "https://www.ufop.br/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3455671/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3455671/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411213.4",
+      "url": "https://identifiers.org/grid:grid.411213.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404884317",
+      "url": "https://isni.org/isni/0000000404884317"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6741204",
+      "url": "https://www.wikidata.org/wiki/Q6741204"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009730",
+      "url": "https://doi.org/10.13039/501100009730"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFOP"
+    }
+  ]
+}

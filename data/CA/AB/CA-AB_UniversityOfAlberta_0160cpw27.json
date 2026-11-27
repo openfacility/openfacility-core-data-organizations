@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0160cpw27",
+  "name": "University of Alberta",
+  "alternateName": [
+    "UAlberta",
+    "Université de l'Alberta"
+  ],
+  "url": "https://www.ualberta.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5946768/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5946768/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.17089.37",
+      "url": "https://identifiers.org/grid:grid.17089.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012190316X",
+      "url": "https://isni.org/isni/000000012190316X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q640694",
+      "url": "https://www.wikidata.org/wiki/Q640694"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000190",
+      "url": "https://doi.org/10.13039/501100000190"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030ykd126",
+      "name": "Alberta Gambling Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039cthy03",
+      "name": "Bamfield Marine Sciences Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049bc0z69",
+      "name": "Canadian Glycomics Network"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03bm0gj87",
+      "name": "The Steadward Centre for Personal & Physical Achievement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02zccb110",
+      "name": "Alberta Centre for Injury Control & Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05c0g2426",
+      "name": "National Institute for Nanotechnology"
+    }
+  ]
+}

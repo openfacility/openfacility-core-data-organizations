@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/013m0ej23",
+  "name": "Perimeter Institute",
+  "alternateName": [
+    "PI",
+    "Perimeter Institute for Theoretical Physics",
+    "Institut Périmètre de Physique Théorique"
+  ],
+  "url": "https://perimeterinstitute.ca/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6176823/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6176823/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420198.6",
+      "url": "https://identifiers.org/grid:grid.420198.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000086580851",
+      "url": "https://isni.org/isni/0000000086580851"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2004561",
+      "url": "https://www.wikidata.org/wiki/Q2004561"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021745",
+      "url": "https://doi.org/10.13039/501100021745"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PI"
+    }
+  ]
+}

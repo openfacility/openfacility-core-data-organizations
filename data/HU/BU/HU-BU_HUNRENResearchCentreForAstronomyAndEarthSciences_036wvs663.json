@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/036wvs663",
+  "name": "HUN-REN Research Centre for Astronomy and Earth Sciences",
+  "alternateName": [
+    "HUN-REN CSFK",
+    "MTA CSFK",
+    "Csillagászati és Földtudományi Kutatóközpont",
+    "Research Centre for Astronomy and Earth Sciences",
+    "HUN-REN Csillagászati és Földtudományi Kutatóközpont"
+  ],
+  "url": "https://csfk.hun-ren.hu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3054643/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3054643/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.481803.6",
+      "url": "https://identifiers.org/grid:grid.481803.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HUN-REN CSFK"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MTA CSFK"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04w6pnc49",
+      "name": "Hungarian Research Network"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02j8vpa07",
+      "name": "Geographical Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01r4hwz76",
+      "name": "Institute for Geological and Geochemical Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039jmcx36",
+      "name": "Konkoly Observatory"
+    }
+  ]
+}

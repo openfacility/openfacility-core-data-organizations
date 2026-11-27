@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001nta019",
+  "name": "Institut National des Sciences Appliquées de Strasbourg",
+  "alternateName": [
+    "Technische Winterschule für Wiesenbautechniker",
+    "INSA Strasbourg"
+  ],
+  "url": "https://www.insa-strasbourg.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2973783/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2973783/"
+      }
+    }
+  ],
+  "foundingDate": "1875",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435015.6",
+      "url": "https://identifiers.org/grid:grid.435015.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406405519",
+      "url": "https://isni.org/isni/0000000406405519"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q521036",
+      "url": "https://www.wikidata.org/wiki/Q521036"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00k4e5n71",
+      "name": "Laboratoire des Sciences de l'Ingénieur, de l'Informatique et de l'Imagerie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05whrjc31",
+      "name": "Institut Charles Sadron"
+    }
+  ]
+}

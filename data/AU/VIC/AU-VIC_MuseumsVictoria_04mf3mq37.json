@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mf3mq37",
+  "name": "Museums Victoria",
+  "alternateName": [
+    "Museum Victoria"
+  ],
+  "url": "https://museumsvictoria.com.au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2158177/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2158177/"
+      }
+    }
+  ],
+  "foundingDate": "1854",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.436717.0",
+      "url": "https://identifiers.org/grid:grid.436717.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405006540",
+      "url": "https://isni.org/isni/0000000405006540"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q500890",
+      "url": "https://www.wikidata.org/wiki/Q500890"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05tkyf982",
+  "name": "Ben-Gurion University of the Negev",
+  "alternateName": [
+    "BGU",
+    "Universitat Ben Gurion Banegev",
+    "אוניברסיטת בן-גוריון בנגב",
+    "جامعة بن غوريون"
+  ],
+  "url": "https://www.bgu.ac.il",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/295530/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/295530/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7489.2",
+      "url": "https://identifiers.org/grid:grid.7489.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370511",
+      "url": "https://isni.org/isni/0000000419370511"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q737332",
+      "url": "https://www.wikidata.org/wiki/Q737332"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005005",
+      "url": "https://doi.org/10.13039/501100005005"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BGU"
+    }
+  ]
+}

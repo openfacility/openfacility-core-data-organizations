@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jjdbb85",
+  "name": "State Key Laboratory of Electroanalytical Chemistry",
+  "alternateName": [
+    "State Key Lab of Electroanalytical Chemistry",
+    "电分析化学国家重点实验室"
+  ],
+  "url": "http://www.skleac.ciac.cas.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2038180/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2038180/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459039073",
+      "url": "https://isni.org/isni/0000000459039073"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q45137198",
+      "url": "https://www.wikidata.org/wiki/Q45137198"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005238",
+      "url": "https://doi.org/10.13039/501100005238"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00h52n341",
+      "name": "Changchun Institute of Applied Chemistry"
+    }
+  ]
+}

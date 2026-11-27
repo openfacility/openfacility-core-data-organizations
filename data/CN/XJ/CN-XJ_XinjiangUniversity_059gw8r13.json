@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/059gw8r13",
+  "name": "Xinjiang University",
+  "alternateName": [
+    "XJU",
+    "Xīnjiāng Dàxué",
+    "新疆大学"
+  ],
+  "url": "https://www.xju.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1529102/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1529102/"
+      }
+    }
+  ],
+  "foundingDate": "1924",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413254.5",
+      "url": "https://identifiers.org/grid:grid.413254.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095447024",
+      "url": "https://isni.org/isni/0000000095447024"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q985578",
+      "url": "https://www.wikidata.org/wiki/Q985578"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008845",
+      "url": "https://doi.org/10.13039/501100008845"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "XJU"
+    }
+  ]
+}

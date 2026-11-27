@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ez2he07",
+  "name": "Max Planck Institute for Mathematics in the Sciences",
+  "alternateName": [
+    "MPI-MIS",
+    "Max-Planck-Institut für Mathematik in den Naturwissenschaften"
+  ],
+  "url": "http://www.mis.mpg.de/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2879139/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2879139/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419532.8",
+      "url": "https://identifiers.org/grid:grid.419532.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404917940",
+      "url": "https://isni.org/isni/0000000404917940"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1912085",
+      "url": "https://www.wikidata.org/wiki/Q1912085"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013296",
+      "url": "https://doi.org/10.13039/501100013296"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MPI-MIS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01sbq1a82",
+  "name": "University of Delaware",
+  "alternateName": [
+    "UD",
+    "Universidad de Delaware",
+    "Université du Delaware"
+  ],
+  "url": "https://www.udel.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4143861/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4143861/"
+      }
+    }
+  ],
+  "foundingDate": "1743",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.33489.35",
+      "url": "https://identifiers.org/grid:grid.33489.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104544791",
+      "url": "https://isni.org/isni/0000000104544791"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1068072",
+      "url": "https://www.wikidata.org/wiki/Q1068072"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006094",
+      "url": "https://doi.org/10.13039/100006094"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UD"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038rzmb16",
+      "name": "Delaware Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010jszw77",
+      "name": "Delaware Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0425gsx30",
+      "name": "Protein Information Resource"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tqfb593",
+      "name": "Delaware Asteroseismic Research Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00e0jd726",
+      "name": "Delaware Geological Survey"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04m1ydt32",
+      "name": "Delaware Biotechnology Institute"
+    }
+  ]
+}

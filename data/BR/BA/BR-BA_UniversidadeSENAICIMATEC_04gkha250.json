@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gkha250",
+  "name": "Universidade SENAI CIMATEC",
+  "alternateName": [
+    "SENAI CIMATEC",
+    "SENAI/DR/BA"
+  ],
+  "url": "https://www.senaicimatec.com.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3450554/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3450554/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405525164",
+      "url": "https://isni.org/isni/0000000405525164"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q56846729",
+      "url": "https://www.wikidata.org/wiki/Q56846729"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017716",
+      "url": "https://doi.org/10.13039/100017716"
+    }
+  ]
+}

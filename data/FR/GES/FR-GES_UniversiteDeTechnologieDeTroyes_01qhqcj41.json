@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01qhqcj41",
+  "name": "Université de Technologie de Troyes",
+  "alternateName": [
+    "UTT",
+    "University of Technology of Troyes"
+  ],
+  "url": "https://www.utt.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2971549/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2971549/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.27729.39",
+      "url": "https://identifiers.org/grid:grid.27729.39"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121698047",
+      "url": "https://isni.org/isni/0000000121698047"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1037208",
+      "url": "https://www.wikidata.org/wiki/Q1037208"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019788",
+      "url": "https://doi.org/10.13039/501100019788"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UTT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04damed73",
+      "name": "Laboratoire des Systèmes Mécaniques et d'Ingénierie Simultanée"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hxp6v65",
+      "name": "Laboratory of Nanotechnology Instrumentation and Optics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01waxag60",
+      "name": "Light, nanomaterials, nanotechnologies"
+    }
+  ]
+}

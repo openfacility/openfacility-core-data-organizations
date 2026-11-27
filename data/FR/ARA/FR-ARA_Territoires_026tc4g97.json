@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/026tc4g97",
+  "name": "Territoires",
+  "alternateName": [
+    "UMR Territoires",
+    "Unité mixte de recherche Territoires"
+  ],
+  "url": "https://umr-territoires.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3036364/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3036364/"
+      }
+    }
+  ],
+  "foundingDate": "2017",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.508768.4",
+      "url": "https://identifiers.org/grid:grid.508768.4"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kbmgc12",
+      "name": "AgroParisTech"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01a8ajp46",
+      "name": "Université Clermont Auvergne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01c7wz417",
+      "name": "VetAgro Sup"
+    }
+  ]
+}

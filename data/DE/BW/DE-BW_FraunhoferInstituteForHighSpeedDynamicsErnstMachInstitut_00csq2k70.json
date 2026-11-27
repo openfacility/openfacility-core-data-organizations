@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00csq2k70",
+  "name": "Fraunhofer Institute for High-Speed Dynamics, Ernst-Mach-Institut",
+  "alternateName": [
+    "EMI",
+    "Ernst Mach Institute",
+    "Fraunhofer EMI",
+    "Fraunhofer-Institut für Kurzzeitdynamik, Ernst-Mach-Institut"
+  ],
+  "url": "http://www.emi.fraunhofer.de/en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2925177/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2925177/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461627.0",
+      "url": "https://identifiers.org/grid:grid.461627.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405420637",
+      "url": "https://isni.org/isni/0000000405420637"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q438787",
+      "url": "https://www.wikidata.org/wiki/Q438787"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EMI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hkkdn48",
+      "name": "Fraunhofer-Gesellschaft"
+    }
+  ]
+}

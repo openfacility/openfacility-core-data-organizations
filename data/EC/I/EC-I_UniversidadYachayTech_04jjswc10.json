@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04jjswc10",
+  "name": "Universidad Yachay Tech",
+  "alternateName": [
+    "Yachay University",
+    "Universidad de Investigación de Tecnología Experimental YACHAY"
+  ],
+  "url": "https://www.yachaytech.edu.ec/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3650344/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3650344/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472632.6",
+      "url": "https://identifiers.org/grid:grid.472632.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446522912",
+      "url": "https://isni.org/isni/0000000446522912"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16320182",
+      "url": "https://www.wikidata.org/wiki/Q16320182"
+    }
+  ]
+}

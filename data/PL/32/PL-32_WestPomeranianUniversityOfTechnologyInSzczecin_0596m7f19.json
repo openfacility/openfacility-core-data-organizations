@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0596m7f19",
+  "name": "West Pomeranian University of Technology in Szczecin",
+  "alternateName": [
+    "ZUT",
+    "West Pomeranian University of Technology",
+    "Zachodniopomorski Uniwersytet Technologiczny w Szczecinie"
+  ],
+  "url": "https://www.zut.edu.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3083829/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3083829/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411391.f",
+      "url": "https://identifiers.org/grid:grid.411391.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106590011",
+      "url": "https://isni.org/isni/0000000106590011"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1268167",
+      "url": "https://www.wikidata.org/wiki/Q1268167"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013830",
+      "url": "https://doi.org/10.13039/501100013830"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ZUT"
+    }
+  ]
+}

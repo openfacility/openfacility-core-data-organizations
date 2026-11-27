@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01hwamj44",
+  "name": "Antwerp University Hospital",
+  "alternateName": [
+    "UZA",
+    "Antwerp UH",
+    "Antwerpen UZ",
+    "Antwerpen Universitair Ziekenhuis",
+    "Edegem Universitair Ziekenhuis",
+    "Edegem University Hospital",
+    "Universitair Ziekenhuis Edegem",
+    "University Hospital Antwerp",
+    "University Hospital Edegem",
+    "Universitair Ziekenhuis Antwerpen"
+  ],
+  "url": "https://www.uza.be",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2803138/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2803138/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411414.5",
+      "url": "https://identifiers.org/grid:grid.411414.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406263418",
+      "url": "https://isni.org/isni/0000000406263418"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2936440",
+      "url": "https://www.wikidata.org/wiki/Q2936440"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019781",
+      "url": "https://doi.org/10.13039/501100019781"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UZA"
+    }
+  ]
+}

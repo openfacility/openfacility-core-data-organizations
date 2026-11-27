@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05813wx75",
+  "name": "Institute for Research on Combustion",
+  "alternateName": [
+    "Istituto di Ricerche sulla Combustione"
+  ],
+  "url": "http://www.irc.cnr.it/?set_language=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172394/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3172394/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464602.2",
+      "url": "https://identifiers.org/grid:grid.464602.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417777158",
+      "url": "https://isni.org/isni/0000000417777158"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

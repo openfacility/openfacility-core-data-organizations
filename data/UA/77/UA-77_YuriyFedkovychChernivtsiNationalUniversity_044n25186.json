@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/044n25186",
+  "name": "Yuriy Fedkovych Chernivtsi National University",
+  "alternateName": [
+    "Chernivtsi National University",
+    "Chernivtsi University",
+    "Uniwersytet w Czerniowcach",
+    "Черновицкий национальный университет имени Юрия Федьковича",
+    "Чернівецький національний університет імені Юрія Федьковича"
+  ],
+  "url": "https://www.chnu.edu.ua",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/710719/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/710719/"
+      }
+    }
+  ],
+  "foundingDate": "1875",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.16985.33",
+      "url": "https://identifiers.org/grid:grid.16985.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100747743",
+      "url": "https://isni.org/isni/0000000100747743"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1551183",
+      "url": "https://www.wikidata.org/wiki/Q1551183"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05wd3mx64",
+      "name": "Professional College of Yuriy Fedkovych Chernivtsi National University"
+    }
+  ]
+}

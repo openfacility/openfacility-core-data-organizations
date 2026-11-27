@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ktat366",
+  "name": "Helmholtz-Institute Münster",
+  "alternateName": [
+    "Helmholtz-Institut Münster"
+  ],
+  "url": "https://www.helmholtz.de/en/about_us/networks_and_cooperation/helmholtz_institutes/helmholtz_institute_muenster/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867543/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867543/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461895.7",
+      "url": "https://identifiers.org/grid:grid.461895.7"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02nv7yv05",
+      "name": "Forschungszentrum Jülich"
+    }
+  ]
+}

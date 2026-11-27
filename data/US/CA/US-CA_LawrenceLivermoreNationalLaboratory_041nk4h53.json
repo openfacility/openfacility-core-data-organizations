@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041nk4h53",
+  "name": "Lawrence Livermore National Laboratory",
+  "alternateName": [
+    "LLL",
+    "LLNL",
+    "U.S. Department of Energy Lawrence Livermore National Laboratory",
+    "U.S. Department of Energy National Nuclear Security Administration Lawrence Livermore National Laboratory",
+    "United States Department of Energy Lawrence Livermore National Laboratory",
+    "United States Department of Energy National Nuclear Security Administration Lawrence Livermore National Laboratory",
+    "Laboratorio Nacional Lawrence Livermore"
+  ],
+  "url": "https://www.llnl.gov",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5367440/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5367440/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.250008.f",
+      "url": "https://identifiers.org/grid:grid.250008.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121609702",
+      "url": "https://isni.org/isni/0000000121609702"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q519826",
+      "url": "https://www.wikidata.org/wiki/Q519826"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006227",
+      "url": "https://doi.org/10.13039/100006227"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LLL"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LLNL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03z21mf61",
+      "name": "Lawrence Livermore National Security"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03sk1we31",
+      "name": "National Nuclear Security Administration"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035cj2961",
+      "name": "National Ignition Facility"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02k3nmd98",
+      "name": "Program for Climate Model Diagnosis and Intercomparison"
+    }
+  ]
+}

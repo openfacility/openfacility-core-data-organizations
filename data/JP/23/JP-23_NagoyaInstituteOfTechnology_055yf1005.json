@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/055yf1005",
+  "name": "Nagoya Institute of Technology",
+  "alternateName": [
+    "Nagoya College of Technology",
+    "Nagoya Higher Technical School",
+    "Nagoya Kōgyō Daigaku",
+    "Nagoya University Corporation Nagoya Institute of Technology",
+    "Nitech",
+    "名古屋工業大学"
+  ],
+  "url": "https://www.nitech.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856057/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1856057/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.47716.33",
+      "url": "https://identifiers.org/grid:grid.47716.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106567591",
+      "url": "https://isni.org/isni/0000000106567591"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1149777",
+      "url": "https://www.wikidata.org/wiki/Q1149777"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100021020",
+      "url": "https://doi.org/10.13039/100021020"
+    }
+  ]
+}

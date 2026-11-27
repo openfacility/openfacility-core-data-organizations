@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05kph4940",
+  "name": "Helsinki Institute for Information Technology",
+  "alternateName": [
+    "HIIT",
+    "Forskningsinstitutet för informationsteknologi",
+    "Tietotekniikan tutkimuslaitos"
+  ],
+  "url": "https://www.hiit.fi/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/660158/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/660158/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.500231.5",
+      "url": "https://identifiers.org/grid:grid.500231.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405309461",
+      "url": "https://isni.org/isni/0000000405309461"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5710503",
+      "url": "https://www.wikidata.org/wiki/Q5710503"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100023750",
+      "url": "https://doi.org/10.13039/501100023750"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HIIT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020hwjq30",
+      "name": "Aalto University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040af2s02",
+      "name": "University of Helsinki"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03a26mh11",
+  "name": "Laboratoire de Physique de l'Ecole Normale Supérieure",
+  "alternateName": [
+    "LPENS",
+    "LPENS Laboratory",
+    "Laboratoire de Physique de l'ENS",
+    "UMR 8023",
+    "UMR8023"
+  ],
+  "url": "https://www.lpens.ens.psl.eu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2019",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507635.2",
+      "url": "https://identifiers.org/grid:grid.507635.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q90407706",
+      "url": "https://www.wikidata.org/wiki/Q90407706"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LPENS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05f82e368",
+      "name": "Université Paris Cité"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05a0dhs15",
+      "name": "École Normale Supérieure - PSL"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029nkcm90",
+      "name": "Observatoire de Paris"
+    }
+  ]
+}

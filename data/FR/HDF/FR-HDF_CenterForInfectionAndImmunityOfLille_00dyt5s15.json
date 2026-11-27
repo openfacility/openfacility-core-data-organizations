@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00dyt5s15",
+  "name": "Center for Infection and Immunity of Lille",
+  "alternateName": [
+    "CIIL",
+    "U1019",
+    "UMR 9017",
+    "UMR9017",
+    "Centre d'infection et d'immunité de Lille"
+  ],
+  "url": "https://www.ciil.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2998324/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2998324/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463727.3",
+      "url": "https://identifiers.org/grid:grid.463727.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403863856",
+      "url": "https://isni.org/isni/0000000403863856"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIIL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jmxvy70",
+      "name": "Délégation Régionale Nord Ouest"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rydyx93",
+      "name": "Institut des Sciences Biologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05k9skc85",
+      "name": "Institut Pasteur de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kzqn938",
+      "name": "Université de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ppyfa04",
+      "name": "Centre Hospitalier Universitaire de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    }
+  ]
+}

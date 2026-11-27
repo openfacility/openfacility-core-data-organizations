@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043j0f473",
+  "name": "German Center for Neurodegenerative Diseases",
+  "alternateName": [
+    "DZNE",
+    "Deutsches Zentrum für Neurodegenerative Erkrankungen"
+  ],
+  "url": "https://www.dzne.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2946447/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2946447/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424247.3",
+      "url": "https://identifiers.org/grid:grid.424247.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404380426",
+      "url": "https://isni.org/isni/0000000404380426"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1206136",
+      "url": "https://www.wikidata.org/wiki/Q1206136"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005224",
+      "url": "https://doi.org/10.13039/501100005224"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DZNE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0281dp749",
+      "name": "Helmholtz Association of German Research Centres"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/044wq1q96",
+      "name": "Deutsche Zentren der Gesundheitsforschung"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0260yv019",
+      "name": "German Center for Neurodegenerative Diseases (DZNE) Dresden"
+    }
+  ]
+}

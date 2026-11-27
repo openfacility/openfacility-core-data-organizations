@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01db59w64",
+  "name": "Viện Các Khoa học Trái đất",
+  "alternateName": [
+    "IES",
+    "VCKHTĐ",
+    "Institute of Earth Sciences"
+  ],
+  "url": "https://ies.vast.vn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1581130/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1581130/"
+      }
+    }
+  ],
+  "foundingDate": "2025",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q137916776",
+      "url": "https://www.wikidata.org/wiki/Q137916776"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IES"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VCKHTĐ"
+    }
+  ]
+}

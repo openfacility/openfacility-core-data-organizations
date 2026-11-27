@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00cqpd580",
+  "name": "Institut des Matériaux Jean Rouxel",
+  "alternateName": [
+    "IMN",
+    "Institut des matériaux de Nantes Jean Rouxel",
+    "UMR 6502",
+    "UMR6502",
+    "Institute of Materials Jean Rouxel"
+  ],
+  "url": "http://www.cnrs-imn.fr/index.php?lang=fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990969/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2990969/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461905.f",
+      "url": "https://identifiers.org/grid:grid.461905.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403859937",
+      "url": "https://isni.org/isni/0000000403859937"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cte4b68",
+      "name": "Institut de Chimie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03gnr7b55",
+      "name": "Nantes Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/011ygpb73",
+  "name": "Institut de Chimie Moléculaire de l'Université de Bourgogne",
+  "alternateName": [
+    "ICMUB",
+    "Molecular Chemistry Institute of the University of Burgundy",
+    "UMR 6302",
+    "UMR6302",
+    "Institute of Molecular Chemistry of the University of Burgundy"
+  ],
+  "url": "http://www.icmub.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3021372/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3021372/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403831547",
+      "url": "https://isni.org/isni/0000000403831547"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICMUB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00g700j37",
+      "name": "Université Bourgogne Europe"
+    }
+  ]
+}

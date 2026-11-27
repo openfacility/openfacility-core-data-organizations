@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03hasqf61",
+  "name": "Institut de Ciència de Materials de Barcelona",
+  "alternateName": [
+    "ICMAB",
+    "ICMAB-CSIC",
+    "Barcelona Materials Science Institute",
+    "Instituto de Ciencia de Materiales de Barcelona",
+    "Institute of Materials Science of Barcelona"
+  ],
+  "url": "https://www.icmab.es/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3109402/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3109402/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435283.b",
+      "url": "https://identifiers.org/grid:grid.435283.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417941122",
+      "url": "https://isni.org/isni/0000000417941122"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30289930",
+      "url": "https://www.wikidata.org/wiki/Q30289930"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICMAB"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICMAB-CSIC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    }
+  ]
+}

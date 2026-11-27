@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00gt16g40",
+  "name": "Fraunhofer Institute for Structural Durability and System Reliability",
+  "alternateName": [
+    "LBF",
+    "Fraunhofer LBF",
+    "Fraunhofer-Institut für Betriebsfestigkeit und Systemzuverlässigkeit"
+  ],
+  "url": "http://www.lbf.fraunhofer.de/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2938913/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2938913/"
+      }
+    }
+  ],
+  "foundingDate": "1938",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434481.e",
+      "url": "https://identifiers.org/grid:grid.434481.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110172357",
+      "url": "https://isni.org/isni/0000000110172357"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1451993",
+      "url": "https://www.wikidata.org/wiki/Q1451993"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LBF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hkkdn48",
+      "name": "Fraunhofer-Gesellschaft"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043xj7k26",
+  "name": "Universidad de Guadalajara",
+  "alternateName": [
+    "UdeG",
+    "University of Guadalajara"
+  ],
+  "url": "https://www.udg.mx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4005539/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4005539/"
+      }
+    }
+  ],
+  "foundingDate": "1792",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412890.6",
+      "url": "https://identifiers.org/grid:grid.412890.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121580196",
+      "url": "https://isni.org/isni/0000000121580196"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q164028",
+      "url": "https://www.wikidata.org/wiki/Q164028"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016991",
+      "url": "https://doi.org/10.13039/100016991"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UdeG"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037xmw090",
+      "name": "Red Gobernanza Metropolitana"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04aj4c181",
+  "name": "Technische Informationsbibliothek (TIB)",
+  "alternateName": [
+    "TIB",
+    "German National Library of Science and Technology",
+    "German National Library of Science and Technology (TIB) - Leibniz Information Centre for Science and Technology - University Library",
+    "Leibniz‐Informationszentrum Technik und Naturwissenschaften",
+    "Leibniz‐Informationszentrum Technik und Naturwissenschaften und Universitätsbibliothek",
+    "TIB Leibniz Information Centre for Science and Technology",
+    "TIB – Leibniz Information Centre for Science and Technology",
+    "TIB – Leibniz‐Informationszentrum Technik und Naturwissenschaften",
+    "Technische Informationsbibliothek (TIB) - Leibniz-Informationszentrum Technik und Naturwissenschaften - Universitätsbibliothek",
+    "TIB – Leibniz Information Centre for Science and Technology and University Library",
+    "Technische Informationsbibliothek"
+  ],
+  "url": "https://www.tib.eu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2910831/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2910831/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461819.3",
+      "url": "https://identifiers.org/grid:grid.461819.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121746694",
+      "url": "https://isni.org/isni/0000000121746694"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2399120",
+      "url": "https://www.wikidata.org/wiki/Q2399120"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TIB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n6r0e97",
+      "name": "Leibniz Association"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058nncw69",
+      "name": "TIB Open Publishing"
+    }
+  ]
+}

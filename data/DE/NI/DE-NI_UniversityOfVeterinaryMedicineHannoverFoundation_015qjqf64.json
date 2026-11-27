@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/015qjqf64",
+  "name": "University of Veterinary Medicine Hannover, Foundation",
+  "alternateName": [
+    "TiHo",
+    "Stiftung Tierärztliche Hochschule Hannover"
+  ],
+  "url": "https://www.tiho-hannover.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2910831/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2910831/"
+      }
+    }
+  ],
+  "foundingDate": "1778",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412970.9",
+      "url": "https://identifiers.org/grid:grid.412970.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101266191",
+      "url": "https://isni.org/isni/0000000101266191"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1607255",
+      "url": "https://www.wikidata.org/wiki/Q1607255"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005629",
+      "url": "https://doi.org/10.13039/501100005629"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TiHo"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dkkvw89",
+      "name": "Institut für Terrestrische und Aquatische Wildtierforschung"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02f8pke80",
+      "name": "Niedersächsisches Zentrum für Biomedizintechnik, Implantatforschung und Entwicklung"
+    }
+  ]
+}

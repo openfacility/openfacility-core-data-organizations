@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01sdnnq10",
+  "name": "Gebze Technical University",
+  "alternateName": [
+    "GIT",
+    "GTÜ",
+    "GYTE",
+    "Gebze Institute of Technology",
+    "Gebze Teknik Üniversitesi",
+    "Qəbzə Texnologiya İnstitutu"
+  ],
+  "url": "https://www.gtu.edu.tr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/747014/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/747014/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.448834.7",
+      "url": "https://identifiers.org/grid:grid.448834.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405957127",
+      "url": "https://isni.org/isni/0000000405957127"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q281155",
+      "url": "https://www.wikidata.org/wiki/Q281155"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012530",
+      "url": "https://doi.org/10.13039/501100012530"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GIT"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GTÜ"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GYTE"
+    }
+  ]
+}

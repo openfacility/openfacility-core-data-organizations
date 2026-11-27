@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01senny43",
+  "name": "Instituto de Pesquisas Energéticas e Nucleares",
+  "alternateName": [
+    "IPEN",
+    "Nuclear Energy Research Institute"
+  ],
+  "url": "https://www.ipen.br/portal_por/portal/default.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3448439/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3448439/"
+      }
+    }
+  ],
+  "foundingDate": "1982",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466806.a",
+      "url": "https://identifiers.org/grid:grid.466806.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012104465X",
+      "url": "https://isni.org/isni/000000012104465X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPEN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ycms792",
+      "name": "National Nuclear Energy Commission"
+    }
+  ]
+}

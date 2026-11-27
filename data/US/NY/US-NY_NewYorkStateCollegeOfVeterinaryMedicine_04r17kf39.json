@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04r17kf39",
+  "name": "New York State College of Veterinary Medicine",
+  "alternateName": [
+    "Cornell University College of Veterinary Medicine"
+  ],
+  "url": "https://www.vet.cornell.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5122432/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5122432/"
+      }
+    }
+  ],
+  "foundingDate": "1894",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507859.6",
+      "url": "https://identifiers.org/grid:grid.507859.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406093519",
+      "url": "https://isni.org/isni/0000000406093519"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50809363",
+      "url": "https://www.wikidata.org/wiki/Q50809363"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bnh6r87",
+      "name": "Cornell University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q1z8k08",
+      "name": "State University of New York"
+    }
+  ]
+}

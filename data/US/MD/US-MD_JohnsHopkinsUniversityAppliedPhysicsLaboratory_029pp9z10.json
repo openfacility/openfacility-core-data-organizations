@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/029pp9z10",
+  "name": "Johns Hopkins University Applied Physics Laboratory",
+  "alternateName": [
+    "APL",
+    "JHU",
+    "JHU/APL",
+    "Johns Hopkins Applied Physics Laboratory"
+  ],
+  "url": "https://www.jhuapl.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4363964/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4363964/"
+      }
+    }
+  ],
+  "foundingDate": "1942",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.474430.0",
+      "url": "https://identifiers.org/grid:grid.474430.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406301170",
+      "url": "https://isni.org/isni/0000000406301170"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q249373",
+      "url": "https://www.wikidata.org/wiki/Q249373"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012314",
+      "url": "https://doi.org/10.13039/100012314"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "APL"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JHU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00za53h95",
+      "name": "Johns Hopkins University"
+    }
+  ]
+}

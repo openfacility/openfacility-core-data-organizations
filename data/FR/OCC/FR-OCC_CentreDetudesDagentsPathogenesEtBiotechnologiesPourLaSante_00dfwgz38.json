@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00dfwgz38",
+  "name": "Centre d’études d’agents Pathogènes et Biotechnologies Pour la Santé",
+  "alternateName": [
+    "CPBS"
+  ],
+  "url": "http://www.cpbs.cnrs.fr/?lang=fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992166/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992166/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463819.1",
+      "url": "https://identifiers.org/grid:grid.463819.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403839936",
+      "url": "https://isni.org/isni/0000000403839936"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CPBS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04hrs9369",
+      "name": "Délégation Languedoc Roussillon"
+    }
+  ]
+}

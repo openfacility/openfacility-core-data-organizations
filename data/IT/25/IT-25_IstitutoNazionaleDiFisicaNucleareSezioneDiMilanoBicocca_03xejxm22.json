@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03xejxm22",
+  "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Milano Bicocca",
+  "alternateName": [
+    "INFN-MIB",
+    "INFN Milano Bicocca",
+    "INFN Milano Bicocca Division",
+    "INFN Sezione di Milano",
+    "National Institute for Nuclear Physics, Milano Bicocca Division"
+  ],
+  "url": "https://www.mib.infn.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173435/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3173435/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470207.6",
+      "url": "https://identifiers.org/grid:grid.470207.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000483904143",
+      "url": "https://isni.org/isni/0000000483904143"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30265288",
+      "url": "https://www.wikidata.org/wiki/Q30265288"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INFN-MIB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005ta0471",
+      "name": "Istituto Nazionale di Fisica Nucleare"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fnmyb71",
+      "name": "Istituto Nazionale di Fisica Nucleare, Gruppo Collegato di Parma"
+    }
+  ]
+}

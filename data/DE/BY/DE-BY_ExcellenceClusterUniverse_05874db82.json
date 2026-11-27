@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05874db82",
+  "name": "Excellence Cluster Universe",
+  "alternateName": [
+    "Exzellenzcluster Universe"
+  ],
+  "url": "https://universe-cluster.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2922582/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2922582/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440930.a",
+      "url": "https://identifiers.org/grid:grid.440930.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30293660",
+      "url": "https://www.wikidata.org/wiki/Q30293660"
+    }
+  ]
+}

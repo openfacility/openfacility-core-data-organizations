@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03n15ch10",
+  "name": "CEA Paris-Saclay",
+  "alternateName": [
+    "Commissariat à l'Énergie Atomique et aux Énergies Alternatives centre de Paris-Saclay"
+  ],
+  "url": "https://www.cea.fr/paris-saclay",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3016078/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3016078/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457334.2",
+      "url": "https://identifiers.org/grid:grid.457334.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4393524",
+      "url": "https://www.wikidata.org/wiki/Q4393524"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04dy97z61",
+      "name": "Laboratoire Interactions, Dynamiques et Lasers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01fv25t22",
+      "name": "CEA Paris-Saclay - Etablissement de Saclay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ydb3330",
+      "name": "Synchrotron SOLEIL"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010j2gw05",
+      "name": "CEA Paris-Saclay - Etablissement de Fontenay-aux-roses"
+    }
+  ]
+}

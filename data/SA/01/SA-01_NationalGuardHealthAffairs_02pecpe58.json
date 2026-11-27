@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02pecpe58",
+  "name": "National Guard Health Affairs",
+  "alternateName": [
+    "NGHA",
+    "الشؤون الصحية بالحرس الوطني"
+  ],
+  "url": "https://mngha.med.sa/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/108410/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/108410/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416641.0",
+      "url": "https://identifiers.org/grid:grid.416641.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406072419",
+      "url": "https://isni.org/isni/0000000406072419"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q14956772",
+      "url": "https://www.wikidata.org/wiki/Q14956772"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011870",
+      "url": "https://doi.org/10.13039/501100011870"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NGHA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01v1wt982",
+      "name": "Imam Abdulrahman Al Faisal Hospital"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04pznsd21",
+  "name": "American University of Beirut",
+  "alternateName": [
+    "AUB",
+    "Université américaine de beyrouth",
+    "Բեյրութի ամերիկյան համալսարան",
+    "الجامعة الأميركية في بيروت"
+  ],
+  "url": "https://aub.edu.lb",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/276781/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/276781/"
+      }
+    }
+  ],
+  "foundingDate": "1866",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.22903.3a",
+      "url": "https://identifiers.org/grid:grid.22903.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369801",
+      "url": "https://isni.org/isni/0000000419369801"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q469482",
+      "url": "https://www.wikidata.org/wiki/Q469482"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007688",
+      "url": "https://doi.org/10.13039/100007688"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AUB"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05t3agv77",
+      "name": "American University of Beirut New York Office"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05x6psc41",
+      "name": "American University of Beirut – Mediterraneo"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02bsd9p69",
+  "name": "Centre de Physique Théorique",
+  "alternateName": [
+    "CPHT",
+    "Center of Theoretical Physics",
+    "UMR 7644",
+    "UMR7644"
+  ],
+  "url": "https://www.cpht.polytechnique.fr/?q=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988758/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988758/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469405.a",
+      "url": "https://identifiers.org/grid:grid.469405.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121659021",
+      "url": "https://isni.org/isni/0000000121659021"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16008925",
+      "url": "https://www.wikidata.org/wiki/Q16008925"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CPHT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00z54nq84",
+      "name": "Institut de Physique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hy3tk52",
+      "name": "École Polytechnique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03nyxmy82",
+  "name": "Sumitomo Chemical (Japan)",
+  "alternateName": [
+    "住友化学"
+  ],
+  "url": "http://www.sumitomo-chem.co.jp/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1913",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.459996.e",
+      "url": "https://identifiers.org/grid:grid.459996.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403762692",
+      "url": "https://isni.org/isni/0000000403762692"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q137803",
+      "url": "https://www.wikidata.org/wiki/Q137803"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017091",
+      "url": "https://doi.org/10.13039/100017091"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fjxe887",
+      "name": "Sumitomo Chemical (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bnfx215",
+      "name": "Sumitomo Chemical (United States)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rcyc510",
+      "name": "Sumitomo Chemical Australia"
+    }
+  ]
+}

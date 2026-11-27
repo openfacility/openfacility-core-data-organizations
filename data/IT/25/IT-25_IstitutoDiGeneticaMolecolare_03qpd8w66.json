@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03qpd8w66",
+  "name": "Istituto di Genetica Molecolare",
+  "alternateName": [
+    "IGM",
+    "Institute of Molecular Genetics Luigi Luca Cavalli-Sforza"
+  ],
+  "url": "http://www.igm.cnr.it/1/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171366/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3171366/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419479.6",
+      "url": "https://identifiers.org/grid:grid.419479.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417563627",
+      "url": "https://isni.org/isni/0000000417563627"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IGM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

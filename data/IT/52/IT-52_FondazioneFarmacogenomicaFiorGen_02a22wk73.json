@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02a22wk73",
+  "name": "Fondazione Farmacogenomica FiorGen",
+  "url": "http://www.fiorgen.net/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176959/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3176959/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.490756.9",
+      "url": "https://identifiers.org/grid:grid.490756.9"
+    }
+  ]
+}

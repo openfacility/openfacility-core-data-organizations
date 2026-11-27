@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05m2fqn25",
+  "name": "Chiang Mai University",
+  "alternateName": [
+    "CMU",
+    "มหาวิทยาลัยเชียงใหม่"
+  ],
+  "url": "https://www.cmu.ac.th/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1153671/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1153671/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7132.7",
+      "url": "https://identifiers.org/grid:grid.7132.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090397662",
+      "url": "https://isni.org/isni/0000000090397662"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1071609",
+      "url": "https://www.wikidata.org/wiki/Q1071609"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002842",
+      "url": "https://doi.org/10.13039/501100002842"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CMU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050519n85",
+      "name": "Postharvest Technology Innovation Center"
+    }
+  ]
+}

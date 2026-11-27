@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01m71fs94",
+  "name": "Dutch Polymer Institute",
+  "alternateName": [
+    "DPI"
+  ],
+  "url": "http://www.polymers.nl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2756253/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2756253/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.438012.c",
+      "url": "https://identifiers.org/grid:grid.438012.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000087186186",
+      "url": "https://isni.org/isni/0000000087186186"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100022861",
+      "url": "https://doi.org/10.13039/100022861"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DPI"
+    }
+  ]
+}

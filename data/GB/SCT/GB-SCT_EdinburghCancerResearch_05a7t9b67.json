@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05a7t9b67",
+  "name": "Edinburgh Cancer Research",
+  "alternateName": [
+    "ECRC",
+    "Cancer Research UK Edinburgh Centre",
+    "Edinburgh Cancer Research UK Centre",
+    "University of Edinburgh Cancer Research Centre"
+  ],
+  "url": "https://www.ed.ac.uk/cancer-centre",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2650225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2650225/"
+      }
+    }
+  ],
+  "foundingDate": "1979",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470904.e",
+      "url": "https://identifiers.org/grid:grid.470904.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404962805",
+      "url": "https://isni.org/isni/0000000404962805"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16974412",
+      "url": "https://www.wikidata.org/wiki/Q16974412"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ECRC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054225q67",
+      "name": "Cancer Research UK"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01nrxwf90",
+      "name": "University of Edinburgh"
+    }
+  ]
+}

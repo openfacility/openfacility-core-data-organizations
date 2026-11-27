@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05fdmhs75",
+  "name": "Institut National des Sciences de l'Archéologie et du Patrimoine",
+  "alternateName": [
+    "INSAP",
+    "National Institute of Archaeology and Heritage",
+    "المعهد الوطني لعلوم الآثار والتراث"
+  ],
+  "url": "https://insap.ac.ma",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2538475/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2538475/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.442310.0",
+      "url": "https://identifiers.org/grid:grid.442310.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30294158",
+      "url": "https://www.wikidata.org/wiki/Q30294158"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INSAP"
+    }
+  ]
+}

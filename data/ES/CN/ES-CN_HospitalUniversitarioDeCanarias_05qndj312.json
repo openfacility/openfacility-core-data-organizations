@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05qndj312",
+  "name": "Hospital Universitario de Canarias",
+  "alternateName": [
+    "University Hospital of the Canary Islands"
+  ],
+  "url": "http://www3.gobiernodecanarias.org/sanidad/scs/organica.jsp?idCarpeta=3da5f513-541b-11de-9665-998e1388f7ed",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2511174/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2511174/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411220.4",
+      "url": "https://identifiers.org/grid:grid.411220.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098269219",
+      "url": "https://isni.org/isni/0000000098269219"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5908655",
+      "url": "https://www.wikidata.org/wiki/Q5908655"
+    }
+  ]
+}

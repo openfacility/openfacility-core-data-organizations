@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043k3s342",
+  "name": "Centre de Vision Numérique",
+  "alternateName": [
+    "CVN",
+    "Digital Vision Center",
+    "Centre for Visual Computing"
+  ],
+  "url": "https://cvn.centralesupelec.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6446143/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6446143/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q109584455",
+      "url": "https://www.wikidata.org/wiki/Q109584455"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CVN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    }
+  ]
+}

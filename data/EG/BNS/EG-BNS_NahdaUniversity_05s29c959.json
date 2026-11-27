@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05s29c959",
+  "name": "Nahda University",
+  "alternateName": [
+    "NUB",
+    "جامعة النهضة"
+  ],
+  "url": "http://www.nahdauniversity.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/359173/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/359173/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.442628.e",
+      "url": "https://identifiers.org/grid:grid.442628.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405476200",
+      "url": "https://isni.org/isni/0000000405476200"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q12204463",
+      "url": "https://www.wikidata.org/wiki/Q12204463"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NUB"
+    }
+  ]
+}

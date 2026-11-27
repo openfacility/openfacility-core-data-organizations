@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05tdz6m39",
+  "name": "King Abdulaziz City for Science and Technology",
+  "alternateName": [
+    "KACST",
+    "SANCST",
+    "Saudi Arabian National Center for Science & Technology",
+    "مدينة الملك عبد العزيز للعلوم والتقنية"
+  ],
+  "url": "https://www.kacst.gov.sa",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/108410/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/108410/"
+      }
+    }
+  ],
+  "foundingDate": "1977",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452562.2",
+      "url": "https://identifiers.org/grid:grid.452562.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088086435",
+      "url": "https://isni.org/isni/0000000088086435"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6411201",
+      "url": "https://www.wikidata.org/wiki/Q6411201"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004919",
+      "url": "https://doi.org/10.13039/501100004919"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KACST"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SANCST"
+    }
+  ]
+}

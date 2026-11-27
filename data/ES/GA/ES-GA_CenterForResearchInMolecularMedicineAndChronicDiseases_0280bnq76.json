@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0280bnq76",
+  "name": "Center for Research in Molecular Medicine and Chronic Diseases",
+  "alternateName": [
+    "CiMUS",
+    "Centro singular de investigación de Galicia"
+  ],
+  "url": "https://www.usc.es/cimus/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3109642/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3109642/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507073.6",
+      "url": "https://identifiers.org/grid:grid.507073.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CiMUS"
+    }
+  ]
+}

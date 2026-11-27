@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01wcbdc92",
+  "name": "Taiyuan University of Science and Technology",
+  "alternateName": [
+    "TYUST",
+    "太原科技大学"
+  ],
+  "url": "https://www.tyust.edu.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1793511/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1793511/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440655.6",
+      "url": "https://identifiers.org/grid:grid.440655.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088422953",
+      "url": "https://isni.org/isni/0000000088422953"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7676659",
+      "url": "https://www.wikidata.org/wiki/Q7676659"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TYUST"
+    }
+  ]
+}

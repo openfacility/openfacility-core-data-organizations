@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0161q6d74",
+  "name": "Sinopec (China)",
+  "alternateName": [
+    "China Petroleum & Chemical Corporation",
+    "中国石油化工股份有限公司"
+  ],
+  "url": "http://www.sinopecgroup.com/group/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418531.a",
+      "url": "https://identifiers.org/grid:grid.418531.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417935814",
+      "url": "https://isni.org/isni/0000000417935814"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q831445",
+      "url": "https://www.wikidata.org/wiki/Q831445"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010824",
+      "url": "https://doi.org/10.13039/501100010824"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04mdtvp93",
+      "name": "Sinopec Research Institute of Petroleum Processing"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01c6ft524",
+      "name": "Sinopec Beijing Research Institute of Chemical Industry Co., Ltd. (China)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00f59ra89",
+      "name": "SINOPEC Petroleum Engineering Technology Research Institute (China)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014pxnb02",
+      "name": "Fushun Research Institute of Petroleum and Petrochemicals (China)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02chsfe33",
+      "name": "SINOPEC Geophysical Research Institute (China)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h1a0a57",
+      "name": "SINOPEC Exploration & Production Research Institute"
+    }
+  ]
+}

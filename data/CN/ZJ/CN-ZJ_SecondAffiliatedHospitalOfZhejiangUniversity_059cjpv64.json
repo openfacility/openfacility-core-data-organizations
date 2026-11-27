@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/059cjpv64",
+  "name": "Second Affiliated Hospital of Zhejiang University",
+  "alternateName": [
+    "SAHZU"
+  ],
+  "url": "http://en.z2hospital.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808926/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1808926/"
+      }
+    }
+  ],
+  "foundingDate": "1869",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412465.0",
+      "url": "https://identifiers.org/grid:grid.412465.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SAHZU"
+    }
+  ]
+}

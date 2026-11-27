@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/044790d95",
+  "name": "Sinai Health System",
+  "url": "https://www.sinaihealth.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6167865/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6167865/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.492573.e",
+      "url": "https://identifiers.org/grid:grid.492573.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000464776457",
+      "url": "https://isni.org/isni/0000000464776457"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q48865137",
+      "url": "https://www.wikidata.org/wiki/Q48865137"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zeqwe54",
+      "name": "Bridgepoint Active Healthcare"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05deks119",
+      "name": "Mount Sinai Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01m15fq98",
+      "name": "Science of Care Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ae16s85",
+      "name": "Tanenbaum Institute for Science in Sport"
+    }
+  ]
+}

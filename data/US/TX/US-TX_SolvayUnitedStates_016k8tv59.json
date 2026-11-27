@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016k8tv59",
+  "name": "Solvay (United States)",
+  "url": "http://www.solvay.us/en/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4699066/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4699066/"
+      }
+    }
+  ],
+  "foundingDate": "1863",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.455847.f",
+      "url": "https://identifiers.org/grid:grid.455847.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406262802",
+      "url": "https://isni.org/isni/0000000406262802"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30338661",
+      "url": "https://www.wikidata.org/wiki/Q30338661"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01g8djv19",
+      "name": "Solvay (Belgium)"
+    }
+  ]
+}

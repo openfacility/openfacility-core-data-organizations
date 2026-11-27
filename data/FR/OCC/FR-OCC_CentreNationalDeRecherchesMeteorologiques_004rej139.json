@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/004rej139",
+  "name": "Centre National de Recherches Météorologiques",
+  "alternateName": [
+    "CNRM",
+    "UMR 3589",
+    "UMR3589"
+  ],
+  "url": "http://www.cnrm.meteo.fr/?lang=fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2972315/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2972315/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423777.2",
+      "url": "https://identifiers.org/grid:grid.423777.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000102168454",
+      "url": "https://isni.org/isni/0000000102168454"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2945935",
+      "url": "https://www.wikidata.org/wiki/Q2945935"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020997",
+      "url": "https://doi.org/10.13039/100020997"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNRM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kdfz702",
+      "name": "Institut National des Sciences de l'Univers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0233st365",
+      "name": "Météo-France"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03q75vf28",
+  "name": "Toyota Physical and Chemical Research Institute",
+  "alternateName": [
+    "TPCRI",
+    "Toyota Riken",
+    "豊田理化学研究所設立"
+  ],
+  "url": "http://toyotariken.jp/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854376/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1854376/"
+      }
+    }
+  ],
+  "foundingDate": "1940",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470014.6",
+      "url": "https://identifiers.org/grid:grid.470014.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417692349",
+      "url": "https://isni.org/isni/0000000417692349"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010690",
+      "url": "https://doi.org/10.13039/501100010690"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TPCRI"
+    }
+  ]
+}

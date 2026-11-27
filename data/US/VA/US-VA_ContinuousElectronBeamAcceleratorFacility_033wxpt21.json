@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/033wxpt21",
+  "name": "Continuous Electron Beam Accelerator Facility",
+  "alternateName": [
+    "CEBAF",
+    "TJNAF CEBAF",
+    "Thomas Jefferson National Accelerator Facility Continuous Beam Accelerator Facility",
+    "U.S. Department of Energy Office of Science Thomas Jefferson National Accelerator Facility Continuous Beam Accelerator Facility",
+    "United States Department of Energy Office of Science Thomas Jefferson National Accelerator Facility Continuous Beam Accelerator Facility"
+  ],
+  "url": "https://www.jlab.org/accelerator",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4776024/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4776024/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012105142X",
+      "url": "https://isni.org/isni/000000012105142X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q123951817",
+      "url": "https://www.wikidata.org/wiki/Q123951817"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEBAF"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TJNAF CEBAF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vwzrd76",
+      "name": "Thomas Jefferson National Accelerator Facility"
+    }
+  ]
+}

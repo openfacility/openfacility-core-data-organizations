@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/037b1pp87",
+  "name": "Beijing University of Technology",
+  "alternateName": [
+    "Beijing Polytechnic University",
+    "Běijīng Gōngyè Dàxué",
+    "北京工业大学"
+  ],
+  "url": "https://www.bjut.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.28703.3e",
+      "url": "https://identifiers.org/grid:grid.28703.3e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090403743",
+      "url": "https://isni.org/isni/0000000090403743"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1674548",
+      "url": "https://www.wikidata.org/wiki/Q1674548"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003444",
+      "url": "https://doi.org/10.13039/501100003444"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s1sz824",
+      "name": "Beijing Institute of Big Data Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02b6kvy05",
+      "name": "National Engineering Laboratory for Advanced Municipal Wastewater Treatment and Reuse Technology"
+    }
+  ]
+}

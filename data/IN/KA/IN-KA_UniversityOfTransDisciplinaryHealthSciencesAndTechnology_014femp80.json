@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/014femp80",
+  "name": "University of Trans-Disciplinary Health Sciences and Technology",
+  "alternateName": [
+    "TDU",
+    "Institute of Trans-Disciplinary Health Sciences and Technology"
+  ],
+  "url": "http://tdu.edu.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1277333/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1277333/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.502290.c",
+      "url": "https://identifiers.org/grid:grid.502290.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000476493040",
+      "url": "https://isni.org/isni/0000000476493040"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q55614496",
+      "url": "https://www.wikidata.org/wiki/Q55614496"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TDU"
+    }
+  ]
+}

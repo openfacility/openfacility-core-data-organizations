@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01rxwr703",
+  "name": "Cultural Heritage Agency of Netherlands",
+  "alternateName": [
+    "Instituut Collectie Nederland"
+  ],
+  "url": "http://culturalheritageagency.nl/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759821/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2759821/"
+      }
+    }
+  ],
+  "foundingDate": "1875",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425697.b",
+      "url": "https://identifiers.org/grid:grid.425697.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107013603",
+      "url": "https://isni.org/isni/0000000107013603"
+    }
+  ]
+}

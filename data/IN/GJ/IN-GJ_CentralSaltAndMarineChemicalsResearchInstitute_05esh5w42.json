@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05esh5w42",
+  "name": "Central Salt and Marine Chemicals Research Institute",
+  "alternateName": [
+    "CSMCRI",
+    "Central Salt Research Institute"
+  ],
+  "url": "https://www.csmcri.res.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1276032/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1276032/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418372.b",
+      "url": "https://identifiers.org/grid:grid.418372.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012195555X",
+      "url": "https://isni.org/isni/000000012195555X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5061783",
+      "url": "https://www.wikidata.org/wiki/Q5061783"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022014",
+      "url": "https://doi.org/10.13039/501100022014"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CSMCRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021wm7p51",
+      "name": "Council of Scientific and Industrial Research"
+    }
+  ]
+}

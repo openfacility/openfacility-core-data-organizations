@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0496n3z90",
+  "name": "Akademia Tarnowska",
+  "alternateName": [
+    "AT",
+    "SHVS",
+    "Państwowa Wyższa Szkoła Zawodowa w Tarnowie",
+    "State Higher Vocational School in Tarnow",
+    "University of Applied Sciences in Tarnow"
+  ],
+  "url": "https://atar.edu.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/757026/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/757026/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.437165.2",
+      "url": "https://identifiers.org/grid:grid.437165.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095010295",
+      "url": "https://isni.org/isni/0000000095010295"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11815251",
+      "url": "https://www.wikidata.org/wiki/Q11815251"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AT"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SHVS"
+    }
+  ]
+}

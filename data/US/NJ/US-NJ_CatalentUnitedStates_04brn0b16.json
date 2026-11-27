@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04brn0b16",
+  "name": "Catalent (United States)",
+  "alternateName": [
+    "Catalent Biologics",
+    "Catalent Pharma Solutions"
+  ],
+  "url": "http://www.catalent.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5104755/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5104755/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.488047.7",
+      "url": "https://identifiers.org/grid:grid.488047.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404851785",
+      "url": "https://isni.org/isni/0000000404851785"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q19866242",
+      "url": "https://www.wikidata.org/wiki/Q19866242"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001eahy16",
+      "name": "Catalent (Belgium)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00em2ph88",
+      "name": "Catalent (United Kingdom)"
+    }
+  ]
+}

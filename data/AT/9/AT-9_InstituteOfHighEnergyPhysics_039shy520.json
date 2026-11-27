@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/039shy520",
+  "name": "Institute of High Energy Physics",
+  "alternateName": [
+    "HEPHY",
+    "Institut für Hochenergiephysik"
+  ],
+  "url": "https://www.oeaw.ac.at/en/hephy",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761369/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450258.e",
+      "url": "https://identifiers.org/grid:grid.450258.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406257405",
+      "url": "https://isni.org/isni/0000000406257405"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1563524",
+      "url": "https://www.wikidata.org/wiki/Q1563524"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HEPHY"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03anc3s24",
+      "name": "Austrian Academy of Sciences"
+    }
+  ]
+}

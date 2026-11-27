@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/000d53575",
+  "name": "Okazaki National Research Institutes",
+  "alternateName": [
+    "ONRI",
+    "岡崎国立共同研究機構"
+  ],
+  "url": "http://www.orion.ac.jp/index_e.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854376/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1854376/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420030.5",
+      "url": "https://identifiers.org/grid:grid.420030.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105778813",
+      "url": "https://isni.org/isni/0000000105778813"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007130",
+      "url": "https://doi.org/10.13039/501100007130"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ONRI"
+    }
+  ]
+}

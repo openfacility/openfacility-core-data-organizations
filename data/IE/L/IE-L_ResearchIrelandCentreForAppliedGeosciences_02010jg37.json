@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02010jg37",
+  "name": "Research Ireland Centre for Applied Geosciences",
+  "alternateName": [
+    "Irish Centre for Research in Applied Geosciences",
+    "iCRAG",
+    "iCRAG Centre"
+  ],
+  "url": "https://www.icrag-centre.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2964574/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2964574/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05m7pjf47",
+      "name": "University College Dublin"
+    }
+  ]
+}

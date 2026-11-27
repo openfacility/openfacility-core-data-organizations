@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/013fsnh78",
+  "name": "University of Waikato",
+  "alternateName": [
+    "Te Whare Wānanga o Waikato"
+  ],
+  "url": "https://www.waikato.ac.nz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2190324/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2190324/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.49481.30",
+      "url": "https://identifiers.org/grid:grid.49481.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404083579",
+      "url": "https://isni.org/isni/0000000404083579"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q606140",
+      "url": "https://www.wikidata.org/wiki/Q606140"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010061",
+      "url": "https://doi.org/10.13039/100010061"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05p61mv27",
+      "name": "The Dodd-Walls Centre for Photonic and Quantum Technologies"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03hwe2705",
+  "name": "UCSF Benioff Children's Hospital",
+  "url": "https://www.ucsfbenioffchildrens.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5378538/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5378538/"
+      }
+    }
+  ],
+  "foundingDate": "1912",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414016.6",
+      "url": "https://identifiers.org/grid:grid.414016.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404337727",
+      "url": "https://isni.org/isni/0000000404337727"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q17031376",
+      "url": "https://www.wikidata.org/wiki/Q17031376"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05msxaq47",
+  "name": "University of North Texas Health Science Center",
+  "alternateName": [
+    "UNTHSC",
+    "UNT Health",
+    "UNT Health Fort Worth",
+    "UNT Health Science Center",
+    "Centre des Sciences de Santé de l'Université du Texas du Nord"
+  ],
+  "url": "https://www.unthealth.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4691930/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4691930/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266871.c",
+      "url": "https://identifiers.org/grid:grid.266871.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097656057",
+      "url": "https://isni.org/isni/0000000097656057"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7895977",
+      "url": "https://www.wikidata.org/wiki/Q7895977"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017787",
+      "url": "https://doi.org/10.13039/100017787"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNTHSC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qbxj466",
+      "name": "University of North Texas System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cx85066",
+      "name": "John Peter Smith Hospital"
+    }
+  ]
+}

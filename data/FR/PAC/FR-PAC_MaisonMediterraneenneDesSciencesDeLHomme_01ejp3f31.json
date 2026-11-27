@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ejp3f31",
+  "name": "Maison méditerranéenne des sciences de l'Homme",
+  "alternateName": [
+    "MMSH",
+    "UAR 3125",
+    "UAR3125",
+    "USR 3125",
+    "USR3125"
+  ],
+  "url": "https://www.mmsh.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3038354/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3038354/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122983894",
+      "url": "https://isni.org/isni/0000000122983894"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3280224",
+      "url": "https://www.wikidata.org/wiki/Q3280224"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MMSH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035xkbk20",
+      "name": "Aix-Marseille Université"
+    }
+  ]
+}

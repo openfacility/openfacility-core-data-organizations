@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00t7c6f62",
+  "name": "Institute of Molecular Biology",
+  "alternateName": [
+    "IMB",
+    "Institute of Molecular Biology Roumen Tsanev",
+    "Институт по молекулярна биология"
+  ],
+  "url": "http://www.bio21.bas.bg/imb/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/727011/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/727011/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425038.8",
+      "url": "https://identifiers.org/grid:grid.425038.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x8hew03",
+      "name": "Bulgarian Academy of Sciences"
+    }
+  ]
+}

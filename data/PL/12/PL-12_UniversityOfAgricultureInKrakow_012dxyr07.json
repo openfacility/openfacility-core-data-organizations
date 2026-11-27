@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/012dxyr07",
+  "name": "University of Agriculture in Krakow",
+  "alternateName": [
+    "UAK",
+    "Agricultural University of Kraków",
+    "Uniwersytet Rolniczy w Krakowie",
+    "Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie"
+  ],
+  "url": "https://urk.edu.pl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3094802/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3094802/"
+      }
+    }
+  ],
+  "foundingDate": "1890",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410701.3",
+      "url": "https://identifiers.org/grid:grid.410701.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121507124",
+      "url": "https://isni.org/isni/0000000121507124"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1804769",
+      "url": "https://www.wikidata.org/wiki/Q1804769"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009615",
+      "url": "https://doi.org/10.13039/100009615"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAK"
+    }
+  ]
+}

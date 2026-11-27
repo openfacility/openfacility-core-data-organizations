@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003yb7p17",
+  "name": "Alcoa (United States)",
+  "alternateName": [
+    "Aluminum Company of America"
+  ],
+  "url": "https://www.alcoa.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5128581/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5128581/"
+      }
+    }
+  ],
+  "foundingDate": "1888",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466540.5",
+      "url": "https://identifiers.org/grid:grid.466540.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121978516",
+      "url": "https://isni.org/isni/0000000121978516"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q135325",
+      "url": "https://www.wikidata.org/wiki/Q135325"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100004346",
+      "url": "https://doi.org/10.13039/100004346"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03pqjm879",
+      "name": "Alcoa (Australia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tgakh12",
+      "name": "Alcoa (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zdhre16",
+      "name": "Alcoa (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01psj0w95",
+      "name": "Alcoa (Norway)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04y2v5q05",
+      "name": "Alcoa (United Kingdom)"
+    }
+  ]
+}

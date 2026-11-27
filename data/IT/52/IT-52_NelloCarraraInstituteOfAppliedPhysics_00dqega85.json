@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00dqega85",
+  "name": "Nello Carrara Institute of Applied Physics",
+  "alternateName": [
+    "IFAC",
+    "Microwave Centre",
+    "Istituto di Fisica Applicata Nello Carrara"
+  ],
+  "url": "http://www.ifac.cnr.it/index.php?lang=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3166601/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3166601/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466837.8",
+      "url": "https://identifiers.org/grid:grid.466837.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403714199",
+      "url": "https://isni.org/isni/0000000403714199"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFAC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04bd6je18",
+  "name": "Taylor and Francis (United Kingdom)",
+  "alternateName": [
+    "T&F",
+    "Taylor & Francis",
+    "Taylor and Francis"
+  ],
+  "url": "https://www.tandfonline.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657780/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2657780/"
+      }
+    }
+  ],
+  "foundingDate": "1852",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011498060X",
+      "url": "https://isni.org/isni/000000011498060X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q880582",
+      "url": "https://www.wikidata.org/wiki/Q880582"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "T&F"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053mfvp43",
+      "name": "Informa (United Kingdom)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00c7rx184",
+      "name": "Routledge (United Kingdom)"
+    }
+  ]
+}

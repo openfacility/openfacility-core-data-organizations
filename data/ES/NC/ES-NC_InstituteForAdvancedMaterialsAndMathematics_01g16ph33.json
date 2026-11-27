@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01g16ph33",
+  "name": "Institute for Advanced Materials and Mathematics",
+  "alternateName": [
+    "INAMAT",
+    "INAMAT2",
+    "Institute for Advanced Materials",
+    "Instituto de Materiales Avanzados",
+    "Instituto de Materiales Avanzados y Matemáticas",
+    "Material Aurreratuetarako eta Matematikarako Institutua"
+  ],
+  "url": "https://www.unavarra.es/sites/research-institutes/inamat2.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3114472/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3114472/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121707169",
+      "url": "https://isni.org/isni/0000000121707169"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q20016892",
+      "url": "https://www.wikidata.org/wiki/Q20016892"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022490",
+      "url": "https://doi.org/10.13039/501100022490"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INAMAT"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INAMAT2"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02z0cah89",
+      "name": "Universidad Pública de Navarra (UPNA)"
+    }
+  ]
+}

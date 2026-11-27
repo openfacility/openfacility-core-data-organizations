@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04xv01a59",
+  "name": "The Pirbright Institute",
+  "alternateName": [
+    "Institute for Animal Health"
+  ],
+  "url": "https://www.pirbright.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2633709/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2633709/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.63622.33",
+      "url": "https://identifiers.org/grid:grid.63622.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403887540",
+      "url": "https://isni.org/isni/0000000403887540"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6039151",
+      "url": "https://www.wikidata.org/wiki/Q6039151"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000870",
+      "url": "https://doi.org/10.13039/501100000870"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cwqg982",
+      "name": "Biotechnology and Biological Sciences Research Council"
+    }
+  ]
+}

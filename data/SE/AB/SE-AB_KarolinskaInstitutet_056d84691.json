@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/056d84691",
+  "name": "Karolinska Institutet",
+  "alternateName": [
+    "KI",
+    "Karolinska Institute",
+    "Royal Caroline Institute",
+    "Karoliininen instituutti"
+  ],
+  "url": "https://ki.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673730/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673730/"
+      }
+    }
+  ],
+  "foundingDate": "1810",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4714.6",
+      "url": "https://identifiers.org/grid:grid.4714.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370626",
+      "url": "https://isni.org/isni/0000000419370626"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q219564",
+      "url": "https://www.wikidata.org/wiki/Q219564"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004047",
+      "url": "https://doi.org/10.13039/501100004047"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01pgex273",
+      "name": "Integrated Cardio Metabolic Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03j0jxk49",
+      "name": "Ming Wai Lau Centre for Reparative Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00dgqhm63",
+      "name": "Center for Innovative Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hm9kt34",
+      "name": "Danderyds sjukhus"
+    }
+  ]
+}

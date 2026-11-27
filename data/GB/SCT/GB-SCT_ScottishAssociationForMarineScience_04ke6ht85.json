@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ke6ht85",
+  "name": "Scottish Association For Marine Science",
+  "alternateName": [
+    "SAMS"
+  ],
+  "url": "https://www.sams.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2641108/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2641108/"
+      }
+    }
+  ],
+  "foundingDate": "1884",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410415.5",
+      "url": "https://identifiers.org/grid:grid.410415.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093884992",
+      "url": "https://isni.org/isni/0000000093884992"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7437625",
+      "url": "https://www.wikidata.org/wiki/Q7437625"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020308",
+      "url": "https://doi.org/10.13039/100020308"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SAMS"
+    }
+  ]
+}

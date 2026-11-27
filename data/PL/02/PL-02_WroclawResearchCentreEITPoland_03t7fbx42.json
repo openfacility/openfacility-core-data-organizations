@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03t7fbx42",
+  "name": "Wroclaw Research Centre EIT+ (Poland)",
+  "url": "http://www.eitplus.pl/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3081368/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3081368/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426430.7",
+      "url": "https://identifiers.org/grid:grid.426430.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446891523",
+      "url": "https://isni.org/isni/0000000446891523"
+    }
+  ]
+}

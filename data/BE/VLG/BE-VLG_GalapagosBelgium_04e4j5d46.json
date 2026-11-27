@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04e4j5d46",
+  "name": "Galapagos (Belgium)",
+  "alternateName": [
+    "Galapagos Genomics"
+  ],
+  "url": "http://www.glpg.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2791537/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2791537/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.476376.7",
+      "url": "https://identifiers.org/grid:grid.476376.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406033591",
+      "url": "https://isni.org/isni/0000000406033591"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q19903276",
+      "url": "https://www.wikidata.org/wiki/Q19903276"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019832",
+      "url": "https://doi.org/10.13039/100019832"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02srvrw14",
+      "name": "Galapagos (Croatia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023bt3h76",
+      "name": "Galapagos (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04e7m9p55",
+      "name": "Galapagos (Netherlands)"
+    }
+  ]
+}

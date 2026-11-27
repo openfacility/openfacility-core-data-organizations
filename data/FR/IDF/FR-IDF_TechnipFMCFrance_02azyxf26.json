@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02azyxf26",
+  "name": "TechnipFMC (France)",
+  "url": "https://www.technipfmc.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.433571.7",
+      "url": "https://identifiers.org/grid:grid.433571.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106599067",
+      "url": "https://isni.org/isni/0000000106599067"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1598474",
+      "url": "https://www.wikidata.org/wiki/Q1598474"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03eydf751",
+      "name": "TechnipFMC (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01g4ze844",
+      "name": "TechnipFMC (Italy)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04y0g6r28",
+      "name": "TechnipFMC (Norway)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038ajj330",
+      "name": "TechnipFMC (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03td08d28",
+      "name": "TechnipFMC (United States)"
+    }
+  ]
+}

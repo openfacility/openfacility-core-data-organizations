@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05q92br09",
+  "name": "Jeonbuk National University",
+  "alternateName": [
+    "CBNU",
+    "Chonbuk National University",
+    "Jeonbuk Daehakgyo",
+    "전북대학교"
+  ],
+  "url": "https://www.jbnu.ac.kr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1845457/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1845457/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411545.0",
+      "url": "https://identifiers.org/grid:grid.411545.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404704320",
+      "url": "https://isni.org/isni/0000000404704320"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q623851",
+      "url": "https://www.wikidata.org/wiki/Q623851"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015499",
+      "url": "https://doi.org/10.13039/501100015499"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CBNU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03by16w37",
+      "name": "Jeonbuk National University Hospital"
+    }
+  ]
+}

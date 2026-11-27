@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04056ja87",
+  "name": "Technological Educational Institute of Thessaly",
+  "alternateName": [
+    "TEILAR",
+    "TEI of Thessaly",
+    "Technological Educational Institute of Larisa",
+    "Technologikó Ekpaideutikó Idryma",
+    "Τεχνολογικό Εκπαιδευτικό Ίδρυμα Λάρισας"
+  ],
+  "url": "http://www.teilar.gr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/258576/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/258576/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462916.e",
+      "url": "https://identifiers.org/grid:grid.462916.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7692471",
+      "url": "https://www.wikidata.org/wiki/Q7692471"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TEILAR"
+    }
+  ]
+}

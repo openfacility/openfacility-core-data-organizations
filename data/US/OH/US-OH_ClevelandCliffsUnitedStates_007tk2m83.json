@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/007tk2m83",
+  "name": "Cleveland-Cliffs (United States)",
+  "url": "http://www.clevelandcliffs.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5150529/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5150529/"
+      }
+    }
+  ],
+  "foundingDate": "1846",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.487524.8",
+      "url": "https://identifiers.org/grid:grid.487524.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099700584",
+      "url": "https://isni.org/isni/0000000099700584"
+    }
+  ]
+}

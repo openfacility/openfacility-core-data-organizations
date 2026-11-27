@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/031sp1p50",
+  "name": "Forest Products Laboratory",
+  "alternateName": [
+    "FPL"
+  ],
+  "url": "https://www.fpl.fs.usda.gov",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5261457/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5261457/"
+      }
+    }
+  ],
+  "foundingDate": "1910",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.497405.b",
+      "url": "https://identifiers.org/grid:grid.497405.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121881781",
+      "url": "https://isni.org/isni/0000000121881781"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006960",
+      "url": "https://doi.org/10.13039/100006960"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FPL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03zmjc935",
+      "name": "US Forest Service"
+    }
+  ]
+}

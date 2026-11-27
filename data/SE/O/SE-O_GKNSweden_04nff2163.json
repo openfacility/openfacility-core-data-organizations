@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04nff2163",
+  "name": "GKN (Sweden)",
+  "alternateName": [
+    "Guest, Keen and Nettlefolds"
+  ],
+  "url": "https://www.gkn.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2667303/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2667303/"
+      }
+    }
+  ],
+  "foundingDate": "1759",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425085.e",
+      "url": "https://identifiers.org/grid:grid.425085.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446619116",
+      "url": "https://isni.org/isni/0000000446619116"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q56582927",
+      "url": "https://www.wikidata.org/wiki/Q56582927"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04609ps55",
+      "name": "GKN (United Kingdom)"
+    }
+  ]
+}

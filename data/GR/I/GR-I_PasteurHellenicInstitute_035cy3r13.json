@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035cy3r13",
+  "name": "Pasteur Hellenic Institute",
+  "alternateName": [
+    "HPI"
+  ],
+  "url": "http://www.pasteur.gr/?lang=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/264371/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/264371/"
+      }
+    }
+  ],
+  "foundingDate": "1920",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418497.7",
+      "url": "https://identifiers.org/grid:grid.418497.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HPI"
+    }
+  ]
+}

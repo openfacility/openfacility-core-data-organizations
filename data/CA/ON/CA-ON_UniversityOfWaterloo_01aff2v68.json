@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01aff2v68",
+  "name": "University of Waterloo",
+  "alternateName": [
+    "UW",
+    "UWaterloo",
+    "Université de waterloo"
+  ],
+  "url": "https://uwaterloo.ca/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6176823/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6176823/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.46078.3d",
+      "url": "https://identifiers.org/grid:grid.46078.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000086441405",
+      "url": "https://isni.org/isni/0000000086441405"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1049470",
+      "url": "https://www.wikidata.org/wiki/Q1049470"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004490",
+      "url": "https://doi.org/10.13039/501100004490"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UW"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01sqgq073",
+      "name": "Future Cities Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04yw1gz79",
+      "name": "International Tobacco Control Policy Evaluation Project"
+    }
+  ]
+}

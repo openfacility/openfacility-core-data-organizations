@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jfa8730",
+  "name": "Chevron (United States)",
+  "url": "http://www.chevron.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5392593/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5392593/"
+      }
+    }
+  ],
+  "foundingDate": "1879",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450626.3",
+      "url": "https://identifiers.org/grid:grid.450626.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405998199",
+      "url": "https://isni.org/isni/0000000405998199"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q319642",
+      "url": "https://www.wikidata.org/wiki/Q319642"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100004366",
+      "url": "https://doi.org/10.13039/100004366"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0324q6b35",
+      "name": "Chevron (Australia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020r9sg22",
+      "name": "Chevron (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045g15j06",
+      "name": "Chevron (China)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053k40h13",
+      "name": "Chevron (Netherlands)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pvegc36",
+      "name": "Chevron (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05w5shm69",
+      "name": "Chevron Phillips Chemical (United States)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048v1db90",
+      "name": "Chevron Brasil Upstream Frade (Brazil)"
+    }
+  ]
+}

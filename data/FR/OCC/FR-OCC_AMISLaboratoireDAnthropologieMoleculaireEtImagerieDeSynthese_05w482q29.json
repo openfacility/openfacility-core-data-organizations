@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05w482q29",
+  "name": "AMIS - Laboratoire d'anthropologie moléculaire et imagerie de synthèse",
+  "alternateName": [
+    "AMIS",
+    "Laboratoire d'anthropologie moléculaire et imagerie de synthèse",
+    "Laboratory of Molecular Anthropology and Image Synthesis"
+  ],
+  "url": "http://amis.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2972315/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2972315/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464152.0",
+      "url": "https://identifiers.org/grid:grid.464152.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AMIS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q76b368",
+      "name": "Institut Écologie et Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02v6kpv12",
+      "name": "Université Toulouse III - Paul Sabatier"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

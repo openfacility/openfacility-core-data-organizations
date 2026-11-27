@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gzbav43",
+  "name": "Amirkabir University of Technology",
+  "alternateName": [
+    "AUT",
+    "Tehran Polytechnic",
+    "دانشگاه صنعتی امیرکبیر"
+  ],
+  "url": "http://aut.ac.ir/www/aut/main/?l=3",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/112931/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/112931/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411368.9",
+      "url": "https://identifiers.org/grid:grid.411368.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406116995",
+      "url": "https://isni.org/isni/0000000406116995"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4746780",
+      "url": "https://www.wikidata.org/wiki/Q4746780"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002725",
+      "url": "https://doi.org/10.13039/501100002725"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AUT"
+    }
+  ]
+}

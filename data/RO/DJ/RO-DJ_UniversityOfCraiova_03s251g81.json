@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03s251g81",
+  "name": "University of Craiova",
+  "alternateName": [
+    "Universitatea din Craiova"
+  ],
+  "url": "http://www.ucv.ro/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/680332/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/680332/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413091.e",
+      "url": "https://identifiers.org/grid:grid.413091.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122909803",
+      "url": "https://isni.org/isni/0000000122909803"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q494096",
+      "url": "https://www.wikidata.org/wiki/Q494096"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0058xhs49",
+      "name": "Constantin Brâncuși University of Targu Jiu"
+    }
+  ]
+}

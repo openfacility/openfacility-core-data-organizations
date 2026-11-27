@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/018zpxs61",
+  "name": "Kazimierz Wielki University in Bydgoszcz",
+  "alternateName": [
+    "UKW",
+    "Casimir the Great University",
+    "Uniwersytet Kazimierza Wielkiego w Bydgoszczy",
+    "Uniwersytet Kazimierza Wielkiego"
+  ],
+  "url": "https://ukw.edu.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3102014/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3102014/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412085.a",
+      "url": "https://identifiers.org/grid:grid.412085.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110136065",
+      "url": "https://isni.org/isni/0000000110136065"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1737513",
+      "url": "https://www.wikidata.org/wiki/Q1737513"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004064",
+      "url": "https://doi.org/10.13039/501100004064"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UKW"
+    }
+  ]
+}

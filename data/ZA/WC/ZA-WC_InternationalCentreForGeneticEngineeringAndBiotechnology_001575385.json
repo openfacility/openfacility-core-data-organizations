@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001575385",
+  "name": "International Centre for Genetic Engineering and Biotechnology",
+  "alternateName": [
+    "ICGEB"
+  ],
+  "url": "https://www.icgeb.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3369157/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3369157/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.443877.b",
+      "url": "https://identifiers.org/grid:grid.443877.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30294598",
+      "url": "https://www.wikidata.org/wiki/Q30294598"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043bgf219",
+      "name": "International Centre for Genetic Engineering and Biotechnology"
+    }
+  ]
+}

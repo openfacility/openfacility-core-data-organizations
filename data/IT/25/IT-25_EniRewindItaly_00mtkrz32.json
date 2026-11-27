@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00mtkrz32",
+  "name": "Eni Rewind (Italy)",
+  "alternateName": [
+    "Eni Rewind S.p.A.",
+    "EniChem",
+    "Syndial S.p.A."
+  ],
+  "url": "https://www.enirewind.com/en-IT/home.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6537131/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6537131/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031496",
+      "url": "https://doi.org/10.13039/100031496"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0124gwh94",
+  "name": "AgResearch",
+  "url": "https://www.agresearch.co.nz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2188371/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2190324/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2190324/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417738.e",
+      "url": "https://identifiers.org/grid:grid.417738.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121105328",
+      "url": "https://isni.org/isni/0000000121105328"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q389704",
+      "url": "https://www.wikidata.org/wiki/Q389704"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007608",
+      "url": "https://doi.org/10.13039/100007608"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03j13xx78",
+      "name": "Bioeconomy Science Institute"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053336823",
+      "name": "Riddet Institute"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00kybxq39",
+  "name": "Université de Sherbrooke",
+  "alternateName": [
+    "UdeS",
+    "Sherbrooke University"
+  ],
+  "url": "https://www.usherbrooke.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6146143/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6146143/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.86715.3d",
+      "url": "https://identifiers.org/grid:grid.86715.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121610033",
+      "url": "https://isni.org/isni/0000000121610033"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2579532",
+      "url": "https://www.wikidata.org/wiki/Q2579532"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009874",
+      "url": "https://doi.org/10.13039/100009874"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UdeS"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02p2zte22",
+      "name": "Centre de recherche Charles-Le Moyne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hh81985",
+      "name": "Institut de pharmacologie de Sherbrooke"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04140qr77",
+      "name": "Institut quantique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04m2syz25",
+      "name": "Institut de recherche sur le cancer de l'Université de Sherbrooke"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vkzdt31",
+      "name": "Institut interdisciplinaire d'innovation technologique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04pz21y17",
+      "name": "Laboratoire Frontières Quantiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bpsk167",
+      "name": "Centre de recherche sur le vieillissement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035mzgj23",
+      "name": "TransferTech Sherbrooke"
+    }
+  ]
+}

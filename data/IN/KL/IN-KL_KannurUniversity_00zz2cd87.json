@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00zz2cd87",
+  "name": "Kannur University",
+  "alternateName": [
+    "കണ്ണൂർ സർവ്വകലാശാല"
+  ],
+  "url": "http://www.kannuruniversity.ac.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1274987/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1274987/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.444523.0",
+      "url": "https://identifiers.org/grid:grid.444523.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088113173",
+      "url": "https://isni.org/isni/0000000088113173"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6364161",
+      "url": "https://www.wikidata.org/wiki/Q6364161"
+    }
+  ]
+}

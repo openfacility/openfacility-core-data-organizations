@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01dgn5344",
+  "name": "Rider University",
+  "alternateName": [
+    "Universidad Rider",
+    "Université de rider"
+  ],
+  "url": "https://www.rider.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5100356/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5100356/"
+      }
+    }
+  ],
+  "foundingDate": "1865",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.262557.1",
+      "url": "https://identifiers.org/grid:grid.262557.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106838240",
+      "url": "https://isni.org/isni/0000000106838240"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551664",
+      "url": "https://www.wikidata.org/wiki/Q3551664"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03frj4r98",
+  "name": "Japan Advanced Institute of Science and Technology",
+  "alternateName": [
+    "JAIST",
+    "Hokuriku Sentan Kagaku Gijutsu Daigakuin Daigaku",
+    "北陸先端科学技術大学院大学"
+  ],
+  "url": "https://jaist.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7467882/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7467882/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.444515.5",
+      "url": "https://identifiers.org/grid:grid.444515.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417622236",
+      "url": "https://isni.org/isni/0000000417622236"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q845138",
+      "url": "https://www.wikidata.org/wiki/Q845138"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016643",
+      "url": "https://doi.org/10.13039/100016643"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JAIST"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00g30e956",
+  "name": "Universität Hamburg",
+  "alternateName": [
+    "UHH",
+    "Hamburg University",
+    "University of Hamburg"
+  ],
+  "url": "https://www.uni-hamburg.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2911298/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2911298/"
+      }
+    }
+  ],
+  "foundingDate": "1919",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9026.d",
+      "url": "https://identifiers.org/grid:grid.9026.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122872617",
+      "url": "https://isni.org/isni/0000000122872617"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q156725",
+      "url": "https://www.wikidata.org/wiki/Q156725"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005711",
+      "url": "https://doi.org/10.13039/501100005711"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UHH"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fme8709",
+      "name": "Center for Free-Electron Laser Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zgy1s35",
+      "name": "University Medical Center Hamburg-Eppendorf"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0149pv473",
+      "name": "Hamburg Centre for Ultrafast Imaging"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017xf2h35",
+      "name": "Forschungsstelle für Zeitgeschichte in Hamburg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fhwda97",
+      "name": "Centre for Structural Systems Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ezyhx94",
+      "name": "International Max Planck Research School on Earth System Modelling"
+    }
+  ]
+}

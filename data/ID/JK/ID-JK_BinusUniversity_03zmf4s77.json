@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03zmf4s77",
+  "name": "Binus University",
+  "alternateName": [
+    "Bina Nusantara University",
+    "Universitas Bina Nusantara"
+  ],
+  "url": "http://binus.ac.id/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1642911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1642911/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440753.1",
+      "url": "https://identifiers.org/grid:grid.440753.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406446185",
+      "url": "https://isni.org/isni/0000000406446185"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3267815",
+      "url": "https://www.wikidata.org/wiki/Q3267815"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005034",
+      "url": "https://doi.org/10.13039/501100005034"
+    }
+  ]
+}

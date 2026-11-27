@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03s4khd80",
+  "name": "Cliniques Universitaires Saint-Luc",
+  "alternateName": [
+    "Universitair ziekenhuis Sint-Lambrechts-Woluwe"
+  ],
+  "url": "http://www.saintluc.be/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2800866/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.48769.34",
+      "url": "https://identifiers.org/grid:grid.48769.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404616320",
+      "url": "https://isni.org/isni/0000000404616320"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2979314",
+      "url": "https://www.wikidata.org/wiki/Q2979314"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005042",
+      "url": "https://doi.org/10.13039/501100005042"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021354321",
+      "name": "Fondation Saint-Luc"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04hdhz511",
+  "name": "Pierre Fabre (France)",
+  "alternateName": [
+    "Laboratoires Pierre Fabre"
+  ],
+  "url": "http://www.pierre-fabre.com/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417944.b",
+      "url": "https://identifiers.org/grid:grid.417944.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121889169",
+      "url": "https://isni.org/isni/0000000121889169"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q626597",
+      "url": "https://www.wikidata.org/wiki/Q626597"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100013226",
+      "url": "https://doi.org/10.13039/100013226"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03gd99e09",
+      "name": "Center of Immunology Pierre Fabre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039p01270",
+      "name": "Laboratoire de Biodiversité et Biotechnologies Microbiennes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05nk54s89",
+      "name": "Laboratoire d'Océanographie Microbienne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041710805",
+      "name": "Pierre Fabre (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01smjaq87",
+      "name": "Pierre Fabre (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hhrtn83",
+      "name": "Pierre Fabre (Portugal)"
+    }
+  ]
+}

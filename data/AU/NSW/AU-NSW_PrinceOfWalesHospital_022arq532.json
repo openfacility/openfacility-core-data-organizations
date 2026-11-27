@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022arq532",
+  "name": "Prince of Wales Hospital",
+  "url": "http://www.seslhd.health.nsw.gov.au/POWH/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2147714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2147714/"
+      }
+    }
+  ],
+  "foundingDate": "1852",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.415193.b",
+      "url": "https://identifiers.org/grid:grid.415193.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7244388",
+      "url": "https://www.wikidata.org/wiki/Q7244388"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03f8bz564",
+  "name": "Technical University of Crete",
+  "alternateName": [
+    "TUC",
+    "Université technique de crète",
+    "Πολυτεχνείο Κρήτης"
+  ],
+  "url": "https://www.tuc.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/260114/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/260114/"
+      }
+    }
+  ],
+  "foundingDate": "1977",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6809.7",
+      "url": "https://identifiers.org/grid:grid.6809.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406223117",
+      "url": "https://isni.org/isni/0000000406223117"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1974562",
+      "url": "https://www.wikidata.org/wiki/Q1974562"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TUC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ve2vg23",
+      "name": "FORTH Institute of Petroleum Research"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ceheh96",
+  "name": "Qufu Normal University",
+  "alternateName": [
+    "Qūfù Shīfàn Dàxué",
+    "曲阜师范大学"
+  ],
+  "url": "https://www.qfnu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1797333/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1797333/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412638.a",
+      "url": "https://identifiers.org/grid:grid.412638.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000102278151",
+      "url": "https://isni.org/isni/0000000102278151"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3332415",
+      "url": "https://www.wikidata.org/wiki/Q3332415"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016087",
+      "url": "https://doi.org/10.13039/100016087"
+    }
+  ]
+}

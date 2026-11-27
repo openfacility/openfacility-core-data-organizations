@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00rd81916",
+  "name": "Laboratoire Interdisciplinaire des Sciences du Numérique",
+  "alternateName": [
+    "LISN",
+    "UMR 9015",
+    "UMR9015"
+  ],
+  "url": "https://www.lisn.upsaclay.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3016078/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3016078/"
+      }
+    }
+  ],
+  "foundingDate": "2021",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q109620676",
+      "url": "https://www.wikidata.org/wiki/Q109620676"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LISN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01z2f0n71",
+      "name": "AVIZ: Analyse et visualisation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037zfay27",
+      "name": "EX-SITU: Interaction Située Extrême"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jy6y646",
+      "name": "ILDA: Interacting with Large Data"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/031y5kf09",
+      "name": "TAU: IA : vers des problèmes mieux posés"
+    }
+  ]
+}

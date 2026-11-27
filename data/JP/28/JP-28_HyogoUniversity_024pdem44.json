@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/024pdem44",
+  "name": "Hyogo University",
+  "alternateName": [
+    "Hyōgo daigaku",
+    "兵庫大学"
+  ],
+  "url": "https://www.hyogo-dai.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1860704/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1860704/"
+      }
+    }
+  ],
+  "foundingDate": "1921",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462295.e",
+      "url": "https://identifiers.org/grid:grid.462295.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403709568",
+      "url": "https://isni.org/isni/0000000403709568"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1641740",
+      "url": "https://www.wikidata.org/wiki/Q1641740"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00f4mz521",
+  "name": "Institute of Strength Physics and Materials Science",
+  "alternateName": [
+    "ISPMS SB RAS",
+    "Federal State Institution of Science Institute of Strength Physics and Materials Science, Siberian Branch of the Russian Academy of Sciences",
+    "Институт физики прочности и материаловедения СО РАН"
+  ],
+  "url": "http://www.ispms.ru/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1489425/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1489425/"
+      }
+    }
+  ],
+  "foundingDate": "1984",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.467103.7",
+      "url": "https://identifiers.org/grid:grid.467103.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100948940",
+      "url": "https://isni.org/isni/0000000100948940"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISPMS SB RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kknxr83",
+      "name": "Department of Energy, Engineering, Mechanics and Control Processes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02frkq021",
+      "name": "Siberian Branch of the Russian Academy of Sciences"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0560q5470",
+  "name": "Rosatom (Russia)",
+  "alternateName": [
+    "Rosatom State Atomic Energy Corporation",
+    "Росатом"
+  ],
+  "url": "http://www.rosatom.ru/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426132.0",
+      "url": "https://identifiers.org/grid:grid.426132.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404715062",
+      "url": "https://isni.org/isni/0000000404715062"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q514140",
+      "url": "https://www.wikidata.org/wiki/Q514140"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008687",
+      "url": "https://doi.org/10.13039/501100008687"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01kp4cp54",
+      "name": "All Russia Research Institute of Automatics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qb33m26",
+      "name": "Research Institute of Scientific Research and Production Association"
+    }
+  ]
+}

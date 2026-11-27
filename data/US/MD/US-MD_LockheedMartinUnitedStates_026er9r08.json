@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/026er9r08",
+  "name": "Lockheed Martin (United States)",
+  "url": "https://www.lockheedmartin.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4348599/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4348599/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419474.b",
+      "url": "https://identifiers.org/grid:grid.419474.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000096883311",
+      "url": "https://isni.org/isni/0000000096883311"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7240",
+      "url": "https://www.wikidata.org/wiki/Q7240"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100002186",
+      "url": "https://doi.org/10.13039/100002186"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/016rz1a24",
+      "name": "Lockheed Martin (Australia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rs6n938",
+      "name": "Lockheed Martin (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gnhjw76",
+      "name": "Lockheed Martin (United Kingdom)"
+    }
+  ]
+}

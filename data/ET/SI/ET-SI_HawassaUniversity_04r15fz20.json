@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04r15fz20",
+  "name": "Hawassa University",
+  "alternateName": [
+    "HWU",
+    "Debub University",
+    "ሀዋሳ ዩኒቨርስቲ"
+  ],
+  "url": "https://hu.edu.et/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/343137/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/343137/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.192268.6",
+      "url": "https://identifiers.org/grid:grid.192268.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089532273",
+      "url": "https://isni.org/isni/0000000089532273"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5684692",
+      "url": "https://www.wikidata.org/wiki/Q5684692"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009698",
+      "url": "https://doi.org/10.13039/501100009698"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HWU"
+    }
+  ]
+}

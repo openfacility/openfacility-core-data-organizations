@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03m0zs870",
+  "name": "Institut Cellule Souche et Cerveau",
+  "alternateName": [
+    "SBRI",
+    "U 1208",
+    "U 846",
+    "U1208",
+    "U846",
+    "UMR 1361",
+    "UMR1361",
+    "UMRS 846",
+    "UMRS846",
+    "UMR_S 846",
+    "USC 1361",
+    "USC1361",
+    "Stem-Cell and Brain Research Institute"
+  ],
+  "url": "https://sbri.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3029931/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3029931/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462100.1",
+      "url": "https://identifiers.org/grid:grid.462100.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040618009X",
+      "url": "https://isni.org/isni/000000040618009X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30261381",
+      "url": "https://www.wikidata.org/wiki/Q30261381"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SBRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029brtt94",
+      "name": "Lyon 1 Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    }
+  ]
+}

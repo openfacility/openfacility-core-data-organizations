@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wx1mx58",
+  "name": "Maison des Sciences de l'Homme Mondes",
+  "alternateName": [
+    "MSH Mondes",
+    "UAR 3225",
+    "UAR3225",
+    "UMR 7041",
+    "UMR7041",
+    "Maison Archéologie & Ethnologie"
+  ],
+  "url": "https://www.mshmondes.cnrs.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990970/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2990970/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419371434",
+      "url": "https://isni.org/isni/0000000419371434"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3278957",
+      "url": "https://www.wikidata.org/wiki/Q3278957"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013bkhk48",
+      "name": "Université Paris Nanterre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/002t25c44",
+      "name": "Université Paris 1 Panthéon-Sorbonne"
+    }
+  ]
+}

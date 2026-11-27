@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0291jbz11",
+  "name": "Santé de la Vigne et Qualité du Vin",
+  "alternateName": [
+    "SVQV",
+    "UMRA 1131",
+    "UMR_A 1131",
+    "Grapevine Health and Wine Quality"
+  ],
+  "url": "https://eng-svqv.colmar.hub.inrae.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3024297/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3024297/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462278.d",
+      "url": "https://identifiers.org/grid:grid.462278.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30261415",
+      "url": "https://www.wikidata.org/wiki/Q30261415"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SVQV"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pg6eq24",
+      "name": "Université de Strasbourg"
+    }
+  ]
+}

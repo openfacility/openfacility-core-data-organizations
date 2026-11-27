@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jep7677",
+  "name": "Carleton College",
+  "alternateName": [
+    "Northfield College"
+  ],
+  "url": "https://www.carleton.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5039675/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5039675/"
+      }
+    }
+  ],
+  "foundingDate": "1866",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.253692.9",
+      "url": "https://identifiers.org/grid:grid.253692.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404455969",
+      "url": "https://isni.org/isni/0000000404455969"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1041671",
+      "url": "https://www.wikidata.org/wiki/Q1041671"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006433",
+      "url": "https://doi.org/10.13039/100006433"
+    }
+  ]
+}

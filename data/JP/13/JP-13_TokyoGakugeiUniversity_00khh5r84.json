@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00khh5r84",
+  "name": "Tokyo Gakugei University",
+  "alternateName": [
+    "Tōkyō Gakugei Daigaku",
+    "東京学芸大学"
+  ],
+  "url": "https://www.u-gakugei.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1873",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412776.1",
+      "url": "https://identifiers.org/grid:grid.412776.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107205963",
+      "url": "https://isni.org/isni/0000000107205963"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1190904",
+      "url": "https://www.wikidata.org/wiki/Q1190904"
+    }
+  ]
+}

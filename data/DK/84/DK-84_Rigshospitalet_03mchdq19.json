@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03mchdq19",
+  "name": "Rigshospitalet",
+  "url": "https://www.rigshospitalet.dk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2618425/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2618425/"
+      }
+    }
+  ],
+  "foundingDate": "1757",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.475435.4",
+      "url": "https://identifiers.org/grid:grid.475435.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3357360",
+      "url": "https://www.wikidata.org/wiki/Q3357360"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005111",
+      "url": "https://doi.org/10.13039/501100005111"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049qz7x77",
+      "name": "Capital Region of Denmark"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bpbnx46",
+      "name": "Copenhagen University Hospital"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04anq5q02",
+      "name": "Danish Multiple Sclerosis Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05p1frt18",
+      "name": "Glostrup Hospital"
+    }
+  ]
+}

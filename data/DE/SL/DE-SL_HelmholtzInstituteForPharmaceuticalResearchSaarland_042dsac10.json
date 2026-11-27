@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/042dsac10",
+  "name": "Helmholtz Institute for Pharmaceutical Research Saarland",
+  "alternateName": [
+    "HIPS",
+    "Helmholtz-Institut für Pharmazeutische Forschung Saarland"
+  ],
+  "url": "https://www.helmholtz-hips.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2842647/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2842647/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461899.b",
+      "url": "https://identifiers.org/grid:grid.461899.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HIPS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03d0p2685",
+      "name": "Helmholtz Centre for Infection Research"
+    }
+  ]
+}

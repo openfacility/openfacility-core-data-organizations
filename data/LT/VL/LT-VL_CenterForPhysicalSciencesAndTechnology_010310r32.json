@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/010310r32",
+  "name": "Center for Physical Sciences and Technology",
+  "alternateName": [
+    "CPST",
+    "FTMC",
+    "Fizinių ir technologijos mokslų centras"
+  ],
+  "url": "https://www.ftmc.lt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/593116/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/593116/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425985.7",
+      "url": "https://identifiers.org/grid:grid.425985.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30285236",
+      "url": "https://www.wikidata.org/wiki/Q30285236"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CPST"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FTMC"
+    }
+  ]
+}

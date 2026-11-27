@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05w21nn13",
+  "name": "Army Medical University",
+  "alternateName": [
+    "Third Military Medical University",
+    "中国人民解放军第三军医大学"
+  ],
+  "url": "http://www.tmmu.edu.cn/default.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1814906/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1814906/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410570.7",
+      "url": "https://identifiers.org/grid:grid.410570.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417606682",
+      "url": "https://isni.org/isni/0000000417606682"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7784898",
+      "url": "https://www.wikidata.org/wiki/Q7784898"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012397",
+      "url": "https://doi.org/10.13039/501100012397"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gynph42",
+      "name": "State Key Laboratory of Trauma, Burns and Compound Injury Research"
+    }
+  ]
+}

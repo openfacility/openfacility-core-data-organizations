@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/005hkz789",
+  "name": "Pôle de recherche et d'enseignement supérieur Université Paris-Est",
+  "alternateName": [
+    "UPE",
+    "PRES Paris Est",
+    "PRES Université Paris-Est",
+    "Université Paris-Est"
+  ],
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3027014/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3027014/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q64808631",
+      "url": "https://www.wikidata.org/wiki/Q64808631"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPE"
+    }
+  ]
+}

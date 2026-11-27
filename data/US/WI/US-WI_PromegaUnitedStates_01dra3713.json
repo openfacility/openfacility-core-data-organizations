@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01dra3713",
+  "name": "Promega (United States)",
+  "url": "https://www.promega.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5261457/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5261457/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418773.e",
+      "url": "https://identifiers.org/grid:grid.418773.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404302735",
+      "url": "https://isni.org/isni/0000000404302735"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019820",
+      "url": "https://doi.org/10.13039/100019820"
+    }
+  ]
+}

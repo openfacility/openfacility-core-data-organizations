@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02syg0q74",
+  "name": "Hirosaki University",
+  "alternateName": [
+    "Hirosaki Daigaku",
+    "弘前大学"
+  ],
+  "url": "https://www.hirosaki-u.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2130057/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2130057/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.257016.7",
+      "url": "https://identifiers.org/grid:grid.257016.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106736172",
+      "url": "https://isni.org/isni/0000000106736172"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q958696",
+      "url": "https://www.wikidata.org/wiki/Q958696"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005945",
+      "url": "https://doi.org/10.13039/501100005945"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05s3b4196",
+      "name": "Hirosaki University Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00npfze19",
+      "name": "Institute of Regional Innovation, HIROSAKI University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/025zmd116",
+      "name": "Hirosaki University Institute of Radiation Emergency Medicine"
+    }
+  ]
+}

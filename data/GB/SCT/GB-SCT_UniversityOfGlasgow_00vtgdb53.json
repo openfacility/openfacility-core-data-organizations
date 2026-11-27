@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00vtgdb53",
+  "name": "University of Glasgow",
+  "alternateName": [
+    "Glasgow University",
+    "Oilthigh Ghlaschu",
+    "Prifysgol Glasgow"
+  ],
+  "url": "https://www.gla.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2648579/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2648579/"
+      }
+    }
+  ],
+  "foundingDate": "1451",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8756.c",
+      "url": "https://identifiers.org/grid:grid.8756.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012193314X",
+      "url": "https://isni.org/isni/000000012193314X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q192775",
+      "url": "https://www.wikidata.org/wiki/Q192775"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000853",
+      "url": "https://doi.org/10.13039/501100000853"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vaer060",
+      "name": "MRC University of Glasgow Centre for Virus Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02v3sdn51",
+      "name": "MRC/CSO Social and Public Health Sciences Unit"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fr3nn32",
+      "name": "National Centre for Resilience"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jfq2w07",
+      "name": "Scottish Universities Environmental Research Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04s5hmf73",
+      "name": "The Hunterian"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00m7w8s72",
+      "name": "Wellcome Centre for Molecular Parasitology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qdwq068",
+      "name": "QuantIC"
+    }
+  ]
+}

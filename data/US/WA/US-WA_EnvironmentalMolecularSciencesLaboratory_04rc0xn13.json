@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04rc0xn13",
+  "name": "Environmental Molecular Sciences Laboratory",
+  "alternateName": [
+    "EMSL",
+    "Pacific Northwest National Laboratory Environmental Molecular Sciences Laboratory",
+    "U.S. Department of Energy Environmental Molecular Sciences Laboratory",
+    "U.S. Department of Energy Office of Science Pacific Northwest National Laboratory Environmental Molecular Sciences Laboratory",
+    "United States Department of Energy Environmental Molecular Sciences Laboratory",
+    "United States Department of Energy Office of Science Pacific Northwest National Laboratory Environmental Molecular Sciences Laboratory"
+  ],
+  "url": "https://www.emsl.pnnl.gov",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5808276/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5808276/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.436923.9",
+      "url": "https://identifiers.org/grid:grid.436923.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403736523",
+      "url": "https://isni.org/isni/0000000403736523"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5381141",
+      "url": "https://www.wikidata.org/wiki/Q5381141"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019109",
+      "url": "https://doi.org/10.13039/100019109"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EMSL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05h992307",
+      "name": "Pacific Northwest National Laboratory"
+    }
+  ]
+}

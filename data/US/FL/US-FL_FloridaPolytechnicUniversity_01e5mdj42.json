@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01e5mdj42",
+  "name": "Florida Polytechnic University",
+  "alternateName": [
+    "Florida Poly"
+  ],
+  "url": "https://floridapolytechnic.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4161438/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4161438/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462208.a",
+      "url": "https://identifiers.org/grid:grid.462208.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404141628",
+      "url": "https://isni.org/isni/0000000404141628"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5461548",
+      "url": "https://www.wikidata.org/wiki/Q5461548"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019478",
+      "url": "https://doi.org/10.13039/100019478"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05sqd3t97",
+      "name": "State University System of Florida"
+    }
+  ]
+}

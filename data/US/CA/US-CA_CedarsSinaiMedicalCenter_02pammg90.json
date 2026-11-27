@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02pammg90",
+  "name": "Cedars-Sinai Medical Center",
+  "url": "https://www.cedars-sinai.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5368361/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5368361/"
+      }
+    }
+  ],
+  "foundingDate": "1902",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.50956.3f",
+      "url": "https://identifiers.org/grid:grid.50956.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121529905",
+      "url": "https://isni.org/isni/0000000121529905"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1052562",
+      "url": "https://www.wikidata.org/wiki/Q1052562"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100013015",
+      "url": "https://doi.org/10.13039/100013015"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ct2ab72",
+      "name": "Angeles Clinic and Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041vn2102",
+      "name": "Cedars-Sinai Smidt Heart Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049va9195",
+      "name": "F. Widjaja Inflammatory Bowel Disease Institute"
+    }
+  ]
+}

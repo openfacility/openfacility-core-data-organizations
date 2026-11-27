@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04eka8j06",
+  "name": "Ostwestfalen-Lippe University of Applied Sciences and Arts",
+  "alternateName": [
+    "OWL UAS",
+    "TH OWL",
+    "OWL University of Applied Sciences",
+    "Technische Hochschule OWL",
+    "Technische Hochschule Ostwestfalen-Lippe"
+  ],
+  "url": "https://www.th-owl.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2878943/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2878943/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434955.a",
+      "url": "https://identifiers.org/grid:grid.434955.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404562932",
+      "url": "https://isni.org/isni/0000000404562932"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q895634",
+      "url": "https://www.wikidata.org/wiki/Q895634"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OWL UAS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TH OWL"
+    }
+  ]
+}

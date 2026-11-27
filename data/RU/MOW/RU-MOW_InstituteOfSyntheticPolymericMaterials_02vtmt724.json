@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02vtmt724",
+  "name": "Institute of Synthetic Polymeric Materials",
+  "alternateName": [
+    "ISPM",
+    "ISPM RAS",
+    "Enikolopov Institute of Synthetic Polymeric Materials",
+    "Federal State Institution of Science Institute of Synthetic Polymeric Materials. NS Yenikolopov Russian Academy of Sciences",
+    "Федеральное государственное бюджетное учреждение науки Институт синтетических полимерных материалов им.Н.С.Ениколопова Российской академии наук"
+  ],
+  "url": "http://www.ispm.ru/index-en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465299.5",
+      "url": "https://identifiers.org/grid:grid.465299.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404946960",
+      "url": "https://isni.org/isni/0000000404946960"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISPM"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISPM RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059tqvg48",
+      "name": "Department of Chemistry and Material Sciences"
+    }
+  ]
+}

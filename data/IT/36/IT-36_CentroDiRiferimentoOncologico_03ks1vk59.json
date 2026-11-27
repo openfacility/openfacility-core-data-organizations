@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ks1vk59",
+  "name": "Centro di Riferimento Oncologico",
+  "alternateName": [
+    "CRO"
+  ],
+  "url": "https://www.cro.sanita.fvg.it/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182635/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3182635/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418321.d",
+      "url": "https://identifiers.org/grid:grid.418321.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417579741",
+      "url": "https://isni.org/isni/0000000417579741"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30281668",
+      "url": "https://www.wikidata.org/wiki/Q30281668"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CRO"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tfzc498",
+      "name": "Istituti di Ricovero e Cura a Carattere Scientifico"
+    }
+  ]
+}

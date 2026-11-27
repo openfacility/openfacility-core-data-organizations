@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00htwgm11",
+  "name": "National University of Salta",
+  "alternateName": [
+    "UNSa",
+    "Universidad Nacional de Salta"
+  ],
+  "url": "https://www.unsa.edu.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3838233/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3838233/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10821.3a",
+      "url": "https://identifiers.org/grid:grid.10821.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404909553",
+      "url": "https://isni.org/isni/0000000404909553"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6979266",
+      "url": "https://www.wikidata.org/wiki/Q6979266"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006681",
+      "url": "https://doi.org/10.13039/501100006681"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNSa"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/011cdfy08",
+      "name": "Instituto de Investigaciones en Energía no Convencional"
+    }
+  ]
+}

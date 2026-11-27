@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00gpmb873",
+  "name": "Kantonsspital St. Gallen",
+  "alternateName": [
+    "Cantonal Hospital St. Gallen",
+    "Cantonal Hospital of St. Gallen",
+    "St. Gallen Cantonal Hospital",
+    "Canton of St. Gallen-Hospital"
+  ],
+  "url": "https://www.kssg.ch",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658822/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2658822/"
+      }
+    }
+  ],
+  "foundingDate": "1873",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413349.8",
+      "url": "https://identifiers.org/grid:grid.413349.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122944705",
+      "url": "https://isni.org/isni/0000000122944705"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1728153",
+      "url": "https://www.wikidata.org/wiki/Q1728153"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05h29rm85",
+      "name": "Muskelzentrum/ALS Clinic"
+    }
+  ]
+}

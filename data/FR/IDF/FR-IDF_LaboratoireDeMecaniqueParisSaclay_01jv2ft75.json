@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01jv2ft75",
+  "name": "Laboratoire de Mécanique Paris-Saclay",
+  "alternateName": [
+    "LMPS",
+    "UMR 9026",
+    "UMR9026"
+  ],
+  "url": "https://lmps.ens-paris-saclay.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3016078/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3016078/"
+      }
+    }
+  ],
+  "foundingDate": "2022",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LMPS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hx6zz33",
+      "name": "École Normale Supérieure Paris-Saclay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/019tcpt25",
+      "name": "CentraleSupélec"
+    }
+  ]
+}

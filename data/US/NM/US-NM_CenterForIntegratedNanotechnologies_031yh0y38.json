@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/031yh0y38",
+  "name": "Center for Integrated Nanotechnologies",
+  "alternateName": [
+    "CINT",
+    "U.S. Department of Energy Center for Integrated Nanotechnologies",
+    "U.S. Department of Energy National Nuclear Security Administration Center for Integrated Nanotechnologies",
+    "United States Department of Energy Center for Integrated Nanotechnologies",
+    "United States Department of Energy National Nuclear Security Administration Center for Integrated Nanotechnologies"
+  ],
+  "url": "https://cint.lanl.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5454711/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5454711/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509508.1",
+      "url": "https://identifiers.org/grid:grid.509508.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000483079534",
+      "url": "https://isni.org/isni/0000000483079534"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100014982",
+      "url": "https://doi.org/10.13039/100014982"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CINT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01e41cf67",
+      "name": "Los Alamos National Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03sk1we31",
+      "name": "National Nuclear Security Administration"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01apwpt12",
+      "name": "Sandia National Laboratories"
+    }
+  ]
+}

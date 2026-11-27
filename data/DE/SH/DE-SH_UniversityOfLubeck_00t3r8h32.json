@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00t3r8h32",
+  "name": "University of Lübeck",
+  "alternateName": [
+    "University of Luebeck",
+    "Universität zu Lübeck"
+  ],
+  "url": "https://www.uni-luebeck.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2875601/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2875601/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4562.5",
+      "url": "https://identifiers.org/grid:grid.4562.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100572672",
+      "url": "https://isni.org/isni/0000000100572672"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q317087",
+      "url": "https://www.wikidata.org/wiki/Q317087"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004168",
+      "url": "https://doi.org/10.13039/501100004168"
+    }
+  ]
+}

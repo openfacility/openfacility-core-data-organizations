@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05s43gd64",
+  "name": "Bio Base Europe",
+  "url": "https://www.bbeu.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2797656/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2797656/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.432888.d",
+      "url": "https://identifiers.org/grid:grid.432888.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4914678",
+      "url": "https://www.wikidata.org/wiki/Q4914678"
+    }
+  ]
+}

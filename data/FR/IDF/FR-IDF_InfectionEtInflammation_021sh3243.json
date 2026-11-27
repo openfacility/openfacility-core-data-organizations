@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/021sh3243",
+  "name": "Infection et inflammation",
+  "alternateName": [
+    "2I",
+    "Laboratoire 2I",
+    "Laboratoire Infection et inflammation",
+    "UMR 1173",
+    "UMR1173"
+  ],
+  "url": "https://www.2i.uvsq.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992415/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992415/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51782112",
+      "url": "https://www.wikidata.org/wiki/Q51782112"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "2I"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03mkjjy25",
+      "name": "Université de Versailles Saint-Quentin-en-Yvelines"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    }
+  ]
+}

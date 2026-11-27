@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05rpnj507",
+  "name": "UES (United States)",
+  "alternateName": [
+    "UES",
+    "UES, Inc."
+  ],
+  "url": "http://www.ues.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4509884/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4509884/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.296952.3",
+      "url": "https://identifiers.org/grid:grid.296952.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406091230",
+      "url": "https://isni.org/isni/0000000406091230"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30283415",
+      "url": "https://www.wikidata.org/wiki/Q30283415"
+    }
+  ]
+}

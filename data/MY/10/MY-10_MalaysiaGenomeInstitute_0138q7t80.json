@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0138q7t80",
+  "name": "Malaysia Genome Institute",
+  "alternateName": [
+    "Genom Malaysia"
+  ],
+  "url": "http://www.genomemalaysia.gov.my/v3/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1732891/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1732891/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452569.9",
+      "url": "https://identifiers.org/grid:grid.452569.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459371711",
+      "url": "https://isni.org/isni/0000000459371711"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30296281",
+      "url": "https://www.wikidata.org/wiki/Q30296281"
+    }
+  ]
+}

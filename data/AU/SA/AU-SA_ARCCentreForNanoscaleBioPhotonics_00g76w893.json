@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00g76w893",
+  "name": "ARC Centre for Nanoscale BioPhotonics",
+  "alternateName": [
+    "CNBP",
+    "ARC Centre of Excellence for Nanoscale BioPhotonics",
+    "Australian Research Council Centre of Excellence for Nanoscale BioPhotonics"
+  ],
+  "url": "https://cnbplegacy.org.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2078025/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2078025/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000483072367",
+      "url": "https://isni.org/isni/0000000483072367"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q111248317",
+      "url": "https://www.wikidata.org/wiki/Q111248317"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015360",
+      "url": "https://doi.org/10.13039/100015360"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNBP"
+    }
+  ]
+}

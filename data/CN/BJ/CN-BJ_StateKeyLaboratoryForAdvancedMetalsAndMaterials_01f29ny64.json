@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01f29ny64",
+  "name": "State Key Laboratory for Advanced Metals and Materials",
+  "alternateName": [
+    "State Key Lab for Advanced Metals and Materials",
+    "新金属材料国家重点实验室"
+  ],
+  "url": "https://skl.ustb.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100022810",
+      "url": "https://doi.org/10.13039/100022810"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02egmk993",
+      "name": "University of Science and Technology Beijing"
+    }
+  ]
+}

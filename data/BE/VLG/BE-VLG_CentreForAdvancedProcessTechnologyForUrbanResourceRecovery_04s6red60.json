@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04s6red60",
+  "name": "Centre for Advanced Process Technology for Urban Resource Recovery",
+  "alternateName": [
+    "CAPTURE"
+  ],
+  "url": "https://capture-resources.be/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2797656/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2797656/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510907.a",
+      "url": "https://identifiers.org/grid:grid.510907.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CAPTURE"
+    }
+  ]
+}

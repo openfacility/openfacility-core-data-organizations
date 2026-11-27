@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01tgyzw49",
+  "name": "National University of Singapore",
+  "alternateName": [
+    "NUS",
+    "King Edward VII College of Medicine",
+    "Universiti Kebangsaan Singapura",
+    "University of Malaya",
+    "சிங்கப்பூர் தேசியப் பல்கலைக்கழகம்",
+    "新加坡国立大学"
+  ],
+  "url": "https://www.nus.edu.sg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1880252/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1880252/"
+      }
+    }
+  ],
+  "foundingDate": "1905",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4280.e",
+      "url": "https://identifiers.org/grid:grid.4280.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121806431",
+      "url": "https://isni.org/isni/0000000121806431"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q738236",
+      "url": "https://www.wikidata.org/wiki/Q738236"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001352",
+      "url": "https://doi.org/10.13039/501100001352"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NUS"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rfzns68",
+      "name": "A*STAR-NUS Clinical Imaging Research Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02j1m6098",
+      "name": "Duke-NUS Medical School"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027jrtw17",
+      "name": "UMI MajuLab"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021gztm71",
+      "name": "NUS High School of Mathematics and Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05w0js807",
+      "name": "Bridging Mechanobiology and Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05tjjsh18",
+      "name": "National University Health System"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00708jp83",
+  "name": "International Hellenic University",
+  "alternateName": [
+    "IHU",
+    "Université internationale hellénique",
+    "Διεθνές Πανεπιστήμιο Ελλάδος"
+  ],
+  "url": "https://www.ihu.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/734077/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/734080/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/734080/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449057.b",
+      "url": "https://identifiers.org/grid:grid.449057.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404161485",
+      "url": "https://isni.org/isni/0000000404161485"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6050910",
+      "url": "https://www.wikidata.org/wiki/Q6050910"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IHU"
+    }
+  ]
+}

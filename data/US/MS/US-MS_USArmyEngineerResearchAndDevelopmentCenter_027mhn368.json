@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/027mhn368",
+  "name": "U.S. Army Engineer Research and Development Center",
+  "alternateName": [
+    "ERDC",
+    "Engineer Research and Development Center",
+    "United States Army Engineer Research and Development Center"
+  ],
+  "url": "https://www.erdc.usace.army.mil",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4449620/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4449620/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417553.1",
+      "url": "https://identifiers.org/grid:grid.417553.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106379574",
+      "url": "https://isni.org/isni/0000000106379574"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5377777",
+      "url": "https://www.wikidata.org/wiki/Q5377777"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006505",
+      "url": "https://doi.org/10.13039/100006505"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ERDC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05w4e8v21",
+      "name": "United States Army Corps of Engineers"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05wk0m864",
+      "name": "Cold Regions Research and Engineering Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cyj6y78",
+      "name": "Geotechnical and Structures Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wsjvg44",
+      "name": "U.S. Army Corp of Engineers Waterways Experiment Station"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003mzyg61",
+      "name": "Construction Engineering Research Laboratory"
+    }
+  ]
+}

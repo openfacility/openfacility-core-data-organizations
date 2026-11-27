@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wz4b049",
+  "name": "Zoological Research Museum Alexander Koenig",
+  "alternateName": [
+    "ZFMK",
+    "Zoologisches Forschungsmuseum Alexander Koenig"
+  ],
+  "url": "https://www.zfmk.de/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2946447/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2946447/"
+      }
+    }
+  ],
+  "foundingDate": "1912",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452935.c",
+      "url": "https://identifiers.org/grid:grid.452935.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122165875",
+      "url": "https://isni.org/isni/0000000122165875"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ZFMK"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n6r0e97",
+      "name": "Leibniz Association"
+    }
+  ]
+}

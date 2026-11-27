@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04428zn91",
+  "name": "Thermo Fisher Scientific (Germany)",
+  "url": "https://de.fishersci.com/de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2935220/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2935220/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424957.9",
+      "url": "https://identifiers.org/grid:grid.424957.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406249165",
+      "url": "https://isni.org/isni/0000000406249165"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30338584",
+      "url": "https://www.wikidata.org/wiki/Q30338584"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03x1ewr52",
+      "name": "Thermo Fisher Scientific (United States)"
+    }
+  ]
+}

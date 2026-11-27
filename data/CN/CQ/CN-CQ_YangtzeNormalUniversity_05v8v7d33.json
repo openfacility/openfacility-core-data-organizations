@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05v8v7d33",
+  "name": "Yangtze Normal University",
+  "alternateName": [
+    "Changjiang Normal University",
+    "Fuling County Rural Normal School",
+    "长江师范学院"
+  ],
+  "url": "http://www.yznu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1810979/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1810979/"
+      }
+    }
+  ],
+  "foundingDate": "1901",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449845.0",
+      "url": "https://identifiers.org/grid:grid.449845.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417575011",
+      "url": "https://isni.org/isni/0000000417575011"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q8048658",
+      "url": "https://www.wikidata.org/wiki/Q8048658"
+    }
+  ]
+}

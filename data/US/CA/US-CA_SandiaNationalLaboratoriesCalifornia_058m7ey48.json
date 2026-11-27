@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/058m7ey48",
+  "name": "Sandia National Laboratories California",
+  "alternateName": [
+    "SNL",
+    "U.S. Department of Energy National Nuclear Security Administration Sandia National Laboratories California",
+    "U.S. Department of Energy Sandia National Laboratories California",
+    "United States Department of Energy  National Nuclear Security Administration Sandia National Laboratories California",
+    "United States Department of Energy Sandia National Laboratories California"
+  ],
+  "url": "http://www.sandia.gov/locations/livermore_california.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5367440/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5367440/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.474523.3",
+      "url": "https://identifiers.org/grid:grid.474523.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403888279",
+      "url": "https://isni.org/isni/0000000403888279"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SNL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01apwpt12",
+      "name": "Sandia National Laboratories"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03sk1we31",
+      "name": "National Nuclear Security Administration"
+    }
+  ]
+}

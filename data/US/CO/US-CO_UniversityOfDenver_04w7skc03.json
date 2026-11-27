@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04w7skc03",
+  "name": "University of Denver",
+  "alternateName": [
+    "Universidad de Denver",
+    "Université de denver"
+  ],
+  "url": "https://www.du.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5419384/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5419384/"
+      }
+    }
+  ],
+  "foundingDate": "1864",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266239.a",
+      "url": "https://identifiers.org/grid:grid.266239.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121657675",
+      "url": "https://isni.org/isni/0000000121657675"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q519427",
+      "url": "https://www.wikidata.org/wiki/Q519427"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009938",
+      "url": "https://doi.org/10.13039/100009938"
+    }
+  ]
+}

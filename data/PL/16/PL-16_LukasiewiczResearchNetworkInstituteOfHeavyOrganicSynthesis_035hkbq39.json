@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035hkbq39",
+  "name": "Łukasiewicz Research Network - Institute of Heavy Organic Synthesis \"Blachownia\"",
+  "alternateName": [
+    "ICSO",
+    "Sieć Badawcza Łukasiewicz - Instytut Ciężkiej Syntezy Organicznej \"Blachownia\""
+  ],
+  "url": "http://www.icso.com.pl/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3096372/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3096372/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.460358.c",
+      "url": "https://identifiers.org/grid:grid.460358.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011087659X",
+      "url": "https://isni.org/isni/000000011087659X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11712982",
+      "url": "https://www.wikidata.org/wiki/Q11712982"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICSO"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00qk0vr83",
+  "name": "Institut National de l'Énergie Solaire",
+  "alternateName": [
+    "INES",
+    "National Solar Energy Institute"
+  ],
+  "url": "http://www.ines-solaire.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3005081/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3005081/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503251.0",
+      "url": "https://identifiers.org/grid:grid.503251.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405139853",
+      "url": "https://isni.org/isni/0000000405139853"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3152393",
+      "url": "https://www.wikidata.org/wiki/Q3152393"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INES"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00bjjqs38",
+      "name": "Délégation Rhône Auvergne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04gqg1a07",
+      "name": "Université Savoie Mont Blanc"
+    }
+  ]
+}

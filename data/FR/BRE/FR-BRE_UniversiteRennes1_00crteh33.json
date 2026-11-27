@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00crteh33",
+  "name": "Université Rennes 1",
+  "alternateName": [
+    "Rennes (Ille-et-Vilaine) -- Université de Rennes I",
+    "Université de Rennes 01",
+    "Université de Rennes I"
+  ],
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2983990/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2983990/"
+      }
+    }
+  ],
+  "foundingDate": "1969"
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/039pgdx28",
+  "name": "Danfoss (Denmark)",
+  "url": "http://www.danfoss.com/home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2616176/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2616176/"
+      }
+    }
+  ],
+  "foundingDate": "1933",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423918.5",
+      "url": "https://identifiers.org/grid:grid.423918.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404457964",
+      "url": "https://isni.org/isni/0000000404457964"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1159510",
+      "url": "https://www.wikidata.org/wiki/Q1159510"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004hb4039",
+      "name": "Danfoss (China)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cbf2j49",
+      "name": "Danfoss (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049jgef55",
+      "name": "Danfoss (United States)"
+    }
+  ]
+}

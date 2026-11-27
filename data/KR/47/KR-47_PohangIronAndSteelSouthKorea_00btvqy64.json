@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00btvqy64",
+  "name": "Pohang Iron and Steel (South Korea)",
+  "alternateName": [
+    "POSCO",
+    "Pohang Jonghab Jecheol Jusikhoesa",
+    "포항종합제철 주식회사"
+  ],
+  "url": "https://www.posco.co.kr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1839071/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1839071/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.480377.f",
+      "url": "https://identifiers.org/grid:grid.480377.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091139200",
+      "url": "https://isni.org/isni/0000000091139200"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q483946",
+      "url": "https://www.wikidata.org/wiki/Q483946"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "POSCO"
+    }
+  ]
+}

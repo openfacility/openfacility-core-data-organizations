@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04v403p80",
+  "name": "Consorzio Interuniversitario Risonanze Magnetiche di Metallo Proteine",
+  "alternateName": [
+    "CIRMMP",
+    "Interuniversity Consortium for Magnetic Resonance"
+  ],
+  "url": "https://www.cerm.unifi.it/about-us/cirmmp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3166601/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3166601/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.20765.36",
+      "url": "https://identifiers.org/grid:grid.20765.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474027708",
+      "url": "https://isni.org/isni/0000000474027708"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30252846",
+      "url": "https://www.wikidata.org/wiki/Q30252846"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIRMMP"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/002jks503",
+  "name": "Medivir (Sweden)",
+  "url": "https://www.medivir.se/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2704620/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673730/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673730/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.436058.c",
+      "url": "https://identifiers.org/grid:grid.436058.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405121354",
+      "url": "https://isni.org/isni/0000000405121354"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10579256",
+      "url": "https://www.wikidata.org/wiki/Q10579256"
+    }
+  ]
+}

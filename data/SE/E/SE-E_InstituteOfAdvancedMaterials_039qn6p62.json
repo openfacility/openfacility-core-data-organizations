@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/039qn6p62",
+  "name": "Institute of Advanced Materials",
+  "alternateName": [
+    "IAM",
+    "Institute of Advanced Materials, IAAM"
+  ],
+  "url": "https://www.iaam.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8132851/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/8132851/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IAM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040f6xz90",
+      "name": "International Association of Advanced Materials"
+    }
+  ]
+}

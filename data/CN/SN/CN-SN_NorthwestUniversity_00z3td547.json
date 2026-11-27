@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00z3td547",
+  "name": "Northwest University",
+  "alternateName": [
+    "Xīběi Dàxué",
+    "西北大学"
+  ],
+  "url": "http://english.nwu.edu.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790630/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790630/"
+      }
+    }
+  ],
+  "foundingDate": "1902",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412262.1",
+      "url": "https://identifiers.org/grid:grid.412262.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417615538",
+      "url": "https://isni.org/isni/0000000417615538"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2496116",
+      "url": "https://www.wikidata.org/wiki/Q2496116"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004194",
+      "url": "https://doi.org/10.13039/501100004194"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01t2m0x06",
+      "name": "State Key Laboratory of Continental Dynamics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04gm3n061",
+      "name": "Shaanxi Key Laboratory for Theoretical Physics Frontiers"
+    }
+  ]
+}

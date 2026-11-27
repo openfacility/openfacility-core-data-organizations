@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04k5dj193",
+  "name": "Russian State Geological Prospecting University",
+  "alternateName": [
+    "MGRI",
+    "RSGPU",
+    "Moscow Geological Prospecting Institute",
+    "Sergo Ordzhonikidze Russian State University for Geological Prospecting",
+    "Российский государственный геологоразведочный университет"
+  ],
+  "url": "https://mgri.ru/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472360.4",
+      "url": "https://identifiers.org/grid:grid.472360.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449144662",
+      "url": "https://isni.org/isni/0000000449144662"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4398063",
+      "url": "https://www.wikidata.org/wiki/Q4398063"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MGRI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RSGPU"
+    }
+  ]
+}

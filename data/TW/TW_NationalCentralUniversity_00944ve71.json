@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00944ve71",
+  "name": "National Central University",
+  "alternateName": [
+    "NCU"
+  ],
+  "url": "http://www.ncu.edu.tw/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6696918/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6696918/"
+      }
+    }
+  ],
+  "foundingDate": "1915",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.37589.30",
+      "url": "https://identifiers.org/grid:grid.37589.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405323167",
+      "url": "https://isni.org/isni/0000000405323167"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q714891",
+      "url": "https://www.wikidata.org/wiki/Q714891"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005319",
+      "url": "https://doi.org/10.13039/501100005319"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NCU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054kvr030",
+      "name": "University System of Taiwan"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0267vjk41",
+  "name": "University of Hertfordshire",
+  "url": "https://www.herts.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2647349/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2647349/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5846.f",
+      "url": "https://identifiers.org/grid:grid.5846.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121619644",
+      "url": "https://isni.org/isni/0000000121619644"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1745633",
+      "url": "https://www.wikidata.org/wiki/Q1745633"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001315",
+      "url": "https://doi.org/10.13039/501100001315"
+    }
+  ]
+}

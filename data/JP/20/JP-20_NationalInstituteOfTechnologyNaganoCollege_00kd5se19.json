@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00kd5se19",
+  "name": "National Institute of Technology, Nagano College",
+  "alternateName": [
+    "Nagano National College of Technology",
+    "National Institute of Technology (KOSEN), Nagano College",
+    "長野工業高等専門学校"
+  ],
+  "url": "http://www.nagano-nct.ac.jp/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856215/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1856215/"
+      }
+    }
+  ],
+  "foundingDate": "1963",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450292.8",
+      "url": "https://identifiers.org/grid:grid.450292.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091751600",
+      "url": "https://isni.org/isni/0000000091751600"
+    }
+  ]
+}

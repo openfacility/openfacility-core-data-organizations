@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01nc8zs04",
+  "name": "National Institute of Technology Hamirpur",
+  "alternateName": [
+    "NITH",
+    "NIT Hamirpur",
+    "राष्ट्रीय प्रौद्योगिकी संस्थान, हमीरपुर"
+  ],
+  "url": "https://nith.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7479153/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7479153/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.444432.1",
+      "url": "https://identifiers.org/grid:grid.444432.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417678707",
+      "url": "https://isni.org/isni/0000000417678707"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q783251",
+      "url": "https://www.wikidata.org/wiki/Q783251"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022334",
+      "url": "https://doi.org/10.13039/501100022334"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NITH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048xjjh50",
+      "name": "Ministry of Human Resource Development"
+    }
+  ]
+}

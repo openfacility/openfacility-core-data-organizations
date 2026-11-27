@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0082yr561",
+  "name": "Gubkin Russian State University of Oil and Gas",
+  "alternateName": [
+    "Gubkin University",
+    "Russian State University of Oil and Gas named after IM Gubkin",
+    "Российский государственный университет нефти и газа имени И. М. Губкина"
+  ],
+  "url": "http://en.gubkin.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.448924.7",
+      "url": "https://identifiers.org/grid:grid.448924.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106874890",
+      "url": "https://isni.org/isni/0000000106874890"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1552981",
+      "url": "https://www.wikidata.org/wiki/Q1552981"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019995",
+      "url": "https://doi.org/10.13039/100019995"
+    }
+  ]
+}

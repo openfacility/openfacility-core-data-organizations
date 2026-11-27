@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03s7gtk40",
+  "name": "Leipzig University",
+  "alternateName": [
+    "Universitaet Leipzig",
+    "University of Leipzig",
+    "Universität Leipzig"
+  ],
+  "url": "https://www.uni-leipzig.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2879139/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2879139/"
+      }
+    }
+  ],
+  "foundingDate": "1409",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9647.c",
+      "url": "https://identifiers.org/grid:grid.9647.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000476699786",
+      "url": "https://isni.org/isni/0000000476699786"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q154804",
+      "url": "https://www.wikidata.org/wiki/Q154804"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008678",
+      "url": "https://doi.org/10.13039/501100008678"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05s928n76",
+      "name": "Bach Archiv Leipzig"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01t4ttr56",
+      "name": "Center for Scalable Data Analytics and Artificial Intelligence"
+    }
+  ]
+}

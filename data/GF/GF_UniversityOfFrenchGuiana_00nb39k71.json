@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00nb39k71",
+  "name": "University of French Guiana",
+  "alternateName": [
+    "Université de Guyane"
+  ],
+  "url": "https://www.univ-guyane.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3382160/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3382160/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.460797.b",
+      "url": "https://identifiers.org/grid:grid.460797.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16682067",
+      "url": "https://www.wikidata.org/wiki/Q16682067"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04q9vef57",
+      "name": "Ecologie des Forêts de Guyane"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01z485314",
+      "name": "UMR Espace-Dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gj7r351",
+      "name": "Laboratoire écologie, évolution, interactions des systèmes amazoniens"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03napcw37",
+  "name": "Institute of Semiconductor Physics",
+  "alternateName": [
+    "ISP SBRAS",
+    "Федеральное государственное бюджетное учреждение науки Институт физики полупроводников им. А.В. Ржанова Сибирского отделения Российской академии наук"
+  ],
+  "url": "http://www.isp.nsc.ru/index.php?lang=eng",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1496747/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1496747/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450314.7",
+      "url": "https://identifiers.org/grid:grid.450314.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISP SBRAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ns9pc83",
+      "name": "Physical Sciences Division"
+    }
+  ]
+}

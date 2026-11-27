@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/017nssj40",
+  "name": "Université des Antilles et de la Guyane",
+  "alternateName": [
+    "UAG",
+    "Université Antilles-Guyane",
+    "University of the French West Indies and Guiana"
+  ],
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3578599/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3578599/"
+      }
+    }
+  ],
+  "foundingDate": "1982",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121973053",
+      "url": "https://isni.org/isni/0000000121973053"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q829169",
+      "url": "https://www.wikidata.org/wiki/Q829169"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAG"
+    }
+  ]
+}

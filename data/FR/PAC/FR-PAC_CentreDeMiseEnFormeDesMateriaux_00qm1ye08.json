@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00qm1ye08",
+  "name": "Centre de Mise en Forme des Matériaux",
+  "alternateName": [
+    "CEMEF",
+    "UMR7635",
+    "Centre for Material Forming",
+    "Mines Paris, PSL University, Centre for material forming (CEMEF)",
+    "Mines Paris, Université PSL, Centre de Mise en Forme des Matériaux (CEMEF)"
+  ],
+  "url": "https://www.cemef.minesparis.psl.eu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6640252/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6640252/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463782.c",
+      "url": "https://identifiers.org/grid:grid.463782.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106587015",
+      "url": "https://isni.org/isni/0000000106587015"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262175",
+      "url": "https://www.wikidata.org/wiki/Q30262175"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEMEF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00dcrfk74",
+      "name": "ARMINES"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s19x989",
+      "name": "CNRS Ingénierie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04y8cs423",
+      "name": "École Nationale Supérieure des Mines de Paris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

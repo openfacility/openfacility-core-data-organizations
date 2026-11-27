@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00s409261",
+  "name": "University of Insubria",
+  "alternateName": [
+    "Università degli Studi dell'Insubria",
+    "Université de l'insubrie"
+  ],
+  "url": "https://www.uninsubria.eu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3164699/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3164699/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.18147.3b",
+      "url": "https://identifiers.org/grid:grid.18147.3b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121724807",
+      "url": "https://isni.org/isni/0000000121724807"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1309998",
+      "url": "https://www.wikidata.org/wiki/Q1309998"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005389",
+      "url": "https://doi.org/10.13039/501100005389"
+    }
+  ]
+}

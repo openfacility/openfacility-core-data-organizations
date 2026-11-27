@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00qa6r925",
+  "name": "Kyoto University of Advanced Science",
+  "alternateName": [
+    "KUAS",
+    "Kyoto Gakuen University",
+    "Kyoto University of Advanced Science and Technology",
+    "京都先端科学大学"
+  ],
+  "url": "https://www.kuas.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1860635/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1860635/"
+      }
+    }
+  ],
+  "foundingDate": "1925",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440905.c",
+      "url": "https://identifiers.org/grid:grid.440905.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000475539983",
+      "url": "https://isni.org/isni/0000000475539983"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6452146",
+      "url": "https://www.wikidata.org/wiki/Q6452146"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KUAS"
+    }
+  ]
+}

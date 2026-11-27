@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00s1ckt27",
+  "name": "Wismar University of Applied Sciences",
+  "alternateName": [
+    "HSW",
+    "Hochschule Wismar University of Applied Sciences: Technology, Business and Design",
+    "University of Applied Sciences Wismar",
+    "University of Wismar",
+    "Hochschule Wismar"
+  ],
+  "url": "https://www.hs-wismar.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2807465/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2807465/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424707.2",
+      "url": "https://identifiers.org/grid:grid.424707.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q883036",
+      "url": "https://www.wikidata.org/wiki/Q883036"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HSW"
+    }
+  ]
+}

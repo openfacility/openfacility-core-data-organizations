@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03fpqn433",
+  "name": "Hospital Juan Ramón Jiménez",
+  "url": "http://ahjuanramonjimenez.es/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2516548/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2516548/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414974.b",
+      "url": "https://identifiers.org/grid:grid.414974.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30280284",
+      "url": "https://www.wikidata.org/wiki/Q30280284"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03q4c3e69",
+      "name": "Andalusian Health Service"
+    }
+  ]
+}

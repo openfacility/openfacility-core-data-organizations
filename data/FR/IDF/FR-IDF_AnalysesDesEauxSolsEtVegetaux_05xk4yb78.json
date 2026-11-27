@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xk4yb78",
+  "name": "Analyses des eaux, sols et végétaux",
+  "alternateName": [
+    "US Analyses",
+    "Unité de service Analyses",
+    "Water, Soil and Plant Analysis"
+  ],
+  "url": "https://us-analyses.cirad.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kpkpg04",
+      "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+    }
+  ]
+}

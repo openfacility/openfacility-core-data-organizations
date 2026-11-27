@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048zgak80",
+  "name": "National University of Río Negro",
+  "alternateName": [
+    "UNRN",
+    "Universidad Nacional de Río Negro"
+  ],
+  "url": "https://www.unrn.edu.ar",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3832899/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3832899/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440499.4",
+      "url": "https://identifiers.org/grid:grid.440499.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404299257",
+      "url": "https://isni.org/isni/0000000404299257"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6156591",
+      "url": "https://www.wikidata.org/wiki/Q6156591"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013786",
+      "url": "https://doi.org/10.13039/501100013786"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNRN"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03erw8p58",
+      "name": "Instituto de Investigaciones en Diversidad Cultural y Procesos de Cambio"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05pfe1v37",
+      "name": "Centro Interdisciplinario de Estudios sobre Territorio, Economía y Sociedad"
+    }
+  ]
+}

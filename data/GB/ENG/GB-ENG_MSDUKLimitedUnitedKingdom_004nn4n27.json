@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/004nn4n27",
+  "name": "MSD (UK) Limited (United Kingdom)",
+  "alternateName": [
+    "MSD United Kingdom",
+    "Merck Sharp & Dohme",
+    "MSD (UK) Limited"
+  ],
+  "url": "https://www.msd-uk.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2646807/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2646807/"
+      }
+    }
+  ],
+  "foundingDate": "1668",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419737.f",
+      "url": "https://identifiers.org/grid:grid.419737.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000460479949",
+      "url": "https://isni.org/isni/0000000460479949"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30282234",
+      "url": "https://www.wikidata.org/wiki/Q30282234"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009947",
+      "url": "https://doi.org/10.13039/100009947"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02891sr49",
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)"
+    }
+  ]
+}

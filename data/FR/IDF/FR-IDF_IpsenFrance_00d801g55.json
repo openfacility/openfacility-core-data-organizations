@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00d801g55",
+  "name": "Ipsen (France)",
+  "url": "http://www.ipsen-france.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1929",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.476474.2",
+      "url": "https://identifiers.org/grid:grid.476474.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119574504",
+      "url": "https://isni.org/isni/0000000119574504"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q111546",
+      "url": "https://www.wikidata.org/wiki/Q111546"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014382",
+      "url": "https://doi.org/10.13039/501100014382"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02e60zs41",
+      "name": "Ipsen (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040y3df60",
+      "name": "Ipsen (Ireland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04b8r4934",
+      "name": "Ipsen (Italy)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/026jmga48",
+      "name": "Ipsen (Netherlands)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021jz4j66",
+      "name": "Ipsen (Spain)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gmnqd91",
+      "name": "Ipsen (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03bzkqg41",
+      "name": "Ipsen (United States)"
+    }
+  ]
+}

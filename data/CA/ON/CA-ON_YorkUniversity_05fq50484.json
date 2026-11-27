@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05fq50484",
+  "name": "York University",
+  "alternateName": [
+    "YorkU",
+    "Université York"
+  ],
+  "url": "https://www.yorku.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6167865/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6167865/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21100.32",
+      "url": "https://identifiers.org/grid:grid.21100.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369430",
+      "url": "https://isni.org/isni/0000000419369430"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q849751",
+      "url": "https://www.wikidata.org/wiki/Q849751"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000105",
+      "url": "https://doi.org/10.13039/501100000105"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02835rd79",
+      "name": "Dahdaleh Institute for Global Health Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04ks3yg44",
+      "name": "LaMarsh Centre for Child & Youth Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00zp35q81",
+      "name": "Robarts Centre for Canadian Studies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04jycq952",
+      "name": "Krembil Centre for Health Management and Leadership"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00n7yx602",
+      "name": "Global Labour Research Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vtk9687",
+      "name": "York Centre for Public Policy and Law"
+    }
+  ]
+}

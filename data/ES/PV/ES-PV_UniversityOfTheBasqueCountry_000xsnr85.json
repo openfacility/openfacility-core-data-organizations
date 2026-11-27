@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/000xsnr85",
+  "name": "University of the Basque Country",
+  "alternateName": [
+    "EHU",
+    "UPV",
+    "Euskal Herriko Unibertsitatea",
+    "Universidad del País Vasco",
+    "Universitat del País Basc"
+  ],
+  "url": "https://www.ehu.eus",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3118554/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3118554/"
+      }
+    }
+  ],
+  "foundingDate": "1980",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11480.3c",
+      "url": "https://identifiers.org/grid:grid.11480.3c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121671098",
+      "url": "https://isni.org/isni/0000000121671098"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1232428",
+      "url": "https://www.wikidata.org/wiki/Q1232428"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003451",
+      "url": "https://doi.org/10.13039/501100003451"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EHU"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPV"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01pf2cj55",
+      "name": "Instituto Biofisika"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02hpa6m94",
+      "name": "Material Physics Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xw5ev35",
+      "name": "ORFEO-CINQA Research Network"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05fe3qr79",
+      "name": "Oñati International Institute for the Sociology of Law Foundation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fkwzm96",
+      "name": "Donostiako Unibertsitate Ospitalea"
+    }
+  ]
+}

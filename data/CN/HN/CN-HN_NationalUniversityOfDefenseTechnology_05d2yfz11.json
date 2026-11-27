@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05d2yfz11",
+  "name": "National University of Defense Technology",
+  "alternateName": [
+    "NUDT",
+    "Guófáng Kēxuéjìshù Dàxué",
+    "中国人民解放军国防科学技术大学"
+  ],
+  "url": "https://www.nudt.edu.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1815577/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1815577/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412110.7",
+      "url": "https://identifiers.org/grid:grid.412110.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095482110",
+      "url": "https://isni.org/isni/0000000095482110"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q831227",
+      "url": "https://www.wikidata.org/wiki/Q831227"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007085",
+      "url": "https://doi.org/10.13039/501100007085"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NUDT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/012ajw921",
+      "name": "State Key Laboratory of Complex Electromagnetic Environment Effects on Electronics and Information System"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052qsxn63",
+      "name": "State Key Laboratory of Automatic Target Recognition"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wv14x31",
+      "name": "State Key Laboratory of Pulsed Power Laser Technology"
+    }
+  ]
+}

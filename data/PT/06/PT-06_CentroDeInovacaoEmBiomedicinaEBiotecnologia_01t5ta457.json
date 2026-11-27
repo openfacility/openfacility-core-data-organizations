@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01t5ta457",
+  "name": "Centro de Inovação em Biomedicina e Biotecnologia",
+  "alternateName": [
+    "CIBB",
+    "UC CIBB",
+    "Universidade de Coimbra Centro de Inovação em Biomedicina e Biotecnologia",
+    "Centre for Innovative Biomedicine and Biotechnology"
+  ],
+  "url": "https://cibb.uc.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2740637/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2740637/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000510942314",
+      "url": "https://isni.org/isni/0000000510942314"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIBB"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UC CIBB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04z8k9a98",
+      "name": "University of Coimbra"
+    }
+  ]
+}

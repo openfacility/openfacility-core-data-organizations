@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02j18km55",
+  "name": "Independent Administrative Institution National Research Institute for Cultural Properties",
+  "alternateName": [
+    "Tobunken",
+    "文化財研究所"
+  ],
+  "url": "http://www.tobunken.go.jp/index_e.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.471861.d",
+      "url": "https://identifiers.org/grid:grid.471861.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097788316",
+      "url": "https://isni.org/isni/0000000097788316"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3297795",
+      "url": "https://www.wikidata.org/wiki/Q3297795"
+    }
+  ]
+}

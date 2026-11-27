@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01qhf1r47",
+  "name": "Anna University, Chennai",
+  "alternateName": [
+    "अण्णा विश्वविधालय",
+    "அண்ணா பல்கலைக்கழகம்",
+    "అన్నా యూనివర్సిటీ"
+  ],
+  "url": "https://www.annauniv.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264527/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1264527/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.252262.3",
+      "url": "https://identifiers.org/grid:grid.252262.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106136919",
+      "url": "https://isni.org/isni/0000000106136919"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q165053",
+      "url": "https://www.wikidata.org/wiki/Q165053"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005767",
+      "url": "https://doi.org/10.13039/501100005767"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034pbde03",
+      "name": "Maharaja Engineering College"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04y4dkp70",
+      "name": "PSG Institute of Advanced Studies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0013fv846",
+      "name": "CARE School of Architecture"
+    }
+  ]
+}

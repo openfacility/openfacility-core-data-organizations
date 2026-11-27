@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03n6vs369",
+  "name": "Hôpital Avicenne",
+  "url": "http://chu93.aphp.fr/hopital-avicenne-bobigny/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3032179/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3032179/"
+      }
+    }
+  ],
+  "foundingDate": "1935",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413780.9",
+      "url": "https://identifiers.org/grid:grid.413780.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000087152621",
+      "url": "https://isni.org/isni/0000000087152621"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3145134",
+      "url": "https://www.wikidata.org/wiki/Q3145134"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pg5jh14",
+      "name": "Assistance Publique – Hôpitaux de Paris"
+    }
+  ]
+}

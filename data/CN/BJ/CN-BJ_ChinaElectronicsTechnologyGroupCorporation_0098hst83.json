@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0098hst83",
+  "name": "China Electronics Technology Group Corporation",
+  "alternateName": [
+    "CETC",
+    "China Electric Division",
+    "中国电子科技集团公司"
+  ],
+  "url": "http://en.cetc.com.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464269.b",
+      "url": "https://identifiers.org/grid:grid.464269.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403696090",
+      "url": "https://isni.org/isni/0000000403696090"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10873927",
+      "url": "https://www.wikidata.org/wiki/Q10873927"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015251",
+      "url": "https://doi.org/10.13039/501100015251"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CETC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00e2sbp20",
+      "name": "Zhejiang Haikang Zhilian Science and Technology Co."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03n1t1z47",
+      "name": "China Academy of Electronics and Information Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05355jx47",
+      "name": "The 28th Research Institute of China Electronics Technology Group Corporation"
+    }
+  ]
+}

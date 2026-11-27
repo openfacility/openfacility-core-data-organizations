@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02a53x034",
+  "name": "Centro de Estudios Parasitológicos y de Vectores",
+  "alternateName": [
+    "CEPAVE"
+  ],
+  "url": "https://www.cepave.edu.ar",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3432043/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3432043/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404144044",
+      "url": "https://isni.org/isni/0000000404144044"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q123345096",
+      "url": "https://www.wikidata.org/wiki/Q123345096"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEPAVE"
+    }
+  ]
+}

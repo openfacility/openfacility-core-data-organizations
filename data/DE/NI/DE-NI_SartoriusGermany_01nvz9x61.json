@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01nvz9x61",
+  "name": "Sartorius (Germany)",
+  "url": "https://www.sartorius.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2918632/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2918632/"
+      }
+    }
+  ],
+  "foundingDate": "1870",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425849.6",
+      "url": "https://identifiers.org/grid:grid.425849.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30285175",
+      "url": "https://www.wikidata.org/wiki/Q30285175"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051de0s21",
+      "name": "Sartorius (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02x4grb16",
+      "name": "Sartorius (United States)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00zxnaf94",
+      "name": "Sartorius (Canada)"
+    }
+  ]
+}

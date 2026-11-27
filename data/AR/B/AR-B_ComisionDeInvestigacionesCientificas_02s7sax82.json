@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02s7sax82",
+  "name": "Comisión de Investigaciones Científicas",
+  "alternateName": [
+    "CIC"
+  ],
+  "url": "https://www.cic.gba.gob.ar",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3432043/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3432043/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452362.4",
+      "url": "https://identifiers.org/grid:grid.452362.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417623757",
+      "url": "https://isni.org/isni/0000000417623757"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006258",
+      "url": "https://doi.org/10.13039/501100006258"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03w9ctg72",
+      "name": "Laboratorio de Investigaciones del Territorio y el Ambiente"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039ywxz78",
+      "name": "Centro de Investigaciones en Fitopatologías"
+    }
+  ]
+}

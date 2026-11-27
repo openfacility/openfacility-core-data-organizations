@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04j9d0s43",
+  "name": "Whitworth University",
+  "alternateName": [
+    "Whitworth College"
+  ],
+  "url": "https://www.whitworth.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5811696/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5811696/"
+      }
+    }
+  ],
+  "foundingDate": "1890",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.268244.e",
+      "url": "https://identifiers.org/grid:grid.268244.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104986354",
+      "url": "https://isni.org/isni/0000000104986354"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7996977",
+      "url": "https://www.wikidata.org/wiki/Q7996977"
+    }
+  ]
+}

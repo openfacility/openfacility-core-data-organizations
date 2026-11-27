@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04p61dj41",
+  "name": "Technische Hochschule Mannheim",
+  "alternateName": [
+    "FH Mannheim",
+    "Hochschule Mannheim",
+    "Mannheim College",
+    "Mannheim Technical University",
+    "Mannheim Technical University of Applied Sciences",
+    "TH Mannheim"
+  ],
+  "url": "https://www.hs-mannheim.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2873891/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2873891/"
+      }
+    }
+  ],
+  "foundingDate": "1898",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440963.c",
+      "url": "https://identifiers.org/grid:grid.440963.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123531865",
+      "url": "https://isni.org/isni/0000000123531865"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q321369",
+      "url": "https://www.wikidata.org/wiki/Q321369"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00mjawt10",
+  "name": "National Sun Yat-sen University",
+  "alternateName": [
+    "NSYSU"
+  ],
+  "url": "http://www.nsysu.edu.tw/bin/home.php?Lang=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1673820/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1673820/"
+      }
+    }
+  ],
+  "foundingDate": "1924",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412036.2",
+      "url": "https://identifiers.org/grid:grid.412036.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405319758",
+      "url": "https://isni.org/isni/0000000405319758"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q32751",
+      "url": "https://www.wikidata.org/wiki/Q32751"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007844",
+      "url": "https://doi.org/10.13039/100007844"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NSYSU"
+    }
+  ]
+}

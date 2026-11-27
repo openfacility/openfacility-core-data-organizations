@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049d6bh38",
+  "name": "Institute of Geochemistry",
+  "alternateName": [
+    "IGCAS",
+    "地球化学研究所"
+  ],
+  "url": "http://english.gyig.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809461/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1809461/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.458468.3",
+      "url": "https://identifiers.org/grid:grid.458468.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000418066526",
+      "url": "https://isni.org/isni/0000000418066526"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16904213",
+      "url": "https://www.wikidata.org/wiki/Q16904213"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IGCAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04gq84p09",
+      "name": "State Key Laboratory of Environmental Geochemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04b6v9z58",
+      "name": "State Key Laboratory of Mineral Deposit Geochemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03t0yb134",
+      "name": "State Key Laboratory of Loess and Quaternary Geology"
+    }
+  ]
+}

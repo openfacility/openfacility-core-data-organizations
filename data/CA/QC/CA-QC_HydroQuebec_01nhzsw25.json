@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01nhzsw25",
+  "name": "Hydro-Québec",
+  "url": "https://www.hydroquebec.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6077243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6077243/"
+      }
+    }
+  ],
+  "foundingDate": "1944",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.13606.32",
+      "url": "https://identifiers.org/grid:grid.13606.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404989725",
+      "url": "https://isni.org/isni/0000000404989725"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q167840",
+      "url": "https://www.wikidata.org/wiki/Q167840"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003833",
+      "url": "https://doi.org/10.13039/501100003833"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kjyy960",
+  "name": "Instituto de Biomedicina y Genética Molecular de Valladolid",
+  "alternateName": [
+    "IBGM",
+    "Institute of Molecular Biology and Genetics",
+    "Instituto de Biología y Genética Molecular",
+    "Institute of Biomedicine and Molecular Genetics of Valladolid"
+  ],
+  "url": "http://www.ibgm.med.uva.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3106672/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3106672/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507089.3",
+      "url": "https://identifiers.org/grid:grid.507089.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041806503X",
+      "url": "https://isni.org/isni/000000041806503X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q18170791",
+      "url": "https://www.wikidata.org/wiki/Q18170791"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBGM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01fvbaw18",
+      "name": "Universidad de Valladolid"
+    }
+  ]
+}

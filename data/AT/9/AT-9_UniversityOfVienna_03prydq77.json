@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03prydq77",
+  "name": "University of Vienna",
+  "alternateName": [
+    "Bécsi Egyetem",
+    "Sveučilište u Beču",
+    "Universität Wien",
+    "Univerza na Dunaju"
+  ],
+  "url": "https://www.univie.ac.at",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761369/"
+      }
+    }
+  ],
+  "foundingDate": "1365",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10420.37",
+      "url": "https://identifiers.org/grid:grid.10420.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122861424",
+      "url": "https://isni.org/isni/0000000122861424"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q165980",
+      "url": "https://www.wikidata.org/wiki/Q165980"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003065",
+      "url": "https://doi.org/10.13039/501100003065"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cbw5x35",
+      "name": "Christian Doppler Laboratory for Thermoelectricity"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014cpn338",
+      "name": "Vienna Center for Quantum Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01w64ht88",
+      "name": "Vienna BioCenter Core Facilities"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03marfy19",
+      "name": "Wiener Kreis Gesellschaft - Verein z. Förderung wissenschaftl. Weltauffassung"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05cz70a34",
+      "name": "Max Perutz Labs"
+    }
+  ]
+}

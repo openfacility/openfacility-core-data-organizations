@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02hpa6m94",
+  "name": "Material Physics Center",
+  "alternateName": [
+    "CFM",
+    "Center for Materials Physics",
+    "Centro de Física de Materiales",
+    "Materialen Fisika Zentroa"
+  ],
+  "url": "https://cfm.ehu.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3110044/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3110044/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482265.f",
+      "url": "https://identifiers.org/grid:grid.482265.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417625146",
+      "url": "https://isni.org/isni/0000000417625146"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30273913",
+      "url": "https://www.wikidata.org/wiki/Q30273913"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CFM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/000xsnr85",
+      "name": "University of the Basque Country"
+    }
+  ]
+}

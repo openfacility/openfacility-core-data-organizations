@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03v2c3v44",
+  "name": "Centre de Recherche sur la Biodiversité et l'Environnement",
+  "alternateName": [
+    "CRBE",
+    "UMR 5300",
+    "UMR5300",
+    "Center for Research on Biodiversity and Environment"
+  ],
+  "url": "https://crbe.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2972315/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2972315/"
+      }
+    }
+  ],
+  "foundingDate": "2024",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q128123090",
+      "url": "https://www.wikidata.org/wiki/Q128123090"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CRBE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033p9g875",
+      "name": "Institut National Polytechnique de Toulouse"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ahyrz84",
+      "name": "Université de Toulouse"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/032qezt74",
+      "name": "Institut de Recherche pour le Développement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05q3vnk25",
+      "name": "Institut de Recherche pour le Développement"
+    }
+  ]
+}

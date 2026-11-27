@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gbpnx96",
+  "name": "University of Opole",
+  "alternateName": [
+    "Opole University"
+  ],
+  "url": "https://uni.opole.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3090048/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3090048/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.107891.6",
+      "url": "https://identifiers.org/grid:grid.107891.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110107301",
+      "url": "https://isni.org/isni/0000000110107301"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1932957",
+      "url": "https://www.wikidata.org/wiki/Q1932957"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022428",
+      "url": "https://doi.org/10.13039/501100022428"
+    }
+  ]
+}

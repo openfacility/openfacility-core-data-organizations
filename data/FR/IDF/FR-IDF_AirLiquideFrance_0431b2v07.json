@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0431b2v07",
+  "name": "Air Liquide (France)",
+  "url": "https://www.airliquide.com/fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1902",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423839.7",
+      "url": "https://identifiers.org/grid:grid.423839.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122479727",
+      "url": "https://isni.org/isni/0000000122479727"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007542",
+      "url": "https://doi.org/10.13039/100007542"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vab6055",
+      "name": "Air Liquide (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017sx9325",
+      "name": "Air Liquide (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02paapn48",
+      "name": "Air Liquide (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ptcjs87",
+      "name": "Air Liquide (United States)"
+    }
+  ]
+}

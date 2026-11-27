@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01rwkhb30",
+  "name": "Korea Institute of Materials Science",
+  "alternateName": [
+    "KIMS",
+    "한국재료연구원"
+  ],
+  "url": "https://www.kims.re.kr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1846326/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1846326/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410902.e",
+      "url": "https://identifiers.org/grid:grid.410902.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417708726",
+      "url": "https://isni.org/isni/0000000417708726"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q12614843",
+      "url": "https://www.wikidata.org/wiki/Q12614843"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003713",
+      "url": "https://doi.org/10.13039/501100003713"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KIMS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058rymf81",
+      "name": "National Research Council of Science and Technology"
+    }
+  ]
+}

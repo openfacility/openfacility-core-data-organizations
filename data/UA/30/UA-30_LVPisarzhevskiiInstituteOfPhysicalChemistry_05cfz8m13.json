@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05cfz8m13",
+  "name": "L.V. Pisarzhevskii Institute of Physical Chemistry",
+  "alternateName": [
+    "ІНСТИТУТ ФІЗИЧНОЇ ХІМІЇ ІМЕНІ Л. В. ПИСАРЖЕВСЬКОГО НАЦІОНАЛЬНОЇ АКАДЕМІЇ НАУК УКРАЇНИ"
+  ],
+  "url": "http://www.inphyschem-nas.kiev.ua/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/703448/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/703448/"
+      }
+    }
+  ],
+  "foundingDate": "1927",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469987.d",
+      "url": "https://identifiers.org/grid:grid.469987.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110877170",
+      "url": "https://isni.org/isni/0000000110877170"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00je4t102",
+      "name": "National Academy of Sciences of Ukraine"
+    }
+  ]
+}

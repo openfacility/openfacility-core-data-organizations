@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/018y22094",
+  "name": "Hazara University",
+  "alternateName": [
+    "HU",
+    "جامعہ ہزارہ"
+  ],
+  "url": "http://www.hu.edu.pk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1184020/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1184020/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440530.6",
+      "url": "https://identifiers.org/grid:grid.440530.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406091900",
+      "url": "https://isni.org/isni/0000000406091900"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3694582",
+      "url": "https://www.wikidata.org/wiki/Q3694582"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031824",
+      "url": "https://doi.org/10.13039/100031824"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HU"
+    }
+  ]
+}

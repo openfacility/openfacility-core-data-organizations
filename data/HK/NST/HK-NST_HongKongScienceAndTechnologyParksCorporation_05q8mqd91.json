@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05q8mqd91",
+  "name": "Hong Kong Science and Technology Parks Corporation",
+  "alternateName": [
+    "HKSTP",
+    "香港科技园公司"
+  ],
+  "url": "https://www.hkstp.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1818920/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1818920/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.493736.c",
+      "url": "https://identifiers.org/grid:grid.493736.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HKSTP"
+    }
+  ]
+}

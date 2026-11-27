@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01920rj20",
+  "name": "Roslin Institute",
+  "url": "http://www.roslin.ed.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2651587/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2651587/"
+      }
+    }
+  ],
+  "foundingDate": "1919",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482685.5",
+      "url": "https://identifiers.org/grid:grid.482685.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091663715",
+      "url": "https://isni.org/isni/0000000091663715"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1633976",
+      "url": "https://www.wikidata.org/wiki/Q1633976"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cwqg982",
+      "name": "Biotechnology and Biological Sciences Research Council"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01nrxwf90",
+      "name": "University of Edinburgh"
+    }
+  ]
+}

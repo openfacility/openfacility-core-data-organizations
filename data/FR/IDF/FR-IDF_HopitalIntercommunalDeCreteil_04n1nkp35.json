@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04n1nkp35",
+  "name": "Hôpital Intercommunal de Créteil",
+  "alternateName": [
+    "CHIC ",
+    "Centre hospitalier intercommunal de Créteil"
+  ],
+  "url": "https://www.chicreteil.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3022530/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3022530/"
+      }
+    }
+  ],
+  "foundingDate": "1937",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414145.1",
+      "url": "https://identifiers.org/grid:grid.414145.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417652136",
+      "url": "https://isni.org/isni/0000000417652136"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CHIC "
+    }
+  ]
+}

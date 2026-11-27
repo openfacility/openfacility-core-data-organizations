@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01q3tbs38",
+  "name": "King Abdullah University of Science and Technology",
+  "alternateName": [
+    "KAUST",
+    "جامعة الملك عبد الله للعلوم والتقنية"
+  ],
+  "url": "https://www.kaust.edu.sa",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/105343/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/105343/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.45672.32",
+      "url": "https://identifiers.org/grid:grid.45672.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119265090",
+      "url": "https://isni.org/isni/0000000119265090"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1463036",
+      "url": "https://www.wikidata.org/wiki/Q1463036"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004052",
+      "url": "https://doi.org/10.13039/501100004052"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KAUST"
+    }
+  ]
+}

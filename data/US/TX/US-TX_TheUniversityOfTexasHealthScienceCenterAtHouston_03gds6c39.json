@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03gds6c39",
+  "name": "The University of Texas Health Science Center at Houston",
+  "alternateName": [
+    "UTHealth"
+  ],
+  "url": "https://www.uth.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4699066/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4699066/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267308.8",
+      "url": "https://identifiers.org/grid:grid.267308.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092062401",
+      "url": "https://isni.org/isni/0000000092062401"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7896431",
+      "url": "https://www.wikidata.org/wiki/Q7896431"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012615",
+      "url": "https://doi.org/10.13039/100012615"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gek1696",
+      "name": "The University of Texas System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03z258t47",
+      "name": "Brown Foundation Institute of Molecular Medicine for the Prevention of Human Diseases"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047225g28",
+      "name": "Memorial Hermann–Texas Medical Center"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04hzk8845",
+  "name": "Institute of Chemistry",
+  "alternateName": [
+    "Institutul de Chimie "
+  ],
+  "url": "http://chem.asm.md/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/618426/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/618426/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435140.7",
+      "url": "https://identifiers.org/grid:grid.435140.7"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01w01n720",
+      "name": "Academy of Sciences of Moldova"
+    }
+  ]
+}

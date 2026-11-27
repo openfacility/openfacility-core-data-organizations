@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02s9dw784",
+  "name": "Gesellschaft für Elektrometallurgie (Germany)",
+  "alternateName": [
+    "GFE"
+  ],
+  "url": "https://www.gfe.com/en/start",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2861650/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2861650/"
+      }
+    }
+  ],
+  "foundingDate": "1906",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425056.0",
+      "url": "https://identifiers.org/grid:grid.425056.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30254757",
+      "url": "https://www.wikidata.org/wiki/Q30254757"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GFE"
+    }
+  ]
+}

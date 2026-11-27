@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022mv6k27",
+  "name": "University of East Sarajevo",
+  "alternateName": [
+    "UES",
+    "Univerzitet u Istočnom Sarajevu",
+    "Универзитет у Источном Сарајеву"
+  ],
+  "url": "https://ues.rs.ba",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3196066/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3196066/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449657.d",
+      "url": "https://identifiers.org/grid:grid.449657.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000009873714X",
+      "url": "https://isni.org/isni/000000009873714X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6470528",
+      "url": "https://www.wikidata.org/wiki/Q6470528"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UES"
+    }
+  ]
+}

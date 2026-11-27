@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04qxsrb28",
+  "name": "Flemish Government",
+  "alternateName": [
+    "Flämische Regierung",
+    "Gouvernement flamand",
+    "Vlaamse Overheid"
+  ],
+  "url": "http://www.flanders.be/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2800866/"
+      }
+    }
+  ],
+  "foundingDate": "1928",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.453158.e",
+      "url": "https://identifiers.org/grid:grid.453158.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121743776",
+      "url": "https://isni.org/isni/0000000121743776"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1186029",
+      "url": "https://www.wikidata.org/wiki/Q1186029"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002913",
+      "url": "https://doi.org/10.13039/501100002913"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04f41jv37",
+      "name": "Flanders Environment Agency"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0558ewf28",
+      "name": "Departement Omgeving"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h4x5z90",
+      "name": "Departement Werk, Economie, Wetenschap, Innovatie en Sociale Economie"
+    }
+  ]
+}

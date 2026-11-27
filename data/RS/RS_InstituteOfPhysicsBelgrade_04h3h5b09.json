@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04h3h5b09",
+  "name": "Institute of Physics Belgrade",
+  "alternateName": [
+    "IPB",
+    "Institute of Physics Belgrade, National Institute of the Republic of Serbia"
+  ],
+  "url": "https://www.ipb.ac.rs/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/792680/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/792680/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435330.2",
+      "url": "https://identifiers.org/grid:grid.435330.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404752277",
+      "url": "https://isni.org/isni/0000000404752277"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017592",
+      "url": "https://doi.org/10.13039/100017592"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qsmb048",
+      "name": "University of Belgrade"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02rc83v19",
+  "name": "BlueHalo (United States)",
+  "alternateName": [
+    "Eqlipse",
+    "Eqlipse Technologies",
+    "BlueHalo"
+  ],
+  "url": "https://bluehalo.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4744709/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4744709/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q131433205",
+      "url": "https://www.wikidata.org/wiki/Q131433205"
+    }
+  ]
+}

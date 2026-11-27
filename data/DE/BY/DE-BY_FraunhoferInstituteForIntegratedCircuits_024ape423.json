@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/024ape423",
+  "name": "Fraunhofer Institute for Integrated Circuits",
+  "alternateName": [
+    "IIS",
+    "Fraunhofer IIS",
+    "Fraunhofer-Institut für Integrierte Schaltungen"
+  ],
+  "url": "http://www.iis.fraunhofer.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2929567/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2929567/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469823.2",
+      "url": "https://identifiers.org/grid:grid.469823.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404947517",
+      "url": "https://isni.org/isni/0000000404947517"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q835535",
+      "url": "https://www.wikidata.org/wiki/Q835535"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100032008",
+      "url": "https://doi.org/10.13039/100032008"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IIS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hkkdn48",
+      "name": "Fraunhofer-Gesellschaft"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0263r2546",
+      "name": "Fraunhofer Center for Applied Research on Supply Chain Services"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s5yp124",
+      "name": "Fraunhofer Institute for Integrated Circuits IIS, Division Engineering of Adaptive Systems EAS"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02mkz3e80",
+      "name": "International Audio Laboratories Erlangen"
+    }
+  ]
+}

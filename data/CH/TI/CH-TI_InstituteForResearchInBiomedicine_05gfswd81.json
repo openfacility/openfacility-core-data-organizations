@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05gfswd81",
+  "name": "Institute for Research in Biomedicine",
+  "alternateName": [
+    "IRB",
+    "Istituto di Ricerca in Biomedicina"
+  ],
+  "url": "https://www.irb.usi.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661567/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661567/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405092792",
+      "url": "https://isni.org/isni/0000000405092792"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IRB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03c4atk17",
+      "name": "Università della Svizzera italiana"
+    }
+  ]
+}

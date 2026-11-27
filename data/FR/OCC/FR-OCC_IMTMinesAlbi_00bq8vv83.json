@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00bq8vv83",
+  "name": "IMT Mines Albi",
+  "alternateName": [
+    "École Nationale Supérieure des Mines d'Albi-Carmaux"
+  ],
+  "url": "https://www.imt-mines-albi.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3038261/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3038261/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463793.c",
+      "url": "https://identifiers.org/grid:grid.463793.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3577934",
+      "url": "https://www.wikidata.org/wiki/Q3577934"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/025vp2923",
+      "name": "Institut Mines-Télécom"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040smqw14",
+      "name": "Institut Clément Ader"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cxnrt47",
+      "name": "Centre de Recherche d'Albi en génie des Procédés, des SOlides Divisés, de l'Énergie et de l'Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/012x47023",
+      "name": "Centre de Génie Industriel"
+    }
+  ]
+}

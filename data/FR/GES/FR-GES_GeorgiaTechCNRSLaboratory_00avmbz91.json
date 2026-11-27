@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00avmbz91",
+  "name": "Georgia Tech-CNRS Laboratory",
+  "alternateName": [
+    "IRL 2958",
+    "IRL2958",
+    "UMI 2958",
+    "UMI2958"
+  ],
+  "url": "http://www.umi2958.eu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2994160/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2994160/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464127.2",
+      "url": "https://identifiers.org/grid:grid.464127.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262481",
+      "url": "https://www.wikidata.org/wiki/Q30262481"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zkghx44",
+      "name": "Georgia Institute of Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02m5dy175",
+      "name": "Georgia Tech-Europe"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s19x989",
+      "name": "CNRS Ingénierie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04asdee31",
+      "name": "Université Marie et Louis Pasteur"
+    }
+  ]
+}

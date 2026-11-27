@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01y766z47",
+  "name": "Groupement de Recherche et d'Études en Gestion d’HEC",
+  "alternateName": [
+    "GREGHEC",
+    "UMR 2959",
+    "UMR2959"
+  ],
+  "url": "http://www.hec.fr/Faculte-Recherche/GREGHEC-CNRS",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3012165/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3012165/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463930.b",
+      "url": "https://identifiers.org/grid:grid.463930.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090208825",
+      "url": "https://isni.org/isni/0000000090208825"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GREGHEC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0423jsj19",
+      "name": "HEC Paris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04b0z7q78",
+      "name": "Institut des Sciences Humaines et Sociales"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05dwk8b49",
+      "name": "Chambre de Commerce et d'industrie de Paris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

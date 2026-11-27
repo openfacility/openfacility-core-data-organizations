@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01a2wsa50",
+  "name": "Biogipuzkoa Health Research Institute",
+  "alternateName": [
+    "Biodonosti",
+    "Biodonostia",
+    "Biodonostia Health Research Institute",
+    "Biogipuzkoa",
+    "Biogipuzkoa HRI",
+    "Biogipuzkoa OII",
+    "Biogipuzkoa Osasun Ikerketako Institutua",
+    "IIS Biogipuzkoa",
+    "Instituto de investigación sanitaria Biogipuzkoa"
+  ],
+  "url": "https://bio-gipuzkoa.eus/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3110044/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3110044/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.432380.e",
+      "url": "https://identifiers.org/grid:grid.432380.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000464166288",
+      "url": "https://isni.org/isni/0000000464166288"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q12255260",
+      "url": "https://www.wikidata.org/wiki/Q12255260"
+    }
+  ]
+}

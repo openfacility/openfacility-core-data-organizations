@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wk2mp56",
+  "name": "Beihang University",
+  "alternateName": [
+    "BUAA",
+    "Beijing University of Aeronautics and Astronautics",
+    "北京航空航天大学"
+  ],
+  "url": "https://buaa.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.64939.31",
+      "url": "https://identifiers.org/grid:grid.64939.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099991211",
+      "url": "https://isni.org/isni/0000000099991211"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2299797",
+      "url": "https://www.wikidata.org/wiki/Q2299797"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002358",
+      "url": "https://doi.org/10.13039/501100002358"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BUAA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017r4dj03",
+      "name": "State Key Laboratory of Software Development Environment"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0009eea46",
+      "name": "State Key Laboratory of Virtual Reality Technology and Systems"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03smwa682",
+      "name": "Tianmushan Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05m1xwr27",
+      "name": "Beihang Valencia Polytechnic Institute"
+    }
+  ]
+}

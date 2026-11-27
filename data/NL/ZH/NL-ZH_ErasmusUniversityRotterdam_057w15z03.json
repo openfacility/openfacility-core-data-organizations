@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/057w15z03",
+  "name": "Erasmus University Rotterdam",
+  "alternateName": [
+    "EUR",
+    "Erasmus Universiteit Rotterdam"
+  ],
+  "url": "https://www.eur.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2747891/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2747891/"
+      }
+    }
+  ],
+  "foundingDate": "1913",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6906.9",
+      "url": "https://identifiers.org/grid:grid.6906.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092621349",
+      "url": "https://isni.org/isni/0000000092621349"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q633529",
+      "url": "https://www.wikidata.org/wiki/Q633529"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001828",
+      "url": "https://doi.org/10.13039/501100001828"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EUR"
+    }
+  ]
+}

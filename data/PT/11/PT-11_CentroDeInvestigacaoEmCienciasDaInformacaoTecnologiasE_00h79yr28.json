@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00h79yr28",
+  "name": "Centro de Investigação em Ciências da Informação Tecnologias e Arquitetura",
+  "alternateName": [
+    "ISCTE-IUL ISTAR",
+    "ISTAR-ISCTE",
+    "ISCTE-Instituto Universitário de Lisboa Centro de Investigação em Ciências da Informação Tecnologias e Arquitetura",
+    "Information Sciences, Technologies and Architecture Research Centre"
+  ],
+  "url": "https://istar.iscte-iul.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2267057/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2267057/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000046412589X",
+      "url": "https://isni.org/isni/000000046412589X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISCTE-IUL ISTAR"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISTAR-ISCTE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014837179",
+      "name": "Iscte – Instituto Universitário de Lisboa"
+    }
+  ]
+}

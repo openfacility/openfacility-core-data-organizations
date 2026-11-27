@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/018qep702",
+  "name": "General Motors (Germany)",
+  "alternateName": [
+    "GM",
+    "GM Europe"
+  ],
+  "url": "http://careers.gm.com/worldwide-locations/europe/opel-europe.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2842884/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2842884/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423641.6",
+      "url": "https://identifiers.org/grid:grid.423641.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05addee68",
+      "name": "General Motors (United States)"
+    }
+  ]
+}

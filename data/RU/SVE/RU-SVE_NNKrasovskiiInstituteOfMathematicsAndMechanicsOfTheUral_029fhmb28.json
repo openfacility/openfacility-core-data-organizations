@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/029fhmb28",
+  "name": "N.N. Krasovskii Institute of Mathematics and Mechanics of the Ural Branch of the Russian Academy of Sciences",
+  "alternateName": [
+    "IMM",
+    "IMM UB RAS",
+    "Institute of Mathematics and Mechanics",
+    "Институт математики и механики"
+  ],
+  "url": "https://www.imm.uran.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1486209/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1486209/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465287.a",
+      "url": "https://identifiers.org/grid:grid.465287.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098236388",
+      "url": "https://isni.org/isni/0000000098236388"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4201581",
+      "url": "https://www.wikidata.org/wiki/Q4201581"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMM"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMM UB RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02xkdev90",
+      "name": "Department of Mathematical Sciences"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01t2m0x06",
+  "name": "State Key Laboratory of Continental Dynamics",
+  "alternateName": [
+    "State Key Lab of Continental Dynamics",
+    "大陆动力学国家重点实验室"
+  ],
+  "url": "https://sklcd.nwu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790630/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790630/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012607",
+      "url": "https://doi.org/10.13039/501100012607"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00z3td547",
+      "name": "Northwest University"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02h6vef88",
+  "name": "Institute for Analytical Instrumentation",
+  "alternateName": [
+    "IAP RAN",
+    "Federal State Institution of Science Institute for Analytical Instrumentation, Russian Academy of Sciences",
+    "Институт аналитического приборостроения"
+  ],
+  "url": "http://www.iai.rssi.ru/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "1977",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434964.8",
+      "url": "https://identifiers.org/grid:grid.434964.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404047180",
+      "url": "https://isni.org/isni/0000000404047180"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IAP RAN"
+    }
+  ]
+}

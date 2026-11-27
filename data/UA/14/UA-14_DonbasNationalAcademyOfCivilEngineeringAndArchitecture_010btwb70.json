@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/010btwb70",
+  "name": "Donbas National Academy of Civil Engineering and Architecture",
+  "alternateName": [
+    "DonNACEA",
+    "ДонНАБА",
+    "Донбаська національна академія будівництва і архітектури"
+  ],
+  "url": "http://donnasa.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/702320/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/702320/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.445871.b",
+      "url": "https://identifiers.org/grid:grid.445871.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DonNACEA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ДонНАБА"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00em04n91",
+      "name": "Moscow State University of Civil Engineering"
+    }
+  ]
+}

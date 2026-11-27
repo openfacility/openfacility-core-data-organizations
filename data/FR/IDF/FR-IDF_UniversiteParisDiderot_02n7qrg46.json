@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02n7qrg46",
+  "name": "Université Paris Diderot",
+  "alternateName": [
+    "Université Paris Diderot - Paris 7",
+    "Paris Diderot University"
+  ],
+  "url": "http://www.univ-paris-diderot.fr/sc/site.php?bc=accueil&np=accueil",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7452.4",
+      "url": "https://identifiers.org/grid:grid.7452.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122170017",
+      "url": "https://isni.org/isni/0000000122170017"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1235608",
+      "url": "https://www.wikidata.org/wiki/Q1235608"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005736",
+      "url": "https://doi.org/10.13039/501100005736"
+    }
+  ]
+}

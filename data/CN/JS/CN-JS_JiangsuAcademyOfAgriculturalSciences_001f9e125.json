@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001f9e125",
+  "name": "Jiangsu Academy of Agricultural Sciences",
+  "alternateName": [
+    "JAAS",
+    "江苏省农业科学院"
+  ],
+  "url": "http://en.jaas.ac.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1799962/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1799962/"
+      }
+    }
+  ],
+  "foundingDate": "1932",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454840.9",
+      "url": "https://identifiers.org/grid:grid.454840.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100175204",
+      "url": "https://isni.org/isni/0000000100175204"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30297402",
+      "url": "https://www.wikidata.org/wiki/Q30297402"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007539",
+      "url": "https://doi.org/10.13039/100007539"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JAAS"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0335n2618",
+      "name": "Jiangsu Agricultural Science and Technology Innovation Fund"
+    }
+  ]
+}

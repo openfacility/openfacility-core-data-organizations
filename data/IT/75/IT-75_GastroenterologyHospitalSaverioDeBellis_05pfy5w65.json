@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05pfy5w65",
+  "name": "Gastroenterology Hospital \"Saverio de Bellis\"",
+  "alternateName": [
+    "IRCCS Saverio de Bellis",
+    "IRCCS de Bellis",
+    "Ente Ospedaliero Specializzato in Gastroenterologia Saverio de Bellis"
+  ],
+  "url": "https://www.sanita.puglia.it/web/debellis/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3179656/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3179656/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.489101.5",
+      "url": "https://identifiers.org/grid:grid.489101.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101626994",
+      "url": "https://isni.org/isni/0000000101626994"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50035526",
+      "url": "https://www.wikidata.org/wiki/Q50035526"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tfzc498",
+      "name": "Istituti di Ricovero e Cura a Carattere Scientifico"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jrmky87",
+      "name": "Puglia Salute"
+    }
+  ]
+}

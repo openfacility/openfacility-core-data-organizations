@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0583a0t97",
+  "name": "West University of Timişoara",
+  "alternateName": [
+    "WUT",
+    "Temesvári Nyugati Tudományegyetem",
+    "Universitatea de Vest din Timișoara"
+  ],
+  "url": "https://www.uvt.ro",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/665087/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/665087/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.14004.31",
+      "url": "https://identifiers.org/grid:grid.14004.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121820073",
+      "url": "https://isni.org/isni/0000000121820073"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q837657",
+      "url": "https://www.wikidata.org/wiki/Q837657"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WUT"
+    }
+  ]
+}

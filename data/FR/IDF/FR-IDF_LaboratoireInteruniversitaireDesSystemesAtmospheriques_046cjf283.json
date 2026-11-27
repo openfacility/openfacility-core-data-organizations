@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/046cjf283",
+  "name": "Laboratoire Interuniversitaire des Systèmes Atmosphériques",
+  "alternateName": [
+    "LISA",
+    "UMR LISA",
+    "Inter-University Atmospheric Systems Laboratory",
+    "Laboratoire Inter-universitaire des Systèmes Atmosphèriques",
+    "UMR 7583",
+    "UMR CNRS 7583",
+    "UMR7583"
+  ],
+  "url": "http://www.lisa.u-pec.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3022530/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3022530/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464159.b",
+      "url": "https://identifiers.org/grid:grid.464159.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403698176",
+      "url": "https://isni.org/isni/0000000403698176"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262511",
+      "url": "https://www.wikidata.org/wiki/Q30262511"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LISA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMR LISA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kdfz702",
+      "name": "Institut National des Sciences de l'Univers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ggc9x40",
+      "name": "Université Paris-Est Créteil"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05f82e368",
+      "name": "Université Paris Cité"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05srrpx28",
+  "name": "Institut Supérieur des Métiers du Patrimoine de Tunis",
+  "alternateName": [
+    "ISMPT",
+    "Higher Institute of Heritage Crafts of Tunis"
+  ],
+  "url": "http://ismpt.rnu.tn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2464470/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2464470/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISMPT"
+    }
+  ]
+}

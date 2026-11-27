@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04204gr61",
+  "name": "University of Havana",
+  "alternateName": [
+    "Universidad de La Habana"
+  ],
+  "url": "https://www.uh.cu/inicio/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3553478/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3553478/"
+      }
+    }
+  ],
+  "foundingDate": "1728",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412165.5",
+      "url": "https://identifiers.org/grid:grid.412165.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404019462",
+      "url": "https://isni.org/isni/0000000404019462"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q837320",
+      "url": "https://www.wikidata.org/wiki/Q837320"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008328",
+      "url": "https://doi.org/10.13039/501100008328"
+    }
+  ]
+}

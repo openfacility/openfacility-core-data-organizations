@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02tjxem41",
+  "name": "Steacie Institute for Molecular Sciences",
+  "alternateName": [
+    "SIMS"
+  ],
+  "url": "http://steacie.nrc-cnrc.gc.ca/main_e.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6094817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6094817/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.430518.b",
+      "url": "https://identifiers.org/grid:grid.430518.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018766",
+      "url": "https://doi.org/10.13039/501100018766"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SIMS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04mte1k06",
+      "name": "National Research Council Canada"
+    }
+  ]
+}

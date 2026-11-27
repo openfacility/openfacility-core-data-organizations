@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04k5pc475",
+  "name": "Swiss Foundation for the Research of Gemstones",
+  "alternateName": [
+    "SSEF",
+    "Schweizerische Stiftung für Edelstein-Forschung"
+  ],
+  "url": "http://www.ssef.ch/home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661604/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661604/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482369.2",
+      "url": "https://identifiers.org/grid:grid.482369.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404898620",
+      "url": "https://isni.org/isni/0000000404898620"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SSEF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05qe3gd58",
+      "name": "Federal Department of Home Affairs"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0513ed054",
+  "name": "Institut de Thermique, Mécanique, Matériaux",
+  "alternateName": [
+    "EA 7548",
+    "EA7548",
+    "ITheMM"
+  ],
+  "url": "https://ithemm.univ-reims.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2984114/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2984114/"
+      }
+    }
+  ],
+  "foundingDate": "2019",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hypw319",
+      "name": "Université de Reims Champagne-Ardenne"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05vy7se14",
+  "name": "State Key Laboratory of Polymer Physics and Chemistry",
+  "alternateName": [
+    "PPCL",
+    "中科院高分子物理与化学国家重点实验室"
+  ],
+  "url": "http://ps-lab.ciac.jl.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509503.a",
+      "url": "https://identifiers.org/grid:grid.509503.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474337423",
+      "url": "https://isni.org/isni/0000000474337423"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011167",
+      "url": "https://doi.org/10.13039/501100011167"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PPCL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00h52n341",
+      "name": "Changchun Institute of Applied Chemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048y1rc66",
+      "name": "Institute of Chemistry"
+    }
+  ]
+}

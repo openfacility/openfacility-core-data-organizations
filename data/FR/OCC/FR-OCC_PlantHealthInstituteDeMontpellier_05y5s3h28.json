@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05y5s3h28",
+  "name": "Plant Health Institute de Montpellier",
+  "alternateName": [
+    "PHIM",
+    "Plant Health Institute of Montpellier"
+  ],
+  "url": "https://umr-phim.cirad.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992166/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992166/"
+      }
+    }
+  ],
+  "foundingDate": "2021",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000526487256",
+      "url": "https://isni.org/isni/0000000526487256"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q126208815",
+      "url": "https://www.wikidata.org/wiki/Q126208815"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PHIM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kpkpg04",
+      "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rnk6m14",
+      "name": "Institut Agro Montpellier"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05q3vnk25",
+      "name": "Institut de Recherche pour le Développement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051escj72",
+      "name": "Université de Montpellier"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00v0x8839",
+  "name": "Ab Medica (Italy)",
+  "alternateName": [
+    "DB2C"
+  ],
+  "url": "https://www.abmedica.it/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175238/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3175238/"
+      }
+    }
+  ],
+  "foundingDate": "1984",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.427545.5",
+      "url": "https://identifiers.org/grid:grid.427545.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30286349",
+      "url": "https://www.wikidata.org/wiki/Q30286349"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DB2C"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gx53y06",
+      "name": "Ab Medica (France)"
+    }
+  ]
+}

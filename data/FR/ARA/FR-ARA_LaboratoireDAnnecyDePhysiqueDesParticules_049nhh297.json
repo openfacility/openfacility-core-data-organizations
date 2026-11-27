@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049nhh297",
+  "name": "Laboratoire d’Annecy de Physique des Particules",
+  "alternateName": [
+    "LAPP",
+    "Laboratoire d'Annecy-le-Vieux de Physique des Particules",
+    "UMR 5814",
+    "UMR5814",
+    "Annecy-le-Vieux Particle Physics Laboratory"
+  ],
+  "url": "https://lapp.in2p3.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3037543/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3037543/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450330.1",
+      "url": "https://identifiers.org/grid:grid.450330.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122767382",
+      "url": "https://isni.org/isni/0000000122767382"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3214403",
+      "url": "https://www.wikidata.org/wiki/Q3214403"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LAPP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fd77x13",
+      "name": "Institut National de Physique Nucléaire et de Physique des Particules"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04gqg1a07",
+      "name": "Université Savoie Mont Blanc"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02s32fb62",
+  "name": "Novo Nordisk Foundation Center for Basic Metabolic Research",
+  "alternateName": [
+    "NovoNordisk Foundation Center for Basic Metabolic Research"
+  ],
+  "url": "https://cbmr.ku.dk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2618425/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2618425/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q112085436",
+      "url": "https://www.wikidata.org/wiki/Q112085436"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011747",
+      "url": "https://doi.org/10.13039/501100011747"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035b05819",
+      "name": "University of Copenhagen"
+    }
+  ]
+}

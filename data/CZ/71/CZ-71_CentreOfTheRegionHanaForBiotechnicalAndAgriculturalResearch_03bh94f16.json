@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03bh94f16",
+  "name": "Centre of the Region Haná for Biotechnical and Agricultural Research",
+  "alternateName": [
+    "CRH",
+    "Centrum Regionu Haná pro Biotechnologický a Zemědělský Výzkum"
+  ],
+  "url": "http://www.cr-hana.eu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3069011/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3069011/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454748.e",
+      "url": "https://identifiers.org/grid:grid.454748.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006584",
+      "url": "https://doi.org/10.13039/501100006584"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CRH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053avzc18",
+      "name": "Czech Academy of Sciences"
+    }
+  ]
+}

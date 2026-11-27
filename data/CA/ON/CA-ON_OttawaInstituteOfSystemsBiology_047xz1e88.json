@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/047xz1e88",
+  "name": "Ottawa Institute of Systems Biology",
+  "alternateName": [
+    "IBSO",
+    "OISB",
+    "University of Ottawa Institute of Systems Biology",
+    "Université d’Ottawa Institut de biologie des systèmes d’Ottawa",
+    "uOttawa Institute of Systems Biology",
+    "L’Institut de biologie des systèmes d’Ottawa"
+  ],
+  "url": "https://www.uottawa.ca/research-innovation/ottawa-institute-systems-biology",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6094817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6094817/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBSO"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OISB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03c4mmv16",
+      "name": "University of Ottawa"
+    }
+  ]
+}

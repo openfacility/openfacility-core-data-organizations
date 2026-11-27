@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02mkbvg40",
+  "name": "Laboratoire Matériaux et Durabilité des Constructions",
+  "alternateName": [
+    "LMDC",
+    "URU 3027",
+    "URU3027",
+    "Laboratory for Materials and Construction Works Durability"
+  ],
+  "url": "https://www.lab-lmdc.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2972315/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2972315/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509658.7",
+      "url": "https://identifiers.org/grid:grid.509658.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119586732",
+      "url": "https://isni.org/isni/0000000119586732"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51781292",
+      "url": "https://www.wikidata.org/wiki/Q51781292"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LMDC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01h8pf755",
+      "name": "Institut National des Sciences Appliquées de Toulouse"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ahyrz84",
+      "name": "Université de Toulouse"
+    }
+  ]
+}

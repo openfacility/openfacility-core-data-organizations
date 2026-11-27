@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/029w3ge75",
+  "name": "University of Quintana Roo",
+  "alternateName": [
+    "UQROO",
+    "Universidad de Quintana Roo"
+  ],
+  "url": "https://www.uqroo.mx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3531023/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3531023/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.441185.d",
+      "url": "https://identifiers.org/grid:grid.441185.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110149202",
+      "url": "https://isni.org/isni/0000000110149202"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7896199",
+      "url": "https://www.wikidata.org/wiki/Q7896199"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UQROO"
+    }
+  ]
+}

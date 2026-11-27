@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04teye511",
+  "name": "Pontificia Universidad Católica de Chile",
+  "alternateName": [
+    "PUC",
+    "UC",
+    "Pontifical Catholic University of Chile"
+  ],
+  "url": "https://www.uc.cl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3871336/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3871336/"
+      }
+    }
+  ],
+  "foundingDate": "1888",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7870.8",
+      "url": "https://identifiers.org/grid:grid.7870.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121570406",
+      "url": "https://isni.org/isni/0000000121570406"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1129925",
+      "url": "https://www.wikidata.org/wiki/Q1129925"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009610",
+      "url": "https://doi.org/10.13039/501100009610"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PUC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gpq1s11",
+      "name": "Center of New Drugs for Hypertension"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rbe2516",
+      "name": "Millennium Institute for Subatomic Physics at High-Energy Frontier, Saphir"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02db2t754",
+      "name": "Instituto de Biodiversidad de Ecosistemas Antárticos y Subantárticos"
+    }
+  ]
+}

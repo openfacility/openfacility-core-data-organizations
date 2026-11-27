@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01g0jwx42",
+  "name": "Instituto Politécnico do Rio de Janeiro",
+  "alternateName": [
+    "IPRJ",
+    "UERJ",
+    "Instituto Politécnico da Universidade do Estado do Rio de Janeiro",
+    "Polytechnic Institute of Rio de Janeiro",
+    "Polytechnic Institute of the State University of Rio de Janeiro",
+    "UERJ - Instituto Politécnico"
+  ],
+  "url": "http://www.iprj.uerj.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3456166/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3456166/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPRJ"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UERJ"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0198v2949",
+      "name": "Universidade do Estado do Rio de Janeiro"
+    }
+  ]
+}

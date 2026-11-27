@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02n5evf44",
+  "name": "Sigma Clermont",
+  "url": "https://www.sigma-clermont.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3024635/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3024635/"
+      }
+    }
+  ],
+  "foundingDate": "2016",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466323.6",
+      "url": "https://identifiers.org/grid:grid.466323.6"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001f39w38",
+      "name": "Clermont Auvergne INP"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00t3fpp34",
+      "name": "Laboratoire d'Informatique, de Modélisation et d'Optimisation des Systèmes"
+    }
+  ]
+}

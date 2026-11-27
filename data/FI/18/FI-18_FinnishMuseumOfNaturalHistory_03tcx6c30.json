@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03tcx6c30",
+  "name": "Finnish Museum of Natural History",
+  "alternateName": [
+    "Luonnontieteellinen keskusmuseo",
+    "Naturhistoriska centralmuseet"
+  ],
+  "url": "https://www.helsinki.fi/en/luomus",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/658225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/658225/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507626.0",
+      "url": "https://identifiers.org/grid:grid.507626.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106844026",
+      "url": "https://isni.org/isni/0000000106844026"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3329689",
+      "url": "https://www.wikidata.org/wiki/Q3329689"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040af2s02",
+      "name": "University of Helsinki"
+    }
+  ]
+}

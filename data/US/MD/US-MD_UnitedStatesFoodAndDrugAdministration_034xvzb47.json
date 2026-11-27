@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/034xvzb47",
+  "name": "United States Food and Drug Administration",
+  "alternateName": [
+    "FDA ",
+    "USFDA",
+    "U.S. Food and Drug Administration"
+  ],
+  "url": "https://www.fda.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4369596/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4373449/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4373449/"
+      }
+    }
+  ],
+  "foundingDate": "1906",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417587.8",
+      "url": "https://identifiers.org/grid:grid.417587.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122433366",
+      "url": "https://isni.org/isni/0000000122433366"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q204711",
+      "url": "https://www.wikidata.org/wiki/Q204711"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100000038",
+      "url": "https://doi.org/10.13039/100000038"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FDA "
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USFDA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033jnv181",
+      "name": "United States Department of Health and Human Services"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02nr3fr97",
+      "name": "Center for Biologics Evaluation and Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/007x9se63",
+      "name": "Center for Devices and Radiological Health"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00yf3tm42",
+      "name": "Center for Drug Evaluation and Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hzdft06",
+      "name": "Center for Food Safety and Applied Nutrition"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02y55wr53",
+      "name": "Center for Veterinary Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jmhh281",
+      "name": "National Center for Toxicological Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04c42gq36",
+      "name": "Center for Tobacco Products"
+    }
+  ]
+}

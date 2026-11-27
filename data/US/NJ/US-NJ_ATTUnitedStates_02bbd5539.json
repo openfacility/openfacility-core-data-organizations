@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02bbd5539",
+  "name": "AT&T (United States)",
+  "alternateName": [
+    "American Telephone and Telegraph Company"
+  ],
+  "url": "https://www.att.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5095528/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4684888/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4684888/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.431860.8",
+      "url": "https://identifiers.org/grid:grid.431860.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119409410",
+      "url": "https://isni.org/isni/0000000119409410"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q35476",
+      "url": "https://www.wikidata.org/wiki/Q35476"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100004347",
+      "url": "https://doi.org/10.13039/100004347"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01mycfe72",
+      "name": "AT&T (Israel)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02efxmp95",
+      "name": "AT&T (Netherlands)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01784jw84",
+      "name": "AT&T (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00k551w06",
+      "name": "Center for Discrete Mathematics and Theoretical Computer Science"
+    }
+  ]
+}

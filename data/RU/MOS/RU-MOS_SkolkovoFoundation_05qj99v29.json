@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05qj99v29",
+  "name": "Skolkovo Foundation",
+  "url": "http://sk.ru/news/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/492396/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/492396/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.484655.e",
+      "url": "https://identifiers.org/grid:grid.484655.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000044652837X",
+      "url": "https://isni.org/isni/000000044652837X"
+    }
+  ]
+}

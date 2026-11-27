@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03t6j9557",
+  "name": "Borealis (Sweden)",
+  "alternateName": [
+    "Borealis AB",
+    "Borealis Sverige AB",
+    "Borealis"
+  ],
+  "url": "https://www.borealisgroup.com/sverige",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673875/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673875/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008203",
+      "url": "https://doi.org/10.13039/501100008203"
+    }
+  ]
+}

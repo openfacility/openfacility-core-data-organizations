@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00gzkxz88",
+  "name": "Weihenstephan-Triesdorf University of Applied Sciences",
+  "alternateName": [
+    "HSWT",
+    "Hochschule Weihenstephan-Triesdorf"
+  ],
+  "url": "https://www.hswt.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2925034/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2925034/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4819.4",
+      "url": "https://identifiers.org/grid:grid.4819.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107047467",
+      "url": "https://isni.org/isni/0000000107047467"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1622145",
+      "url": "https://www.wikidata.org/wiki/Q1622145"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HSWT"
+    }
+  ]
+}

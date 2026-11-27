@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/025qwfz43",
+  "name": "Geological Survey of Namibia",
+  "alternateName": [
+    "GSN"
+  ],
+  "url": "http://www.mme.gov.na/directorates/gsn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3352136/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3352136/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511773.6",
+      "url": "https://identifiers.org/grid:grid.511773.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104660135",
+      "url": "https://isni.org/isni/0000000104660135"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q103017611",
+      "url": "https://www.wikidata.org/wiki/Q103017611"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GSN"
+    }
+  ]
+}

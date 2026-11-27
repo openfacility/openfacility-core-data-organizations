@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02qnnz951",
+  "name": "University of Mons",
+  "alternateName": [
+    "UMONS",
+    "Université de Mons"
+  ],
+  "url": "https://web.umons.ac.be",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2790869/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2790869/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8364.9",
+      "url": "https://identifiers.org/grid:grid.8364.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012184581X",
+      "url": "https://isni.org/isni/000000012184581X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1742161",
+      "url": "https://www.wikidata.org/wiki/Q1742161"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100024020",
+      "url": "https://doi.org/10.13039/501100024020"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006k2kk72",
+  "name": "Düsseldorf University Hospital",
+  "alternateName": [
+    "Dusseldorf University Hospital",
+    "Universitaetsklinikum Duesseldorf",
+    "University Hospital Dusseldorf",
+    "University Hospital Düsseldorf",
+    "University Hospital of Dusseldorf",
+    "University Hospital of Düsseldorf",
+    "Universitätsklinikum Düsseldorf"
+  ],
+  "url": "https://www.uni-duesseldorf.de/home/en/university-hospital.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2934246/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2934246/"
+      }
+    }
+  ],
+  "foundingDate": "1907",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.14778.3d",
+      "url": "https://identifiers.org/grid:grid.14778.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089227789",
+      "url": "https://isni.org/isni/0000000089227789"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2496389",
+      "url": "https://www.wikidata.org/wiki/Q2496389"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dc7nx94",
+      "name": "Luisenkrankenhaus"
+    }
+  ]
+}

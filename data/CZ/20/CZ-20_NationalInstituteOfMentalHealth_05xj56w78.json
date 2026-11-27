@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xj56w78",
+  "name": "National Institute of Mental Health",
+  "alternateName": [
+    "NIMH",
+    "Prague Psychiatric Centre"
+  ],
+  "url": "https://www.nudz.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3073652/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3073652/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.447902.c",
+      "url": "https://identifiers.org/grid:grid.447902.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIMH"
+    }
+  ]
+}

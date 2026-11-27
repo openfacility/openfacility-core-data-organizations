@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00pvqk557",
+  "name": "State Key Laboratory of Oral Diseases",
+  "alternateName": [
+    "State Key Lab of Oral Diseases",
+    "口腔疾病研究国家重点实验室"
+  ],
+  "url": "http://www.sklod.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1815286/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1815286/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q112085419",
+      "url": "https://www.wikidata.org/wiki/Q112085419"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011262",
+      "url": "https://doi.org/10.13039/501100011262"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/011ashp19",
+      "name": "Sichuan University"
+    }
+  ]
+}

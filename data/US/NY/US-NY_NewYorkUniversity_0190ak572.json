@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0190ak572",
+  "name": "New York University",
+  "alternateName": [
+    "NYU",
+    "Universidad de Nueva York",
+    "Université de New York"
+  ],
+  "url": "https://www.nyu.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5128581/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5128581/"
+      }
+    }
+  ],
+  "foundingDate": "1831",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.137628.9",
+      "url": "https://identifiers.org/grid:grid.137628.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368753",
+      "url": "https://isni.org/isni/0000000419368753"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q49210",
+      "url": "https://www.wikidata.org/wiki/Q49210"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006732",
+      "url": "https://doi.org/10.13039/100006732"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NYU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037tm7f56",
+      "name": "Courant Institute of Mathematical Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00e5k0821",
+      "name": "New York University Abu Dhabi"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02pthyn77",
+      "name": "New York University Florence"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05mq03431",
+      "name": "New York University Paris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rz15025",
+      "name": "New York University Press"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vpsdb40",
+      "name": "New York University Shanghai"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04w8msd94",
+      "name": "NYU Grossman Long Island School of Medicine"
+    }
+  ]
+}

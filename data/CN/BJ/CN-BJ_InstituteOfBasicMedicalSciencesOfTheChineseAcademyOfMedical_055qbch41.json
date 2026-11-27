@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/055qbch41",
+  "name": "Institute of Basic Medical Sciences of the Chinese Academy of Medical Sciences",
+  "alternateName": [
+    "Institute of Basic Medical Sciences",
+    "基础医学研究所",
+    "中国医学科学院基础医学研究所"
+  ],
+  "url": "https://sbm.pumc.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02drdmm93",
+      "name": "Chinese Academy of Medical Sciences & Peking Union Medical College"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ygnsd19",
+      "name": "State Key Laboratory of Medical Molecular Biology"
+    }
+  ]
+}

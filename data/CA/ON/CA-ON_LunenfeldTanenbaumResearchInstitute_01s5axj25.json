@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01s5axj25",
+  "name": "Lunenfeld-Tanenbaum Research Institute",
+  "alternateName": [
+    "Samuel Lunenfeld Research Institute"
+  ],
+  "url": "https://www.lunenfeld.ca/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6167865/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6167865/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.250674.2",
+      "url": "https://identifiers.org/grid:grid.250674.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406266184",
+      "url": "https://isni.org/isni/0000000406266184"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05deks119",
+      "name": "Mount Sinai Hospital"
+    }
+  ]
+}

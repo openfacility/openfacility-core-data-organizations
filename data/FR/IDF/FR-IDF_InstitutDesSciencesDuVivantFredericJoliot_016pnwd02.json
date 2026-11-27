@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016pnwd02",
+  "name": "Institut des Sciences du Vivant Frédéric Joliot",
+  "alternateName": [
+    "Frédéric Joliot Institute for Life Sciences"
+  ],
+  "url": "https://joliot.cea.fr/drf/joliot",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3017924/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3017924/"
+      }
+    }
+  ],
+  "foundingDate": "2017",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503140.3",
+      "url": "https://identifiers.org/grid:grid.503140.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q61933008",
+      "url": "https://www.wikidata.org/wiki/Q61933008"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01yvj5k91",
+      "name": "Direction de la Recherche Fondamentale"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00a8cnz80",
+      "name": "Laboratoire Innovations Technologiques pour la Détection et le Diagnostic"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04akdr244",
+      "name": "Unité de recherche en neuroimagerie applicative clinique et translationnelle"
+    }
+  ]
+}

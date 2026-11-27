@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0373te416",
+  "name": "Uninova",
+  "alternateName": [
+    "Institute for the Development of New Tecnologies"
+  ],
+  "url": "https://www.uninova.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2270229/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2270229/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410366.6",
+      "url": "https://identifiers.org/grid:grid.410366.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404522535",
+      "url": "https://isni.org/isni/0000000404522535"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022350",
+      "url": "https://doi.org/10.13039/501100022350"
+    }
+  ]
+}

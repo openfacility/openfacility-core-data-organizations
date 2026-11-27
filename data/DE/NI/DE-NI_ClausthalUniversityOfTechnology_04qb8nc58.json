@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04qb8nc58",
+  "name": "Clausthal University of Technology",
+  "alternateName": [
+    "TUC",
+    "TU Clausthal",
+    "Technische Universität Clausthal"
+  ],
+  "url": "https://www.tu-clausthal.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2939995/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2939995/"
+      }
+    }
+  ],
+  "foundingDate": "1775",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5164.6",
+      "url": "https://identifiers.org/grid:grid.5164.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000109417898",
+      "url": "https://isni.org/isni/0000000109417898"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q447354",
+      "url": "https://www.wikidata.org/wiki/Q447354"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018933",
+      "url": "https://doi.org/10.13039/501100018933"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TUC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00q7z2571",
+      "name": "Forschungszentrum Energiespeichertechnologien"
+    }
+  ]
+}

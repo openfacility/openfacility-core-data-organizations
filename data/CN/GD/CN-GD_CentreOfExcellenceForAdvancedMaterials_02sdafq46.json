@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02sdafq46",
+  "name": "Centre of Excellence for Advanced Materials",
+  "alternateName": [
+    "CEAM",
+    "东莞材料基因高等理工研究院"
+  ],
+  "url": "https://www.ceamat.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1812545/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1812545/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.512237.0",
+      "url": "https://identifiers.org/grid:grid.512237.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEAM"
+    }
+  ]
+}

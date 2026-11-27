@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/059r50h13",
+  "name": "Gyeongnam National University of Science and Technology",
+  "alternateName": [
+    "GNTECH",
+    "경남과학기술대학교"
+  ],
+  "url": "http://www1.gntech.ac.kr/web/eng",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1846052/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1846052/"
+      }
+    }
+  ],
+  "foundingDate": "1910",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440929.2",
+      "url": "https://identifiers.org/grid:grid.440929.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417707889",
+      "url": "https://isni.org/isni/0000000417707889"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q482674",
+      "url": "https://www.wikidata.org/wiki/Q482674"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002481",
+      "url": "https://doi.org/10.13039/501100002481"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GNTECH"
+    }
+  ]
+}

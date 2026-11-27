@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03j74rs53",
+  "name": "The Madura College",
+  "alternateName": [
+    "TMC",
+    "Madura College",
+    "The Madura College (Autonomous)",
+    "மதுரைக் கல்லூரி"
+  ],
+  "url": "https://www.maduracollege.edu.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264521/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1264521/"
+      }
+    }
+  ],
+  "foundingDate": "1889",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417677819",
+      "url": "https://isni.org/isni/0000000417677819"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6728798",
+      "url": "https://www.wikidata.org/wiki/Q6728798"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TMC"
+    }
+  ]
+}

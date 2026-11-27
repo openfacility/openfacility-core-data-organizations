@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05cv56b48",
+  "name": "Arkema (France)",
+  "url": "http://www.arkema.com/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3024266/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3024266/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423748.e",
+      "url": "https://identifiers.org/grid:grid.423748.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417950053",
+      "url": "https://isni.org/isni/0000000417950053"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q673327",
+      "url": "https://www.wikidata.org/wiki/Q673327"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008030",
+      "url": "https://doi.org/10.13039/501100008030"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02svyk642",
+      "name": "Arkema (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xqjsc25",
+      "name": "Arkema (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rdex851",
+      "name": "Arkema (United States)"
+    }
+  ]
+}

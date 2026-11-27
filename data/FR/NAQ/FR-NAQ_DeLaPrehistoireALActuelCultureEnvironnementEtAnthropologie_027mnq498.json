@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/027mnq498",
+  "name": "De la Préhistoire à l'Actuel : Culture, Environnement et Anthropologie",
+  "alternateName": [
+    "PACEA",
+    "UMR 5199",
+    "UMR5199"
+  ],
+  "url": "https://www.pacea.u-bordeaux.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2987805/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2987805/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503132.6",
+      "url": "https://identifiers.org/grid:grid.503132.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403831969",
+      "url": "https://isni.org/isni/0000000403831969"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PACEA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04andmq85",
+      "name": "Institut National de Recherches Archéologiques Préventives"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q76b368",
+      "name": "CNRS Écologie & Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017rnyz40",
+      "name": "Ministère de la Culture"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057qpr032",
+      "name": "Université de Bordeaux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

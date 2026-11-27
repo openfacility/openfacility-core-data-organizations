@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/045ney286",
+  "name": "Oulu University Hospital",
+  "alternateName": [
+    "OUH",
+    "OYKS",
+    "OYS",
+    "Oulu University Central Hospital",
+    "Oulun yliopistollinen keskussairaala",
+    "Oulun yliopistollinen sairaala"
+  ],
+  "url": "https://www.ppshp.fi/en/Pages/default.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/643492/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/643492/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412326.0",
+      "url": "https://identifiers.org/grid:grid.412326.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446854917",
+      "url": "https://isni.org/isni/0000000446854917"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3737020",
+      "url": "https://www.wikidata.org/wiki/Q3737020"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018949",
+      "url": "https://doi.org/10.13039/501100018949"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OUH"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OYKS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OYS"
+    }
+  ]
+}

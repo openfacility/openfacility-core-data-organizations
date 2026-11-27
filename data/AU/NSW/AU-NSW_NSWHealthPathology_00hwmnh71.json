@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00hwmnh71",
+  "name": "NSW Health Pathology",
+  "alternateName": [
+    "New South Wales Health Pathology"
+  ],
+  "url": "https://pathology.health.nsw.gov.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2155472/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2155472/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015676",
+      "url": "https://doi.org/10.13039/100015676"
+    }
+  ]
+}

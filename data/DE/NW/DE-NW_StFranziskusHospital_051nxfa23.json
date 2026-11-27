@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/051nxfa23",
+  "name": "St. Franziskus Hospital",
+  "url": "http://www.sfh-muenster.de/uk/home.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867543/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867543/"
+      }
+    }
+  ],
+  "foundingDate": "1857",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416655.5",
+      "url": "https://identifiers.org/grid:grid.416655.5"
+    }
+  ]
+}

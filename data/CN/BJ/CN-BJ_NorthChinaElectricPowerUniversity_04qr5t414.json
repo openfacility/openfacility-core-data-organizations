@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04qr5t414",
+  "name": "North China Electric Power University",
+  "alternateName": [
+    "NCEPU",
+    "Huáběi diànlì dàxué",
+    "华北电力大学"
+  ],
+  "url": "https://www.ncepu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.261049.8",
+      "url": "https://identifiers.org/grid:grid.261049.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406454572",
+      "url": "https://isni.org/isni/0000000406454572"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7054810",
+      "url": "https://www.wikidata.org/wiki/Q7054810"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007845",
+      "url": "https://doi.org/10.13039/501100007845"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NCEPU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02g5psh91",
+      "name": "Suzhou Institute of North China Electric Power University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045hfth47",
+      "name": "State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources"
+    }
+  ]
+}

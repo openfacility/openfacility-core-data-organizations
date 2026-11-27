@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05kzfa883",
+  "name": "Korea Institute of Science and Technology",
+  "alternateName": [
+    "KIST",
+    "한국과학기술연구원"
+  ],
+  "url": "https://kist.re.kr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835848/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835848/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.35541.36",
+      "url": "https://identifiers.org/grid:grid.35541.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121053345",
+      "url": "https://isni.org/isni/0000000121053345"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q490163",
+      "url": "https://www.wikidata.org/wiki/Q490163"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003693",
+      "url": "https://doi.org/10.13039/501100003693"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KIST"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013aysd81",
+      "name": "National Research Foundation of Korea"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058rymf81",
+      "name": "National Research Council of Science and Technology"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020wfwe51",
+      "name": "Convergence Research Center for Diagnosis Treatment and Care System of Dementia"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ynzzx94",
+      "name": "Indo Korea Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00p3ce068",
+      "name": "KIST Europe"
+    }
+  ]
+}

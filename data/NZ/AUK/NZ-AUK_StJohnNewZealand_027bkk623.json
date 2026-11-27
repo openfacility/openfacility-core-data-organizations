@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/027bkk623",
+  "name": "St John New Zealand",
+  "alternateName": [
+    "St John Ambulance of New Zealand"
+  ],
+  "url": "https://www.stjohn.org.nz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2193733/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2193733/"
+      }
+    }
+  ],
+  "foundingDate": "1885",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511966.c",
+      "url": "https://identifiers.org/grid:grid.511966.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097056991",
+      "url": "https://isni.org/isni/0000000097056991"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7593661",
+      "url": "https://www.wikidata.org/wiki/Q7593661"
+    }
+  ]
+}

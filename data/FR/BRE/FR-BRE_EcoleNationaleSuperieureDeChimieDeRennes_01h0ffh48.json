@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01h0ffh48",
+  "name": "École Nationale Supérieure de Chimie de Rennes",
+  "alternateName": [
+    "ENSCR"
+  ],
+  "url": "https://www.ensc-rennes.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2983990/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2983990/"
+      }
+    }
+  ],
+  "foundingDate": "1919",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462898.9",
+      "url": "https://identifiers.org/grid:grid.462898.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406403791",
+      "url": "https://isni.org/isni/0000000406403791"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3578223",
+      "url": "https://www.wikidata.org/wiki/Q3578223"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ENSCR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015m7wh34",
+      "name": "Université de Rennes"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00adwkx90",
+      "name": "Institut des Sciences Chimiques de Rennes"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03dafx737",
+  "name": "Research Center Pharmaceutical Engineering (Austria)",
+  "alternateName": [
+    "RCPE"
+  ],
+  "url": "https://www.rcpe.at",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2778067/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2778067/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472633.7",
+      "url": "https://identifiers.org/grid:grid.472633.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403734448",
+      "url": "https://isni.org/isni/0000000403734448"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RCPE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00d7xrm67",
+      "name": "Graz University of Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01faaaf77",
+      "name": "University of Graz"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049bdss47",
+      "name": "Joanneum Research"
+    }
+  ]
+}

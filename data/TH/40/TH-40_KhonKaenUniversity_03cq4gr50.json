@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03cq4gr50",
+  "name": "Khon Kaen University",
+  "alternateName": [
+    "KKU",
+    "มหาวิทยาลัยขอนแก่น"
+  ],
+  "url": "https://www.kku.ac.th/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1609776/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1609776/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9786.0",
+      "url": "https://identifiers.org/grid:grid.9786.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404700856",
+      "url": "https://isni.org/isni/0000000404700856"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q368329",
+      "url": "https://www.wikidata.org/wiki/Q368329"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004071",
+      "url": "https://doi.org/10.13039/501100004071"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KKU"
+    }
+  ]
+}

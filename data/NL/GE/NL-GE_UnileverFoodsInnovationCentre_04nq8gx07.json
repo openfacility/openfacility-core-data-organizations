@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04nq8gx07",
+  "name": "Unilever Foods Innovation Centre",
+  "alternateName": [
+    "Hive"
+  ],
+  "url": "https://www.unilever.com/about/innovation/hive/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745088/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2745088/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507733.5",
+      "url": "https://identifiers.org/grid:grid.507733.5"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02436cs38",
+      "name": "Unilever (Netherlands)"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03gmkya61",
+  "name": "Paris-Saclay Food and Bioproduct Engineering Research Unit",
+  "alternateName": [
+    "Paris-saclay food and bioproduct engineering research unit",
+    "SayFood",
+    "SayFood - Food and Bioproduct Engineering",
+    "UMR SayFood",
+    "UMR SayFood - Paris-Saclay Food and Bioproduct Engineering"
+  ],
+  "url": "https://umr-sayfood.versailles-saclay.hub.inrae.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988758/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988758/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q109621296",
+      "url": "https://www.wikidata.org/wiki/Q109621296"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kbmgc12",
+      "name": "AgroParisTech"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    }
+  ]
+}

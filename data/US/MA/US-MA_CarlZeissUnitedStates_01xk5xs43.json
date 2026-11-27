@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01xk5xs43",
+  "name": "Carl Zeiss (United States)",
+  "url": "http://www.zeiss.com/corporate/en_us/home.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4946863/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4946863/"
+      }
+    }
+  ],
+  "foundingDate": "1846",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.422866.c",
+      "url": "https://identifiers.org/grid:grid.422866.c"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02mp31p96",
+      "name": "Carl Zeiss (Germany)"
+    }
+  ]
+}

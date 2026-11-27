@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01qckj285",
+  "name": "Universidade da Coruña",
+  "alternateName": [
+    "Universidad de La Coruña",
+    "University of A Coruña",
+    "Universitat de la Corunya"
+  ],
+  "url": "https://www.udc.gal/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3119841/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3119841/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8073.c",
+      "url": "https://identifiers.org/grid:grid.8073.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121768535",
+      "url": "https://isni.org/isni/0000000121768535"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q280305",
+      "url": "https://www.wikidata.org/wiki/Q280305"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014597",
+      "url": "https://doi.org/10.13039/501100014597"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04c9g9234",
+  "name": "Instituto de Investigación Biomédica de A Coruña",
+  "alternateName": [
+    "INIBIC"
+  ],
+  "url": "http://www.inibic.es/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3119841/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3119841/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.488921.e",
+      "url": "https://identifiers.org/grid:grid.488921.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INIBIC"
+    }
+  ]
+}

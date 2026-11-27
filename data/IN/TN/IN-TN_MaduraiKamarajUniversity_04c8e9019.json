@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04c8e9019",
+  "name": "Madurai Kamaraj University",
+  "alternateName": [
+    "MKU",
+    "மதுரை காமராசர் பல்கலைக்கழகம்",
+    "മദുരൈ കാമരാജ് സർവകലാശാല"
+  ],
+  "url": "https://mkuniversity.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264521/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1264521/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10214.36",
+      "url": "https://identifiers.org/grid:grid.10214.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121867912",
+      "url": "https://isni.org/isni/0000000121867912"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3276104",
+      "url": "https://www.wikidata.org/wiki/Q3276104"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008228",
+      "url": "https://doi.org/10.13039/501100008228"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MKU"
+    }
+  ]
+}

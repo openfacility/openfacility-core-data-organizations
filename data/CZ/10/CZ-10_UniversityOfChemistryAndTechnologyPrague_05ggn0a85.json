@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ggn0a85",
+  "name": "University of Chemistry and Technology, Prague",
+  "alternateName": [
+    "VŠCHT",
+    "UCT Prague",
+    "University of Chemistry and Technology",
+    "Vysoká škola chemicko-technologická",
+    "VŠCHT Praha",
+    "Vysoká škola chemicko-technologická v Praze"
+  ],
+  "url": "https://www.vscht.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3067696/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3067696/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.448072.d",
+      "url": "https://identifiers.org/grid:grid.448072.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406356059",
+      "url": "https://isni.org/isni/0000000406356059"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1476341",
+      "url": "https://www.wikidata.org/wiki/Q1476341"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016367",
+      "url": "https://doi.org/10.13039/501100016367"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VŠCHT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05me1q676",
+      "name": "Infrastructure for Promoting Metrology in Food and Nutrition in the Czech Republic"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0286qer95",
+      "name": "Czech National Infrastructure for Biological Data"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xsmz457",
+      "name": "Czech National Node to the European Infrastructure for Translational Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023jyyg30",
+      "name": "National Infrastructure for Chemical Biology"
+    }
+  ]
+}

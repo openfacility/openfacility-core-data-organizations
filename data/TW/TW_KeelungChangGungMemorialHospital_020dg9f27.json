@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/020dg9f27",
+  "name": "Keelung Chang Gung Memorial Hospital",
+  "alternateName": [
+    "CGMH"
+  ],
+  "url": "https://www.cgmh.org.tw/branch/branch_kel.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1678228/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1678228/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454209.e",
+      "url": "https://identifiers.org/grid:grid.454209.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406392551",
+      "url": "https://isni.org/isni/0000000406392551"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30297118",
+      "url": "https://www.wikidata.org/wiki/Q30297118"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CGMH"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/045pn2j94",
+  "name": "BGI Group (China)",
+  "alternateName": [
+    "BGI",
+    "Beijing Genomics Institute",
+    "华大基因"
+  ],
+  "url": "https://www.genomics.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1795565/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1795565/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21155.32",
+      "url": "https://identifiers.org/grid:grid.21155.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120341839",
+      "url": "https://isni.org/isni/0000000120341839"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q795900",
+      "url": "https://www.wikidata.org/wiki/Q795900"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019837",
+      "url": "https://doi.org/10.13039/100019837"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BGI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01kw6jz33",
+      "name": "BGI Group (Japan)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02yrqby68",
+      "name": "MGI"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05gsxrt27",
+      "name": "BGI Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0155ctq43",
+      "name": "BGI Genomics"
+    }
+  ]
+}

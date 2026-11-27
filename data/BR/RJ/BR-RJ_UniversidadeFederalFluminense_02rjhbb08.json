@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02rjhbb08",
+  "name": "Universidade Federal Fluminense",
+  "alternateName": [
+    "UFF",
+    "Fluminense Federal University"
+  ],
+  "url": "https://www.uff.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3456283/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3456283/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411173.1",
+      "url": "https://identifiers.org/grid:grid.411173.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121846919",
+      "url": "https://isni.org/isni/0000000121846919"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q280247",
+      "url": "https://www.wikidata.org/wiki/Q280247"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010435",
+      "url": "https://doi.org/10.13039/501100010435"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFF"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bze1z14",
+      "name": "IRL Marine Eutrophication Lab"
+    }
+  ]
+}

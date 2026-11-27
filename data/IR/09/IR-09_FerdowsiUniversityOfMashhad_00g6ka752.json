@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00g6ka752",
+  "name": "Ferdowsi University of Mashhad",
+  "alternateName": [
+    "FUM",
+    "دانشگاه فردوسی مشهد"
+  ],
+  "url": "http://en.um.ac.ir/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/124665/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/124665/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411301.6",
+      "url": "https://identifiers.org/grid:grid.411301.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106661211",
+      "url": "https://isni.org/isni/0000000106661211"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q502545",
+      "url": "https://www.wikidata.org/wiki/Q502545"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003121",
+      "url": "https://doi.org/10.13039/501100003121"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FUM"
+    }
+  ]
+}

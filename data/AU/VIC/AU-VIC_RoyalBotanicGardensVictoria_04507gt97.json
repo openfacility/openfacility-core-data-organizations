@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04507gt97",
+  "name": "Royal Botanic Gardens Victoria",
+  "alternateName": [
+    "Royal Botanic Gardens Cranbourne",
+    "Royal Botanic Gardens Melbourne"
+  ],
+  "url": "https://www.rbg.vic.gov.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2158177/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2158177/"
+      }
+    }
+  ],
+  "foundingDate": "1846",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q101433843",
+      "url": "https://www.wikidata.org/wiki/Q101433843"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02xvc5r05",
+      "name": "Government of Victoria"
+    }
+  ]
+}

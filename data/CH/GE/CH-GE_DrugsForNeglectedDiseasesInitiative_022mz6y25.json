@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022mz6y25",
+  "name": "Drugs for Neglected Diseases Initiative",
+  "alternateName": [
+    "DNDi"
+  ],
+  "url": "https://dndi.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660646/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2660646/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428391.5",
+      "url": "https://identifiers.org/grid:grid.428391.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406181092",
+      "url": "https://isni.org/isni/0000000406181092"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30287061",
+      "url": "https://www.wikidata.org/wiki/Q30287061"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014054",
+      "url": "https://doi.org/10.13039/501100014054"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DNDi"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tp0e450",
+      "name": "Drugs for Neglected Diseases Initiative India"
+    }
+  ]
+}

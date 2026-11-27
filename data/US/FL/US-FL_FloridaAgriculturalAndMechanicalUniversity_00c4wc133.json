@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00c4wc133",
+  "name": "Florida Agricultural and Mechanical University",
+  "alternateName": [
+    "FAMU",
+    "Florida A&M University",
+    "Universidad Agrónoma y Mecánica de Florida"
+  ],
+  "url": "https://www.famu.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4174715/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4174715/"
+      }
+    }
+  ],
+  "foundingDate": "1887",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.255948.7",
+      "url": "https://identifiers.org/grid:grid.255948.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122149445",
+      "url": "https://isni.org/isni/0000000122149445"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1430048",
+      "url": "https://www.wikidata.org/wiki/Q1430048"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016743",
+      "url": "https://doi.org/10.13039/100016743"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FAMU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05sqd3t97",
+      "name": "State University System of Florida"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01v4tq883",
+      "name": "Florida A&M University - Florida State University College of Engineering"
+    }
+  ]
+}

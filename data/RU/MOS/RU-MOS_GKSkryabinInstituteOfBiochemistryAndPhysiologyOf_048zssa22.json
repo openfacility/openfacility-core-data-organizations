@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048zssa22",
+  "name": "G. K. Skryabin Institute of Biochemistry and Physiology of Microorganisms",
+  "alternateName": [
+    "IBPM",
+    "Federal State Institution of Science Institute of Biochemistry and Physiology of Microorganisms. GK Scriabin, Russian Academy of Sciences ( PSC RAS )",
+    "Institute of Biochemistry and Physiology of Microorganisms",
+    "Институт биохимии и физиологии микроорганизмов имени Г. К. Скрябина РАН",
+    "Институт биохимии и физиологии микроорганизмов им. Г.К.Скрябина РАН"
+  ],
+  "url": "https://ibpm.pbcras.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/504042/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/504042/"
+      }
+    }
+  ],
+  "foundingDate": "1965",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465322.4",
+      "url": "https://identifiers.org/grid:grid.465322.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBPM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038rjvd86",
+      "name": "Department of Biological Sciences"
+    }
+  ]
+}

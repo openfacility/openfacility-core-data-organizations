@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00t7c0489",
+  "name": "Institute for Biological Sciences",
+  "alternateName": [
+    "NRC-IBS",
+    "NRC Institute for Biological Sciences"
+  ],
+  "url": "http://www.ic.gc.ca/eic/site/054.nsf/eng/00099.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6094817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6094817/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418626.f",
+      "url": "https://identifiers.org/grid:grid.418626.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406107191",
+      "url": "https://isni.org/isni/0000000406107191"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NRC-IBS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04mte1k06",
+      "name": "National Research Council Canada"
+    }
+  ]
+}

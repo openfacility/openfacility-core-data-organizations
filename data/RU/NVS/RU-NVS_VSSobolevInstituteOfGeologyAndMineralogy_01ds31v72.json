@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ds31v72",
+  "name": "V.S. Sobolev Institute of Geology and Mineralogy",
+  "alternateName": [
+    "IGM",
+    "IGM SB RAS",
+    "Federal State Institution of Science Institute of Geology and Mineralogy. VS Siberian Branch of the Russian Academy of Sciences",
+    "Федеральное государственное бюджетное учреждение науки Институт геологии и минералогии им. В.С.Соболева Сибирского отделения Российской академии наук (ИГМ СО РАН)"
+  ],
+  "url": "http://en.igm.nsc.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1496747/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1496747/"
+      }
+    }
+  ],
+  "foundingDate": "1957",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465281.c",
+      "url": "https://identifiers.org/grid:grid.465281.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405635291",
+      "url": "https://isni.org/isni/0000000405635291"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IGM"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IGM SB RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0554h7e84",
+      "name": "Department of Earth Sciences"
+    }
+  ]
+}

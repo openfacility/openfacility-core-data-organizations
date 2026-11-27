@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03qwpn290",
+  "name": "Johnson & Johnson (United Kingdom)",
+  "alternateName": [
+    "J&J"
+  ],
+  "url": "http://www.johnsonsbaby.co.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2650225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2650225/"
+      }
+    }
+  ],
+  "foundingDate": "1886",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424118.a",
+      "url": "https://identifiers.org/grid:grid.424118.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30338424",
+      "url": "https://www.wikidata.org/wiki/Q30338424"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "J&J"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qd7mz70",
+      "name": "Johnson & Johnson (United States)"
+    }
+  ]
+}

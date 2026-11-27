@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0257kt353",
+  "name": "University West",
+  "alternateName": [
+    "University College West",
+    "University College of Trollhättan/Uddevalla",
+    "Högskolan Väst"
+  ],
+  "url": "https://www.hv.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2667303/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2667303/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412716.7",
+      "url": "https://identifiers.org/grid:grid.412716.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089703706",
+      "url": "https://isni.org/isni/0000000089703706"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7894643",
+      "url": "https://www.wikidata.org/wiki/Q7894643"
+    }
+  ]
+}

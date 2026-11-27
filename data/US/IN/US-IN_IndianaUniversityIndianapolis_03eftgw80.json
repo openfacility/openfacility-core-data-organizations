@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03eftgw80",
+  "name": "Indiana University Indianapolis",
+  "alternateName": [
+    "IUI",
+    "IU Indianapolis"
+  ],
+  "url": "https://indianapolis.iu.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4259418/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4259418/"
+      }
+    }
+  ],
+  "foundingDate": "2023",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031682",
+      "url": "https://doi.org/10.13039/100031682"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IUI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01kg8sb98",
+      "name": "Indiana University"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04d54np47",
+      "name": "Ball Memorial Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01aaptx40",
+      "name": "Indiana University Health"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rbkcx47",
+      "name": "Indiana University Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04pa22x51",
+      "name": "International Kidney Stone Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00g635h87",
+      "name": "Methodist Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zpmbk67",
+      "name": "Richard L. Roudebush VA Medical Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vzvbw58",
+      "name": "Riley Hospital for Children"
+    }
+  ]
+}

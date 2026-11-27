@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00xc55v17",
+  "name": "Génomique Métabolique du Genoscope",
+  "alternateName": [
+    "Génomique Métabolique",
+    "UMR 8030",
+    "UMR8030"
+  ],
+  "url": "https://jacob.cea.fr/drf/ifrancoisjacob/Pages/Departements/Genoscope/Les-laboratoires/UMR-8030-Genomique-Metabolique-du-Genoscope.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6454878/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6454878/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503410.3",
+      "url": "https://identifiers.org/grid:grid.503410.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403704353",
+      "url": "https://isni.org/isni/0000000403704353"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51785052",
+      "url": "https://www.wikidata.org/wiki/Q51785052"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rydyx93",
+      "name": "Institut des Sciences Biologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00e96v939",
+      "name": "Université d'Évry Val-d'Essonne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01yvj5k91",
+      "name": "Direction de la Recherche Fondamentale"
+    }
+  ]
+}

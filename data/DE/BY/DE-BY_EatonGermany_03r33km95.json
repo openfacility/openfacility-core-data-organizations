@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03r33km95",
+  "name": "Eaton (Germany)",
+  "url": "http://www.eaton.de/EN/EatonDE/index.htm?override=1",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2920433/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2920433/"
+      }
+    }
+  ],
+  "foundingDate": "1911",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472851.d",
+      "url": "https://identifiers.org/grid:grid.472851.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29123985",
+      "url": "https://www.wikidata.org/wiki/Q29123985"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04rt77q92",
+      "name": "Eaton (Ireland)"
+    }
+  ]
+}

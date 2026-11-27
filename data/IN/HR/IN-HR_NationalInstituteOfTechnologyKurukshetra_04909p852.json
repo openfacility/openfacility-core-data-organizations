@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04909p852",
+  "name": "National Institute of Technology Kurukshetra",
+  "alternateName": [
+    "NIT Kurukshetra"
+  ],
+  "url": "https://nitkkr.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1265468/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1265468/"
+      }
+    }
+  ],
+  "foundingDate": "1963",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.444547.2",
+      "url": "https://identifiers.org/grid:grid.444547.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405004975",
+      "url": "https://isni.org/isni/0000000405004975"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6973715",
+      "url": "https://www.wikidata.org/wiki/Q6973715"
+    }
+  ]
+}

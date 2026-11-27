@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ggx4157",
+  "name": "European Organization for Nuclear Research",
+  "alternateName": [
+    "CERN",
+    "Conseil Européen pour la Recherche Nucléaire",
+    "Europäische Organisation für Kernforschung",
+    "Organisation européenne pour la recherche nucléaire"
+  ],
+  "url": "https://home.web.cern.ch",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660646/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2660646/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9132.9",
+      "url": "https://identifiers.org/grid:grid.9132.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012156142X",
+      "url": "https://isni.org/isni/000000012156142X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q42944",
+      "url": "https://www.wikidata.org/wiki/Q42944"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012470",
+      "url": "https://doi.org/10.13039/100012470"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/012fftw39",
+      "name": "SCOAP3"
+    }
+  ]
+}

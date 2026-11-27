@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01z4nnt86",
+  "name": "Seoul National University Hospital",
+  "alternateName": [
+    "SNUH",
+    "서울대병원",
+    "서울대학교병원"
+  ],
+  "url": "http://www.snuh.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835848/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835848/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412484.f",
+      "url": "https://identifiers.org/grid:grid.412484.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010302820X",
+      "url": "https://isni.org/isni/000000010302820X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4403855",
+      "url": "https://www.wikidata.org/wiki/Q4403855"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004332",
+      "url": "https://doi.org/10.13039/501100004332"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SNUH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04h9pn542",
+      "name": "Seoul National University"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014xqzt56",
+      "name": "SNUH SMG-SNU Boramae Medical Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cb3km46",
+      "name": "Seoul National University Bundang Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rwxjy27",
+      "name": "Seoul National University Cancer Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01j6bah27",
+      "name": "Seoul National University Hospital Institute of Convergence Medicine with Innovative Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xx85724",
+      "name": "Seoul National University Hospital Biomedical Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ks0bt75",
+      "name": "Seoul National University Children's Hospital"
+    }
+  ]
+}

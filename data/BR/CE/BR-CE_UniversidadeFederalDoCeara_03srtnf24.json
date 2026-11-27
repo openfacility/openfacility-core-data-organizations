@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03srtnf24",
+  "name": "Universidade Federal do Ceará",
+  "alternateName": [
+    "UFC",
+    "Ceará Federal University",
+    "Federal University of Ceará"
+  ],
+  "url": "https://www.ufc.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3399415/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3399415/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8395.7",
+      "url": "https://identifiers.org/grid:grid.8395.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121600329",
+      "url": "https://isni.org/isni/0000000121600329"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2749558",
+      "url": "https://www.wikidata.org/wiki/Q2749558"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002735",
+      "url": "https://doi.org/10.13039/501100002735"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00c9bwp03",
+      "name": "Laboratório de Bioarqueologia Translacional"
+    }
+  ]
+}

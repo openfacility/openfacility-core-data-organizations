@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01q9sj412",
+  "name": "University Hospital of Bern",
+  "alternateName": [
+    "Bern University Hospital",
+    "Inselspital"
+  ],
+  "url": "https://www.insel.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661552/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661552/"
+      }
+    }
+  ],
+  "foundingDate": "1354",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411656.1",
+      "url": "https://identifiers.org/grid:grid.411656.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404790855",
+      "url": "https://isni.org/isni/0000000404790855"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q678369",
+      "url": "https://www.wikidata.org/wiki/Q678369"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100018234",
+      "url": "https://doi.org/10.13039/100018234"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02k9jrs03",
+      "name": "University Children’s Hospital Bern"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01vs0xq55",
+      "name": "Universitätsklinik für Augenheilkunde"
+    }
+  ]
+}

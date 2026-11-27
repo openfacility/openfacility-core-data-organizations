@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02we6hx96",
+  "name": "Institute of Physics",
+  "alternateName": [
+    "IOP",
+    "Інститут фізики НАН України",
+    "Институт физики НАН Украины"
+  ],
+  "url": "http://www.iop.kiev.ua/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/703448/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/703448/"
+      }
+    }
+  ],
+  "foundingDate": "1929",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425082.9",
+      "url": "https://identifiers.org/grid:grid.425082.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4201788",
+      "url": "https://www.wikidata.org/wiki/Q4201788"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IOP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00je4t102",
+      "name": "National Academy of Sciences of Ukraine"
+    }
+  ]
+}

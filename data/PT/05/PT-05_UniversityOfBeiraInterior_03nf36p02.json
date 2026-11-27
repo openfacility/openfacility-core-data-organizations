@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03nf36p02",
+  "name": "University of Beira Interior",
+  "alternateName": [
+    "UBI",
+    "Universidade da Beira Interior"
+  ],
+  "url": "https://www.ubi.pt/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2740313/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2740313/"
+      }
+    }
+  ],
+  "foundingDate": "1979",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7427.6",
+      "url": "https://identifiers.org/grid:grid.7427.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122207094",
+      "url": "https://isni.org/isni/0000000122207094"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q846725",
+      "url": "https://www.wikidata.org/wiki/Q846725"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007691",
+      "url": "https://doi.org/10.13039/100007691"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UBI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qz2t575",
+      "name": "Centro de Investigação em Ciências da Saúde"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04ggnw234",
+      "name": "LabComIFP - Comunicação Filosofia e Humanidades"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05g3svt72",
+      "name": "Centro da Ciências e Tecnologias Mecânicas e Aeroespaciais"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052qcyn36",
+      "name": "Centro de Formação Interação UBI Tecido Empresarial"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03z899093",
+      "name": "Centro de Investigação em Sistemas Electromecatrónicos"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058dvej55",
+      "name": "Centro de Matemática e Aplicações"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00bjc2870",
+      "name": "Instituto Coordenador da Investigação"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0525jbb43",
+      "name": "Centro de Tecnologia da Linguagem Humana e Bioinformática"
+    }
+  ]
+}

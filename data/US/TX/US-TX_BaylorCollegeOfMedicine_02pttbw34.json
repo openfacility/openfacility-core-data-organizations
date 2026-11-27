@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02pttbw34",
+  "name": "Baylor College of Medicine",
+  "alternateName": [
+    "BCM",
+    "Escuela de Medicina de Baylor"
+  ],
+  "url": "https://www.bcm.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4699066/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4699066/"
+      }
+    }
+  ],
+  "foundingDate": "1900",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.39382.33",
+      "url": "https://identifiers.org/grid:grid.39382.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012160926X",
+      "url": "https://isni.org/isni/000000012160926X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2892284",
+      "url": "https://www.wikidata.org/wiki/Q2892284"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007915",
+      "url": "https://doi.org/10.13039/100007915"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BCM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04m8z4n60",
+      "name": "Harris Health System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04hfg7v94",
+      "name": "Center for Theoretical Biological Physics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02nre0x31",
+      "name": "Dan L Duncan Comprehensive Cancer Center"
+    }
+  ]
+}

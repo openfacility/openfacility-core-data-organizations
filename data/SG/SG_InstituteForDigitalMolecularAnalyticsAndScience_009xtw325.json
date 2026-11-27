@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/009xtw325",
+  "name": "Institute for Digital Molecular Analytics and Science",
+  "alternateName": [
+    "IDMxS"
+  ],
+  "url": "https://idmxs.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1880252/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1880252/"
+      }
+    }
+  ],
+  "foundingDate": "2022",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IDMxS"
+    }
+  ]
+}

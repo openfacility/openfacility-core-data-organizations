@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02hcv4z63",
+  "name": "Minia University",
+  "alternateName": [
+    "جامعة المنيـا"
+  ],
+  "url": "http://www.minia.edu.eg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/360686/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/360686/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411806.a",
+      "url": "https://identifiers.org/grid:grid.411806.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089994945",
+      "url": "https://isni.org/isni/0000000089994945"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6865113",
+      "url": "https://www.wikidata.org/wiki/Q6865113"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012533",
+      "url": "https://doi.org/10.13039/501100012533"
+    }
+  ]
+}

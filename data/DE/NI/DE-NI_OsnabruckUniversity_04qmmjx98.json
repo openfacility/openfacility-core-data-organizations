@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04qmmjx98",
+  "name": "Osnabrück University",
+  "alternateName": [
+    "Universität Osnabrück"
+  ],
+  "url": "https://www.uni-osnabrueck.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2856883/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2856883/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10854.38",
+      "url": "https://identifiers.org/grid:grid.10854.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106724366",
+      "url": "https://isni.org/isni/0000000106724366"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q702499",
+      "url": "https://www.wikidata.org/wiki/Q702499"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016379",
+      "url": "https://doi.org/10.13039/501100016379"
+    }
+  ]
+}

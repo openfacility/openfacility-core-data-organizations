@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01bwma613",
+  "name": "Max Planck School Matter to Life",
+  "alternateName": [
+    "MtL",
+    "Matter to Life"
+  ],
+  "url": "https://mattertolife.maxplanckschools.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2907911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2907911/"
+      }
+    }
+  ],
+  "foundingDate": "2018",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MtL"
+    }
+  ]
+}

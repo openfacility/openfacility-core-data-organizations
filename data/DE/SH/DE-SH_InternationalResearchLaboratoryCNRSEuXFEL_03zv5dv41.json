@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03zv5dv41",
+  "name": "International Research Laboratory CNRS-EuXFEL",
+  "alternateName": [
+    "XFEL",
+    "CNRS - EuXFEL",
+    "IRL 2038",
+    "IRL CNRS - EuXFEL",
+    "IRL2038"
+  ],
+  "url": "https://www.gdr-xfel.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2832551/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2832551/"
+      }
+    }
+  ],
+  "foundingDate": "2025",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "XFEL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01wp2jz98",
+      "name": "European X-Ray Free-Electron Laser"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/030sqvy05",
+  "name": "Laboratoire de Signalisation et Physiopathologie Cardiovasculaire",
+  "alternateName": [
+    "CARPAT",
+    "SCPen",
+    "Signalisation et physiopathologie cardiovasculaire",
+    "U769",
+    "UMRS1180",
+    "Laboratory of Signalling and Cardiovascular Pathophysiology"
+  ],
+  "url": "https://www.inserm-u1180.universite-paris-saclay.fr/index.php/fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6454880/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6454880/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404434471",
+      "url": "https://isni.org/isni/0000000404434471"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51780281",
+      "url": "https://www.wikidata.org/wiki/Q51780281"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CARPAT"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SCPen"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    }
+  ]
+}

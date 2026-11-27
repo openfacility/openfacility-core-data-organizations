@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01jwcme05",
+  "name": "Fontys University of Applied Sciences",
+  "alternateName": [
+    "Fontys Hogescholen",
+    "Fontys Hogeschool"
+  ],
+  "url": "https://www.fontys.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2756253/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2756253/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.448801.1",
+      "url": "https://identifiers.org/grid:grid.448801.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106694689",
+      "url": "https://isni.org/isni/0000000106694689"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1435898",
+      "url": "https://www.wikidata.org/wiki/Q1435898"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05bk57929",
+  "name": "Stellenbosch University",
+  "alternateName": [
+    "SU",
+    "Universiteit van Stellenbosch",
+    "University of Stellenbosch",
+    "Universiteit Stellenbosch"
+  ],
+  "url": "https://www.sun.ac.za",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3361025/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3361025/"
+      }
+    }
+  ],
+  "foundingDate": "1866",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11956.3a",
+      "url": "https://identifiers.org/grid:grid.11956.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012214904X",
+      "url": "https://isni.org/isni/000000012214904X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1066492",
+      "url": "https://www.wikidata.org/wiki/Q1066492"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004477",
+      "url": "https://doi.org/10.13039/501100004477"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/026k11n28",
+      "name": "DST-NRF Centre of Excellence for Invasion Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qfbkj47",
+      "name": "Alan J Flisher Centre for Public Mental Health"
+    }
+  ]
+}

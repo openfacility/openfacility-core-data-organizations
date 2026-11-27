@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02qzfnk68",
+  "name": "Instituto Pedro Nunes",
+  "alternateName": [
+    "IPN",
+    "Pedro Nunes Institute"
+  ],
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2740637/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2740637/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094434969",
+      "url": "https://isni.org/isni/0000000094434969"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4179041",
+      "url": "https://www.wikidata.org/wiki/Q4179041"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPN"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02g54pq76",
+      "name": "Laboratório de Ensaios Desgaste e Materiais"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04v86h471",
+      "name": "Incubadora Associação para o Desenvolvimento de Actividades de Incubação de Ideias e Empresas"
+    }
+  ]
+}

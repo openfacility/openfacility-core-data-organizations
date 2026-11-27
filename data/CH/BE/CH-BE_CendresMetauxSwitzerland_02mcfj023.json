@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02mcfj023",
+  "name": "Cendres+Métaux (Switzerland)",
+  "url": "https://www.cmsa.ch/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661513/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661513/"
+      }
+    }
+  ],
+  "foundingDate": "1885",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509190.4",
+      "url": "https://identifiers.org/grid:grid.509190.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1053369",
+      "url": "https://www.wikidata.org/wiki/Q1053369"
+    }
+  ]
+}

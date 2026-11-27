@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/031e6xm45",
+  "name": "Universidad del Norte",
+  "url": "https://www.uninorte.edu.co/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3689147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3689147/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412188.6",
+      "url": "https://identifiers.org/grid:grid.412188.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404868632",
+      "url": "https://isni.org/isni/0000000404868632"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7894343",
+      "url": "https://www.wikidata.org/wiki/Q7894343"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004245",
+      "url": "https://doi.org/10.13039/501100004245"
+    }
+  ]
+}

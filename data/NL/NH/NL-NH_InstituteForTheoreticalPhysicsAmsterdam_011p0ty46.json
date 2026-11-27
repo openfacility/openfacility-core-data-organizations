@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/011p0ty46",
+  "name": "Institute for Theoretical Physics Amsterdam",
+  "alternateName": [
+    "ITFA",
+    "Institute for Theoretical Physics"
+  ],
+  "url": "https://iop.uva.nl/itfa/itfa.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759794/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2759794/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ITFA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hxzy361",
+      "name": "Institute of Physics"
+    }
+  ]
+}

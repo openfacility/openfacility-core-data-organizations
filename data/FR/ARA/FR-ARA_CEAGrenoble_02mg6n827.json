@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02mg6n827",
+  "name": "CEA Grenoble",
+  "alternateName": [
+    "CENG",
+    "Centre d'Études Nucléaires de Grenoble",
+    "Commissariat à l'Énergie Atomique et aux Énergies Alternatives centre de Grenoble"
+  ],
+  "url": "https://www.cea.fr/Pages/le-cea/les-centres-cea/grenoble.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3014728/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3014728/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457348.9",
+      "url": "https://identifiers.org/grid:grid.457348.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406301517",
+      "url": "https://isni.org/isni/0000000406301517"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2931224",
+      "url": "https://www.wikidata.org/wiki/Q2931224"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CENG"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00fwjkb59",
+      "name": "Laboratoire d'Economie Appliquée de Grenoble"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036zswm25",
+      "name": "Laboratoire des Technologies de la Microélectronique"
+    }
+  ]
+}

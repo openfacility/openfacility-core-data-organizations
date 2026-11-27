@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01y0j0j86",
+  "name": "Northwestern Polytechnical University",
+  "alternateName": [
+    "NPU",
+    "NWPU",
+    "State Northwest Institute of Engineering",
+    "Xīběi Gōngyè Dàxué",
+    "Северо-западный политехнический университет",
+    "西北工业大学"
+  ],
+  "url": "https://www.nwpu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790630/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790630/"
+      }
+    }
+  ],
+  "foundingDate": "1938",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440588.5",
+      "url": "https://identifiers.org/grid:grid.440588.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000103071240",
+      "url": "https://isni.org/isni/0000000103071240"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q832550",
+      "url": "https://www.wikidata.org/wiki/Q832550"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002663",
+      "url": "https://doi.org/10.13039/501100002663"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NPU"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NWPU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/024dcqa50",
+      "name": "State Key Laboratory of Solidification Processing"
+    }
+  ]
+}

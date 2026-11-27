@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02j6c0d67",
+  "name": "Kanagawa University",
+  "alternateName": [
+    "Kanagawa Daigaku",
+    "神奈川大学"
+  ],
+  "url": "https://www.kanagawa-u.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1848354/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1848354/"
+      }
+    }
+  ],
+  "foundingDate": "1928",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411995.1",
+      "url": "https://identifiers.org/grid:grid.411995.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121559872",
+      "url": "https://isni.org/isni/0000000121559872"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q203624",
+      "url": "https://www.wikidata.org/wiki/Q203624"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005965",
+      "url": "https://doi.org/10.13039/501100005965"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00bvzq336",
+      "name": "Institute for the Study of Japanese Folk Culture, Kanagawa University"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/014bhwj77",
+  "name": "Naval Research Laboratory Acoustics Division",
+  "alternateName": [
+    "Acoustic Signal Processing and Systems Branch",
+    "Acoustic Simulation, Measurements, and Tactics Branch",
+    "NRL Acoustics Division",
+    "Naval Research Laboratory Acoustic Signal Processing and Systems Branch",
+    "Naval Research Laboratory Acoustic Simulation, Measurements, and Tactics Branch",
+    "Naval Research Laboratory Physical Acoustics Branch",
+    "Physical Acoustics Branch"
+  ],
+  "url": "https://www.nrl.navy.mil/Our-Work/Areas-of-Research/Acoustics/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000502650899",
+      "url": "https://isni.org/isni/0000000502650899"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04d23a975",
+      "name": "United States Naval Research Laboratory"
+    }
+  ]
+}

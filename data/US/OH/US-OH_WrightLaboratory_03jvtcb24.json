@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jvtcb24",
+  "name": "Wright Laboratory",
+  "alternateName": [
+    "Wright Lab",
+    "Wright Research Laboratory",
+    "Wright-Patterson Air Force Base Laboratory",
+    "Wright-Patterson Laboratory"
+  ],
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7701733/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7701733/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089164933",
+      "url": "https://isni.org/isni/0000000089164933"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q8038223",
+      "url": "https://www.wikidata.org/wiki/Q8038223"
+    }
+  ]
+}

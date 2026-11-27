@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00edrn755",
+  "name": "Hvidovre Hospital",
+  "url": "https://www.hvidovrehospital.dk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2619528/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2619528/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411905.8",
+      "url": "https://identifiers.org/grid:grid.411905.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406468202",
+      "url": "https://isni.org/isni/0000000406468202"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3374772",
+      "url": "https://www.wikidata.org/wiki/Q3374772"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009459",
+      "url": "https://doi.org/10.13039/501100009459"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bpbnx46",
+      "name": "Copenhagen University Hospital"
+    }
+  ]
+}

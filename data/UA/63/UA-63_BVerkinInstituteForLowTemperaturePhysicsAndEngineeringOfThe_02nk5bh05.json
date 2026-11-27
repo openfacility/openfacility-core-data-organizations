@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02nk5bh05",
+  "name": "B. Verkin Institute for Low Temperature Physics and Engineering of the National Academy of Sciences of Ukraine",
+  "alternateName": [
+    "ILTPE",
+    "B. Verkin ILTPE of NASU",
+    "B.Verkin Institute for Low Temperature Physics and Engineering",
+    "ФТИНТ им. Б.И. Веркина НАН Украины",
+    "Фізико-технічний інститут низьких температур ім. Б.І. Вєркіна Національної академії наук України",
+    "Фізико-технічний інститут низьких температур ім. Б.І. Вєркіна Національної академії наук України, Харків"
+  ],
+  "url": "https://ilt.kharkiv.ua/bvi/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/706483/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/706483/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424856.9",
+      "url": "https://identifiers.org/grid:grid.424856.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110170757",
+      "url": "https://isni.org/isni/0000000110170757"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4483567",
+      "url": "https://www.wikidata.org/wiki/Q4483567"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ILTPE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00je4t102",
+      "name": "National Academy of Sciences of Ukraine"
+    }
+  ]
+}

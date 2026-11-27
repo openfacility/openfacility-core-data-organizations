@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02yy8x990",
+  "name": "Swedish University of Agricultural Sciences",
+  "alternateName": [
+    "SLU",
+    "Sveriges Lantbruksuniversitet",
+    "Ruotsin maatalousyliopisto",
+    "Sveriges lantbruksuniversitet"
+  ],
+  "url": "http://www.slu.se/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2666199/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2666199/"
+      }
+    }
+  ],
+  "foundingDate": "1977",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6341.0",
+      "url": "https://identifiers.org/grid:grid.6341.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000085782742",
+      "url": "https://isni.org/isni/0000000085782742"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1312762",
+      "url": "https://www.wikidata.org/wiki/Q1312762"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004360",
+      "url": "https://doi.org/10.13039/501100004360"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SLU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ehp0f77",
+      "name": "Umeå Plant Science Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/009b9n257",
+      "name": "Swedish Infrastructure for Ecosystem Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02haktn42",
+      "name": "Swedish University of Agricultural Sciences, Alnarp"
+    }
+  ]
+}

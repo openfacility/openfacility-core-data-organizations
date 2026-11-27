@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05qkq7x38",
+  "name": "Nirma University",
+  "alternateName": [
+    "NU",
+    "Nirma University of Science and Technology",
+    "નિરમા યુનિવર્સિટી"
+  ],
+  "url": "http://nirmauni.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1279233/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1279233/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412204.1",
+      "url": "https://identifiers.org/grid:grid.412204.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417922351",
+      "url": "https://isni.org/isni/0000000417922351"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2763240",
+      "url": "https://www.wikidata.org/wiki/Q2763240"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014355",
+      "url": "https://doi.org/10.13039/501100014355"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NU"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05vf56z40",
+  "name": "University of Tehran",
+  "alternateName": [
+    "UT",
+    "Tehran University",
+    "دانشگاه تهران"
+  ],
+  "url": "https://ut.ac.ir",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/112931/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/112931/"
+      }
+    }
+  ],
+  "foundingDate": "1934",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.46072.37",
+      "url": "https://identifiers.org/grid:grid.46072.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406127950",
+      "url": "https://isni.org/isni/0000000406127950"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q737835",
+      "url": "https://www.wikidata.org/wiki/Q737835"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004481",
+      "url": "https://doi.org/10.13039/501100004481"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04699zz47",
+      "name": "University of Tehran Science and Technology Park"
+    }
+  ]
+}

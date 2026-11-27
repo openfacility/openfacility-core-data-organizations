@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04rb60x98",
+  "name": "Parc Científic de la Universitat de València",
+  "alternateName": [
+    "PCUV",
+    "University of Valencia Science Park"
+  ],
+  "url": "https://www.pcuv.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2512862/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2512862/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.459872.5",
+      "url": "https://identifiers.org/grid:grid.459872.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15267784",
+      "url": "https://www.wikidata.org/wiki/Q15267784"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PCUV"
+    }
+  ]
+}

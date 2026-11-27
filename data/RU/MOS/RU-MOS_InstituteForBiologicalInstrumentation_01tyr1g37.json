@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01tyr1g37",
+  "name": "Institute for Biological Instrumentation",
+  "alternateName": [
+    "IBI",
+    "Federal State Institution of Science Institute for Biological Instrumentation with pilot production of the Russian Academy of Sciences ( PSC RAS )",
+    "Institute for Biological Instrumentation with Pilot Production of the RAS",
+    "Институт биологического приборостроения РАН"
+  ],
+  "url": "http://www.ibp-ran.ru/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/504042/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/504042/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418623.a",
+      "url": "https://identifiers.org/grid:grid.418623.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404829457",
+      "url": "https://isni.org/isni/0000000404829457"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4201430",
+      "url": "https://www.wikidata.org/wiki/Q4201430"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038rjvd86",
+      "name": "Department of Biological Sciences"
+    }
+  ]
+}

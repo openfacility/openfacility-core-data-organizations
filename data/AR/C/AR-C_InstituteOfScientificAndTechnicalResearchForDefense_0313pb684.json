@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0313pb684",
+  "name": "Institute of Scientific and Technical Research for Defense",
+  "alternateName": [
+    "CITEDEF",
+    "Instituto de Investigaciones Científicas y Técnicas para la Defensa"
+  ],
+  "url": "http://www.citedef.gob.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3435910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3435910/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472580.c",
+      "url": "https://identifiers.org/grid:grid.472580.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404388903",
+      "url": "https://isni.org/isni/0000000404388903"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2337314",
+      "url": "https://www.wikidata.org/wiki/Q2337314"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CITEDEF"
+    }
+  ]
+}

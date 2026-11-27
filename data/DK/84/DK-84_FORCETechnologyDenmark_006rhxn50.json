@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006rhxn50",
+  "name": "FORCE Technology (Denmark)",
+  "url": "http://forcetechnology.com/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2623340/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2623340/"
+      }
+    }
+  ],
+  "foundingDate": "1940",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7320.6",
+      "url": "https://identifiers.org/grid:grid.7320.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406068858",
+      "url": "https://isni.org/isni/0000000406068858"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30252789",
+      "url": "https://www.wikidata.org/wiki/Q30252789"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03whc3s66",
+      "name": "Delta (Denmark)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04rccsv84",
+      "name": "FORCE Technology (Norway)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0469x1750",
+  "name": "Eisai (United States)",
+  "alternateName": [
+    "エーザイ株式会社"
+  ],
+  "url": "http://www.eisai.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5106548/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5106548/"
+      }
+    }
+  ],
+  "foundingDate": "1941",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418767.b",
+      "url": "https://identifiers.org/grid:grid.418767.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405998842",
+      "url": "https://isni.org/isni/0000000405998842"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29123933",
+      "url": "https://www.wikidata.org/wiki/Q29123933"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004896",
+      "url": "https://doi.org/10.13039/501100004896"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vvh7p27",
+      "name": "Eisai (Japan)"
+    }
+  ]
+}

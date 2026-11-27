@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00822yn93",
+  "name": "Instituto de Física de Buenos Aires",
+  "alternateName": [
+    "IFIBA",
+    "IFIBA-CONICET",
+    "El IFIBA",
+    "Institute of Physics of Buenos Aires"
+  ],
+  "url": "https://www.df.uba.ar/es/institucional/el-ifiba",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3435910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3435910/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q97772161",
+      "url": "https://www.wikidata.org/wiki/Q97772161"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFIBA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFIBA-CONICET"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0081fs513",
+      "name": "Universidad de Buenos Aires"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cqe8w59",
+      "name": "Consejo Nacional de Investigaciones Científicas y Técnicas"
+    }
+  ]
+}

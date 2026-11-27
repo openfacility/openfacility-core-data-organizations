@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05wyq9e07",
+  "name": "Stony Brook University Hospital",
+  "alternateName": [
+    "SBUH",
+    "Stony Brook University Medical Center"
+  ],
+  "url": "http://www.stonybrookmedicine.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5139865/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5139865/"
+      }
+    }
+  ],
+  "foundingDate": "1980",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412695.d",
+      "url": "https://identifiers.org/grid:grid.412695.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404375731",
+      "url": "https://isni.org/isni/0000000404375731"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7619524",
+      "url": "https://www.wikidata.org/wiki/Q7619524"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SBUH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01882y777",
+      "name": "Stony Brook Medicine"
+    }
+  ]
+}

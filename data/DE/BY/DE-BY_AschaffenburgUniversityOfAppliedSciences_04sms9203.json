@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04sms9203",
+  "name": "Aschaffenburg University of Applied Sciences",
+  "alternateName": [
+    "TH Aschaffenburg University of Applied Sciences",
+    "Technische Hochschule Aschaffenburg"
+  ],
+  "url": "https://www.th-ab.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2955272/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2955272/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465869.0",
+      "url": "https://identifiers.org/grid:grid.465869.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010411138X",
+      "url": "https://isni.org/isni/000000010411138X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1523703",
+      "url": "https://www.wikidata.org/wiki/Q1523703"
+    }
+  ]
+}

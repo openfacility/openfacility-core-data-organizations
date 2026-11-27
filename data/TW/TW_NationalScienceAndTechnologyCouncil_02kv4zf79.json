@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02kv4zf79",
+  "name": "National Science and Technology Council",
+  "alternateName": [
+    "MOST",
+    "NSC",
+    "NSTC",
+    "MOST Taiwan",
+    "Ministry of Science and Technology",
+    "Ministry of Science and Technology of Taiwan",
+    "NSC Taiwan",
+    "NSTC Taiwan",
+    "National Science Council",
+    "National Science Council of Taiwan",
+    "National Science and Technology Council of Taiwan",
+    "Taiwanese Ministry of Science and Technology",
+    "Taiwanese National Science Council",
+    "Taiwanese National Science and Technology Council",
+    "國家科學及技術委員會",
+    "國科會"
+  ],
+  "url": "https://www.nstc.gov.tw",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1668341/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1668341/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410767.3",
+      "url": "https://identifiers.org/grid:grid.410767.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406389731",
+      "url": "https://isni.org/isni/0000000406389731"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11626123",
+      "url": "https://www.wikidata.org/wiki/Q11626123"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004663",
+      "url": "https://doi.org/10.13039/501100004663"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MOST"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NSC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NSTC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05wcstg80",
+      "name": "National Institutes of Applied Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01stnk488",
+      "name": "National Science and Technology Center for Disaster Reduction"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00k575643",
+      "name": "National Synchrotron Radiation Research Center"
+    }
+  ]
+}

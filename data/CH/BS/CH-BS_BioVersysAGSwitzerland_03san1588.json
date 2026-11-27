@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03san1588",
+  "name": "BioVersys AG (Switzerland)",
+  "alternateName": [
+    "BioVersys",
+    "BioVersys AG"
+  ],
+  "url": "https://www.bioversys.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661604/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661604/"
+      }
+    }
+  ]
+}

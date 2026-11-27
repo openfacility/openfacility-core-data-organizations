@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/026m44z54",
+  "name": "Laboratoire Nanotechnologies et Nanosystèmes",
+  "alternateName": [
+    "LN2",
+    "IRL 3463",
+    "IRL3463"
+  ],
+  "url": "https://www.usherbrooke.ca/ln2/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6146143/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6146143/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51783963",
+      "url": "https://www.wikidata.org/wiki/Q51783963"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LN2"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05s6rge65",
+      "name": "École Centrale de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050jn9y42",
+      "name": "Institut National des Sciences Appliquées de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rk35k63",
+      "name": "Université de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rx3b187",
+      "name": "Université Grenoble Alpes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cbtr271",
+      "name": "École d'Ingénieurs en Chimie et Sciences du Numérique"
+    }
+  ]
+}

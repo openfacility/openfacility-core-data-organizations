@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0489f0s93",
+  "name": "Institute of Protein Research",
+  "alternateName": [
+    "Federal State Institution of Science Institute of Protein Research, Russian Academy of Sciences ( PSC RAS )",
+    "Федеральное государственное бюджетное учреждение науки Институт белка Российской академии наук"
+  ],
+  "url": "http://www.protres.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/504042/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/504042/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418952.3",
+      "url": "https://identifiers.org/grid:grid.418952.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406381465",
+      "url": "https://isni.org/isni/0000000406381465"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038rjvd86",
+      "name": "Department of Biological Sciences"
+    }
+  ]
+}

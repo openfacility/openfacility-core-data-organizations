@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00txhkt32",
+  "name": "Handong Global University",
+  "alternateName": [
+    "HGU",
+    "한동대학교"
+  ],
+  "url": "http://www.handong.edu/eng/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1839071/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1839071/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411957.f",
+      "url": "https://identifiers.org/grid:grid.411957.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406472543",
+      "url": "https://isni.org/isni/0000000406472543"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q623604",
+      "url": "https://www.wikidata.org/wiki/Q623604"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009511",
+      "url": "https://doi.org/10.13039/501100009511"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HGU"
+    }
+  ]
+}

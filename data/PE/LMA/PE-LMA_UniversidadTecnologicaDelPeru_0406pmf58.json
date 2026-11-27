@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0406pmf58",
+  "name": "Universidad Tecnológica del Perú",
+  "alternateName": [
+    "UTP"
+  ],
+  "url": "https://www.utp.edu.pe/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3936456/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3936456/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.441911.8",
+      "url": "https://identifiers.org/grid:grid.441911.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011818386X",
+      "url": "https://isni.org/isni/000000011818386X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6156715",
+      "url": "https://www.wikidata.org/wiki/Q6156715"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UTP"
+    }
+  ]
+}

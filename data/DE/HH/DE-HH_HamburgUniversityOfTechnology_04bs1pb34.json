@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04bs1pb34",
+  "name": "Hamburg University of Technology",
+  "alternateName": [
+    "TUHH",
+    "Technische Universität Hamburg-Harburg",
+    "Technische Universität Hamburg"
+  ],
+  "url": "https://www.tuhh.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2911298/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2911298/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6884.2",
+      "url": "https://identifiers.org/grid:grid.6884.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405491777",
+      "url": "https://isni.org/isni/0000000405491777"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1060",
+      "url": "https://www.wikidata.org/wiki/Q1060"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100023890",
+      "url": "https://doi.org/10.13039/501100023890"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TUHH"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048cva627",
+      "name": "DVGW-Forschungsstelle TUHH"
+    }
+  ]
+}

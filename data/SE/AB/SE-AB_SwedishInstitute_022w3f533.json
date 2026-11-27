@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022w3f533",
+  "name": "Swedish Institute",
+  "alternateName": [
+    "Si",
+    "Svenska Institutet"
+  ],
+  "url": "https://si.se/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673730/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673730/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.72849.30",
+      "url": "https://identifiers.org/grid:grid.72849.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000109428343",
+      "url": "https://isni.org/isni/0000000109428343"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1757535",
+      "url": "https://www.wikidata.org/wiki/Q1757535"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100013443",
+      "url": "https://doi.org/10.13039/100013443"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "Si"
+    }
+  ]
+}

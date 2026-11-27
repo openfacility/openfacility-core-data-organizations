@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04t3b2655",
+  "name": "State Key Laboratory of Organic-Inorganic Composite Materials",
+  "alternateName": [
+    "State Key Lab of Organic-Inorganic Composite Materials",
+    "有机无机复合材料国家重点实验室"
+  ],
+  "url": "https://oic.buct.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011164",
+      "url": "https://doi.org/10.13039/501100011164"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00df5yc52",
+      "name": "Beijing University of Chemical Technology"
+    }
+  ]
+}

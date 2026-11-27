@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00a0n9e72",
+  "name": "University of Limerick",
+  "alternateName": [
+    "UL",
+    "Ollscoil Luimnigh"
+  ],
+  "url": "https://www.ul.ie",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2962943/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2962943/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10049.3c",
+      "url": "https://identifiers.org/grid:grid.10049.3c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369692",
+      "url": "https://isni.org/isni/0000000419369692"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q573954",
+      "url": "https://www.wikidata.org/wiki/Q573954"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001635",
+      "url": "https://doi.org/10.13039/501100001635"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UL"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01c4rxk68",
+      "name": "Advanced Materials and BioEngineering Research"
+    }
+  ]
+}

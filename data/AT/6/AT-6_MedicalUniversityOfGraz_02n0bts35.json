@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02n0bts35",
+  "name": "Medical University of Graz",
+  "alternateName": [
+    "Med Uni Graz",
+    "Medizinische Universität Graz"
+  ],
+  "url": "https://www.medunigraz.at/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2778067/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2778067/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11598.34",
+      "url": "https://identifiers.org/grid:grid.11598.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089882476",
+      "url": "https://isni.org/isni/0000000089882476"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q872543",
+      "url": "https://www.wikidata.org/wiki/Q872543"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010109",
+      "url": "https://doi.org/10.13039/501100010109"
+    }
+  ]
+}

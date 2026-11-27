@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022syn853",
+  "name": "Shanghai Institute of Materia Medica",
+  "alternateName": [
+    "SIMM",
+    "中国科学院上海药物研究所"
+  ],
+  "url": "http://english.simm.cas.cn/au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1798524/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1798524/"
+      }
+    }
+  ],
+  "foundingDate": "1932",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419093.6",
+      "url": "https://identifiers.org/grid:grid.419093.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406198396",
+      "url": "https://isni.org/isni/0000000406198396"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30281978",
+      "url": "https://www.wikidata.org/wiki/Q30281978"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013152",
+      "url": "https://doi.org/10.13039/501100013152"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SIMM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058t7w767",
+      "name": "State Key Laboratory of Drug Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030vhmd62",
+      "name": "Zhongshan Institute for Drug Discovery"
+    }
+  ]
+}

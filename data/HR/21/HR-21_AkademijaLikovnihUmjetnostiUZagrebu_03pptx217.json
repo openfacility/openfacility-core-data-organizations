@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03pptx217",
+  "name": "Akademija likovnih umjetnosti u Zagrebu",
+  "alternateName": [
+    "ALU",
+    "Akademija likovnih umjetnosti",
+    "Academy of Fine Arts in Zagreb"
+  ],
+  "url": "https://www.alu.unizg.hr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3186886/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3186886/"
+      }
+    }
+  ],
+  "foundingDate": "1907",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000115405025",
+      "url": "https://isni.org/isni/0000000115405025"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1280235",
+      "url": "https://www.wikidata.org/wiki/Q1280235"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ALU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mv6sv71",
+      "name": "University of Zagreb"
+    }
+  ]
+}

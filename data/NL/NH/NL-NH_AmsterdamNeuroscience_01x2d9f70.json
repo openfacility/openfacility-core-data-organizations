@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01x2d9f70",
+  "name": "Amsterdam Neuroscience",
+  "alternateName": [
+    "Neuroscience Campus Amsterdam",
+    "Researchsites Amsterdam"
+  ],
+  "url": "https://www.amsterdamumc.org/en/research/institutes/amsterdam-neuroscience/information.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759794/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2759794/"
+      }
+    }
+  ],
+  "foundingDate": "2016",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.484519.5",
+      "url": "https://identifiers.org/grid:grid.484519.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020140",
+      "url": "https://doi.org/10.13039/501100020140"
+    }
+  ]
+}

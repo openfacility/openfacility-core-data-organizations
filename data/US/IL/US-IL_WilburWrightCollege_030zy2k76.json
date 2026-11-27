@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/030zy2k76",
+  "name": "Wilbur Wright College",
+  "alternateName": [
+    "Wright Junior College"
+  ],
+  "url": "http://www.ccc.edu/colleges/wright/Pages/default.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4887398/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4887398/"
+      }
+    }
+  ],
+  "foundingDate": "1934",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.443944.a",
+      "url": "https://identifiers.org/grid:grid.443944.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405223510",
+      "url": "https://isni.org/isni/0000000405223510"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q8000254",
+      "url": "https://www.wikidata.org/wiki/Q8000254"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dk89r22",
+      "name": "City Colleges of Chicago"
+    }
+  ]
+}

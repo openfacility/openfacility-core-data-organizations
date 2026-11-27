@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0242qs713",
+  "name": "Birmingham VA Medical Center",
+  "alternateName": [
+    "BVAMC"
+  ],
+  "url": "http://www.va.gov/directory/guide/facility.asp?id=16",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4049979/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4049979/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.280808.a",
+      "url": "https://identifiers.org/grid:grid.280808.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404191326",
+      "url": "https://isni.org/isni/0000000404191326"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30253386",
+      "url": "https://www.wikidata.org/wiki/Q30253386"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BVAMC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03mzbnj03",
+      "name": "VA Southeast Network"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02j0x4n73",
+  "name": "Pacific Coastal and Marine Science Center",
+  "alternateName": [
+    "U.S. Geological Survey Pacific Coastal and Marine Science Center",
+    "USGS Pacific Coastal and Marine Science Center",
+    "United States Geological Survey Pacific Coastal and Marine Science Center"
+  ],
+  "url": "https://www.usgs.gov/centers/pcmsc",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5393052/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5393052/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q116212763",
+      "url": "https://www.wikidata.org/wiki/Q116212763"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035a68863",
+      "name": "United States Geological Survey"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04vjwcp92",
+  "name": "Jan Evangelista Purkyně University in Ústí nad Labem",
+  "alternateName": [
+    "Univerzita Jana Evangelisty Purkyně v Ústí nad Labem"
+  ],
+  "url": "https://www.ujep.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3063548/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3063548/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424917.d",
+      "url": "https://identifiers.org/grid:grid.424917.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000113790994",
+      "url": "https://isni.org/isni/0000000113790994"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q637099",
+      "url": "https://www.wikidata.org/wiki/Q637099"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004011",
+      "url": "https://doi.org/10.13039/501100004011"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01j84x757",
+      "name": "Nanomaterials and Nanotechnologies for Environment Protection and Sustainable Future"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0545qzj69",
+      "name": "Centre for Nanomaterials and Biotechnology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04wveea53",
+      "name": "Laboratoře Behaviorálních Studií"
+    }
+  ]
+}

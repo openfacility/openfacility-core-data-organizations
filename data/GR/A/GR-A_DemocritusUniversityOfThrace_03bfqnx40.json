@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03bfqnx40",
+  "name": "Democritus University of Thrace",
+  "alternateName": [
+    "DUTH",
+    "Université démocrite de thrace",
+    "Δημοκρίτειο Πανεπιστήμιο Θράκης"
+  ],
+  "url": "https://duth.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/735640/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/735640/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12284.3d",
+      "url": "https://identifiers.org/grid:grid.12284.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121708022",
+      "url": "https://isni.org/isni/0000000121708022"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1121584",
+      "url": "https://www.wikidata.org/wiki/Q1121584"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DUTH"
+    }
+  ]
+}

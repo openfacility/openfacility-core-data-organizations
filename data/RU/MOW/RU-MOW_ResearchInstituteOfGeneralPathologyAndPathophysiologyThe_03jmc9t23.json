@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jmc9t23",
+  "name": "Research Institute of General Pathology and Pathophysiology, the Russian Academy of Medical Sciences",
+  "alternateName": [
+    "NIIOPP",
+    "Federal State Scientific Institution \"Research Institute of General Pathology and Pathophysiology,\" the Russian Academy of Medical Sciences",
+    "Научно-исследовательский Институт общей патологии и патофизиологии"
+  ],
+  "url": "http://niiopp.ru/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1944",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466466.0",
+      "url": "https://identifiers.org/grid:grid.466466.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30263711",
+      "url": "https://www.wikidata.org/wiki/Q30263711"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIIOPP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/019zcmj26",
+      "name": "Department of Medical Sciences"
+    }
+  ]
+}

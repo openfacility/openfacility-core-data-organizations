@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035j0tq82",
+  "name": "Orange (France)",
+  "alternateName": [
+    "France Télécom "
+  ],
+  "url": "https://www.orange.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3012649/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3012649/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.89485.38",
+      "url": "https://identifiers.org/grid:grid.89485.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406005611",
+      "url": "https://isni.org/isni/0000000406005611"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1431486",
+      "url": "https://www.wikidata.org/wiki/Q1431486"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003951",
+      "url": "https://doi.org/10.13039/501100003951"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03k3dgs02",
+      "name": "Orange (Belgium)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05dt0hn88",
+      "name": "Orange (Poland)"
+    }
+  ]
+}

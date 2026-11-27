@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ysfqy60",
+  "name": "Oregon State University",
+  "alternateName": [
+    "OSU",
+    "Universidad Estatal de Oregón",
+    "Université d'État de l'Oregon"
+  ],
+  "url": "https://oregonstate.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5720727/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5720727/"
+      }
+    }
+  ],
+  "foundingDate": "1868",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4391.f",
+      "url": "https://identifiers.org/grid:grid.4391.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121121969",
+      "url": "https://isni.org/isni/0000000121121969"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q861888",
+      "url": "https://www.wikidata.org/wiki/Q861888"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009612",
+      "url": "https://doi.org/10.13039/100009612"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OSU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/046107075",
+      "name": "Oregon Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01w1q7x19",
+      "name": "Oregon Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/026jqvs13",
+      "name": "Andrews Forest Long Term Ecological Research"
+    }
+  ]
+}

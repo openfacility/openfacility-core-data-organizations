@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05h1bnb22",
+  "name": "North Dakota State University",
+  "alternateName": [
+    "NDSU",
+    "North Dakota State University of Agriculture and Applied Sciences",
+    "Universidad Estatal de Dakota del Norte",
+    "Université d'État du dakota du nord"
+  ],
+  "url": "https://www.ndsu.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5059163/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5059163/"
+      }
+    }
+  ],
+  "foundingDate": "1890",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.261055.5",
+      "url": "https://identifiers.org/grid:grid.261055.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122934611",
+      "url": "https://isni.org/isni/0000000122934611"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2000624",
+      "url": "https://www.wikidata.org/wiki/Q2000624"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006351",
+      "url": "https://doi.org/10.13039/100006351"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NDSU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fq30e75",
+      "name": "Aldevron (United States)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03njcec05",
+      "name": "North Dakota Agricultural Experiment Station"
+    }
+  ]
+}

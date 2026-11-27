@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01qxdbm71",
+  "name": "Dresden Center for Nanoanalysis",
+  "alternateName": [
+    "DCN",
+    "Dresden Center for Nanoanalytics",
+    "Dresden Center of Nanoanalysis",
+    "Dresden Centre for Nanoanalysis"
+  ],
+  "url": "https://cfaed.tu-dresden.de/dcn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2935022/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2935022/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DCN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00g3vrr12",
+      "name": "Center for Advancing Electronics Dresden"
+    }
+  ]
+}

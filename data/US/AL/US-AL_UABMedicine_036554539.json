@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/036554539",
+  "name": "UAB Medicine",
+  "alternateName": [
+    "University of Alabama at Birmingham Medicine"
+  ],
+  "url": "https://www.uabmedicine.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4049979/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4049979/"
+      }
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051fvmk98",
+      "name": "University of Alabama System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03j18km61",
+      "name": "O'Neal Comprehensive Cancer Center"
+    }
+  ]
+}

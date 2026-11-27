@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03fy7b149",
+  "name": "ACT Government",
+  "alternateName": [
+    "ACT",
+    "ACTG",
+    "Australian Capital Territory",
+    "Australian Capital Territory Government",
+    "Government of the Australian Capital Territory"
+  ],
+  "url": "https://www.act.gov.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2172517/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2172517/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099174633",
+      "url": "https://isni.org/isni/0000000099174633"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q27220504",
+      "url": "https://www.wikidata.org/wiki/Q27220504"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015003",
+      "url": "https://doi.org/10.13039/100015003"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ACT"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ACTG"
+    }
+  ]
+}

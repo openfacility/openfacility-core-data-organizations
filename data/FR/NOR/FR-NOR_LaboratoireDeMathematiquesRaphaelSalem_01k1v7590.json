@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01k1v7590",
+  "name": "Laboratoire de Mathématiques Raphaël Salem",
+  "alternateName": [
+    "LMRS",
+    "UMR 6085",
+    "UMR6085"
+  ],
+  "url": "http://lmrs.univ-rouen.fr/index_en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2980236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2980236/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463915.c",
+      "url": "https://identifiers.org/grid:grid.463915.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403851214",
+      "url": "https://isni.org/isni/0000000403851214"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LMRS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050jcm728",
+      "name": "Institut National des Sciences Mathématiques et de leurs Interactions"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03nhjew95",
+      "name": "Université de Rouen Normandie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

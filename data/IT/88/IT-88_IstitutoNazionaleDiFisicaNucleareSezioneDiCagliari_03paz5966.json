@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03paz5966",
+  "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Cagliari",
+  "alternateName": [
+    "INFN-CA",
+    "INFN Cagliari",
+    "INFN Cagliari Division",
+    "INFN Sezione di Cagliari",
+    "INFN, Sezione di Cagliari",
+    "National Institute for Nuclear Physics, Cagliari Division"
+  ],
+  "url": "https://www.ca.infn.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2524084/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2524084/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470195.e",
+      "url": "https://identifiers.org/grid:grid.470195.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30265277",
+      "url": "https://www.wikidata.org/wiki/Q30265277"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INFN-CA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005ta0471",
+      "name": "Istituto Nazionale di Fisica Nucleare"
+    }
+  ]
+}

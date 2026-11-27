@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/013ckk937",
+  "name": "University of Rhode Island",
+  "alternateName": [
+    "URI",
+    "Universidad de Rhode Island",
+    "Université de rhode island"
+  ],
+  "url": "https://www.uri.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5223006/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5223006/"
+      }
+    }
+  ],
+  "foundingDate": "1892",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.20431.34",
+      "url": "https://identifiers.org/grid:grid.20431.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404162242",
+      "url": "https://isni.org/isni/0000000404162242"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1641788",
+      "url": "https://www.wikidata.org/wiki/Q1641788"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009614",
+      "url": "https://doi.org/10.13039/100009614"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "URI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018nbcn37",
+      "name": "Rhode Island Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00h739y88",
+      "name": "Rhode Island Agricultural Experiment Station"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05s9s1q23",
+      "name": "Rhode Island Geological Survey"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01z83jn29",
+      "name": "GSO/URI Marine Geological Samples Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05y9ek347",
+      "name": "Rhode Island IDeA Network of Biomedical Research Excellence"
+    }
+  ]
+}

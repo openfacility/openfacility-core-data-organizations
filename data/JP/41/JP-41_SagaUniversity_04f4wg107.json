@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04f4wg107",
+  "name": "Saga University",
+  "alternateName": [
+    "Saga daigaku",
+    "佐賀大学"
+  ],
+  "url": "http://www.saga-u.ac.jp/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1853303/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1853303/"
+      }
+    }
+  ],
+  "foundingDate": "1920",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412339.e",
+      "url": "https://identifiers.org/grid:grid.412339.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000111724459",
+      "url": "https://isni.org/isni/0000000111724459"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1195814",
+      "url": "https://www.wikidata.org/wiki/Q1195814"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012701",
+      "url": "https://doi.org/10.13039/501100012701"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/056qjjw26",
+      "name": "Institute of Ocean Energy, Saga University"
+    }
+  ]
+}

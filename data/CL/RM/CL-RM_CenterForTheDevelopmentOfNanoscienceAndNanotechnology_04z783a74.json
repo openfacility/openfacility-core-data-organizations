@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04z783a74",
+  "name": "Center for the Development of Nanoscience and Nanotechnology",
+  "alternateName": [
+    "CEDENNA",
+    "Centro de Nanociencia y Nanotecnología",
+    "Centro para el Desarrollo de la Nanociencia y la Nanotecnología"
+  ],
+  "url": "https://www.cedenna.cl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3871336/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3871336/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016012",
+      "url": "https://doi.org/10.13039/501100016012"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEDENNA"
+    }
+  ]
+}

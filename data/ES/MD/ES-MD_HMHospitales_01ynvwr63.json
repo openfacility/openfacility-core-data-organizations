@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ynvwr63",
+  "name": "HM Hospitales",
+  "url": "https://www.hmhospitales.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3117735/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3117735/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428486.4",
+      "url": "https://identifiers.org/grid:grid.428486.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000458949315",
+      "url": "https://isni.org/isni/0000000458949315"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30287140",
+      "url": "https://www.wikidata.org/wiki/Q30287140"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02a5q3y73",
+      "name": "Hospital Universitario HM Madrid"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04jep6391",
+      "name": "Hospital Universitario HM Sanchinarro"
+    }
+  ]
+}

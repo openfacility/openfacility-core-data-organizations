@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01kj2bm70",
+  "name": "Newcastle University",
+  "alternateName": [
+    "University of Newcastle upon Tyne"
+  ],
+  "url": "https://www.ncl.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2641673/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2641673/"
+      }
+    }
+  ],
+  "foundingDate": "1834",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1006.7",
+      "url": "https://identifiers.org/grid:grid.1006.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104627212",
+      "url": "https://isni.org/isni/0000000104627212"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q837164",
+      "url": "https://www.wikidata.org/wiki/Q837164"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000774",
+      "url": "https://doi.org/10.13039/501100000774"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047d2d387",
+      "name": "Centre for the Observation and Modelling of Earthquakes, Volcanoes and Tectonics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03myjph80",
+      "name": "Wellcome Centre for Mitochondrial Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05akpmt68",
+      "name": "National Gear Metrology Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02r4fqa76",
+      "name": "National Centre for Energy Systems Integration"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01fj67v51",
+      "name": "MRC Centre of Research Excellence in Restorative Neural Dynamics"
+    }
+  ]
+}

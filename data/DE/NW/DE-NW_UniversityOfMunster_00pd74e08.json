@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00pd74e08",
+  "name": "University of Münster",
+  "alternateName": [
+    "UM",
+    "Muenster University",
+    "Münster University",
+    "Universitaet Muenster",
+    "University of Muenster",
+    "Westfälische Wilhelms-Universität Münster",
+    "Universität Münster"
+  ],
+  "url": "https://www.uni-muenster.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867543/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867543/"
+      }
+    }
+  ],
+  "foundingDate": "1780",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5949.1",
+      "url": "https://identifiers.org/grid:grid.5949.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459080877",
+      "url": "https://isni.org/isni/0000000459080877"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q168426",
+      "url": "https://www.wikidata.org/wiki/Q168426"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004869",
+      "url": "https://doi.org/10.13039/501100004869"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015sha269",
+      "name": "Institut für vergleichende Städtegeschichte"
+    }
+  ]
+}

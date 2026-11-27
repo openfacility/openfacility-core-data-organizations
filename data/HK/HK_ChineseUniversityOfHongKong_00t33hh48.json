@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00t33hh48",
+  "name": "Chinese University of Hong Kong",
+  "alternateName": [
+    "CUHK",
+    "香港中文大學"
+  ],
+  "url": "https://www.cuhk.edu.hk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1819729/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1819729/"
+      }
+    }
+  ],
+  "foundingDate": "1963",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10784.3a",
+      "url": "https://identifiers.org/grid:grid.10784.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370482",
+      "url": "https://isni.org/isni/0000000419370482"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15570",
+      "url": "https://www.wikidata.org/wiki/Q15570"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004853",
+      "url": "https://doi.org/10.13039/501100004853"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CUHK"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02d5ks197",
+      "name": "Chinese University of Hong Kong, Shenzhen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qfke340",
+      "name": "Institute of Molecular Functional Materials"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038ey3e97",
+      "name": "State Key Laboratory of Synthetic Chemistry"
+    }
+  ]
+}

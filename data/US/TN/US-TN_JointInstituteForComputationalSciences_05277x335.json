@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05277x335",
+  "name": "Joint Institute for Computational Sciences",
+  "alternateName": [
+    "JICS"
+  ],
+  "url": "https://www.jics.utk.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4634946/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4634946/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503033.6",
+      "url": "https://identifiers.org/grid:grid.503033.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JICS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qz5mb56",
+      "name": "Oak Ridge National Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020f3ap87",
+      "name": "University of Tennessee at Knoxville"
+    }
+  ]
+}

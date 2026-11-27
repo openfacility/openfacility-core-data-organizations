@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03eaxvz05",
+  "name": "Institute of Applied Physics",
+  "alternateName": [
+    "IAP",
+    "IFA",
+    "Institutului de Fizică Aplicată "
+  ],
+  "url": "https://ifa.md",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/618426/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/618426/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450974.b",
+      "url": "https://identifiers.org/grid:grid.450974.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IAP"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0475kvb92",
+      "name": "Moldova State University"
+    }
+  ]
+}

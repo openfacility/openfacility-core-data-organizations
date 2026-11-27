@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03pfshj32",
+  "name": "München Klinik",
+  "alternateName": [
+    "Städtisches Klinikum München",
+    "Munich Municipal Hospital Group"
+  ],
+  "url": "https://www.muenchen-klinik.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419595.5",
+      "url": "https://identifiers.org/grid:grid.419595.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000087881541",
+      "url": "https://isni.org/isni/0000000087881541"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2360063",
+      "url": "https://www.wikidata.org/wiki/Q2360063"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/011x7hd11",
+      "name": "München Klinik Bogenhausen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03a7e0x93",
+      "name": "München Klinik Harlaching"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rwdv390",
+      "name": "München Klinik Neuperlach"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/002bjfj29",
+      "name": "München Klinik Schwabing"
+    }
+  ]
+}

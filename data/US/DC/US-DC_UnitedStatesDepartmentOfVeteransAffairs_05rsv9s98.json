@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05rsv9s98",
+  "name": "United States Department of Veterans Affairs",
+  "alternateName": [
+    "DVA",
+    "VA ",
+    "U.S. Department of Veterans Affairs",
+    "Departamento de Asuntos de los Veteranos de los Estados Unidos",
+    "Département des anciens combattants des États-unis"
+  ],
+  "url": "https://www.va.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418356.d",
+      "url": "https://identifiers.org/grid:grid.418356.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404787015",
+      "url": "https://isni.org/isni/0000000404787015"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q592576",
+      "url": "https://www.wikidata.org/wiki/Q592576"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100000738",
+      "url": "https://doi.org/10.13039/100000738"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DVA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VA "
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rcrvv70",
+      "name": "Government of the United States of America"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dbbht76",
+      "name": "National Center for PTSD"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04s3dsz85",
+      "name": "Office of Diversity and Inclusion"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0155sw530",
+      "name": "Seattle Epidemiologic Information and Research Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05eq41471",
+      "name": "Veterans Health Administration"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027w0yp05",
+      "name": "William C. Tallent Outpatient Clinic"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0442kw503",
+      "name": "Office of Academic Affiliations"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ydjzz16",
+      "name": "Office of Rural Health"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02bh80g68",
+      "name": "Center for Healthcare Evaluation, Research, and Promotion"
+    }
+  ]
+}

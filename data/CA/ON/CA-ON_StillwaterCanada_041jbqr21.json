@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041jbqr21",
+  "name": "Stillwater (Canada)",
+  "alternateName": [
+    "Stillwater Canada Inc",
+    "Stillwater Mining Company"
+  ],
+  "url": "http://stillwatermining.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6166142/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6166142/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.474230.6",
+      "url": "https://identifiers.org/grid:grid.474230.6"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04je6yw13",
+  "name": "Cheikh Anta Diop University",
+  "alternateName": [
+    "UCAD",
+    "University of Dakar",
+    "Université Cheikh Anta Diop"
+  ],
+  "url": "https://www.ucad.sn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2253354/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2253354/"
+      }
+    }
+  ],
+  "foundingDate": "1957",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8191.1",
+      "url": "https://identifiers.org/grid:grid.8191.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121869619",
+      "url": "https://isni.org/isni/0000000121869619"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q671363",
+      "url": "https://www.wikidata.org/wiki/Q671363"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005757",
+      "url": "https://doi.org/10.13039/501100005757"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCAD"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xx4m805",
+      "name": "Laboratoire de Recherche International Environnement, Santé & Sociétés"
+    }
+  ]
+}

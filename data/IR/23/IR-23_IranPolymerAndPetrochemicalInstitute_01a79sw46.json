@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01a79sw46",
+  "name": "Iran Polymer and Petrochemical Institute",
+  "alternateName": [
+    "IPPI"
+  ],
+  "url": "http://en.ippi.ac.ir/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/112931/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/112931/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419412.b",
+      "url": "https://identifiers.org/grid:grid.419412.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110160356",
+      "url": "https://isni.org/isni/0000000110160356"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014129",
+      "url": "https://doi.org/10.13039/501100014129"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPPI"
+    }
+  ]
+}

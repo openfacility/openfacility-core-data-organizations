@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04b1m3e94",
+  "name": "Mizoram University",
+  "alternateName": [
+    "मिज़ोरम विश्वविद्यालय"
+  ],
+  "url": "https://mzu.edu.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1279186/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1279186/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411813.e",
+      "url": "https://identifiers.org/grid:grid.411813.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092173865",
+      "url": "https://isni.org/isni/0000000092173865"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6884705",
+      "url": "https://www.wikidata.org/wiki/Q6884705"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100025196",
+      "url": "https://doi.org/10.13039/501100025196"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035seyp42",
+  "name": "Institute of Mathematics and Physics",
+  "alternateName": [
+    "IMSP",
+    "Institut de Mathématiques et de Sciences Physiques"
+  ],
+  "url": "http://www.imsp-benin.com/home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2392087/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2392087/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.494542.a",
+      "url": "https://identifiers.org/grid:grid.494542.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q47483855",
+      "url": "https://www.wikidata.org/wiki/Q47483855"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMSP"
+    }
+  ]
+}

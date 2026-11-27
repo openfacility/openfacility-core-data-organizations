@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02zsxwr40",
+  "name": "University of Alabama in Huntsville",
+  "alternateName": [
+    "UAH",
+    "Université d'alabama à huntsville"
+  ],
+  "url": "https://www.uah.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4068590/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4068590/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.265893.3",
+      "url": "https://identifiers.org/grid:grid.265893.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000087964945",
+      "url": "https://isni.org/isni/0000000087964945"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1783148",
+      "url": "https://www.wikidata.org/wiki/Q1783148"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011479",
+      "url": "https://doi.org/10.13039/100011479"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051fvmk98",
+      "name": "University of Alabama System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rj8cx55",
+      "name": "Alabama Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01s3dpm97",
+      "name": "National Space Science and Technology Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02abb9a79",
+      "name": "Severe Weather Institute - Radar & Lightning Laboratory"
+    }
+  ]
+}

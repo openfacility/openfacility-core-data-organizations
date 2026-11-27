@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/029yaft79",
+  "name": "Osaka University of Pharmaceutical Sciences",
+  "alternateName": [
+    "Ōsaka yakka daigaku",
+    "大阪薬科大学"
+  ],
+  "url": "http://www.oups.ac.jp/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850910/"
+      }
+    }
+  ],
+  "foundingDate": "1904",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.444888.c",
+      "url": "https://identifiers.org/grid:grid.444888.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040530939X",
+      "url": "https://isni.org/isni/000000040530939X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7105624",
+      "url": "https://www.wikidata.org/wiki/Q7105624"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00dbd8b73",
+  "name": "Dokuz Eylül University",
+  "alternateName": [
+    "DEÜ",
+    "Dokuz Eylül Üniversitesi"
+  ],
+  "url": "https://www.deu.edu.tr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/311046/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/311046/"
+      }
+    }
+  ],
+  "foundingDate": "1982",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21200.31",
+      "url": "https://identifiers.org/grid:grid.21200.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121839022",
+      "url": "https://isni.org/isni/0000000121839022"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1235258",
+      "url": "https://www.wikidata.org/wiki/Q1235258"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005771",
+      "url": "https://doi.org/10.13039/501100005771"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DEÜ"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04n6j6456",
+      "name": "Izmir Biomedicine and Genome Center"
+    }
+  ]
+}

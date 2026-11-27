@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02mhjkx12",
+  "name": "Sopra (France)",
+  "alternateName": [
+    "Sopra Steria"
+  ],
+  "url": "http://www.soprasteria.com/en/home",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3037540/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3037540/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426548.9",
+      "url": "https://identifiers.org/grid:grid.426548.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417883647",
+      "url": "https://isni.org/isni/0000000417883647"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q21021580",
+      "url": "https://www.wikidata.org/wiki/Q21021580"
+    }
+  ]
+}

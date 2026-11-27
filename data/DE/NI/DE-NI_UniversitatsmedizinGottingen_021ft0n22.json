@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/021ft0n22",
+  "name": "Universitätsmedizin Göttingen",
+  "alternateName": [
+    "UMG",
+    "Universitaetsmedizin Goettingen",
+    "University Medical Center Goettingen",
+    "University Medical Centre Göttingen",
+    "University Medicine Göttingen",
+    "University Medical Center Göttingen"
+  ],
+  "url": "https://www.umg.eu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2918632/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2918632/"
+      }
+    }
+  ],
+  "foundingDate": "1732",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411984.1",
+      "url": "https://identifiers.org/grid:grid.411984.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104825331",
+      "url": "https://isni.org/isni/0000000104825331"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2496408",
+      "url": "https://www.wikidata.org/wiki/Q2496408"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019147",
+      "url": "https://doi.org/10.13039/100019147"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMG"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vwt8p73",
+      "name": "Else Kröner Fresenius Center for Optogenetic Therapies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029w5ya68",
+      "name": "European Neuroscience Institute Göttingen"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02xv1yp72",
+  "name": "All-Russian Scientific Research Institute of Radiology and AgroEcology",
+  "alternateName": [
+    "State Scientific Institution All-Russian Research Institute of Agricultural Radiology and Agroecology, Russian Academy of Agricultural Sciences",
+    "All-русский научно-исследовательский институт радиологии и экологии"
+  ],
+  "url": "http://www.riarae-raas.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/516436/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/516436/"
+      }
+    }
+  ],
+  "foundingDate": "1925",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465389.5",
+      "url": "https://identifiers.org/grid:grid.465389.5"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05wtp9w08",
+      "name": "Department of Agricultural Sciences"
+    }
+  ]
+}

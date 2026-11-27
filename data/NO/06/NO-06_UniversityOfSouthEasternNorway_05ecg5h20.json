@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ecg5h20",
+  "name": "University of South-Eastern Norway",
+  "alternateName": [
+    "USN",
+    "University College of Southeast Norway",
+    "Universitetet i Sørøst-Norge"
+  ],
+  "url": "https://www.usn.no",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3149563/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3151770/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3151770/"
+      }
+    }
+  ],
+  "foundingDate": "2016",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463530.7",
+      "url": "https://identifiers.org/grid:grid.463530.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000047417509X",
+      "url": "https://isni.org/isni/000000047417509X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q20112014",
+      "url": "https://www.wikidata.org/wiki/Q20112014"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015996",
+      "url": "https://doi.org/10.13039/100015996"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USN"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wzqmx94",
+  "name": "Czech Academy of Sciences, Institute of Biotechnology",
+  "alternateName": [
+    "BTÚ AV ČR",
+    "Czech Acad Sci, Inst Biotechnol",
+    "Institute of Biotechnology CAS",
+    "Institute of Biotechnology of the Czech Academy of Sciences",
+    "Biotechnologický ústav AV ČR",
+    "Biotechnologický ústav AV ČR, v. v. i.",
+    "Biotechnologický ústav AV ČR, veřejná výzkumná instituce"
+  ],
+  "url": "http://www.ibt.cas.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3067696/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3063001/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3063001/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.448014.d",
+      "url": "https://identifiers.org/grid:grid.448014.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30258644",
+      "url": "https://www.wikidata.org/wiki/Q30258644"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BTÚ AV ČR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053avzc18",
+      "name": "Czech Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h8d7859",
+      "name": "Czech Infrastructure for Integrative Structural Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0286qer95",
+      "name": "Czech National Infrastructure for Biological Data"
+    }
+  ]
+}

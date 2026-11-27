@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01v4tq883",
+  "name": "Florida A&M University - Florida State University College of Engineering",
+  "url": "http://www.eng.fsu.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4174715/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4174715/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.427253.5",
+      "url": "https://identifiers.org/grid:grid.427253.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5461169",
+      "url": "https://www.wikidata.org/wiki/Q5461169"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00c4wc133",
+      "name": "Florida Agricultural and Mechanical University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05g3dte14",
+      "name": "Florida State University"
+    }
+  ]
+}

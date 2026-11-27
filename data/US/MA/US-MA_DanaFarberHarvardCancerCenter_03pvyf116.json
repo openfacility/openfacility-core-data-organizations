@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03pvyf116",
+  "name": "Dana-Farber/Harvard Cancer Center",
+  "alternateName": [
+    "DF/HCC"
+  ],
+  "url": "https://www.dfhcc.harvard.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4930956/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4930956/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.477947.e",
+      "url": "https://identifiers.org/grid:grid.477947.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459021762",
+      "url": "https://isni.org/isni/0000000459021762"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30270475",
+      "url": "https://www.wikidata.org/wiki/Q30270475"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008126",
+      "url": "https://doi.org/10.13039/100008126"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DF/HCC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vek6s52",
+      "name": "Harvard University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jzgtq86",
+      "name": "Dana-Farber Cancer Institute"
+    }
+  ]
+}

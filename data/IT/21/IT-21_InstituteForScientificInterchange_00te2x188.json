@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00te2x188",
+  "name": "Institute for Scientific Interchange",
+  "alternateName": [
+    "ISI",
+    "ISI Foundation",
+    "Istituto per l'Interscambio Scientifico"
+  ],
+  "url": "http://www.isi.it/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165524/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3165524/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418750.f",
+      "url": "https://identifiers.org/grid:grid.418750.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417593658",
+      "url": "https://isni.org/isni/0000000417593658"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1650851",
+      "url": "https://www.wikidata.org/wiki/Q1650851"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019430",
+      "url": "https://doi.org/10.13039/100019430"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISI"
+    }
+  ]
+}

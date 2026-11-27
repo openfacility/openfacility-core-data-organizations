@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02h2x0161",
+  "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+  "alternateName": [
+    "IFM-GEOMAR",
+    "Leibniz Institute of Marine Sciences",
+    "GEOMAR Helmholtz-Zentrum für Ozeanforschung Kiel"
+  ],
+  "url": "https://www.geomar.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2891122/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2891122/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15649.3f",
+      "url": "https://identifiers.org/grid:grid.15649.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090569663",
+      "url": "https://isni.org/isni/0000000090569663"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q323945",
+      "url": "https://www.wikidata.org/wiki/Q323945"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003153",
+      "url": "https://doi.org/10.13039/501100003153"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFM-GEOMAR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0281dp749",
+      "name": "Helmholtz Association of German Research Centres"
+    }
+  ]
+}

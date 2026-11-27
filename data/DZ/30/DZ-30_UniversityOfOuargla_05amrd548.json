@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05amrd548",
+  "name": "University of Ouargla",
+  "alternateName": [
+    "Université Kasdi Merbah Ouargla",
+    "Université de Ouargla",
+    "جامعة قاصدي مرباح"
+  ],
+  "url": "https://www.univ-ouargla.dz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2485801/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2485801/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.442522.7",
+      "url": "https://identifiers.org/grid:grid.442522.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405243132",
+      "url": "https://isni.org/isni/0000000405243132"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q613937",
+      "url": "https://www.wikidata.org/wiki/Q613937"
+    }
+  ]
+}

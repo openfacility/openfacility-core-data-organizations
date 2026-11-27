@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00cn92c09",
+  "name": "National Taipei University of Technology",
+  "alternateName": [
+    "NTUT",
+    "國立臺北科技大學"
+  ],
+  "url": "https://ntut.edu.tw",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1668341/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1668341/"
+      }
+    }
+  ],
+  "foundingDate": "1912",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412087.8",
+      "url": "https://identifiers.org/grid:grid.412087.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100013889",
+      "url": "https://isni.org/isni/0000000100013889"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6978828",
+      "url": "https://www.wikidata.org/wiki/Q6978828"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006705",
+      "url": "https://doi.org/10.13039/501100006705"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NTUT"
+    }
+  ]
+}

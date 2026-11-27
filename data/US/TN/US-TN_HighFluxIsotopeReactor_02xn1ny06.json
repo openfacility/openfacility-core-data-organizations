@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02xn1ny06",
+  "name": "High Flux Isotope Reactor",
+  "alternateName": [
+    "HFIR",
+    "ORNL HFIR",
+    "Oak Ridge National Laboratory High Flux Isotope Reactor",
+    "U.S. Department of Energy Office of Science Oak Ridge National Laboratory High Flux Isotope Reactor",
+    "United States Department of Energy Office of Science Oak Ridge National Laboratory High Flux Isotope Reactor"
+  ],
+  "url": "https://neutrons.ornl.gov/hfir",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4646571/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4646571/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5755487",
+      "url": "https://www.wikidata.org/wiki/Q5755487"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HFIR"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ORNL HFIR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qz5mb56",
+      "name": "Oak Ridge National Laboratory"
+    }
+  ]
+}

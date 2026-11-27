@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05vmjks78",
+  "name": "RIKEN Center for Advanced Photonics",
+  "alternateName": [
+    "RAP",
+    "光量子工学研究センター"
+  ],
+  "url": "https://www.riken.jp/en/research/labs/rap/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1907300/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1907300/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509457.a",
+      "url": "https://identifiers.org/grid:grid.509457.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449046560",
+      "url": "https://isni.org/isni/0000000449046560"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RAP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01sjwvz98",
+      "name": "RIKEN"
+    }
+  ]
+}

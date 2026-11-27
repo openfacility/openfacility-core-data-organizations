@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0107p9f83",
+  "name": "State Key Laboratory of Environmental-friendly Energy Materials",
+  "alternateName": [
+    "State Key Laboratory of Environment-Friendly Energy Material, SWUST",
+    "环境友好能源材料国家重点实验室"
+  ],
+  "url": "http://www.eem.swust.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1800627/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1800627/"
+      }
+    }
+  ],
+  "foundingDate": "2018",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019060",
+      "url": "https://doi.org/10.13039/501100019060"
+    }
+  ]
+}

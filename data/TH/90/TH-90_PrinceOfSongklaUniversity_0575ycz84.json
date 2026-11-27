@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0575ycz84",
+  "name": "Prince of Songkla University",
+  "alternateName": [
+    "PSU",
+    "Mahawitthayalai Songkhla Nakharin",
+    "มหาวิทยาลัยสงขลานครินทร์"
+  ],
+  "url": "https://www.psu.ac.th/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1606147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1606147/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7130.5",
+      "url": "https://identifiers.org/grid:grid.7130.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404701162",
+      "url": "https://isni.org/isni/0000000404701162"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1519696",
+      "url": "https://www.wikidata.org/wiki/Q1519696"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004508",
+      "url": "https://doi.org/10.13039/501100004508"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PSU"
+    }
+  ]
+}

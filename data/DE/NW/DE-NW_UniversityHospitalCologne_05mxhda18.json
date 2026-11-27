@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05mxhda18",
+  "name": "University Hospital Cologne",
+  "alternateName": [
+    "Cologne University Hospital",
+    "Uniklinik Koeln",
+    "Uniklinik Köln",
+    "Universitaetsklinikum Koeln",
+    "University Clinic Cologne",
+    "University Hospital of Cologne",
+    "Universitätsklinikum Köln"
+  ],
+  "url": "https://www.uk-koeln.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2886242/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2886242/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411097.a",
+      "url": "https://identifiers.org/grid:grid.411097.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000008852305X",
+      "url": "https://isni.org/isni/000000008852305X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2494398",
+      "url": "https://www.wikidata.org/wiki/Q2494398"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012681",
+      "url": "https://doi.org/10.13039/501100012681"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04f2wf871",
+      "name": "Centrum für Integrierte Onkologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/009nhnc47",
+      "name": "Klinik und Poliklinik für Hals-, Nasen-, Ohrenheilkunde"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0101mv631",
+      "name": "Klinik und Poliklinik für Kinder- und Jugendmedizin"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04s3ast04",
+      "name": "Klinik und Poliklinik für Neurologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qqw1b44",
+      "name": "Klinik und Poliklinik für Nuklearmedizin"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zys7342",
+      "name": "Klinik und Poliklinik für Psychiatrie und Psychotherapie des Kindes- und Jugendalters"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00f180m78",
+      "name": "Klinik und Poliklinik für Psychosomatik und Psychotherapie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013ne8p22",
+      "name": "Poliklinik für Endokrinologie, Diabetologie und Präventivmedizin"
+    }
+  ]
+}

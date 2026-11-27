@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02aqsxs83",
+  "name": "University of Oklahoma",
+  "alternateName": [
+    "UO",
+    "Universidad de Oklahoma"
+  ],
+  "url": "https://www.ou.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4543762/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4543762/"
+      }
+    }
+  ],
+  "foundingDate": "1890",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266900.b",
+      "url": "https://identifiers.org/grid:grid.266900.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404470018",
+      "url": "https://isni.org/isni/0000000404470018"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q640652",
+      "url": "https://www.wikidata.org/wiki/Q640652"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007926",
+      "url": "https://doi.org/10.13039/100007926"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UO"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020xgge28",
+      "name": "Oklahoma Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05066y189",
+      "name": "South Central Climate Adaptation Science Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04g1a0w27",
+      "name": "University of Oklahoma - Tulsa"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03y3v2a89",
+      "name": "Oklahoma Geological Survey"
+    }
+  ]
+}

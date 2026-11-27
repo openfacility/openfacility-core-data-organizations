@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0027cag10",
+  "name": "Danylo Halytsky Lviv National Medical University",
+  "alternateName": [
+    "LNMU",
+    "Lvov State Medical Institute",
+    "Lwowski Narodowy Uniwersytet Medyczny im. Daniela Halickiego",
+    "Львовский национальный медицинский университет имени Данила Галицкого",
+    "Львівський національний медичний університет імені Данила Галицького"
+  ],
+  "url": "https://new.meduniv.lviv.ua",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/702550/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/702550/"
+      }
+    }
+  ],
+  "foundingDate": "1784",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411517.7",
+      "url": "https://identifiers.org/grid:grid.411517.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405630685",
+      "url": "https://isni.org/isni/0000000405630685"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4271095",
+      "url": "https://www.wikidata.org/wiki/Q4271095"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LNMU"
+    }
+  ]
+}

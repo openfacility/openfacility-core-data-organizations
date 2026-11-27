@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04xy2mq71",
+  "name": "Istituto per la Valorizzazione del Legno e delle Specie Arboree",
+  "alternateName": [
+    "IVALSA",
+    "Trees and Timber Institute"
+  ],
+  "url": "http://www.ivalsa.cnr.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3165243/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435850.f",
+      "url": "https://identifiers.org/grid:grid.435850.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403857384",
+      "url": "https://isni.org/isni/0000000403857384"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IVALSA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

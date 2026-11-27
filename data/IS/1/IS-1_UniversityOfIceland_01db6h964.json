@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01db6h964",
+  "name": "University of Iceland",
+  "alternateName": [
+    "Háskóli Íslands"
+  ],
+  "url": "https://www.hi.is",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3413829/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3413829/"
+      }
+    }
+  ],
+  "foundingDate": "1911",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.14013.37",
+      "url": "https://identifiers.org/grid:grid.14013.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406400021",
+      "url": "https://isni.org/isni/0000000406400021"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q196559",
+      "url": "https://www.wikidata.org/wiki/Q196559"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020584",
+      "url": "https://doi.org/10.13039/501100020584"
+    }
+  ]
+}

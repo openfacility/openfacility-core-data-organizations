@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03e8rf594",
+  "name": "IMT Mines Alès",
+  "alternateName": [
+    "Ecole Nationale Supérieure des Mines d'Alès",
+    "IMT Alès",
+    "École des Mines d'Alès"
+  ],
+  "url": "https://www.imt-mines-ales.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3038224/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3038224/"
+      }
+    }
+  ],
+  "foundingDate": "1843",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424464.4",
+      "url": "https://identifiers.org/grid:grid.424464.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000009734247X",
+      "url": "https://isni.org/isni/000000009734247X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3577938",
+      "url": "https://www.wikidata.org/wiki/Q3577938"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/025vp2923",
+      "name": "Institut Mines-Télécom"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054b22910",
+      "name": "EuroMov Digital Health in Motion"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00222yk13",
+      "name": "Institut des Sciences Analytiques et de Physico-Chimie pour l'Environnement et les Matériaux"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03nbbc502",
+  "name": "Ricardo AEA (United Kingdom)",
+  "alternateName": [
+    "AEA Technology"
+  ],
+  "url": "https://ee.ricardo.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9691.7",
+      "url": "https://identifiers.org/grid:grid.9691.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121761528",
+      "url": "https://isni.org/isni/0000000121761528"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4651260",
+      "url": "https://www.wikidata.org/wiki/Q4651260"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05q07rr84",
+      "name": "Ricardo (United Kingdom)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05spr2d45",
+      "name": "Ricardo AEA (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00862c839",
+      "name": "Ricardo AEA (Netherlands)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05256ym39",
+  "name": "Kazan Federal University",
+  "alternateName": [
+    "KFU",
+    "Kazan State University",
+    "Казанский университет"
+  ],
+  "url": "https://kpfu.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/551487/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/551487/"
+      }
+    }
+  ],
+  "foundingDate": "1804",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.77268.3c",
+      "url": "https://identifiers.org/grid:grid.77268.3c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405439688",
+      "url": "https://isni.org/isni/0000000405439688"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q113788",
+      "url": "https://www.wikidata.org/wiki/Q113788"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012528",
+      "url": "https://doi.org/10.13039/501100012528"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KFU"
+    }
+  ]
+}

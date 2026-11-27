@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00s13br28",
+  "name": "Henan Normal University",
+  "alternateName": [
+    "河南师范大学"
+  ],
+  "url": "http://www.htu.cn/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8403878/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/8403878/"
+      }
+    }
+  ],
+  "foundingDate": "1923",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462338.8",
+      "url": "https://identifiers.org/grid:grid.462338.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406056769",
+      "url": "https://isni.org/isni/0000000406056769"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11141537",
+      "url": "https://www.wikidata.org/wiki/Q11141537"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009555",
+      "url": "https://doi.org/10.13039/100009555"
+    }
+  ]
+}

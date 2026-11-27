@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01faaaf77",
+  "name": "University of Graz",
+  "alternateName": [
+    "Carolo Franciscea Graecensis",
+    "Karl-Franzens-Universität Graz",
+    "Sveučilište u Grazu",
+    "Univerza v Gradcu"
+  ],
+  "url": "https://www.uni-graz.at/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2778067/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2778067/"
+      }
+    }
+  ],
+  "foundingDate": "1585",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5110.5",
+      "url": "https://identifiers.org/grid:grid.5110.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121539003",
+      "url": "https://isni.org/isni/0000000121539003"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q622683",
+      "url": "https://www.wikidata.org/wiki/Q622683"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009057",
+      "url": "https://doi.org/10.13039/501100009057"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00n0zsa28",
+      "name": "Institute for European Tort Law"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03dafx737",
+      "name": "Research Center Pharmaceutical Engineering (Austria)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03dm7dd93",
+      "name": "Austrian Centre of Industrial Biotechnology (Austria)"
+    }
+  ]
+}

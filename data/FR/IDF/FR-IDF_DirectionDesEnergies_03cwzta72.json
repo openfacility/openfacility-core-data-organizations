@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03cwzta72",
+  "name": "Direction des Energies",
+  "alternateName": [
+    "CEA DEN",
+    "DEN",
+    "CEA Direction des énergies",
+    "Direction de L'Énergie Nucléaire"
+  ],
+  "url": "https://www.cea.fr/Pages/domaines-recherche/energies.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3016078/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3016078/"
+      }
+    }
+  ],
+  "foundingDate": "2020",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457258.9",
+      "url": "https://identifiers.org/grid:grid.457258.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121804137",
+      "url": "https://isni.org/isni/0000000121804137"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30299415",
+      "url": "https://www.wikidata.org/wiki/Q30299415"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEA DEN"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DEN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01mbz8562",
+      "name": "Laboratoire d’Innovation pour les Technologies des Énergies Nouvelles et les nanomatériaux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fr7pd94",
+      "name": "Institut de Chimie Séparative de Marcoule"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03k074y09",
+      "name": "Institut de Technico-Économie des systèmes Énergétiques"
+    }
+  ]
+}

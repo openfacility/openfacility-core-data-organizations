@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0234wmv40",
+  "name": "University of Bayreuth",
+  "alternateName": [
+    "Universität Bayreuth"
+  ],
+  "url": "https://www.uni-bayreuth.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2951825/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2951825/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7384.8",
+      "url": "https://identifiers.org/grid:grid.7384.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404676972",
+      "url": "https://isni.org/isni/0000000404676972"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q702482",
+      "url": "https://www.wikidata.org/wiki/Q702482"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020618",
+      "url": "https://doi.org/10.13039/100020618"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054zwas39",
+      "name": "Bavarian Polymer Institute"
+    }
+  ]
+}

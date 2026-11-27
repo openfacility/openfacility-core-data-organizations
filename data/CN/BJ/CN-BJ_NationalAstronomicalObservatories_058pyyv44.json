@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/058pyyv44",
+  "name": "National Astronomical Observatories",
+  "alternateName": [
+    "NAOC",
+    "Beijing Astronomical Observatory",
+    "中国科学院国家天文台"
+  ],
+  "url": "http://english.nao.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450302.0",
+      "url": "https://identifiers.org/grid:grid.450302.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417927179",
+      "url": "https://isni.org/isni/0000000417927179"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q844345",
+      "url": "https://www.wikidata.org/wiki/Q844345"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NAOC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ycn3984",
+      "name": "Changchun Observatory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04sxr1261",
+      "name": "Nanjing Institute of Astronomical Optics & Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01pjxkf30",
+      "name": "Xinjiang Astronomical Observatory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02f42pw58",
+      "name": "Yunnan Observatories"
+    }
+  ]
+}

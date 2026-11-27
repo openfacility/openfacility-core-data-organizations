@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01kfgca96",
+  "name": "VersuchsStollen Hagerbach (Switzerland)",
+  "url": "https://hagerbach.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660747/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2660747/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.438978.9",
+      "url": "https://identifiers.org/grid:grid.438978.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2518461",
+      "url": "https://www.wikidata.org/wiki/Q2518461"
+    }
+  ]
+}

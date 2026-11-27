@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0192qrt53",
+  "name": "Pushchino Scientific Center for Biological Research",
+  "alternateName": [
+    "ПНЦБИ",
+    "ПНЦБИ РАН",
+    "ФИЦ ПНЦБИ РАН",
+    "Пущинский научный центр биологических исследований Российской Академии наук",
+    "Федеральный исследовательский центр «Пущинский научный центр биологических исследований Российской Академии наук»"
+  ],
+  "url": "https://www.pbcras.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4384897",
+      "url": "https://www.wikidata.org/wiki/Q4384897"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ПНЦБИ"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ПНЦБИ РАН"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ФИЦ ПНЦБИ РАН"
+    }
+  ]
+}

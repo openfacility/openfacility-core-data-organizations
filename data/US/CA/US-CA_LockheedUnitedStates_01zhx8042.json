@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01zhx8042",
+  "name": "Lockheed (United States)",
+  "alternateName": [
+    "Lockheed",
+    "Lockheed Aircraft Company",
+    "Vega Aircraft Corporation"
+  ],
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5332593/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5332593/"
+      }
+    }
+  ],
+  "foundingDate": "1926",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094363259",
+      "url": "https://isni.org/isni/0000000094363259"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7233",
+      "url": "https://www.wikidata.org/wiki/Q7233"
+    }
+  ]
+}

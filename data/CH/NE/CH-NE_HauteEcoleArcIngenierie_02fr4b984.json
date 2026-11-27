@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02fr4b984",
+  "name": "Haute Ecole Arc Ingénierie",
+  "alternateName": [
+    "HE-Arc Ingénierie",
+    "HE-Arc Ingénierie, HES-SO",
+    "HE-Arc Ingénierie, HES-SO Haute école spécialisée de Suisse occidentale",
+    "Haute École Arc Ingénierie, HES-SO, Haute école spécialisée de Suisse occidentale",
+    "Hochschule für Ingenieurwesen, HES-SO",
+    "Hochschule für Ingenieurwesen, HES-SO Fachhochschule Westschweiz",
+    "School of Engineering, HES-SO",
+    "School of Engineering, HES-SO, University of Applied Sciences and Arts Western Switzerland"
+  ],
+  "url": "https://www.he-arc.ch/domaine/ingenierie",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659496/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659496/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090382284",
+      "url": "https://isni.org/isni/0000000090382284"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3128574",
+      "url": "https://www.wikidata.org/wiki/Q3128574"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xkakk17",
+      "name": "HES-SO University of Applied Sciences and Arts Western Switzerland"
+    }
+  ]
+}

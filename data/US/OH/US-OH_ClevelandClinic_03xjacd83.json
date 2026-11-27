@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03xjacd83",
+  "name": "Cleveland Clinic",
+  "url": "https://my.clevelandclinic.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5150529/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5150529/"
+      }
+    }
+  ],
+  "foundingDate": "1921",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.239578.2",
+      "url": "https://identifiers.org/grid:grid.239578.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106754725",
+      "url": "https://isni.org/isni/0000000106754725"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4117596",
+      "url": "https://www.wikidata.org/wiki/Q4117596"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007311",
+      "url": "https://doi.org/10.13039/100007311"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0155k7414",
+      "name": "Cleveland Clinic Florida"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02x4b0932",
+      "name": "Cleveland Clinic Lerner College of Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053229s83",
+      "name": "Cleveland Clinic Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rxngd38",
+      "name": "Glickman Urological Institute"
+    }
+  ]
+}

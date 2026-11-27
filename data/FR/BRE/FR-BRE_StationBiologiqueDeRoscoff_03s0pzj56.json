@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03s0pzj56",
+  "name": "Station Biologique de Roscoff",
+  "alternateName": [
+    "SBR",
+    "FR 2424",
+    "FR2424",
+    "Roscoff Marine Station"
+  ],
+  "url": "https://www.sb-roscoff.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2982809/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2982809/"
+      }
+    }
+  ],
+  "foundingDate": "1872",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464101.6",
+      "url": "https://identifiers.org/grid:grid.464101.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122030006",
+      "url": "https://isni.org/isni/0000000122030006"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1323056",
+      "url": "https://www.wikidata.org/wiki/Q1323056"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SBR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q76b368",
+      "name": "CNRS Écologie & Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001c8pb03",
+      "name": "Laboratoire de Biologie Intégrative des Modèles Marins"
+    }
+  ]
+}

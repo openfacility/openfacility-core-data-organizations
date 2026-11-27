@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02kesvt12",
+  "name": "National University of Science and Technology",
+  "alternateName": [
+    "NUST"
+  ],
+  "url": "https://www.nust.ac.zw",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/894701/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/894701/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440812.b",
+      "url": "https://identifiers.org/grid:grid.440812.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6979267",
+      "url": "https://www.wikidata.org/wiki/Q6979267"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NUST"
+    }
+  ]
+}

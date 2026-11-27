@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01tpajh44",
+  "name": "Institute of Inorganic Chemistry of the Slovak Academy of Sciences",
+  "alternateName": [
+    "Institute of Inorganic Chemistry",
+    "Institute of Inorganic Chemistry SAS",
+    "Institute of Inorganic Chemistry SAV",
+    "Ústav anorganickej chémie SAV",
+    "Ústav anorganickej chémie SAV, v. v. i.",
+    "Ústav anorganickej chémie Slovenská akadémia vied, v. v. i.",
+    "Ústav anorganickej chémie Slovenská akadémia vied, verejná výskumná inštitúcia",
+    "Ústav anorganickej chémie Slovenská akadémia vied"
+  ],
+  "url": "https://uach.sav.sk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3060972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3060972/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424993.1",
+      "url": "https://identifiers.org/grid:grid.424993.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404890274",
+      "url": "https://isni.org/isni/0000000404890274"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h7qq074",
+      "name": "Slovak Academy of Sciences"
+    }
+  ]
+}

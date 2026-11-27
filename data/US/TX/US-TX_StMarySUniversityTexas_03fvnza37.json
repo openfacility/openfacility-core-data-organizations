@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03fvnza37",
+  "name": "St. Mary's University, Texas",
+  "alternateName": [
+    "Université sainte-marie"
+  ],
+  "url": "https://www.stmarytx.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4726206/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4726206/"
+      }
+    }
+  ],
+  "foundingDate": "1852",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.264141.4",
+      "url": "https://identifiers.org/grid:grid.264141.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404609665",
+      "url": "https://isni.org/isni/0000000404609665"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7590446",
+      "url": "https://www.wikidata.org/wiki/Q7590446"
+    }
+  ]
+}

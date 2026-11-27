@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/052451r09",
+  "name": "Pratt & Whitney (United States)",
+  "alternateName": [
+    "Pratt & Whitney",
+    "Pratt and Whitney"
+  ],
+  "url": "https://www.prattwhitney.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4833403/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4833403/"
+      }
+    }
+  ],
+  "foundingDate": "1925",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040637859X",
+      "url": "https://isni.org/isni/000000040637859X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q173150",
+      "url": "https://www.wikidata.org/wiki/Q173150"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100004684",
+      "url": "https://doi.org/10.13039/100004684"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0354t7b78",
+      "name": "RTX (United States)"
+    }
+  ]
+}

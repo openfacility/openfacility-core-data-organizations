@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01n3rg866",
+  "name": "State Key Laboratory of Genetic Engineering",
+  "alternateName": [
+    "State Key Lab of Genetic Engineering",
+    "遗传工程国家重点实验室"
+  ],
+  "url": "http://geneticengine.fudan.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1796236/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011211",
+      "url": "https://doi.org/10.13039/501100011211"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013q1eq08",
+      "name": "Fudan University"
+    }
+  ]
+}

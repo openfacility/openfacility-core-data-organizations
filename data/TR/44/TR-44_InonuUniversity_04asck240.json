@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04asck240",
+  "name": "Inonu University",
+  "alternateName": [
+    "İnönü Üniversitesi"
+  ],
+  "url": "https://www.inonu.edu.tr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/304922/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/304922/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411650.7",
+      "url": "https://identifiers.org/grid:grid.411650.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100241937",
+      "url": "https://isni.org/isni/0000000100241937"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q343987",
+      "url": "https://www.wikidata.org/wiki/Q343987"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011576",
+      "url": "https://doi.org/10.13039/501100011576"
+    }
+  ]
+}

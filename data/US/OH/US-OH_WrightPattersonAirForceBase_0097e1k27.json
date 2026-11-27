@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0097e1k27",
+  "name": "Wright-Patterson Air Force Base",
+  "alternateName": [
+    "AFB",
+    "WPAFB"
+  ],
+  "url": "http://www.wpafb.af.mil/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7259649/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7259649/"
+      }
+    }
+  ],
+  "foundingDate": "1917",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.448385.6",
+      "url": "https://identifiers.org/grid:grid.448385.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406434029",
+      "url": "https://isni.org/isni/0000000406434029"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q730187",
+      "url": "https://www.wikidata.org/wiki/Q730187"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AFB"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WPAFB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006gmme17",
+      "name": "United States Air Force"
+    }
+  ]
+}

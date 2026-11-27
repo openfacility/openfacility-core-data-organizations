@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0462xwv27",
+  "name": "Université Nangui Abrogoua",
+  "alternateName": [
+    "UAA",
+    "University of Abobo-Adjamé",
+    "Université d'Abobo-Adjamé"
+  ],
+  "url": "https://www.univ-na.ci/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2293538/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2293538/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452889.a",
+      "url": "https://identifiers.org/grid:grid.452889.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404504820",
+      "url": "https://isni.org/isni/0000000404504820"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551460",
+      "url": "https://www.wikidata.org/wiki/Q3551460"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAA"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/051tn6h07",
+  "name": "Heraeus (Germany)",
+  "alternateName": [
+    "Heraeus Konzern"
+  ],
+  "url": "https://www.heraeus.com/en/group/home/home.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2911007/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2911007/"
+      }
+    }
+  ],
+  "foundingDate": "1851",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.439024.8",
+      "url": "https://identifiers.org/grid:grid.439024.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q553935",
+      "url": "https://www.wikidata.org/wiki/Q553935"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100030856",
+      "url": "https://doi.org/10.13039/100030856"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qz5d088",
+      "name": "Heraeus (Belgium)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02tm5n709",
+      "name": "Heraeus (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049e8me77",
+      "name": "Heraeus (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05fesrm20",
+      "name": "Heraeus (United States)"
+    }
+  ]
+}

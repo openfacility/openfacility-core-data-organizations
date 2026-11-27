@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043cec594",
+  "name": "AstraZeneca (United States)",
+  "url": "http://www.astrazeneca-us.com/home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4145381/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4145381/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418152.b",
+      "url": "https://identifiers.org/grid:grid.418152.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405439493",
+      "url": "https://isni.org/isni/0000000405439493"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1335294",
+      "url": "https://www.wikidata.org/wiki/Q1335294"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100021316",
+      "url": "https://doi.org/10.13039/100021316"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04r9x1a08",
+      "name": "AstraZeneca (United Kingdom)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035cg8y37",
+      "name": "Pearl Therapeutics (United States)"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035qedt02",
+  "name": "Ministero della cultura",
+  "alternateName": [
+    "MiBACT",
+    "MiC",
+    "Ministry for Cultural Assets and Environments",
+    "Ministry of Culture",
+    "Ministero dei Beni e delle Attività Culturali e del Turismo"
+  ],
+  "url": "https://www.beniculturali.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169070/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3169070/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425779.a",
+      "url": "https://identifiers.org/grid:grid.425779.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110867917",
+      "url": "https://isni.org/isni/0000000110867917"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1347047",
+      "url": "https://www.wikidata.org/wiki/Q1347047"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020472",
+      "url": "https://doi.org/10.13039/100020472"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MiBACT"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MiC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xqkj280",
+      "name": "Governo Italiano"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058m2zy02",
+      "name": "Biblioteca Universitaria di Napoli"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01beje961",
+      "name": "Galleria Borghese"
+    }
+  ]
+}

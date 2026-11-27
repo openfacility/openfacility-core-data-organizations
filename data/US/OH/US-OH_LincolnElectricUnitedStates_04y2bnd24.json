@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04y2bnd24",
+  "name": "Lincoln Electric (United States)",
+  "url": "http://www.lincolnelectric.com/en-us/Pages/default.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5150529/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5153420/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5153420/"
+      }
+    }
+  ],
+  "foundingDate": "1895",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.471045.3",
+      "url": "https://identifiers.org/grid:grid.471045.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041069881X",
+      "url": "https://isni.org/isni/000000041069881X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6550657",
+      "url": "https://www.wikidata.org/wiki/Q6550657"
+    }
+  ]
+}

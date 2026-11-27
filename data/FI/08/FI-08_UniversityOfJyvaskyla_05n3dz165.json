@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05n3dz165",
+  "name": "University of Jyväskylä",
+  "alternateName": [
+    "Jyväskylän Yliopisto"
+  ],
+  "url": "https://www.jyu.fi",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/655194/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/655194/"
+      }
+    }
+  ],
+  "foundingDate": "1934",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9681.6",
+      "url": "https://identifiers.org/grid:grid.9681.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110137965",
+      "url": "https://isni.org/isni/0000000110137965"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q578326",
+      "url": "https://www.wikidata.org/wiki/Q578326"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005222",
+      "url": "https://doi.org/10.13039/501100005222"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x2x1522",
+      "name": "Helsinki Institute of Physics"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01d0jcz74",
+  "name": "Jingdezhen Ceramic Institute",
+  "alternateName": [
+    "景德镇陶瓷学院"
+  ],
+  "url": "https://www.jci.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1805680/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1805680/"
+      }
+    }
+  ],
+  "foundingDate": "1909",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.443434.0",
+      "url": "https://identifiers.org/grid:grid.443434.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098361680",
+      "url": "https://isni.org/isni/0000000098361680"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11090044",
+      "url": "https://www.wikidata.org/wiki/Q11090044"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004025",
+      "url": "https://doi.org/10.13039/501100004025"
+    }
+  ]
+}

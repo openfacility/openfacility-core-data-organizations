@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04fev5t41",
+  "name": "Institute of Energy and Process Engineering",
+  "alternateName": [
+    "IEPE",
+    "Inst. Energy and Process Engineering",
+    "Inst. f. Energie- und Verfahrenstechnik",
+    "Institut für Energie- und Verfahrenstechnik"
+  ],
+  "url": "https://ipe.ethz.ch",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657896/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2657896/"
+      }
+    }
+  ],
+  "foundingDate": "2020",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IEPE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05a28rw58",
+      "name": "ETH Zurich"
+    }
+  ]
+}

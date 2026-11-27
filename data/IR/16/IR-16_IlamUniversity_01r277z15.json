@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01r277z15",
+  "name": "Ilam University",
+  "url": "https://www.ilam.ac.ir/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/130802/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/130802/"
+      }
+    }
+  ],
+  "foundingDate": "1355",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411528.b",
+      "url": "https://identifiers.org/grid:grid.411528.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406119352",
+      "url": "https://isni.org/isni/0000000406119352"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30253948",
+      "url": "https://www.wikidata.org/wiki/Q30253948"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007860",
+      "url": "https://doi.org/10.13039/501100007860"
+    }
+  ]
+}

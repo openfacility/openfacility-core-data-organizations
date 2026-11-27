@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00jxshx33",
+  "name": "South Valley University",
+  "alternateName": [
+    "SVU",
+    "جامعة جنوب الوادي"
+  ],
+  "url": "http://www.svu.edu.eg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/350550/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/350550/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412707.7",
+      "url": "https://identifiers.org/grid:grid.412707.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406217833",
+      "url": "https://isni.org/isni/0000000406217833"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7568730",
+      "url": "https://www.wikidata.org/wiki/Q7568730"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022025",
+      "url": "https://doi.org/10.13039/501100022025"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SVU"
+    }
+  ]
+}

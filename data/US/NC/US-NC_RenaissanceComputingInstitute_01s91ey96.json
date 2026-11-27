@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01s91ey96",
+  "name": "Renaissance Computing Institute",
+  "alternateName": [
+    "RENCI"
+  ],
+  "url": "https://renci.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4460162/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4460162/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450328.8",
+      "url": "https://identifiers.org/grid:grid.450328.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449042260",
+      "url": "https://isni.org/isni/0000000449042260"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7312413",
+      "url": "https://www.wikidata.org/wiki/Q7312413"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RENCI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tj63d06",
+      "name": "North Carolina State University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00py81415",
+      "name": "Duke University"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001zwgm84",
+      "name": "NSF CI Compass"
+    }
+  ]
+}

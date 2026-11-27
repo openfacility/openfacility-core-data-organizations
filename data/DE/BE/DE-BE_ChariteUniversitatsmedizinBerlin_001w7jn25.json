@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001w7jn25",
+  "name": "Charité – Universitätsmedizin Berlin",
+  "alternateName": [
+    "Charité",
+    "Charité - Universitätsmedizin Berlin",
+    "Charité Universitätsmedizin Berlin"
+  ],
+  "url": "https://www.charite.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2950159/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2950159/"
+      }
+    }
+  ],
+  "foundingDate": "1710",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6363.0",
+      "url": "https://identifiers.org/grid:grid.6363.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122184662",
+      "url": "https://isni.org/isni/0000000122184662"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q162684",
+      "url": "https://www.wikidata.org/wiki/Q162684"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002839",
+      "url": "https://doi.org/10.13039/501100002839"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0493xsw21",
+      "name": "Berlin Institute of Health at Charité - Universitätsmedizin Berlin"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0086bb350",
+      "name": "Einstein Center Digital Future"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01mmady97",
+      "name": "Deutsches Herzzentrum der Charité"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/016rf0n60",
+      "name": "Stiftung Charité"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05dsfb086",
+      "name": "Berlin Institute for the Foundations of Learning and Data"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ewdps05",
+      "name": "Bernstein Center for Computational Neuroscience Berlin"
+    }
+  ]
+}

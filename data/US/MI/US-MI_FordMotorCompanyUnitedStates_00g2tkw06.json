@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00g2tkw06",
+  "name": "Ford Motor Company (United States)",
+  "alternateName": [
+    "Ford"
+  ],
+  "url": "http://www.ford.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4990510/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4990510/"
+      }
+    }
+  ],
+  "foundingDate": "1903",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417922.b",
+      "url": "https://identifiers.org/grid:grid.417922.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107209454",
+      "url": "https://isni.org/isni/0000000107209454"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q44294",
+      "url": "https://www.wikidata.org/wiki/Q44294"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100002427",
+      "url": "https://doi.org/10.13039/100002427"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00v84va72",
+      "name": "Ford Motor Company (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vf5zz47",
+      "name": "Ford Motor Company (Czechia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018mdm506",
+      "name": "Ford Motor Company (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00t00te02",
+      "name": "Ford Motor Company (United Kingdom)"
+    }
+  ]
+}

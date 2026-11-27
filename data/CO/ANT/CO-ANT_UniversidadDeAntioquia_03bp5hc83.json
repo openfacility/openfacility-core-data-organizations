@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03bp5hc83",
+  "name": "Universidad de Antioquia",
+  "alternateName": [
+    "UdeA",
+    "University of Antioquia"
+  ],
+  "url": "https://www.udea.edu.co",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3674962/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3674962/"
+      }
+    }
+  ],
+  "foundingDate": "1803",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412881.6",
+      "url": "https://identifiers.org/grid:grid.412881.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088825269",
+      "url": "https://isni.org/isni/0000000088825269"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1258413",
+      "url": "https://www.wikidata.org/wiki/Q1258413"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005278",
+      "url": "https://doi.org/10.13039/501100005278"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UdeA"
+    }
+  ]
+}

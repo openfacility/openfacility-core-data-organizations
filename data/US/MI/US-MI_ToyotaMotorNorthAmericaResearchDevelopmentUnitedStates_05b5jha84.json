@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05b5jha84",
+  "name": "Toyota Motor North America Research & Development (United States)",
+  "alternateName": [
+    "TMNA R&D",
+    "TRINA",
+    "Toyota Motor North America R&D",
+    "Toyota Research Institute North America",
+    "Toyota Research Institute of North America",
+    "Toyota Research Institute, North America",
+    "Toyota Motor North America Research & Development"
+  ],
+  "url": "https://amrd.toyota.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4984247/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4984247/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000476658052",
+      "url": "https://isni.org/isni/0000000476658052"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q111539199",
+      "url": "https://www.wikidata.org/wiki/Q111539199"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016680",
+      "url": "https://doi.org/10.13039/100016680"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TMNA R&D"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TRINA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0076knn86",
+      "name": "Toyota Motor North America (United States)"
+    }
+  ]
+}

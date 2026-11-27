@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/017p6sq53",
+  "name": "Matrice Extracellulaire et Dynamique Cellulaire MEDyC",
+  "alternateName": [
+    "MEDyC",
+    "UMR 7369",
+    "UMR CNRS 7369",
+    "UMR7369"
+  ],
+  "url": "http://www.univ-reims.fr/medyc",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2984114/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2984114/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51781187",
+      "url": "https://www.wikidata.org/wiki/Q51781187"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MEDyC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hypw319",
+      "name": "Université de Reims Champagne-Ardenne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

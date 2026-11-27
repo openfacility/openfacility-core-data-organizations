@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016vzmc05",
+  "name": "Nippon Steel (Japan)",
+  "alternateName": [
+    "Shinnittetsu Sumikin Kabushiki-gaisha",
+    "Nippon Steel"
+  ],
+  "url": "https://www.nipponsteel.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462646.4",
+      "url": "https://identifiers.org/grid:grid.462646.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449116055",
+      "url": "https://isni.org/isni/0000000449116055"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1151693",
+      "url": "https://www.wikidata.org/wiki/Q1151693"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020330",
+      "url": "https://doi.org/10.13039/100020330"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01apday90",
+      "name": "Nippon Steel (Germany)"
+    }
+  ]
+}

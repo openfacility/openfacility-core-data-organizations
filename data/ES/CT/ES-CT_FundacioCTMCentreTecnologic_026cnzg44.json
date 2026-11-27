@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/026cnzg44",
+  "name": "Fundació CTM Centre Tecnològic",
+  "alternateName": [
+    "ATC",
+    "Advanced Technological Center"
+  ],
+  "url": "https://eurecat.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3117533/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3117533/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424722.5",
+      "url": "https://identifiers.org/grid:grid.424722.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ATC"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03baec336",
+  "name": "iMinds",
+  "alternateName": [
+    "IBBT",
+    "Interdisciplinary Institute for BroadBand Technology"
+  ],
+  "url": "http://www.iminds.be/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2797656/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2797656/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.56912.39",
+      "url": "https://identifiers.org/grid:grid.56912.39"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093850493",
+      "url": "https://isni.org/isni/0000000093850493"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2208735",
+      "url": "https://www.wikidata.org/wiki/Q2208735"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004003",
+      "url": "https://doi.org/10.13039/501100004003"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBBT"
+    }
+  ]
+}

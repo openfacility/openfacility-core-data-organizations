@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/024dcqa50",
+  "name": "State Key Laboratory of Solidification Processing",
+  "alternateName": [
+    "State Key Lab of Solidification Processing",
+    "凝固技术国家重点实验室"
+  ],
+  "url": "https://sklsp.nwpu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790630/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790630/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000509497890",
+      "url": "https://isni.org/isni/0000000509497890"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011409",
+      "url": "https://doi.org/10.13039/501100011409"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01y0j0j86",
+      "name": "Northwestern Polytechnical University"
+    }
+  ]
+}

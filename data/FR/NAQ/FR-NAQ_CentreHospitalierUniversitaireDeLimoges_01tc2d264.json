@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01tc2d264",
+  "name": "Centre Hospitalier Universitaire de Limoges",
+  "alternateName": [
+    "CHU de Limoges"
+  ],
+  "url": "https://www.chu-limoges.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2998286/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2998286/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411178.a",
+      "url": "https://identifiers.org/grid:grid.411178.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000114864131",
+      "url": "https://isni.org/isni/0000000114864131"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02zh2vx86",
+      "name": "Contrôle de la Réponse Immune B et Lymphoproliférations"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0458p8g61",
+      "name": "Anti-infectieux : supports moléculaires des résistances et innovations thérapeutiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kbqb151",
+      "name": "BISCEm - Biologie Intégrative Santé Chimie Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013dngs07",
+      "name": "Pharmacologie & Transplantation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wbncc78",
+      "name": "Ciblage individuel et prévention des risques de traitements immunosupresseurs et de la transplantation"
+    }
+  ]
+}

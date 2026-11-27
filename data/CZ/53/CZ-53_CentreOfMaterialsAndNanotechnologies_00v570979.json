@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00v570979",
+  "name": "Centre of Materials and Nanotechnologies",
+  "alternateName": [
+    "CEMNAT",
+    "Centrum materiálů a nanotechnologií"
+  ],
+  "url": "https://fcht.upce.cz/en/fcht/center-of-materials-and-nanotechnologies-cemnat",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3068582/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3068582/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEMNAT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01chzd453",
+      "name": "University of Pardubice"
+    }
+  ]
+}

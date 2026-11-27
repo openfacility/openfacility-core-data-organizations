@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01svjdw65",
+  "name": "Argonne Leadership Computing Facility",
+  "alternateName": [
+    "ALCF",
+    "ANL ALCF",
+    "Argonne National Laboratory Argonne Leadership Computing Facility",
+    "U.S. Department of Energy Office of Science Argonne National Laboratory Argonne Leadership Computing Facility",
+    "United States Department of Energy Office of Science Argonne National Laboratory Argonne Leadership Computing Facility"
+  ],
+  "url": "https://www.alcf.anl.gov",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4899581/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4899581/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q123951814",
+      "url": "https://www.wikidata.org/wiki/Q123951814"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ALCF"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ANL ALCF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05gvnxz63",
+      "name": "Argonne National Laboratory"
+    }
+  ]
+}

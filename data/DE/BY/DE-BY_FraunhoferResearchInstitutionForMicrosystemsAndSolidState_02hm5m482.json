@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02hm5m482",
+  "name": "Fraunhofer Research Institution for Microsystems and Solid State Technologies",
+  "alternateName": [
+    "EMFT",
+    "Fraunhofer EMFT",
+    "Fraunhofer-Einrichtung für Mikrosysteme und Festkörper-Technologien"
+  ],
+  "url": "http://www.emft.fraunhofer.de/en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469866.3",
+      "url": "https://identifiers.org/grid:grid.469866.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404968414",
+      "url": "https://isni.org/isni/0000000404968414"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1451973",
+      "url": "https://www.wikidata.org/wiki/Q1451973"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EMFT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hkkdn48",
+      "name": "Fraunhofer-Gesellschaft"
+    }
+  ]
+}

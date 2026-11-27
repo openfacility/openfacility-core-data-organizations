@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04s5mat29",
+  "name": "University of Victoria",
+  "alternateName": [
+    "Victoria College",
+    "Université de victoria"
+  ],
+  "url": "https://www.uvic.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6174041/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6174041/"
+      }
+    }
+  ],
+  "foundingDate": "1963",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.143640.4",
+      "url": "https://identifiers.org/grid:grid.143640.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369465",
+      "url": "https://isni.org/isni/0000000419369465"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1458113",
+      "url": "https://www.wikidata.org/wiki/Q1458113"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008997",
+      "url": "https://doi.org/10.13039/100008997"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039cthy03",
+      "name": "Bamfield Marine Sciences Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05gknh003",
+      "name": "Ocean Networks Canada Society"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hv6g197",
+      "name": "Pacific Institute for Climate Solutions"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03c62s410",
+      "name": "Canadian-Pacific Robotic Ocean Observing Facility"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vz8a291",
+      "name": "Canadian Integrated Ocean Observing System, Pacific Region"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052pm8w98",
+      "name": "Centre for Indigenous Research and Community-Led Engagement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/011y3zn24",
+      "name": "Institute on Aging & Lifelong Health"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05w5rsy15",
+  "name": "Aurel Vlaicu University of Arad",
+  "alternateName": [
+    "UAV",
+    "Universitatea Aurel Vlaicu din Arad"
+  ],
+  "url": "https://www.uav.ro",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/686254/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/686254/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.29254.38",
+      "url": "https://identifiers.org/grid:grid.29254.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123032791",
+      "url": "https://isni.org/isni/0000000123032791"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4822213",
+      "url": "https://www.wikidata.org/wiki/Q4822213"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAV"
+    }
+  ]
+}

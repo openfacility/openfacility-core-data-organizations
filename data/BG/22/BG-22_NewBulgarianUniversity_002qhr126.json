@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/002qhr126",
+  "name": "New Bulgarian University",
+  "alternateName": [
+    "NBU",
+    "Нов български университет"
+  ],
+  "url": "https://nbu.bg",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/727011/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/727011/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5507.7",
+      "url": "https://identifiers.org/grid:grid.5507.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107405199",
+      "url": "https://isni.org/isni/0000000107405199"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q370968",
+      "url": "https://www.wikidata.org/wiki/Q370968"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100017032",
+      "url": "https://doi.org/10.13039/501100017032"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NBU"
+    }
+  ]
+}

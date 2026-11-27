@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/018nw3344",
+  "name": "AstraZeneca (Australia)",
+  "url": "http://www.astrazeneca.com.au/home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8347858/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/8347858/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.467202.5",
+      "url": "https://identifiers.org/grid:grid.467202.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404453920",
+      "url": "https://isni.org/isni/0000000404453920"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28971321",
+      "url": "https://www.wikidata.org/wiki/Q28971321"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005205",
+      "url": "https://doi.org/10.13039/501100005205"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04r9x1a08",
+      "name": "AstraZeneca (United Kingdom)"
+    }
+  ]
+}

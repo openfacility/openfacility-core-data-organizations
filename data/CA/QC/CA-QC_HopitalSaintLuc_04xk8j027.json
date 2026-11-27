@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04xk8j027",
+  "name": "Hôpital Saint-Luc",
+  "url": "http://www.chumontreal.qc.ca/patients-et-soins/a-propos-du-chum/notre-histoire/l-hopital-saint-luc",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6077243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6077243/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414407.2",
+      "url": "https://identifiers.org/grid:grid.414407.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406265659",
+      "url": "https://isni.org/isni/0000000406265659"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3145216",
+      "url": "https://www.wikidata.org/wiki/Q3145216"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0410a8y51",
+      "name": "Centre Hospitalier de l’Université de Montréal"
+    }
+  ]
+}

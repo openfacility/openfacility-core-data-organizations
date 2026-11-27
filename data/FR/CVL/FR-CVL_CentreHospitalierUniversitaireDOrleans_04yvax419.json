@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04yvax419",
+  "name": "Centre hospitalier universitaire d'Orléans",
+  "alternateName": [
+    "CHRO",
+    "CHUO",
+    "CHR d'Orléans",
+    "CHU d’Orléans",
+    "Centre hospitalier régional d'Orléans"
+  ],
+  "url": "https://www.chu-orleans.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2989317/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2989317/"
+      }
+    }
+  ],
+  "foundingDate": "1844",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413932.e",
+      "url": "https://identifiers.org/grid:grid.413932.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041792201X",
+      "url": "https://isni.org/isni/000000041792201X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CHRO"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CHUO"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01mhd9b84",
+      "name": "Immunologie et Neurogénétique Expérimentales et Moléculaires"
+    }
+  ]
+}

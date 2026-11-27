@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01kpzv902",
+  "name": "Flinders University",
+  "alternateName": [
+    "Flinders University of South Australia"
+  ],
+  "url": "https://www.flinders.edu.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2078025/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2078025/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1014.4",
+      "url": "https://identifiers.org/grid:grid.1014.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403672697",
+      "url": "https://isni.org/isni/0000000403672697"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15575",
+      "url": "https://www.wikidata.org/wiki/Q15575"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001785",
+      "url": "https://doi.org/10.13039/501100001785"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0087v5134",
+      "name": "National Centre for Groundwater Research and Training"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04z91ja70",
+      "name": "Flinders Microscopy and Microanalysis"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02d01az19",
+      "name": "Caring Futures Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045j5wx38",
+      "name": "French–Australian Laboratory for Human / Autonomous Agents Teaming"
+    }
+  ]
+}

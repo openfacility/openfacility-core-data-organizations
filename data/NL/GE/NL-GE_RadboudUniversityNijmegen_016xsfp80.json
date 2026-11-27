@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016xsfp80",
+  "name": "Radboud University Nijmegen",
+  "alternateName": [
+    "Katholieke Universiteit Nijmegen",
+    "Radboud University",
+    "Radboud Universiteit Nijmegen",
+    "Université Radboud de Nimègue"
+  ],
+  "url": "https://www.ru.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2750053/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2750053/"
+      }
+    }
+  ],
+  "foundingDate": "1923",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5590.9",
+      "url": "https://identifiers.org/grid:grid.5590.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122931605",
+      "url": "https://isni.org/isni/0000000122931605"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q632004",
+      "url": "https://www.wikidata.org/wiki/Q632004"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001832",
+      "url": "https://doi.org/10.13039/501100001832"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01yb10j39",
+      "name": "Radboud Institute for Molecular Life Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053sba816",
+      "name": "Donders Institute for Brain, Cognition and Behaviour"
+    }
+  ]
+}

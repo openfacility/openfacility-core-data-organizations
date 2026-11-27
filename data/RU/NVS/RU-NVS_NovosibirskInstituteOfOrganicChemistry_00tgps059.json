@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00tgps059",
+  "name": "Novosibirsk Institute of Organic Chemistry",
+  "alternateName": [
+    "NIOCH",
+    "Federal State Institution of Science Novosibirsk Institute of Organic Chemistry. NN Vorozhtsova Siberian Branch of the Russian Academy of Sciences",
+    "Institut Organicheskoy Khimii im. N.N. Vorozhtsova",
+    "N.N. Vorozhtsov Novosibirsk Institute of Organic Chemistry",
+    "Историческая справка НИОХ"
+  ],
+  "url": "http://web.nioch.nsc.ru/nioch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1496747/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1496747/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419817.2",
+      "url": "https://identifiers.org/grid:grid.419817.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIOCH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059tqvg48",
+      "name": "Department of Chemistry and Material Sciences"
+    }
+  ]
+}

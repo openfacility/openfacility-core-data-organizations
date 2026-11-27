@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ag1vy72",
+  "name": "Liebherr (Austria)",
+  "url": "https://www.liebherr.at",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2772505/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2772505/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473202.0",
+      "url": "https://identifiers.org/grid:grid.473202.0"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00w6car46",
+      "name": "Liebherr (Switzerland)"
+    }
+  ]
+}

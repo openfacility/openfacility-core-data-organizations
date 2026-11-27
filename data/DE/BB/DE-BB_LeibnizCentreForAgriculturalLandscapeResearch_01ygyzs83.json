@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ygyzs83",
+  "name": "Leibniz Centre for Agricultural Landscape Research",
+  "alternateName": [
+    "ZALF",
+    "Forschungszentrum für Bodenfruchtbarkeit Müncheberg",
+    "Kaiser-Wilhelm-Institut für Züchtungsforschung",
+    "Zentralforschungsanstalt für Acker- und Pflanzenbau und Pflanzenzüchtung",
+    "Leibniz-Zentrum für Agrarlandschaftsforschung"
+  ],
+  "url": "https://www.zalf.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867723/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867723/"
+      }
+    }
+  ],
+  "foundingDate": "1920",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.433014.1",
+      "url": "https://identifiers.org/grid:grid.433014.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1813793",
+      "url": "https://www.wikidata.org/wiki/Q1813793"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100022888",
+      "url": "https://doi.org/10.13039/100022888"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ZALF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n6r0e97",
+      "name": "Leibniz Association"
+    }
+  ]
+}

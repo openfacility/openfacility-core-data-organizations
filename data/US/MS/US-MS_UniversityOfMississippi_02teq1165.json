@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02teq1165",
+  "name": "University of Mississippi",
+  "alternateName": [
+    "Universidad de Misisipi",
+    "Université du Mississippi"
+  ],
+  "url": "https://olemiss.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4440076/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4449404/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4449404/"
+      }
+    }
+  ],
+  "foundingDate": "1848",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.251313.7",
+      "url": "https://identifiers.org/grid:grid.251313.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121692489",
+      "url": "https://isni.org/isni/0000000121692489"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1138384",
+      "url": "https://www.wikidata.org/wiki/Q1138384"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006940",
+      "url": "https://doi.org/10.13039/100006940"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kqgqa72",
+      "name": "Mississippi Institutions of Higher Learning"
+    }
+  ]
+}

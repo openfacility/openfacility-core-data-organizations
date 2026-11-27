@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/053fh2363",
+  "name": "Benedictine University",
+  "alternateName": [
+    "St. Procopius College Illinois Benedictine College"
+  ],
+  "url": "http://www.ben.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4900080/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4900080/"
+      }
+    }
+  ],
+  "foundingDate": "1887",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.252950.9",
+      "url": "https://identifiers.org/grid:grid.252950.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404207500",
+      "url": "https://isni.org/isni/0000000404207500"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4887352",
+      "url": "https://www.wikidata.org/wiki/Q4887352"
+    }
+  ]
+}

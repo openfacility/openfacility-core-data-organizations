@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00k4e5n71",
+  "name": "Laboratoire des Sciences de l'Ingénieur, de l'Informatique et de l'Imagerie",
+  "alternateName": [
+    "ICUBE",
+    "UMR 7357",
+    "UMR7357",
+    "Engineering Science, Computer Science and Imaging Laboratory"
+  ],
+  "url": "https://icube.unistra.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3012834/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3012834/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463766.6",
+      "url": "https://identifiers.org/grid:grid.463766.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403673876",
+      "url": "https://isni.org/isni/0000000403673876"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262162",
+      "url": "https://www.wikidata.org/wiki/Q30262162"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICUBE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kvxyf05",
+      "name": "Institut national de recherche en sciences et technologies du numérique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001nta019",
+      "name": "Institut National des Sciences Appliquées de Strasbourg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04z22qz54",
+      "name": "Institut des Sciences de l'Information et de leurs Interactions"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s19x989",
+      "name": "CNRS Ingénierie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pg6eq24",
+      "name": "Université de Strasbourg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

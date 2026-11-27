@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006jb1a24",
+  "name": "Bangor University",
+  "alternateName": [
+    "BU",
+    "University College of North Wales",
+    "University of Wales, Bangor",
+    "Prifysgol Bangor"
+  ],
+  "url": "https://www.bangor.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2656397/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2656397/"
+      }
+    }
+  ],
+  "foundingDate": "1884",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7362.0",
+      "url": "https://identifiers.org/grid:grid.7362.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000118820937",
+      "url": "https://isni.org/isni/0000000118820937"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q790029",
+      "url": "https://www.wikidata.org/wiki/Q790029"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003547",
+      "url": "https://doi.org/10.13039/501100003547"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BU"
+    }
+  ]
+}

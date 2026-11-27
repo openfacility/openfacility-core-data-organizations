@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00fkqwx76",
+  "name": "HAW Hamburg",
+  "alternateName": [
+    "HAW",
+    "Fachhochschule Hamburg",
+    "Hamburg University of Applied Sciences",
+    "Hochschule für Angewandte Wissenschaften Hamburg",
+    "Hochschule für Angewandte Wissenschaften Hamburg (HAW Hamburg)"
+  ],
+  "url": "https://www.haw-hamburg.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2911298/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2911298/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11500.35",
+      "url": "https://identifiers.org/grid:grid.11500.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089198412",
+      "url": "https://isni.org/isni/0000000089198412"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q913987",
+      "url": "https://www.wikidata.org/wiki/Q913987"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HAW"
+    }
+  ]
+}

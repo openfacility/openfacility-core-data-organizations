@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05rrcem69",
+  "name": "University of California, Davis",
+  "alternateName": [
+    "UCD",
+    "UC Davis",
+    "University of California at Davis",
+    "Universidad de California en Davis",
+    "Université de Californie à Davis"
+  ],
+  "url": "https://www.ucdavis.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5341704/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5341704/"
+      }
+    }
+  ],
+  "foundingDate": "1905",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.27860.3b",
+      "url": "https://identifiers.org/grid:grid.27860.3b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369684",
+      "url": "https://isni.org/isni/0000000419369684"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q129421",
+      "url": "https://www.wikidata.org/wiki/Q129421"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007707",
+      "url": "https://doi.org/10.13039/100007707"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCD"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pjdza24",
+      "name": "University of California System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00fyrp007",
+      "name": "NeuroMab"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xcmeq33",
+      "name": "Tahoe Environmental Research Center"
+    }
+  ]
+}

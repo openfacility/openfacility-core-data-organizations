@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kf4rc21",
+  "name": "Ohio University Lancaster",
+  "url": "https://www.ohio.edu/lancaster/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4516233/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4516233/"
+      }
+    }
+  ],
+  "foundingDate": "1804",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.431219.c",
+      "url": "https://identifiers.org/grid:grid.431219.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406337333",
+      "url": "https://isni.org/isni/0000000406337333"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30289395",
+      "url": "https://www.wikidata.org/wiki/Q30289395"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jr3y717",
+      "name": "Ohio University"
+    }
+  ]
+}

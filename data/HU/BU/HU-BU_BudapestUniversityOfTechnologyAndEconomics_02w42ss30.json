@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02w42ss30",
+  "name": "Budapest University of Technology and Economics",
+  "alternateName": [
+    "BME",
+    "Budapesti Műszaki és Gazdaságtudományi Egyetem"
+  ],
+  "url": "https://www.bme.hu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3054643/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3054643/"
+      }
+    }
+  ],
+  "foundingDate": "1782",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6759.d",
+      "url": "https://identifiers.org/grid:grid.6759.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121800451",
+      "url": "https://isni.org/isni/0000000121800451"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1186843",
+      "url": "https://www.wikidata.org/wiki/Q1186843"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009567",
+      "url": "https://doi.org/10.13039/100009567"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BME"
+    }
+  ]
+}

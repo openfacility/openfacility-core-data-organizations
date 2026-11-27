@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05c1qsg97",
+  "name": "Centre Hospitalier Universitaire de Nantes",
+  "alternateName": [
+    "CHU",
+    "CHU de Nantes"
+  ],
+  "url": "https://www.chu-nantes.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990969/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2990969/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.277151.7",
+      "url": "https://identifiers.org/grid:grid.277151.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404720371",
+      "url": "https://isni.org/isni/0000000404720371"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2945767",
+      "url": "https://www.wikidata.org/wiki/Q2945767"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009406",
+      "url": "https://doi.org/10.13039/501100009406"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CHU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003g1aw90",
+      "name": "Centre de Recherche en Cancérologie et Immunologie Intégrée Nantes Angers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05qq96959",
+      "name": "Federative Institute of Behavioral Addictions"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/008rwh029",
+      "name": "Gene Therapy Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03navsr28",
+      "name": "Hôpital Mère-Enfant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052w2jw50",
+      "name": "Hôpital Saint-Jacques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cqd9q31",
+      "name": "Cibles et Médicaments des Infections et de l'Immunité"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04r5nwv94",
+      "name": "UMS BioCore"
+    }
+  ]
+}

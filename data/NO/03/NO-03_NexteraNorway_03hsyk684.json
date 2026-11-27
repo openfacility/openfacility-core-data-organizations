@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03hsyk684",
+  "name": "Nextera (Norway)",
+  "url": "http://www.nextera.no/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3143244/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3143244/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.458278.4",
+      "url": "https://identifiers.org/grid:grid.458278.4"
+    }
+  ]
+}

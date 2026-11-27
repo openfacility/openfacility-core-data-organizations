@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0089bg420",
+  "name": "Daresbury Laboratory",
+  "url": "http://www.stfc.ac.uk/about-us/where-we-work/daresbury-laboratory/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2651521/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2651521/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482271.a",
+      "url": "https://identifiers.org/grid:grid.482271.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107272226",
+      "url": "https://isni.org/isni/0000000107272226"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5222556",
+      "url": "https://www.wikidata.org/wiki/Q5222556"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057g20z61",
+      "name": "Science and Technology Facilities Council"
+    }
+  ]
+}

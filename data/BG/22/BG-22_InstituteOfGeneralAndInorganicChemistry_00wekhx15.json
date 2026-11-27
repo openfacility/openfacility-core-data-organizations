@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wekhx15",
+  "name": "Institute of General and Inorganic Chemistry",
+  "alternateName": [
+    "IGIC",
+    "Институт по обща и неорганична химия"
+  ],
+  "url": "http://www.igic.bas.bg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/727011/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/727011/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435218.9",
+      "url": "https://identifiers.org/grid:grid.435218.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IGIC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x8hew03",
+      "name": "Bulgarian Academy of Sciences"
+    }
+  ]
+}

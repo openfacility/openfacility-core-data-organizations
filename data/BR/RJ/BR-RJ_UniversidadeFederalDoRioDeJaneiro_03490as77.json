@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03490as77",
+  "name": "Universidade Federal do Rio de Janeiro",
+  "alternateName": [
+    "UFRJ",
+    "Federal University of Rio de Janeiro"
+  ],
+  "url": "https://ufrj.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3451190/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3451190/"
+      }
+    }
+  ],
+  "foundingDate": "1920",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8536.8",
+      "url": "https://identifiers.org/grid:grid.8536.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012294473X",
+      "url": "https://isni.org/isni/000000012294473X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q586904",
+      "url": "https://www.wikidata.org/wiki/Q586904"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008331",
+      "url": "https://doi.org/10.13039/501100008331"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFRJ"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036f2ks50",
+      "name": "Ciências e Cognição"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005cybj21",
+      "name": "Valongo Observatory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051xsx468",
+      "name": "Instituto de Biofísica Carlos Chagas Filho"
+    }
+  ]
+}

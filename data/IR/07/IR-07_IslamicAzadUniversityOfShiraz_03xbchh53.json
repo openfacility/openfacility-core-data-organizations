@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03xbchh53",
+  "name": "Islamic Azad University of Shiraz",
+  "alternateName": [
+    "Shiraz Azad University",
+    "دانشگاه آزاد اسلامی واحد شیراز"
+  ],
+  "url": "http://www.iaushiraz.ac.ir/fa/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/115019/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/115019/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449257.9",
+      "url": "https://identifiers.org/grid:grid.449257.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404942636",
+      "url": "https://isni.org/isni/0000000404942636"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6082336",
+      "url": "https://www.wikidata.org/wiki/Q6082336"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01kzn7k21",
+      "name": "Islamic Azad University"
+    }
+  ]
+}

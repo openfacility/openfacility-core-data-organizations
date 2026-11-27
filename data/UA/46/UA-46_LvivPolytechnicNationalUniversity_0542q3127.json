@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0542q3127",
+  "name": "Lviv Polytechnic National University",
+  "alternateName": [
+    "Politechnika Lwowska",
+    "Национальный университет «Львовская политехника»",
+    "Національний університет «Львівська політехніка»"
+  ],
+  "url": "http://www.lp.edu.ua/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/702550/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/702550/"
+      }
+    }
+  ],
+  "foundingDate": "1844",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10067.30",
+      "url": "https://identifiers.org/grid:grid.10067.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000112801647",
+      "url": "https://isni.org/isni/0000000112801647"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1817355",
+      "url": "https://www.wikidata.org/wiki/Q1817355"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004149",
+      "url": "https://doi.org/10.13039/501100004149"
+    }
+  ]
+}

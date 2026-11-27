@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/020xs5r81",
+  "name": "Belgian Nuclear Research Centre",
+  "alternateName": [
+    "CEN",
+    "SCK",
+    "Centre d'Etude de l'Energie Nucléaire",
+    "Studiecentrum voor Kernenergie",
+    "Studienzentrum für Kernenergie"
+  ],
+  "url": "https://www.sckcen.be/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2791067/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2802960/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2802960/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8953.7",
+      "url": "https://identifiers.org/grid:grid.8953.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093323503",
+      "url": "https://isni.org/isni/0000000093323503"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q827080",
+      "url": "https://www.wikidata.org/wiki/Q827080"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031842",
+      "url": "https://doi.org/10.13039/100031842"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEN"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SCK"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/030v5kp38",
+  "name": "University Hospital of North Norway",
+  "alternateName": [
+    "UNN",
+    "Universitetssykehuset Nord-Norge"
+  ],
+  "url": "https://www.unn.no/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3133895/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3133895/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412244.5",
+      "url": "https://identifiers.org/grid:grid.412244.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446895540",
+      "url": "https://isni.org/isni/0000000446895540"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4586373",
+      "url": "https://www.wikidata.org/wiki/Q4586373"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016994",
+      "url": "https://doi.org/10.13039/501100016994"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05f6c0c45",
+      "name": "Northern Norway Regional Health Authority"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vbqcv97",
+      "name": "Narvik Sykehus"
+    }
+  ]
+}

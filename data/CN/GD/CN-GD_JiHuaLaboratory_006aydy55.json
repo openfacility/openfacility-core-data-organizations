@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006aydy55",
+  "name": "Ji Hua Laboratory",
+  "alternateName": [
+    "JHL",
+    "Advanced Manufacturing Science and Technology GuangDong Laboratory",
+    "季华实验室"
+  ],
+  "url": "http://www.jihualab.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1811103/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1811103/"
+      }
+    }
+  ],
+  "foundingDate": "2017",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511794.f",
+      "url": "https://identifiers.org/grid:grid.511794.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q106472128",
+      "url": "https://www.wikidata.org/wiki/Q106472128"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017130",
+      "url": "https://doi.org/10.13039/100017130"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JHL"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01an57a31",
+  "name": "Pusan National University",
+  "alternateName": [
+    "PNU",
+    "Busan National University",
+    "Miryang National University",
+    "부산대학교"
+  ],
+  "url": "https://www.pusan.ac.kr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1838524/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1838524/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.262229.f",
+      "url": "https://identifiers.org/grid:grid.262229.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107198572",
+      "url": "https://isni.org/isni/0000000107198572"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q53122",
+      "url": "https://www.wikidata.org/wiki/Q53122"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002543",
+      "url": "https://doi.org/10.13039/501100002543"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PNU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01v1k9x08",
+      "name": "Pusan National University Korean Medicine Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027zf7h57",
+      "name": "Pusan National University Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041baww89",
+      "name": "Pusan National University Dental Hospital"
+    }
+  ]
+}

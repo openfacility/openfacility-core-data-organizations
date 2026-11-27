@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02z1n9q24",
+  "name": "University of the Ryukyus",
+  "alternateName": [
+    "Ryūkyū Daigaku",
+    "琉球大学"
+  ],
+  "url": "http://www.u-ryukyu.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1894616/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1894616/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267625.2",
+      "url": "https://identifiers.org/grid:grid.267625.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106855104",
+      "url": "https://isni.org/isni/0000000106855104"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1195900",
+      "url": "https://www.wikidata.org/wiki/Q1195900"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008768",
+      "url": "https://doi.org/10.13039/501100008768"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/012x3pc67",
+      "name": "Tropical Biosphere Research Center, University of the Ryukyus"
+    }
+  ]
+}

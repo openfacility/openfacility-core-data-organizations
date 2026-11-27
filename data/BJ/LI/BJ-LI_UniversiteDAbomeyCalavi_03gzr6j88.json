@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03gzr6j88",
+  "name": "Université d'Abomey-Calavi",
+  "alternateName": [
+    "UAC",
+    "Université Nationale du Bénin",
+    "Université du Dahomey",
+    "University of Abomey-Calavi"
+  ],
+  "url": "https://uac.bj",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2394819/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2394819/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412037.3",
+      "url": "https://identifiers.org/grid:grid.412037.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000103820205",
+      "url": "https://isni.org/isni/0000000103820205"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6979225",
+      "url": "https://www.wikidata.org/wiki/Q6979225"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAC"
+    }
+  ]
+}

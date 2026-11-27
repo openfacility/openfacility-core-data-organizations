@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01kzjg088",
+  "name": "Omsk State Technical University",
+  "alternateName": [
+    "OmSTU",
+    "Izdatelstvo Omskogo Gosudarstvennogo Tekhnicheskogo Universiteta",
+    "Омский государственный технический университет"
+  ],
+  "url": "https://www.omgtu.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1496153/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1496153/"
+      }
+    }
+  ],
+  "foundingDate": "1942",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.445434.6",
+      "url": "https://identifiers.org/grid:grid.445434.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010138661X",
+      "url": "https://isni.org/isni/000000010138661X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q257249",
+      "url": "https://www.wikidata.org/wiki/Q257249"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012267",
+      "url": "https://doi.org/10.13039/501100012267"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OmSTU"
+    }
+  ]
+}

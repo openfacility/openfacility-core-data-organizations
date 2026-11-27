@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05jvrb780",
+  "name": "Fundacja Adeptów i Miłośników Ekonomii",
+  "alternateName": [
+    "FAME",
+    "Foundation of Admirers and Mavens of Economics"
+  ],
+  "url": "https://grape.org.pl/fame",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000493342236",
+      "url": "https://isni.org/isni/0000000493342236"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FAME"
+    }
+  ]
+}

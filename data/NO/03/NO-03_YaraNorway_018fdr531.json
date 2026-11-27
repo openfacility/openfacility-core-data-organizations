@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/018fdr531",
+  "name": "Yara (Norway)",
+  "url": "http://yara.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3143244/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3143244/"
+      }
+    }
+  ],
+  "foundingDate": "1905",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435194.e",
+      "url": "https://identifiers.org/grid:grid.435194.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406150958",
+      "url": "https://isni.org/isni/0000000406150958"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q901886",
+      "url": "https://www.wikidata.org/wiki/Q901886"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007038",
+      "url": "https://doi.org/10.13039/501100007038"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039hegs97",
+      "name": "Yara (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0047ad446",
+      "name": "Yara (United Kingdom)"
+    }
+  ]
+}

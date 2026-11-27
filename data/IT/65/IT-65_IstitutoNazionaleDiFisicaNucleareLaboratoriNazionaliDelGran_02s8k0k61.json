@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02s8k0k61",
+  "name": "Istituto Nazionale di Fisica Nucleare, Laboratori Nazionali del Gran Sasso",
+  "alternateName": [
+    "INFN-LNGS",
+    "LNGS",
+    "Gran Sasso National Laboratories",
+    "Gran Sasso National Laboratory",
+    "INFN Gran Sasso National Laboratories",
+    "INFN Laboratori Nazionali del Gran Sasso",
+    "Laboratori Nazionali del Gran Sasso",
+    "National Institute for Nuclear Physics, Gran Sasso National Laboratories"
+  ],
+  "url": "https://www.lngs.infn.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175121/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3175121/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466877.c",
+      "url": "https://identifiers.org/grid:grid.466877.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122018832",
+      "url": "https://isni.org/isni/0000000122018832"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1799482",
+      "url": "https://www.wikidata.org/wiki/Q1799482"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015057",
+      "url": "https://doi.org/10.13039/501100015057"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INFN-LNGS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LNGS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005ta0471",
+      "name": "Istituto Nazionale di Fisica Nucleare"
+    }
+  ]
+}

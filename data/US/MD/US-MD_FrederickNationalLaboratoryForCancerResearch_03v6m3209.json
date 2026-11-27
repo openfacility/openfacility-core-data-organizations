@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03v6m3209",
+  "name": "Frederick National Laboratory for Cancer Research",
+  "url": "https://frederick.cancer.gov",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4355585/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4355585/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418021.e",
+      "url": "https://identifiers.org/grid:grid.418021.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405358394",
+      "url": "https://isni.org/isni/0000000405358394"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28405614",
+      "url": "https://www.wikidata.org/wiki/Q28405614"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012728",
+      "url": "https://doi.org/10.13039/100012728"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040gcmg81",
+      "name": "National Cancer Institute"
+    }
+  ]
+}

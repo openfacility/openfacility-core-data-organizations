@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/045q9he82",
+  "name": "Center for Environmental Research and Technology",
+  "alternateName": [
+    "CE-CERT",
+    "UC Riverside Center for Environmental Research and Technology",
+    "UCR Center for Environmental Research and Technology"
+  ],
+  "url": "https://www.cert.ucr.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5387877/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5387877/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097571520",
+      "url": "https://isni.org/isni/0000000097571520"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CE-CERT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03nawhv43",
+      "name": "University of California, Riverside"
+    }
+  ]
+}

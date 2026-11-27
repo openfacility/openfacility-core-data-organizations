@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03pbmtd68",
+  "name": "Recherche translationnelle sur le diabète et les troubles métaboliques",
+  "alternateName": [
+    "RTD",
+    "TRD",
+    "Laboratoire de Recherche Translationnelle sur le Diabète",
+    "Recherche translationnelle sur le diabète",
+    "TRDiaMet",
+    "Translational Research Laboratory for Diabetes",
+    "U1190",
+    "Translational Research on Diabetes and Metabolic Diseases"
+  ],
+  "url": "https://www.translational-research-diabetes.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2998324/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2998324/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51783306",
+      "url": "https://www.wikidata.org/wiki/Q51783306"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RTD"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TRD"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kzqn938",
+      "name": "Université de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ppyfa04",
+      "name": "Centre Hospitalier Universitaire de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05k9skc85",
+      "name": "Institut Pasteur de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05n2c8735",
+      "name": "European Genomic Institute for Diabetes"
+    }
+  ]
+}

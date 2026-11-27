@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0443s9p82",
+  "name": "Center for High Pressure Science & Technology Advanced Research",
+  "alternateName": [
+    "HPSTAR",
+    "北京高压科学研究中心"
+  ],
+  "url": "http://hpstar.ac.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503238.f",
+      "url": "https://identifiers.org/grid:grid.503238.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474238214",
+      "url": "https://isni.org/isni/0000000474238214"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HPSTAR"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049dqrc28",
+      "name": "Center for High Pressure Science & Technology Advanced Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0389pw608",
+      "name": "Center for High Pressure Science and Technology Advanced Research"
+    }
+  ]
+}

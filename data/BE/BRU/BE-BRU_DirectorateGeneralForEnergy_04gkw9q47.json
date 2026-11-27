@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gkw9q47",
+  "name": "Directorate-General for Energy",
+  "alternateName": [
+    "DG Ener",
+    "ENER",
+    "Direction Générale Énergie",
+    "Generaldirektion der Kommission"
+  ],
+  "url": "https://ec.europa.eu/energy/en/about-us",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2800866/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434609.c",
+      "url": "https://identifiers.org/grid:grid.434609.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404014215",
+      "url": "https://isni.org/isni/0000000404014215"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15811618",
+      "url": "https://www.wikidata.org/wiki/Q15811618"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000892",
+      "url": "https://doi.org/10.13039/501100000892"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DG Ener"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ENER"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00k4n6c32",
+      "name": "European Commission"
+    }
+  ]
+}

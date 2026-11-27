@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02j9n6e35",
+  "name": "ALBA Synchrotron (Spain)",
+  "url": "https://www.cells.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6356285/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6356285/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423639.9",
+      "url": "https://identifiers.org/grid:grid.423639.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3781573",
+      "url": "https://www.wikidata.org/wiki/Q3781573"
+    }
+  ]
+}

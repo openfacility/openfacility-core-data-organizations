@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02q281255",
+  "name": "BrisSynBio",
+  "alternateName": [
+    "Bristol Centre for Synthetic Biology",
+    "Bristol Synthetic Biology Research Centre"
+  ],
+  "url": "https://www.bristol.ac.uk/brissynbio/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2654675/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2654675/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018953",
+      "url": "https://doi.org/10.13039/501100018953"
+    }
+  ]
+}

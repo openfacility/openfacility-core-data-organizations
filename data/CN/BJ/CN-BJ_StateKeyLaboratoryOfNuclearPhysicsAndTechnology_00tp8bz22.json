@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00tp8bz22",
+  "name": "State Key Laboratory of Nuclear Physics and Technology",
+  "alternateName": [
+    "State Key Lab of Nuclear Physics and Technology",
+    "核物理与核技术国家重点实验室"
+  ],
+  "url": "http://sklnpt.pku.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q64861718",
+      "url": "https://www.wikidata.org/wiki/Q64861718"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014955",
+      "url": "https://doi.org/10.13039/501100014955"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02v51f717",
+      "name": "Peking University"
+    }
+  ]
+}

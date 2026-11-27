@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00bardy64",
+  "name": "Leidos Biomedical Research Inc. (United States)",
+  "alternateName": [
+    "Leidos Biomedical Research",
+    "Leidos Biomedical Research Inc."
+  ],
+  "url": "https://www.leidos.com/markets/health/life-sciences/leidos-biomedical-research",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4355585/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4355585/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446606032",
+      "url": "https://isni.org/isni/0000000446606032"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/012cvds63",
+      "name": "Leidos (United States)"
+    }
+  ]
+}

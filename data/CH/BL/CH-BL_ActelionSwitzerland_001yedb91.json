@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001yedb91",
+  "name": "Actelion (Switzerland)",
+  "url": "http://www.actelion.com/en/index.page",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661810/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661810/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417650.1",
+      "url": "https://identifiers.org/grid:grid.417650.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404395636",
+      "url": "https://isni.org/isni/0000000404395636"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q343217",
+      "url": "https://www.wikidata.org/wiki/Q343217"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100005646",
+      "url": "https://doi.org/10.13039/100005646"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03572ah39",
+      "name": "Actelion (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053xq8k96",
+      "name": "Actelion (Netherlands)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02k8k3617",
+      "name": "Actelion (South Korea)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qjbvq93",
+      "name": "Actelion (United States)"
+    }
+  ]
+}

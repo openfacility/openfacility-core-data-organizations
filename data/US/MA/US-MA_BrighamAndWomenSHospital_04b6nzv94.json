@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04b6nzv94",
+  "name": "Brigham and Women's Hospital",
+  "alternateName": [
+    "BWH",
+    "The Brigham"
+  ],
+  "url": "http://www.brighamandwomens.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4930956/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4930956/"
+      }
+    }
+  ],
+  "foundingDate": "1980",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.62560.37",
+      "url": "https://identifiers.org/grid:grid.62560.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403788294",
+      "url": "https://isni.org/isni/0000000403788294"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2900977",
+      "url": "https://www.wikidata.org/wiki/Q2900977"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100005292",
+      "url": "https://doi.org/10.13039/100005292"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BWH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04py2rh25",
+      "name": "Mass General Brigham"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05wvpxv85",
+      "name": "Tufts University"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00z2tp793",
+      "name": "Center for Neuro-Oncology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rgrbr06",
+      "name": "Dana-Farber Brigham Cancer Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005m2at17",
+      "name": "Harvard Affiliated Emergency Medicine Residency"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wtrxf04",
+      "name": "Osher Center for Integrative Medicine"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022txr781",
+  "name": "Laboratoire de Physique Corpusculaire de Caen",
+  "alternateName": [
+    "LPC CAEN",
+    "UMR 6534",
+    "UMR6534"
+  ],
+  "url": "http://www.lpc-caen.in2p3.fr/?lang=fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3029241/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3029241/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463917.e",
+      "url": "https://identifiers.org/grid:grid.463917.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406233905",
+      "url": "https://isni.org/isni/0000000406233905"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LPC CAEN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fd77x13",
+      "name": "Institut National de Physique Nucléaire et de Physique des Particules"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051kpcy16",
+      "name": "Université de Caen Normandie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01fpqqe90",
+      "name": "École Nationale Supérieure d'Ingénieurs de Caen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05gvnxz63",
+  "name": "Argonne National Laboratory",
+  "alternateName": [
+    "ANL",
+    "United States Department of Energy Office of Science Argonne National Laboratory",
+    "Laboratorio Nacional Argonne"
+  ],
+  "url": "https://www.anl.gov",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4899581/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4899581/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.187073.a",
+      "url": "https://identifiers.org/grid:grid.187073.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119394845",
+      "url": "https://isni.org/isni/0000000119394845"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q649120",
+      "url": "https://www.wikidata.org/wiki/Q649120"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006224",
+      "url": "https://doi.org/10.13039/100006224"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ANL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/024mw5h28",
+      "name": "University of Chicago"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mmn6b08",
+      "name": "Office of Science"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004x7d471",
+      "name": "Center for Light Energy Activated Redox Processes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qxsr837",
+      "name": "Advanced Photon Source"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01svjdw65",
+      "name": "Argonne Leadership Computing Facility"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04b15va38",
+      "name": "Argonne Tandem Linac Accelerator System"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045ybte48",
+      "name": "Center for Nanoscale Materials"
+    }
+  ]
+}

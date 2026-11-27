@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/039qvmf95",
+  "name": "Wallenberg Wood Science Center",
+  "alternateName": [
+    "WWSC"
+  ],
+  "url": "https://wwsc.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673730/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673730/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.484736.a",
+      "url": "https://identifiers.org/grid:grid.484736.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000468183325",
+      "url": "https://isni.org/isni/0000000468183325"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q36875337",
+      "url": "https://www.wikidata.org/wiki/Q36875337"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011075",
+      "url": "https://doi.org/10.13039/501100011075"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WWSC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040wg7k59",
+      "name": "Chalmers University of Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/026vcq606",
+      "name": "KTH Royal Institute of Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ynxx418",
+      "name": "Linköping University"
+    }
+  ]
+}

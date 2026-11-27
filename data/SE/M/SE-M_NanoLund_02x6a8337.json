@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02x6a8337",
+  "name": "NanoLund",
+  "alternateName": [
+    "Center for Nanoscience",
+    "Centre for Nanoscience",
+    "NanoLund, Lund University"
+  ],
+  "url": "https://www.nano.lu.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2693678/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2693678/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019166",
+      "url": "https://doi.org/10.13039/501100019166"
+    }
+  ]
+}

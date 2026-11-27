@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00epmv149",
+  "name": "The Research Council of Norway",
+  "alternateName": [
+    "Forskningsrådet",
+    "Norges Forskningsråd",
+    "Norjan tiedeneuvosto"
+  ],
+  "url": "http://www.forskningsradet.no/en/Home_page/1177315753906",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3143244/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3143244/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.13985.36",
+      "url": "https://identifiers.org/grid:grid.13985.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000109409492",
+      "url": "https://isni.org/isni/0000000109409492"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4356293",
+      "url": "https://www.wikidata.org/wiki/Q4356293"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005416",
+      "url": "https://doi.org/10.13039/501100005416"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wv1cb14",
+      "name": "Ministry of Education and Research"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0110mmp98",
+  "name": "Mortimer B. Zuckerman Mind Brain Behavior Institute",
+  "alternateName": [
+    "Columbia's Zuckerman Institute",
+    "Zuckerman Institute"
+  ],
+  "url": "https://zuckermaninstitute.columbia.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5128581/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5128581/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100024000",
+      "url": "https://doi.org/10.13039/100024000"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035b05819",
+  "name": "University of Copenhagen",
+  "alternateName": [
+    "UCPH",
+    "Copenhagen University",
+    "Københavns Universitet",
+    "Universität Kopenhagen"
+  ],
+  "url": "https://www.ku.dk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2618425/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2618425/"
+      }
+    }
+  ],
+  "foundingDate": "1479",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5254.6",
+      "url": "https://identifiers.org/grid:grid.5254.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q186285",
+      "url": "https://www.wikidata.org/wiki/Q186285"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001734",
+      "url": "https://doi.org/10.13039/501100001734"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCPH"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04anq5q02",
+      "name": "Danish Multiple Sclerosis Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cz2sw33",
+      "name": "Geocenter Denmark"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05f5sjj19",
+      "name": "Nordic Institute of Asian Studies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040ck2b86",
+      "name": "Natural History Museum of Denmark"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015wtqn87",
+      "name": "CRC183 - Entangled States of Matter"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s32fb62",
+      "name": "Novo Nordisk Foundation Center for Basic Metabolic Research"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00b8mh310",
+  "name": "Institute for Regenerative Medicine & Biotherapy",
+  "alternateName": [
+    "IRMB",
+    "Cellules Souches, Plasticité Cellulaire, Médecine Régénératrice Et Immunothérapies",
+    "Cellules souches, plasticité cellulaire, régénération tissulaire et immunothérapie des maladies inflammatoires",
+    "U 1183",
+    "UMR1183"
+  ],
+  "url": "https://irmb-montpellier.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992166/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992166/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462469.b",
+      "url": "https://identifiers.org/grid:grid.462469.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30261465",
+      "url": "https://www.wikidata.org/wiki/Q30261465"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IRMB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051escj72",
+      "name": "Université de Montpellier"
+    }
+  ]
+}

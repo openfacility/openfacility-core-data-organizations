@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04nrcyx09",
+  "name": "Centro Atómico Constituyentes",
+  "alternateName": [
+    "Constituyentes Atomic Center"
+  ],
+  "url": "https://www.argentina.gob.ar/cnea/cac",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3435910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3435910/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121552304",
+      "url": "https://isni.org/isni/0000000121552304"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q8343571",
+      "url": "https://www.wikidata.org/wiki/Q8343571"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xz39a70",
+      "name": "Comisión Nacional de Energía Atómica"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04p9k2z50",
+  "name": "Universitat Ramon Llull",
+  "alternateName": [
+    "URL",
+    "Ramon Llull University",
+    "Universidad Ramon Llull"
+  ],
+  "url": "https://www.url.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3128760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3128760/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6162.3",
+      "url": "https://identifiers.org/grid:grid.6162.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121746723",
+      "url": "https://isni.org/isni/0000000121746723"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q24576",
+      "url": "https://www.wikidata.org/wiki/Q24576"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008332",
+      "url": "https://doi.org/10.13039/501100008332"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "URL"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02d9gec76",
+      "name": "Esade"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04y3yya25",
+      "name": "Institut Químic de Sarrià"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vht8z34",
+      "name": "Observatori de l'Ebre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0378f3x42",
+      "name": "Fundació Blanquerna"
+    }
+  ]
+}

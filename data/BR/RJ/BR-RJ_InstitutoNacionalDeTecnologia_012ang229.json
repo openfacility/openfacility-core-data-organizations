@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/012ang229",
+  "name": "Instituto Nacional de Tecnologia",
+  "alternateName": [
+    "INT",
+    "National Institute of Technology"
+  ],
+  "url": "https://www.gov.br/int",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3451190/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3451190/"
+      }
+    }
+  ],
+  "foundingDate": "1921",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457055.6",
+      "url": "https://identifiers.org/grid:grid.457055.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120971953",
+      "url": "https://isni.org/isni/0000000120971953"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050zdnc69",
+      "name": "Ministry of Science, Technology and Innovation"
+    }
+  ]
+}

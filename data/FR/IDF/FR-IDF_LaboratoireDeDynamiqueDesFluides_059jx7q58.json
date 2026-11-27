@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/059jx7q58",
+  "name": "Laboratoire de Dynamique des Fluides",
+  "alternateName": [
+    "DynFluid",
+    "EA 92",
+    "EA92",
+    "Fluid Dynamics Laboratory"
+  ],
+  "url": "http://dynfluid.ensam.eu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510382.d",
+      "url": "https://identifiers.org/grid:grid.510382.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51782261",
+      "url": "https://www.wikidata.org/wiki/Q51782261"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018pp1107",
+      "name": "Arts et Métiers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0175hh227",
+      "name": "Conservatoire National des Arts et Métiers"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ccwf677",
+  "name": "Proportional Technologies",
+  "alternateName": [
+    "PTI"
+  ],
+  "url": "http://www.proportionaltech.com/new_site/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4699066/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4699066/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.282237.e",
+      "url": "https://identifiers.org/grid:grid.282237.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PTI"
+    }
+  ]
+}

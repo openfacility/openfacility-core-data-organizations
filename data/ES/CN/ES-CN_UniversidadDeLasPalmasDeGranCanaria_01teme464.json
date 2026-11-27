@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01teme464",
+  "name": "Universidad de Las Palmas de Gran Canaria",
+  "alternateName": [
+    "ULPGC",
+    "Universidade das Palmas de Gran Canaria",
+    "University of Las Palmas de Gran Canaria"
+  ],
+  "url": "https://www.ulpgc.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2515270/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2515270/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4521.2",
+      "url": "https://identifiers.org/grid:grid.4521.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417699380",
+      "url": "https://isni.org/isni/0000000417699380"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q940302",
+      "url": "https://www.wikidata.org/wiki/Q940302"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006368",
+      "url": "https://doi.org/10.13039/501100006368"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ULPGC"
+    }
+  ]
+}

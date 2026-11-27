@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02rg0ya57",
+  "name": "Instituto Universitario de Tecnología Industrial de Asturias",
+  "alternateName": [
+    "IUTA",
+    "University Institute of Industrial Technology of Asturias"
+  ],
+  "url": "https://iuta.uniovi.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3121424/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3121424/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010551",
+      "url": "https://doi.org/10.13039/501100010551"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IUTA"
+    }
+  ]
+}

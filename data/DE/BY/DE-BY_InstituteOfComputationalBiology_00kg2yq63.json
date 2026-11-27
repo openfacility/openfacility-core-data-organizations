@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00kg2yq63",
+  "name": "Institute of Computational Biology",
+  "alternateName": [
+    "ICB",
+    "Institute of Computational Biology (ICB)"
+  ],
+  "url": "https://www.helmholtz-munich.de/en/icb",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cfam450",
+      "name": "Helmholtz Munich"
+    }
+  ]
+}

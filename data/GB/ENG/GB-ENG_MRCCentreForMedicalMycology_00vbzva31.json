@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00vbzva31",
+  "name": "MRC Centre for Medical Mycology",
+  "alternateName": [
+    "MRC CMM",
+    "Medical Research Council Centre for Medical Mycology",
+    "Medical Research Council Centre for Medical Mycology at the University of Aberdeen",
+    "Medical Research Council Centre for Medical Mycology at the University of Exeter"
+  ],
+  "url": "https://www.exeter.ac.uk/research/medicalmycology/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2649808/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2649808/"
+      }
+    }
+  ],
+  "foundingDate": "2019",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019690",
+      "url": "https://doi.org/10.13039/501100019690"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MRC CMM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03yghzc09",
+      "name": "University of Exeter"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03x94j517",
+      "name": "Medical Research Council"
+    }
+  ]
+}

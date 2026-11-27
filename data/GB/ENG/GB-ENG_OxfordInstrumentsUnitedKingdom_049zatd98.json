@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049zatd98",
+  "name": "Oxford Instruments (United Kingdom)",
+  "url": "http://www.oxford-instruments.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657780/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2657780/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423320.4",
+      "url": "https://identifiers.org/grid:grid.423320.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417928075",
+      "url": "https://isni.org/isni/0000000417928075"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7115375",
+      "url": "https://www.wikidata.org/wiki/Q7115375"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05j0wr821",
+      "name": "Oxford Instruments (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qkrgf06",
+      "name": "Oxford Instruments (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01age2z78",
+      "name": "Oxford Instruments (United States)"
+    }
+  ]
+}

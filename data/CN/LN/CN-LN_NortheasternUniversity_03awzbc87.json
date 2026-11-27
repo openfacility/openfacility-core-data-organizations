@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03awzbc87",
+  "name": "Northeastern University",
+  "alternateName": [
+    "NEU",
+    "Dōngběi Dàxué",
+    "东北大学"
+  ],
+  "url": "https://www.neu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2034937/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2034937/"
+      }
+    }
+  ],
+  "foundingDate": "1923",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412252.2",
+      "url": "https://identifiers.org/grid:grid.412252.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403686968",
+      "url": "https://isni.org/isni/0000000403686968"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1363559",
+      "url": "https://www.wikidata.org/wiki/Q1363559"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004184",
+      "url": "https://doi.org/10.13039/501100004184"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NEU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01h3km103",
+      "name": "State Key Laboratory of Rolling Technology and Continuous Rolling Automation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0380ng272",
+      "name": "State Key Laboratory of Synthetical Automation for Process Industries"
+    }
+  ]
+}

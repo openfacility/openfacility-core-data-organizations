@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03mtd9a03",
+  "name": "Stanford Medicine",
+  "alternateName": [
+    "Stanford University Medical Center"
+  ],
+  "url": "https://med.stanford.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5398563/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5398563/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.240952.8",
+      "url": "https://identifiers.org/grid:grid.240952.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000087342732",
+      "url": "https://isni.org/isni/0000000087342732"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7598810",
+      "url": "https://www.wikidata.org/wiki/Q7598810"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00f54p054",
+      "name": "Stanford University"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05a25vm86",
+      "name": "Lucile Packard Children's Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014qe3j22",
+      "name": "Stanford Cancer Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00yt0ea73",
+      "name": "Stanford Maternal and Child Health Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vbab064",
+      "name": "Institute for Stem Cell Biology and Regenerative Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0530vsx03",
+      "name": "Dunlevie Maternal-Fetal Medicine Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03kk52s14",
+      "name": "Stanford Cardiovascular Institute"
+    }
+  ]
+}

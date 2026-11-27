@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05fp08r12",
+  "name": "Government of Thailand",
+  "alternateName": [
+    "Royal Thai Government"
+  ],
+  "url": "http://www.thaigov.go.th/en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1609350/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1609350/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.451278.d",
+      "url": "https://identifiers.org/grid:grid.451278.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105307202",
+      "url": "https://isni.org/isni/0000000105307202"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q873675",
+      "url": "https://www.wikidata.org/wiki/Q873675"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012309",
+      "url": "https://doi.org/10.13039/501100012309"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01p36j662",
+      "name": "Royal Thai Army"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03yzqyp10",
+      "name": "Ministry of Energy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cqd2v24",
+      "name": "Ministry of Higher Education, Science, Research and Innovation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05td3h475",
+      "name": "National Cyber Security Agency"
+    }
+  ]
+}

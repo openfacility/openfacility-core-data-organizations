@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04j351e79",
+  "name": "Koblenz University of Applied Sciences",
+  "alternateName": [
+    "FH Koblenz",
+    "Fachhochschule Koblenz",
+    "Hochschule Koblenz"
+  ],
+  "url": "https://www.hs-koblenz.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2886946/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2886946/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440950.c",
+      "url": "https://identifiers.org/grid:grid.440950.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120340967",
+      "url": "https://isni.org/isni/0000000120340967"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1622117",
+      "url": "https://www.wikidata.org/wiki/Q1622117"
+    }
+  ]
+}

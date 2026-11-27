@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04c3yce28",
+  "name": "Centre Hospitalier Le Vinatier",
+  "alternateName": [
+    "Asile Départemental d'Aliénés de Bron",
+    "Hospital Center Specialise Vinatier"
+  ],
+  "url": "http://www.ch-le-vinatier.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3029931/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3029931/"
+      }
+    }
+  ],
+  "foundingDate": "1876",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420146.5",
+      "url": "https://identifiers.org/grid:grid.420146.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000009479661X",
+      "url": "https://isni.org/isni/000000009479661X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020911",
+      "url": "https://doi.org/10.13039/100020911"
+    }
+  ]
+}

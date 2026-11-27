@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03v8tnc06",
+  "name": "Institute of High Energy Physics",
+  "alternateName": [
+    "IHEP",
+    "中国科学院高能物理研究所"
+  ],
+  "url": "http://english.ihep.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418741.f",
+      "url": "https://identifiers.org/grid:grid.418741.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406323097",
+      "url": "https://isni.org/isni/0000000406323097"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1665162",
+      "url": "https://www.wikidata.org/wiki/Q1665162"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002856",
+      "url": "https://doi.org/10.13039/501100002856"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IHEP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01g140v14",
+      "name": "China Spallation Neutron Source"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03prcq065",
+      "name": "Key Laboratory of Nuclear Radiation and Nuclear Energy Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020vtf184",
+      "name": "Songshan Lake Materials Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0303gny42",
+      "name": "State Key Laboratory of Nuclear Detection and Nuclear Electronics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0231an742",
+      "name": "Jiangmen Underground Neutrino Observatory"
+    }
+  ]
+}

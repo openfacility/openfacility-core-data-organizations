@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05rn7n590",
+  "name": "HeidelbergCement (Italy)",
+  "url": "https://www.heidelbergcement.com/en/italy",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182164/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3182164/"
+      }
+    }
+  ],
+  "foundingDate": "1874",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.495314.e",
+      "url": "https://identifiers.org/grid:grid.495314.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q54806694",
+      "url": "https://www.wikidata.org/wiki/Q54806694"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q1dy966",
+      "name": "HeidelbergCement (Germany)"
+    }
+  ]
+}

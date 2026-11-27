@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gx72j20",
+  "name": "Indian Institute of Technology Bhubaneswar",
+  "alternateName": [
+    "IIT Bhubaneswar",
+    "भारतीय प्रौद्योगिकी संस्थान भुवनेश्वर",
+    "இந்திய தொழில்நுட்பக் கழகம் புவனேசுவர்"
+  ],
+  "url": "https://www.iitbbs.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1275817/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.459611.e",
+      "url": "https://identifiers.org/grid:grid.459611.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417743038",
+      "url": "https://isni.org/isni/0000000417743038"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1814765",
+      "url": "https://www.wikidata.org/wiki/Q1814765"
+    }
+  ]
+}

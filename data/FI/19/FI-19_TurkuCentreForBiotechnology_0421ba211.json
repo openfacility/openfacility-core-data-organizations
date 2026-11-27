@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0421ba211",
+  "name": "Turku Centre for Biotechnology",
+  "alternateName": [
+    "Turun Biotekniikan Keskus",
+    "Åbo Bioteknikcentrum"
+  ],
+  "url": "https://bioscience.fi/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/633679/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/633679/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452861.c",
+      "url": "https://identifiers.org/grid:grid.452861.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405420522",
+      "url": "https://isni.org/isni/0000000405420522"
+    }
+  ]
+}

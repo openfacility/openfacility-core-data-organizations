@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02qnf3n86",
+  "name": "Universiti Brunei Darussalam",
+  "alternateName": [
+    "UBD",
+    "University of Brunei Darussalam"
+  ],
+  "url": "https://ubd.edu.bn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1820906/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1820906/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440600.6",
+      "url": "https://identifiers.org/grid:grid.440600.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121701621",
+      "url": "https://isni.org/isni/0000000121701621"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q569243",
+      "url": "https://www.wikidata.org/wiki/Q569243"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009100",
+      "url": "https://doi.org/10.13039/100009100"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UBD"
+    }
+  ]
+}

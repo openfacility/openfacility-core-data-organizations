@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jg24239",
+  "name": "Ospedale di Parma",
+  "url": "https://www.ao.pr.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171457/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3171457/"
+      }
+    }
+  ],
+  "foundingDate": "1201",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411482.a",
+      "url": "https://identifiers.org/grid:grid.411482.a"
+    }
+  ]
+}

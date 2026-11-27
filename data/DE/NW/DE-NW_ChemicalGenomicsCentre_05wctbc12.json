@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05wctbc12",
+  "name": "Chemical Genomics Centre",
+  "alternateName": [
+    "CGC",
+    "Zentrum für Chemische Genomik"
+  ],
+  "url": "https://www.mpi-dortmund.mpg.de/research/chemical-genomics-centre",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2935517/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2935517/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.512639.a",
+      "url": "https://identifiers.org/grid:grid.512639.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CGC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ]
+}

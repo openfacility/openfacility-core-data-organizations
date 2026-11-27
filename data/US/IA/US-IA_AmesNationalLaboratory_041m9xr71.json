@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041m9xr71",
+  "name": "Ames National Laboratory",
+  "alternateName": [
+    "Ames Laboratory",
+    "United States Department of Energy Office of Science Ames National Laboratory"
+  ],
+  "url": "https://www.ameslab.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4846834/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4846834/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.451319.b",
+      "url": "https://identifiers.org/grid:grid.451319.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010690157X",
+      "url": "https://isni.org/isni/000000010690157X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4745875",
+      "url": "https://www.wikidata.org/wiki/Q4745875"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011659",
+      "url": "https://doi.org/10.13039/100011659"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04rswrd78",
+      "name": "Iowa State University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mmn6b08",
+      "name": "Office of Science"
+    }
+  ]
+}

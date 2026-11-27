@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03c3r2d17",
+  "name": "Center for Astrophysics Harvard & Smithsonian",
+  "alternateName": [
+    "CfA",
+    "Harvard–Smithsonian Center for Astrophysics"
+  ],
+  "url": "https://pweb.cfa.harvard.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4931972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4931972/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.455754.2",
+      "url": "https://identifiers.org/grid:grid.455754.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1133697",
+      "url": "https://www.wikidata.org/wiki/Q1133697"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CfA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vek6s52",
+      "name": "Harvard University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01pp8nd67",
+      "name": "Smithsonian Institution"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01mcvy510",
+      "name": "Harvard College Observatory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04mh52z70",
+      "name": "Smithsonian Astrophysical Observatory"
+    }
+  ]
+}

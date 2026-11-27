@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01831n272",
+  "name": "Institute of Experimental Mineralogy",
+  "alternateName": [
+    "IEM RAS",
+    "Federal State Institution of Science Institute of Experimental Mineralogy, Russian Academy of Sciences ( Centre of Russian Academy of Sciences )",
+    "Институт экспериментальной минералогии"
+  ],
+  "url": "http://www.iem.ac.ru/index_eng.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465414.6",
+      "url": "https://identifiers.org/grid:grid.465414.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040638317X",
+      "url": "https://isni.org/isni/000000040638317X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IEM RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0554h7e84",
+      "name": "Department of Earth Sciences"
+    }
+  ]
+}

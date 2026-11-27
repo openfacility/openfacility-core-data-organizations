@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/044k9ta02",
+  "name": "University of Palermo",
+  "alternateName": [
+    "Universitat de Palerm",
+    "Università degli Studi di Palermo",
+    "Universität Palermo",
+    "Université de palerme"
+  ],
+  "url": "https://www.unipa.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2523920/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2523920/"
+      }
+    }
+  ],
+  "foundingDate": "1806",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10776.37",
+      "url": "https://identifiers.org/grid:grid.10776.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417625517",
+      "url": "https://isni.org/isni/0000000417625517"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1641504",
+      "url": "https://www.wikidata.org/wiki/Q1641504"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004913",
+      "url": "https://doi.org/10.13039/501100004913"
+    }
+  ]
+}

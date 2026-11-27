@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/039cthy03",
+  "name": "Bamfield Marine Sciences Centre",
+  "alternateName": [
+    "BMSC",
+    "Bamfield Marine Station"
+  ],
+  "url": "http://www.bamfieldmsc.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6171633/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6171633/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423167.5",
+      "url": "https://identifiers.org/grid:grid.423167.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403738836",
+      "url": "https://isni.org/isni/0000000403738836"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4853480",
+      "url": "https://www.wikidata.org/wiki/Q4853480"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100032215",
+      "url": "https://doi.org/10.13039/100032215"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BMSC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0213rcc28",
+      "name": "Simon Fraser University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0160cpw27",
+      "name": "University of Alberta"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rmrcq20",
+      "name": "University of British Columbia"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03yjb2x39",
+      "name": "University of Calgary"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04s5mat29",
+      "name": "University of Victoria"
+    }
+  ]
+}

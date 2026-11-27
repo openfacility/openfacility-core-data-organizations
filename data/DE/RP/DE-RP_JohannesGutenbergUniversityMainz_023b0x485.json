@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/023b0x485",
+  "name": "Johannes Gutenberg University Mainz",
+  "alternateName": [
+    "Johannes Gutenberg University of Mainz",
+    "Johannes Gutenberg-Universität Mainz"
+  ],
+  "url": "https://www.uni-mainz.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2874225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2874225/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5802.f",
+      "url": "https://identifiers.org/grid:grid.5802.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119417111",
+      "url": "https://isni.org/isni/0000000119417111"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q161982",
+      "url": "https://www.wikidata.org/wiki/Q161982"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011619",
+      "url": "https://doi.org/10.13039/501100011619"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ym69k36",
+      "name": "Max Planck Graduate Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/024thra40",
+      "name": "Helmholtz Institute Mainz"
+    }
+  ]
+}

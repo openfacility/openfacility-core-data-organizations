@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wzhv093",
+  "name": "University of Oradea",
+  "alternateName": [
+    "Universitatea din Oradea"
+  ],
+  "url": "https://www.uoradea.ro",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/671768/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/671768/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.19723.3e",
+      "url": "https://identifiers.org/grid:grid.19723.3e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110874092",
+      "url": "https://isni.org/isni/0000000110874092"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1465437",
+      "url": "https://www.wikidata.org/wiki/Q1465437"
+    }
+  ]
+}

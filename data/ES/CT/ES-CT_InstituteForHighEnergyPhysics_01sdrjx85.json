@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01sdrjx85",
+  "name": "Institute for High Energy Physics",
+  "alternateName": [
+    "IFAE",
+    "IFAE-CERCA",
+    "Institut de Fisica d'Altes Energies"
+  ],
+  "url": "https://www.ifae.es/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3128760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3128760/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435462.2",
+      "url": "https://identifiers.org/grid:grid.435462.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459304594",
+      "url": "https://isni.org/isni/0000000459304594"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5970626",
+      "url": "https://www.wikidata.org/wiki/Q5970626"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021537",
+      "url": "https://doi.org/10.13039/501100021537"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFAE"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFAE-CERCA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03kpps236",
+      "name": "Barcelona Institute of Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bkbaq61",
+      "name": "CERCA Institution"
+    }
+  ]
+}

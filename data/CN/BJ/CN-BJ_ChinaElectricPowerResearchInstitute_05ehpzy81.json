@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ehpzy81",
+  "name": "China Electric Power Research Institute",
+  "alternateName": [
+    "CEPRI",
+    "China Electric Power Research Institute Co.",
+    "China Electric Power Research Institute Co., Ltd.",
+    "中国电力科学研究院",
+    "中国电力科学研究院有限公司"
+  ],
+  "url": "http://www.epri.sgcc.com.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459281249",
+      "url": "https://isni.org/isni/0000000459281249"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015648",
+      "url": "https://doi.org/10.13039/501100015648"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEPRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05twwhs70",
+      "name": "State Grid Corporation of China (China)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05y75m437",
+      "name": "National Center for High Voltage Measurement"
+    }
+  ]
+}

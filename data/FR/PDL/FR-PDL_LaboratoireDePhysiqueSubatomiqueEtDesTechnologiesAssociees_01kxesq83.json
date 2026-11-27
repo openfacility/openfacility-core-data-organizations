@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01kxesq83",
+  "name": "Laboratoire de Physique Subatomique et des Technologies Associées",
+  "alternateName": [
+    "SUBATECH",
+    "UMR 6457",
+    "UMR6457"
+  ],
+  "url": "http://www-subatech.in2p3.fr/fr/laboratoire/nos-activites/presentation",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990969/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2990969/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463940.c",
+      "url": "https://identifiers.org/grid:grid.463940.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104757658",
+      "url": "https://isni.org/isni/0000000104757658"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SUBATECH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030hj3061",
+      "name": "IMT Atlantique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fd77x13",
+      "name": "Institut National de Physique Nucléaire et de Physique des Particules"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03gnr7b55",
+      "name": "Nantes Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

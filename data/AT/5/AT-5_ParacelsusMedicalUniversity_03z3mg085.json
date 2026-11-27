@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03z3mg085",
+  "name": "Paracelsus Medical University",
+  "alternateName": [
+    "Paracelsus Medizinische Privatuniversität"
+  ],
+  "url": "http://www.pmu.ac.at/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2766824/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2766824/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21604.31",
+      "url": "https://identifiers.org/grid:grid.21604.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405235263",
+      "url": "https://isni.org/isni/0000000405235263"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1476364",
+      "url": "https://www.wikidata.org/wiki/Q1476364"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011852",
+      "url": "https://doi.org/10.13039/501100011852"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022zhm372",
+      "name": "Paracelsus Medizinische Privatuniversität"
+    }
+  ]
+}

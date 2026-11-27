@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02s6w8y22",
+  "name": "University of Bamako",
+  "alternateName": [
+    "University of Mali",
+    "Université de Bamako"
+  ],
+  "url": "http://um.edu.ml/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2460596/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2460596/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15653.34",
+      "url": "https://identifiers.org/grid:grid.15653.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098415802",
+      "url": "https://isni.org/isni/0000000098415802"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1442778",
+      "url": "https://www.wikidata.org/wiki/Q1442778"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xx4m805",
+      "name": "Laboratoire de Recherche International Environnement, Santé & Sociétés"
+    }
+  ]
+}

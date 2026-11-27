@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05w54hk79",
+  "name": "VNU University of Science",
+  "alternateName": [
+    "VNU-HUS",
+    "Hanoi University of Science",
+    "Đại học Khoa học Tự nhiên Hà Nội"
+  ],
+  "url": "https://hus.vnu.edu.vn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1581130/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1581130/"
+      }
+    }
+  ],
+  "foundingDate": "1906",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.493130.c",
+      "url": "https://identifiers.org/grid:grid.493130.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405671508",
+      "url": "https://isni.org/isni/0000000405671508"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5649339",
+      "url": "https://www.wikidata.org/wiki/Q5649339"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015547",
+      "url": "https://doi.org/10.13039/100015547"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VNU-HUS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jmfj006",
+      "name": "Vietnam National University, Hanoi"
+    }
+  ]
+}

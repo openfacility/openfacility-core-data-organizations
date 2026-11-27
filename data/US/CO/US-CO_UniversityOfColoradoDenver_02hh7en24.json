@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02hh7en24",
+  "name": "University of Colorado Denver",
+  "alternateName": [
+    "UCD",
+    "Universidad de Colorado en Denver",
+    "Université du Colorado à Denver"
+  ],
+  "url": "https://ucdenver.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5419384/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5419384/"
+      }
+    }
+  ],
+  "foundingDate": "1876",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.241116.1",
+      "url": "https://identifiers.org/grid:grid.241116.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107903411",
+      "url": "https://isni.org/isni/0000000107903411"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1468161",
+      "url": "https://www.wikidata.org/wiki/Q1468161"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010346",
+      "url": "https://doi.org/10.13039/100010346"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCD"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jc20583",
+      "name": "University of Colorado System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xsh7c04",
+      "name": "Colorado Clinical and Translational Sciences Institute"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/010jbqd54",
+  "name": "University of Lancashire",
+  "alternateName": [
+    "UCLan",
+    "Lancashire Polytechnic",
+    "Preston Polytechnic",
+    "University of Central Lancashire"
+  ],
+  "url": "https://www.lancashire.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2639912/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2639912/"
+      }
+    }
+  ],
+  "foundingDate": "1828",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7943.9",
+      "url": "https://identifiers.org/grid:grid.7943.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121673843",
+      "url": "https://isni.org/isni/0000000121673843"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1857773",
+      "url": "https://www.wikidata.org/wiki/Q1857773"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010044",
+      "url": "https://doi.org/10.13039/100010044"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCLan"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020ps3a34",
+      "name": "University of Central Lancashire Cyprus"
+    }
+  ]
+}

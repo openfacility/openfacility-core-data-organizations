@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00dgqhm63",
+  "name": "Center for Innovative Medicine",
+  "alternateName": [
+    "CIMED",
+    "Centrum för Innovativ Medicin"
+  ],
+  "url": "https://cimed.ki.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673730/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673730/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000502725328",
+      "url": "https://isni.org/isni/0000000502725328"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018713",
+      "url": "https://doi.org/10.13039/501100018713"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIMED"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/056d84691",
+      "name": "Karolinska Institutet"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00m8d6786",
+      "name": "Karolinska University Hospital"
+    }
+  ]
+}

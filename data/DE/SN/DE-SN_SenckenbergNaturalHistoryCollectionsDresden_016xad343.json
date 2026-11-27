@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016xad343",
+  "name": "Senckenberg Natural History Collections Dresden",
+  "alternateName": [
+    "SGN",
+    "State Natural History Collections of Dresden",
+    "Senckenberg Naturhistorische Sammlungen Dresden"
+  ],
+  "url": "https://www.senckenberg.de/en/institutes/senckenberg-naturhistorische-sammlung-dresden/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2935022/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2935022/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.512720.3",
+      "url": "https://identifiers.org/grid:grid.512720.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000009326155X",
+      "url": "https://isni.org/isni/000000009326155X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2269939",
+      "url": "https://www.wikidata.org/wiki/Q2269939"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SGN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xmqmx64",
+      "name": "Senckenberg - Leibniz Institution for Biodiversity and Earth System Research"
+    }
+  ]
+}

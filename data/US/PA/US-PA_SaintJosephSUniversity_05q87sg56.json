@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05q87sg56",
+  "name": "Saint Joseph's University",
+  "alternateName": [
+    "SJU",
+    "Universidad de San José",
+    "Université saint-joseph de philadelphie"
+  ],
+  "url": "https://www.sju.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4560349/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4560349/"
+      }
+    }
+  ],
+  "foundingDate": "1851",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.262952.8",
+      "url": "https://identifiers.org/grid:grid.262952.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106995924",
+      "url": "https://isni.org/isni/0000000106995924"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1475413",
+      "url": "https://www.wikidata.org/wiki/Q1475413"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100023094",
+      "url": "https://doi.org/10.13039/100023094"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SJU"
+    }
+  ]
+}

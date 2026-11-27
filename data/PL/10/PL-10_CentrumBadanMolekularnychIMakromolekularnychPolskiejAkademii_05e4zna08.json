@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05e4zna08",
+  "name": "Centrum Badań Molekularnych i Makromolekularnych Polskiej Akademii Nauk",
+  "alternateName": [
+    "CBMiM PAN",
+    "Centre of Molecular and Macromolecular Studies"
+  ],
+  "url": "https://www.cbmm.lodz.pl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3093133/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3093133/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423930.f",
+      "url": "https://identifiers.org/grid:grid.423930.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012289383X",
+      "url": "https://isni.org/isni/000000012289383X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020372",
+      "url": "https://doi.org/10.13039/501100020372"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CBMiM PAN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dr6c206",
+      "name": "Polish Academy of Sciences"
+    }
+  ]
+}

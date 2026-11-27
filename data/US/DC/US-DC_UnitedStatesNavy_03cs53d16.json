@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03cs53d16",
+  "name": "United States Navy",
+  "alternateName": [
+    "U.S. Navy"
+  ],
+  "url": "https://www.navy.mil",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "1775",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121555249",
+      "url": "https://isni.org/isni/0000000121555249"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11220",
+      "url": "https://www.wikidata.org/wiki/Q11220"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009896",
+      "url": "https://doi.org/10.13039/100009896"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ar0mv07",
+      "name": "United States Department of the Navy"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04rm24644",
+      "name": "Naval Aerospace Medical Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gsy1c54",
+      "name": "Naval Aerospace Medical Research Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02c37bg49",
+      "name": "Naval History and Heritage Command"
+    }
+  ]
+}

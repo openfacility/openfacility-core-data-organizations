@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05tqx4s13",
+  "name": "RIKEN Nishina Center",
+  "alternateName": [
+    "RIKEN Nishina Center for Accelerator-Based Science",
+    "国立研究開発法人理化学研究所仁科加速器科学研究センター"
+  ],
+  "url": "http://www.nishina.riken.jp/index_e.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1907300/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1907300/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.474691.9",
+      "url": "https://identifiers.org/grid:grid.474691.9"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01sjwvz98",
+      "name": "RIKEN"
+    }
+  ]
+}

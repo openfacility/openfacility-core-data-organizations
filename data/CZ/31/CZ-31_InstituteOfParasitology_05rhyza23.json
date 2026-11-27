@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05rhyza23",
+  "name": "Institute of Parasitology",
+  "alternateName": [
+    "Parazitologický ústav"
+  ],
+  "url": "http://www.paru.cas.cz/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3077916/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3077916/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.448361.c",
+      "url": "https://identifiers.org/grid:grid.448361.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010963",
+      "url": "https://doi.org/10.13039/501100010963"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053avzc18",
+      "name": "Czech Academy of Sciences"
+    }
+  ]
+}

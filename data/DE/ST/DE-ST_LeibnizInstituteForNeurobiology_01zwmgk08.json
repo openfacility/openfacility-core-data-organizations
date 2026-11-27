@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01zwmgk08",
+  "name": "Leibniz Institute for Neurobiology",
+  "alternateName": [
+    "LIN",
+    "Zentrum für Lern- und Gedächtnisforschung",
+    "Leibniz-Institut für Neurobiologie"
+  ],
+  "url": "https://www.lin-magdeburg.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2874545/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2874545/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418723.b",
+      "url": "https://identifiers.org/grid:grid.418723.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121096265",
+      "url": "https://isni.org/isni/0000000121096265"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1813753",
+      "url": "https://www.wikidata.org/wiki/Q1813753"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LIN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n6r0e97",
+      "name": "Leibniz Association"
+    }
+  ]
+}

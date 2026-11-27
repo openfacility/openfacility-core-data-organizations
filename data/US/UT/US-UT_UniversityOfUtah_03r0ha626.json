@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03r0ha626",
+  "name": "University of Utah",
+  "alternateName": [
+    "UU",
+    "University of Deseret",
+    "Universidad de Utah"
+  ],
+  "url": "https://www.utah.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5780993/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5780993/"
+      }
+    }
+  ],
+  "foundingDate": "1850",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.223827.e",
+      "url": "https://identifiers.org/grid:grid.223827.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121930096",
+      "url": "https://isni.org/isni/0000000121930096"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q168515",
+      "url": "https://www.wikidata.org/wiki/Q168515"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007747",
+      "url": "https://doi.org/10.13039/100007747"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02mv6r745",
+      "name": "Utah System of Higher Education"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0028hgc48",
+      "name": "Utah Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001zwgm84",
+      "name": "NSF CI Compass"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0424mzx13",
+      "name": "NSF-Simons AI Institute for Cosmic Origins"
+    }
+  ]
+}

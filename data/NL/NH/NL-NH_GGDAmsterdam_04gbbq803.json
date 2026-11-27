@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gbbq803",
+  "name": "GGD Amsterdam",
+  "alternateName": [
+    "Geneeskundige en Gezondheidsdienst Amsterdam",
+    "Public Health Service of Amsterdam"
+  ],
+  "url": "https://www.ggd.amsterdam.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759794/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2759794/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.512910.e",
+      "url": "https://identifiers.org/grid:grid.512910.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094189094",
+      "url": "https://isni.org/isni/0000000094189094"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006xsx833",
+      "name": "Geneeskundige en Gezondheidsdienst"
+    }
+  ]
+}

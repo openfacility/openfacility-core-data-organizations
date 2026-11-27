@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kgj4539",
+  "name": "TRIUMF",
+  "alternateName": [
+    "TRI University Meson Facility"
+  ],
+  "url": "https://www.triumf.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6173331/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6173331/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.232474.4",
+      "url": "https://identifiers.org/grid:grid.232474.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107059791",
+      "url": "https://isni.org/isni/0000000107059791"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1412284",
+      "url": "https://www.wikidata.org/wiki/Q1412284"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012419",
+      "url": "https://doi.org/10.13039/100012419"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0275ye937",
+  "name": "Centre Hospitalier Universitaire de Nîmes",
+  "alternateName": [
+    "CHU de Nîmes"
+  ],
+  "url": "https://www.chu-nimes.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990363/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2990363/"
+      }
+    }
+  ],
+  "foundingDate": "1901",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411165.6",
+      "url": "https://identifiers.org/grid:grid.411165.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405938241",
+      "url": "https://isni.org/isni/0000000405938241"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30253905",
+      "url": "https://www.wikidata.org/wiki/Q30253905"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022656",
+      "url": "https://doi.org/10.13039/501100022656"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05frk8994",
+      "name": "Initial MAnagement and prevention of acute orGan failures IN critically ill patiEnts"
+    }
+  ]
+}

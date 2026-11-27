@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0030f2a11",
+  "name": "Universitätsklinikum Erlangen",
+  "alternateName": [
+    "Erlangen University Hospital",
+    "Universitaetsklinikum Erlangen",
+    "University Hospital of Erlangen",
+    "University Hospital Erlangen"
+  ],
+  "url": "https://www.uk-erlangen.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2929567/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2929567/"
+      }
+    }
+  ],
+  "foundingDate": "1815",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411668.c",
+      "url": "https://identifiers.org/grid:grid.411668.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099356525",
+      "url": "https://isni.org/isni/0000000099356525"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1544159",
+      "url": "https://www.wikidata.org/wiki/Q1544159"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018935",
+      "url": "https://doi.org/10.13039/501100018935"
+    }
+  ]
+}

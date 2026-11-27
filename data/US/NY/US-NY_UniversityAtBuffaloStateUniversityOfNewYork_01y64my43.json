@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01y64my43",
+  "name": "University at Buffalo, State University of New York",
+  "alternateName": [
+    "UB",
+    "SUNY Buffalo",
+    "University at Buffalo",
+    "University of Buffalo",
+    "Universidad de Búfalo",
+    "Université d'État de new york à buffalo"
+  ],
+  "url": "https://www.buffalo.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5110629/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5107129/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5107129/"
+      }
+    }
+  ],
+  "foundingDate": "1846",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.273335.3",
+      "url": "https://identifiers.org/grid:grid.273335.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369887",
+      "url": "https://isni.org/isni/0000000419369887"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q681025",
+      "url": "https://www.wikidata.org/wiki/Q681025"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008209",
+      "url": "https://doi.org/10.13039/100008209"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q1z8k08",
+      "name": "State University of New York"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01v6d0b34",
+      "name": "Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support"
+    }
+  ]
+}

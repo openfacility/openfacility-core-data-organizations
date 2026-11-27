@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03d8em588",
+  "name": "General Research Institute for Nonferrous Metals (China)",
+  "alternateName": [
+    "GRINM",
+    "Beijing General Research Institute of Nonferrous Metals",
+    "General Research Institute for Nonferrous Metals",
+    "北京有色金属研究总院"
+  ],
+  "url": "https://www.grinm.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.459522.d",
+      "url": "https://identifiers.org/grid:grid.459522.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094919421",
+      "url": "https://isni.org/isni/0000000094919421"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30260407",
+      "url": "https://www.wikidata.org/wiki/Q30260407"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011484",
+      "url": "https://doi.org/10.13039/501100011484"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GRINM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/031g3zk62",
+      "name": "State Key Laboratory of Advanced Materials for Smart Sensing"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fxf4247",
+      "name": "State Key Laboratory of Nonferrous Metals and Processes"
+    }
+  ]
+}

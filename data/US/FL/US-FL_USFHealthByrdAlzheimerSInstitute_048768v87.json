@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048768v87",
+  "name": "USF Health Byrd Alzheimer's Institute",
+  "url": "http://health.usf.edu/byrd/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4174757/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4174757/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.488684.e",
+      "url": "https://identifiers.org/grid:grid.488684.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000046085581X",
+      "url": "https://isni.org/isni/000000046085581X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6266042",
+      "url": "https://www.wikidata.org/wiki/Q6266042"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011275",
+      "url": "https://doi.org/10.13039/100011275"
+    }
+  ]
+}

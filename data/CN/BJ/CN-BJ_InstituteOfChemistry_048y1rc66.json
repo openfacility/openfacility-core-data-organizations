@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048y1rc66",
+  "name": "Institute of Chemistry",
+  "alternateName": [
+    "ICCAS",
+    "中国科学院化学研究所"
+  ],
+  "url": "http://english.ic.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418929.f",
+      "url": "https://identifiers.org/grid:grid.418929.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405963295",
+      "url": "https://isni.org/isni/0000000405963295"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10874020",
+      "url": "https://www.wikidata.org/wiki/Q10874020"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011179",
+      "url": "https://doi.org/10.13039/501100011179"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICCAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vy7se14",
+      "name": "State Key Laboratory of Polymer Physics and Chemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03mw4pt79",
+      "name": "State Key Laboratory for Structural Chemistry of Unstable and Stable Species"
+    }
+  ]
+}

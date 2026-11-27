@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kjjhe36",
+  "name": "Tokyo Women's Medical University",
+  "alternateName": [
+    "TWMU",
+    "Tokyo Women's Medical School",
+    "東京女子医科大学"
+  ],
+  "url": "https://www.twmu.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1900",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410818.4",
+      "url": "https://identifiers.org/grid:grid.410818.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107206587",
+      "url": "https://isni.org/isni/0000000107206587"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11524729",
+      "url": "https://www.wikidata.org/wiki/Q11524729"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010391",
+      "url": "https://doi.org/10.13039/501100010391"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TWMU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00d1bv297",
+      "name": "Institute of Laboratory Animals, Tokyo Women's Medical University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02efba254",
+      "name": "Institute of Advanced Biomedical Engineering and Science, Tokyo Women's Medical University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01j0yfc40",
+      "name": "Institute for Comprehensive Medical Sciences, Tokyo Women's Medical University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05nk5jc45",
+      "name": "Medical AI Center, Tokyo Women's Medical University"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/052g8jq94",
+  "name": "Universitat Autònoma de Barcelona",
+  "alternateName": [
+    "UAB",
+    "Autonomous University of Barcelona",
+    "Bartzelonako Unibertsitate Autonomoa",
+    "Universidad Autónoma de Barcelona",
+    "Universidade Autónoma de Barcelona"
+  ],
+  "url": "https://www.uab.cat",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3109402/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3109402/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7080.f",
+      "url": "https://identifiers.org/grid:grid.7080.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122960625",
+      "url": "https://isni.org/isni/0000000122960625"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q43452",
+      "url": "https://www.wikidata.org/wiki/Q43452"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011104",
+      "url": "https://doi.org/10.13039/501100011104"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAB"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tz2h245",
+      "name": "Center for Research in Agricultural Genomics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00k1qja49",
+      "name": "Institut Català de Nanociència i Nanotecnologia"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xw5ev35",
+      "name": "ORFEO-CINQA Research Network"
+    }
+  ]
+}

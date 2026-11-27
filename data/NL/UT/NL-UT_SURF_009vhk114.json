@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/009vhk114",
+  "name": "SURF",
+  "url": "https://www.surf.nl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745912/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2745912/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425959.6",
+      "url": "https://identifiers.org/grid:grid.425959.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406216574",
+      "url": "https://isni.org/isni/0000000406216574"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rbjv475",
+      "name": "Netherlands eScience Center"
+    }
+  ]
+}

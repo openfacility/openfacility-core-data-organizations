@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/024thra40",
+  "name": "Helmholtz Institute Mainz",
+  "alternateName": [
+    "HIM",
+    "Helmholtz-Institut Mainz"
+  ],
+  "url": "https://hi-mainz.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2874225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2874225/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461898.a",
+      "url": "https://identifiers.org/grid:grid.461898.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HIM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02k8cbn47",
+      "name": "GSI Helmholtz Centre for Heavy Ion Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023b0x485",
+      "name": "Johannes Gutenberg University Mainz"
+    }
+  ]
+}

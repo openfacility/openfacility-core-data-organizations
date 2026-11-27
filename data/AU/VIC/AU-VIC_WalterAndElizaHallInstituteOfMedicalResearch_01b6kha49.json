@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01b6kha49",
+  "name": "Walter and Eliza Hall Institute of Medical Research",
+  "alternateName": [
+    "WEHI",
+    "Walter and Eliza Hall Institute"
+  ],
+  "url": "https://www.wehi.edu.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2158177/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2158177/"
+      }
+    }
+  ],
+  "foundingDate": "1915",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1042.7",
+      "url": "https://identifiers.org/grid:grid.1042.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404324889",
+      "url": "https://isni.org/isni/0000000404324889"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7966487",
+      "url": "https://www.wikidata.org/wiki/Q7966487"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020731",
+      "url": "https://doi.org/10.13039/501100020731"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WEHI"
+    }
+  ]
+}

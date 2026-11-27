@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0424h4e32",
+  "name": "Institute of Atmospheric Physics",
+  "alternateName": [
+    "IAP",
+    "Institute of Meteorology of Academia Sinica",
+    "中国科学院大气物理研究所"
+  ],
+  "url": "http://english.iap.cas.cn/au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1928",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424023.3",
+      "url": "https://identifiers.org/grid:grid.424023.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406444737",
+      "url": "https://isni.org/isni/0000000406444737"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10874026",
+      "url": "https://www.wikidata.org/wiki/Q10874026"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011177",
+      "url": "https://doi.org/10.13039/501100011177"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IAP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053w5yj73",
+      "name": "State Key Laboratory of Numerical Modeling for Atmospheric Sciences and Geophysical Fluid Dynamics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04maje407",
+      "name": "State Key Laboratory of Atmospheric Boundary Layer Physics and Atmospheric Chemistry"
+    }
+  ]
+}

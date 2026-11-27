@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/059ne2r23",
+  "name": "Fraunhofer Research Institution for Additive Manufacturing Technologies IAPT",
+  "alternateName": [
+    "IAPT",
+    "Fraunhofer IAPT",
+    "Fraunhofer Research Institution for Additive Manufacturing Technologies",
+    "Fraunhofer-Einrichtung für Additive Produktionstechnologien",
+    "Fraunhofer-Einrichtung für Additive Produktionstechnologien IAPT"
+  ],
+  "url": "https://www.iapt.fraunhofer.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2911298/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2911298/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.506239.b",
+      "url": "https://identifiers.org/grid:grid.506239.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474704190",
+      "url": "https://isni.org/isni/0000000474704190"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q77075682",
+      "url": "https://www.wikidata.org/wiki/Q77075682"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IAPT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hkkdn48",
+      "name": "Fraunhofer-Gesellschaft"
+    }
+  ]
+}

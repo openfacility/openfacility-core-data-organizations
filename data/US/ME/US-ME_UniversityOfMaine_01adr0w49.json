@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01adr0w49",
+  "name": "University of Maine",
+  "alternateName": [
+    "UMaine"
+  ],
+  "url": "http://umaine.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4974313/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4974313/"
+      }
+    }
+  ],
+  "foundingDate": "1865",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21106.34",
+      "url": "https://identifiers.org/grid:grid.21106.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121820794",
+      "url": "https://isni.org/isni/0000000121820794"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1307345",
+      "url": "https://www.wikidata.org/wiki/Q1307345"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011130",
+      "url": "https://doi.org/10.13039/100011130"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050qj5m48",
+      "name": "University of Maine System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04g3ykc66",
+      "name": "Maine Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03q3mt530",
+      "name": "Maine Agricultural and Forest Experiment Station"
+    }
+  ]
+}

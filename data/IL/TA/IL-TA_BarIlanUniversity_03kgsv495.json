@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kgsv495",
+  "name": "Bar-Ilan University",
+  "alternateName": [
+    "BIU",
+    "جامعة بار إيلان"
+  ],
+  "url": "http://www1.biu.ac.il/indexE.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293788/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/293788/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.22098.31",
+      "url": "https://identifiers.org/grid:grid.22098.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370503",
+      "url": "https://isni.org/isni/0000000419370503"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1124657",
+      "url": "https://www.wikidata.org/wiki/Q1124657"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002744",
+      "url": "https://doi.org/10.13039/501100002744"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BIU"
+    }
+  ]
+}

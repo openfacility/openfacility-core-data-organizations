@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01zt9a375",
+  "name": "Chosun University",
+  "alternateName": [
+    "조선대학교"
+  ],
+  "url": "http://eng.chosun.ac.kr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1841811/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1841811/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.254187.d",
+      "url": "https://identifiers.org/grid:grid.254187.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094758840",
+      "url": "https://isni.org/isni/0000000094758840"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q56143",
+      "url": "https://www.wikidata.org/wiki/Q56143"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002457",
+      "url": "https://doi.org/10.13039/501100002457"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01p78w079",
+      "name": "Chosun University Dental Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0131gn249",
+      "name": "Chosun University Hospital"
+    }
+  ]
+}

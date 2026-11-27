@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04k031t90",
+  "name": "École Nationale Vétérinaire d'Alfort",
+  "alternateName": [
+    "ENVA",
+    "National Veterinary School of Alfort"
+  ],
+  "url": "https://www.vet-alfort.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2996568/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2996568/"
+      }
+    }
+  ],
+  "foundingDate": "1765",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428547.8",
+      "url": "https://identifiers.org/grid:grid.428547.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121693027",
+      "url": "https://isni.org/isni/0000000121693027"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q273600",
+      "url": "https://www.wikidata.org/wiki/Q273600"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ENVA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ggc9x40",
+      "name": "Université Paris-Est Créteil"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0268ecp52",
+      "name": "Paris-Est Sup"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05mfwtg94",
+      "name": "Biologie de la Reproduction, Environnement, Epigénétique et Développement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027364b18",
+      "name": "Bipar"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03q7r5x87",
+      "name": "Laboratoire de Biologie, Bioingéniérie et Bioimagerie ostéoarticulaire"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001rmv394",
+      "name": "Biomécanique et Pathologie Locomotrice du Cheval"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0318tzh81",
+      "name": "Virologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01htygx54",
+      "name": "DYNAMYC MYCOLOGY"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qe59j94",
+      "name": "Institut Mondor de Recherche Biomédicale"
+    }
+  ]
+}

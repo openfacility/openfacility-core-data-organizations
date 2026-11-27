@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/012zmcc30",
+  "name": "Laboratory for the Bioengineering of Tissues",
+  "alternateName": [
+    "BIOTIS",
+    "Bioingenierie Tissulaire et Cellulaire",
+    "Bioingénierie tissulaire",
+    "Bioingénierie tissulaire Tissue Bio-Engeneering",
+    "Laboratoire Bioingénierie tissulaire",
+    "U 1026",
+    "U1026",
+    "UMR 1026",
+    "UMR1026"
+  ],
+  "url": "https://www.biotis-bordeaux.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3031582/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3031582/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51782588",
+      "url": "https://www.wikidata.org/wiki/Q51782588"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BIOTIS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057qpr032",
+      "name": "Université de Bordeaux"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04vdmbk59",
+  "name": "Universidad Pedagógica y Tecnológica de Colombia",
+  "alternateName": [
+    "UPTC",
+    "Pedagogical and Technological University of Colombia"
+  ],
+  "url": "https://www.uptc.edu.co/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3666608/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3666608/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.442071.4",
+      "url": "https://identifiers.org/grid:grid.442071.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121164870",
+      "url": "https://isni.org/isni/0000000121164870"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3067794",
+      "url": "https://www.wikidata.org/wiki/Q3067794"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019347",
+      "url": "https://doi.org/10.13039/100019347"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPTC"
+    }
+  ]
+}

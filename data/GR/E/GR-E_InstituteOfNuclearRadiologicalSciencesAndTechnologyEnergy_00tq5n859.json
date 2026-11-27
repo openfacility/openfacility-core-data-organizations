@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00tq5n859",
+  "name": "Institute of Nuclear & Radiological Sciences and Technology, Energy & Safety",
+  "alternateName": [
+    "INRASTES",
+    "Ινστιτούτο Πυρηνικών & Ραδιολογικών Επιστημών & Τεχνολογίας, Ενέργειας & Ασφάλειας"
+  ],
+  "url": "https://inrastes.demokritos.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6692232/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6692232/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INRASTES"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038jp4m40",
+      "name": "National Centre of Scientific Research \"Demokritos\""
+    }
+  ]
+}

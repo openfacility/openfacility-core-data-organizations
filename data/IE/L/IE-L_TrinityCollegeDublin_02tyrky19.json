@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02tyrky19",
+  "name": "Trinity College Dublin",
+  "alternateName": [
+    "TCD",
+    "College of the Holy and Undivided Trinity of Queen Elizabeth near Dublin",
+    "Coláiste na Tríonóide",
+    "University of Dublin",
+    "Coláiste na Tríonóide Baile Átha Cliath"
+  ],
+  "url": "https://www.tcd.ie/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2964574/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2964574/"
+      }
+    }
+  ],
+  "foundingDate": "1592",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8217.c",
+      "url": "https://identifiers.org/grid:grid.8217.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369705",
+      "url": "https://isni.org/isni/0000000419369705"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q258464",
+      "url": "https://www.wikidata.org/wiki/Q258464"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001637",
+      "url": "https://doi.org/10.13039/501100001637"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TCD"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01c4rxk68",
+      "name": "Advanced Materials and BioEngineering Research"
+    }
+  ]
+}

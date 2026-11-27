@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/028gzjv13",
+  "name": "Kaiser Permanente Center for Health Research",
+  "url": "https://research.kpchr.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5746545/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5746545/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414876.8",
+      "url": "https://identifiers.org/grid:grid.414876.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404559821",
+      "url": "https://isni.org/isni/0000000404559821"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00t60zh31",
+      "name": "Kaiser Permanente"
+    }
+  ]
+}

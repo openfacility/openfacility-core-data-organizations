@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016z2bp30",
+  "name": "National Jewish Health",
+  "alternateName": [
+    "National Jewish Medical and Research Center"
+  ],
+  "url": "http://www.nationaljewish.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5419384/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5419384/"
+      }
+    }
+  ],
+  "foundingDate": "1899",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.240341.0",
+      "url": "https://identifiers.org/grid:grid.240341.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403960728",
+      "url": "https://isni.org/isni/0000000403960728"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6973875",
+      "url": "https://www.wikidata.org/wiki/Q6973875"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012308",
+      "url": "https://doi.org/10.13039/100012308"
+    }
+  ]
+}

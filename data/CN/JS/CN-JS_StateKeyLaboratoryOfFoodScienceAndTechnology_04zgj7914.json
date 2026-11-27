@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04zgj7914",
+  "name": "State Key Laboratory of Food Science and Technology",
+  "alternateName": [
+    "SKLF",
+    "食品科学与技术国家重点实验室"
+  ],
+  "url": "http://sklf.jiangnan.edu.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790923/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790923/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509509.0",
+      "url": "https://identifiers.org/grid:grid.509509.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000476996596",
+      "url": "https://isni.org/isni/0000000476996596"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011231",
+      "url": "https://doi.org/10.13039/501100011231"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SKLF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04mkzax54",
+      "name": "Jiangnan University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/042v6xz23",
+      "name": "Nanchang University"
+    }
+  ]
+}

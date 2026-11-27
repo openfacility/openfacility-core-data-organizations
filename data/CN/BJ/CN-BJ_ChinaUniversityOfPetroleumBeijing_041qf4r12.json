@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041qf4r12",
+  "name": "China University of Petroleum, Beijing",
+  "alternateName": [
+    "CUP",
+    "China University of Petroleum (Beijing)",
+    "Zhōngguó Shíyóu Dàxué",
+    "中国石油大学"
+  ],
+  "url": "https://www.cup.edu.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411519.9",
+      "url": "https://identifiers.org/grid:grid.411519.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406445174",
+      "url": "https://isni.org/isni/0000000406445174"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15899144",
+      "url": "https://www.wikidata.org/wiki/Q15899144"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002862",
+      "url": "https://doi.org/10.13039/501100002862"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CUP"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006rwj939",
+      "name": "State Key Laboratory of Heavy Oil"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cvv0r95",
+      "name": "State Key Laboratory of Oil and Gas Resources and Exploration"
+    }
+  ]
+}

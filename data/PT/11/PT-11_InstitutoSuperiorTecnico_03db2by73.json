@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03db2by73",
+  "name": "Instituto Superior Técnico",
+  "alternateName": [
+    "IST",
+    "Técnico, Técnico Lisboa"
+  ],
+  "url": "https://tecnico.ulisboa.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2267057/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2267057/"
+      }
+    }
+  ],
+  "foundingDate": "1911",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417941114",
+      "url": "https://isni.org/isni/0000000417941114"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1636837",
+      "url": "https://www.wikidata.org/wiki/Q1636837"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IST"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01c27hj86",
+      "name": "University of Lisbon"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jf9jv39",
+      "name": "Centro de Recursos Naturais e Ambiente"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00c9yng40",
+      "name": "Centro de Estudos de Gestão"
+    }
+  ]
+}

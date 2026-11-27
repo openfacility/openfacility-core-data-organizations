@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/011hc8f90",
+  "name": "DEVCOM Army Research Laboratory",
+  "alternateName": [
+    "ARL",
+    "U.S. Army DEVCOM Army Research Laboratory",
+    "U.S. Army Research Laboratory",
+    "United States Army DEVCOM Army Research Laboratory",
+    "United States Army Research Laboratory"
+  ],
+  "url": "https://arl.devcom.army.mil",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4346991/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4346991/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420282.e",
+      "url": "https://identifiers.org/grid:grid.420282.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012151958X",
+      "url": "https://isni.org/isni/000000012151958X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7889516",
+      "url": "https://www.wikidata.org/wiki/Q7889516"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006754",
+      "url": "https://doi.org/10.13039/100006754"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ARL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rdkx920",
+      "name": "United States Army Combat Capabilities Development Command"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05epdh915",
+      "name": "United States Army Research Office"
+    }
+  ]
+}

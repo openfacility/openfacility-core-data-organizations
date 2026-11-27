@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02r5scg33",
+  "name": "Intel (Ireland)",
+  "url": "http://www.intel.ie/content/www/ie/en/homepage.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2962974/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2962974/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420265.7",
+      "url": "https://identifiers.org/grid:grid.420265.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097784956",
+      "url": "https://isni.org/isni/0000000097784956"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16997084",
+      "url": "https://www.wikidata.org/wiki/Q16997084"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ek73717",
+      "name": "Intel (United States)"
+    }
+  ]
+}

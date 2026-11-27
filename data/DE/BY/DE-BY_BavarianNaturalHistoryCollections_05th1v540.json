@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05th1v540",
+  "name": "Bavarian Natural History Collections",
+  "alternateName": [
+    "SNSB",
+    "State Natural History Collections in Bavaria",
+    "Staatliche Naturwissenschaftliche Sammlungen Bayerns"
+  ],
+  "url": "https://snsb.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "foundingDate": "1827",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452781.d",
+      "url": "https://identifiers.org/grid:grid.452781.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122036205",
+      "url": "https://isni.org/isni/0000000122036205"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2324459",
+      "url": "https://www.wikidata.org/wiki/Q2324459"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SNSB"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04rekk491",
+      "name": "Bavarian State Collection of Zoology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05mgwem27",
+      "name": "Botanische Staatssammlung München"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01rwx7470",
+  "name": "Aichi Gakuin University",
+  "alternateName": [
+    "Aichi Gakuin Daigaku",
+    "愛知学院大学"
+  ],
+  "url": "http://www.agu.ac.jp/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856057/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1856057/"
+      }
+    }
+  ],
+  "foundingDate": "1876",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411253.0",
+      "url": "https://identifiers.org/grid:grid.411253.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121899594",
+      "url": "https://isni.org/isni/0000000121899594"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4696570",
+      "url": "https://www.wikidata.org/wiki/Q4696570"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017764",
+      "url": "https://doi.org/10.13039/100017764"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00d8hnb52",
+      "name": "Junior College, Aichi Gakuin University"
+    }
+  ]
+}

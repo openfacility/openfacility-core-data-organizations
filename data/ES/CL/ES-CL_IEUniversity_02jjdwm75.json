@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jjdwm75",
+  "name": "IE University",
+  "alternateName": [
+    "Universidad Instituto de Empresa",
+    "IE Universidad"
+  ],
+  "url": "https://www.ie.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3109256/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3109256/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.45343.35",
+      "url": "https://identifiers.org/grid:grid.45343.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417828840",
+      "url": "https://isni.org/isni/0000000417828840"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q283501",
+      "url": "https://www.wikidata.org/wiki/Q283501"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00c5kmy11",
+      "name": "Fundación IE"
+    }
+  ]
+}

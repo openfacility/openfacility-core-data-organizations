@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05t1h8f27",
+  "name": "University of Huddersfield",
+  "alternateName": [
+    "Huddersfield University"
+  ],
+  "url": "https://www.hud.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2646458/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2646458/"
+      }
+    }
+  ],
+  "foundingDate": "1825",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15751.37",
+      "url": "https://identifiers.org/grid:grid.15751.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107196059",
+      "url": "https://isni.org/isni/0000000107196059"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3056815",
+      "url": "https://www.wikidata.org/wiki/Q3056815"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010028",
+      "url": "https://doi.org/10.13039/100010028"
+    }
+  ]
+}

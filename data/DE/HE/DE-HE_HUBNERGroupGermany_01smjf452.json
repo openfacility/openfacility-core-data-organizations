@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01smjf452",
+  "name": "HÜBNER Group (Germany)",
+  "alternateName": [
+    "HÜBNER",
+    "HÜBNER Company",
+    "HÜBNER GmbH",
+    "HÜBNER GmbH & Co. KG",
+    "HÜBNER Group",
+    "Hübner-Gruppe"
+  ],
+  "url": "https://www.hubner-group.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2892518/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2892518/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000493396189",
+      "url": "https://isni.org/isni/0000000493396189"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1652068",
+      "url": "https://www.wikidata.org/wiki/Q1652068"
+    }
+  ]
+}

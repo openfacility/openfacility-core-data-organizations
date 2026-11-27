@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02dnn6q67",
+  "name": "Linkou Chang Gung Memorial Hospital",
+  "alternateName": [
+    "CGMH",
+    "CGMH Linkou",
+    "Chang Gung Hospital",
+    "Chang Gung Memorial Hospital",
+    "林口長庚紀念醫院"
+  ],
+  "url": "https://www.cgmh.org.tw/eng/about/system/4",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6696918/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6696918/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454211.7",
+      "url": "https://identifiers.org/grid:grid.454211.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041756999X",
+      "url": "https://isni.org/isni/000000041756999X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30297120",
+      "url": "https://www.wikidata.org/wiki/Q30297120"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005795",
+      "url": "https://doi.org/10.13039/501100005795"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CGMH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02verss31",
+      "name": "Chang Gung Memorial Hospital"
+    }
+  ]
+}

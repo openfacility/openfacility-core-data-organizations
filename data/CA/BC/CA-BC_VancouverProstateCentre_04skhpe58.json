@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04skhpe58",
+  "name": "Vancouver Prostate Centre",
+  "alternateName": [
+    "VPC"
+  ],
+  "url": "https://www.prostatecentre.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6173331/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6173331/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7914239",
+      "url": "https://www.wikidata.org/wiki/Q7914239"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VPC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0422ksx61",
+      "name": "Prostate Centre’s Translational Research Initiative for Accelerated Discovery and Development"
+    }
+  ]
+}

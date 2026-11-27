@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04wf30j82",
+  "name": "QuTech",
+  "url": "https://qutech.nl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2757345/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2757345/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.499331.5",
+      "url": "https://identifiers.org/grid:grid.499331.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q54957302",
+      "url": "https://www.wikidata.org/wiki/Q54957302"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02e2c7k09",
+      "name": "Delft University of Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bnjb948",
+      "name": "Netherlands Organisation for Applied Scientific Research"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01qt3dj82",
+  "name": "Institute of Immunology and Physiology",
+  "alternateName": [
+    "Federal State Institute of Immunology and Physiology, Ural Branch of the Russian Academy of Sciences",
+    "Institut Immunologii i Fiziologii",
+    "Институт иммунологии и физиологии Уральского отделения РАН"
+  ],
+  "url": "http://www.iip.uran.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1486209/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1486209/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473278.d",
+      "url": "https://identifiers.org/grid:grid.473278.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403973094",
+      "url": "https://isni.org/isni/0000000403973094"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0218eta95",
+      "name": "Department of Physiological Sciences"
+    }
+  ]
+}

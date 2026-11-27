@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/025e3ct30",
+  "name": "Istituto Nazionale di Fisica Nucleare, Laboratori Nazionali di Legnaro",
+  "alternateName": [
+    "INFN-LNL",
+    "LNL",
+    "INFN Laboratori Nazionali di Legnaro",
+    "INFN National Laboratories of Legnaro",
+    "Laboratori Nazionali di Legnaro",
+    "Legnaro National Laboratories",
+    "National Institute for Nuclear Physics, National Laboratories of Legnaro",
+    "National Laboratories of Legnaro",
+    "National Institute for Nuclear Physics, Legnaro National Laboratories"
+  ],
+  "url": "https://www.lnl.infn.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3174920/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3174920/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466875.e",
+      "url": "https://identifiers.org/grid:grid.466875.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417575572",
+      "url": "https://isni.org/isni/0000000417575572"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q18628429",
+      "url": "https://www.wikidata.org/wiki/Q18628429"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INFN-LNL"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LNL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005ta0471",
+      "name": "Istituto Nazionale di Fisica Nucleare"
+    }
+  ]
+}

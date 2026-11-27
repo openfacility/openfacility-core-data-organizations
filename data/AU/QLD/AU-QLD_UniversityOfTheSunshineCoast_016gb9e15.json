@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016gb9e15",
+  "name": "University of the Sunshine Coast",
+  "alternateName": [
+    "UniSC",
+    "USC"
+  ],
+  "url": "https://www.unisc.edu.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/10630449/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/10630449/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1034.6",
+      "url": "https://identifiers.org/grid:grid.1034.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000115553415",
+      "url": "https://isni.org/isni/0000000115553415"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1423677",
+      "url": "https://www.wikidata.org/wiki/Q1423677"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001796",
+      "url": "https://doi.org/10.13039/501100001796"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UniSC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/044ynwa12",
+      "name": "Centre for Bioinnovation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03p33ws28",
+      "name": "Tropical Forests and People Research Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01trsef52",
+      "name": "Australian Centre for Pacific Islands Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hvqdq87",
+      "name": "Forest Industries Research Centre"
+    }
+  ]
+}

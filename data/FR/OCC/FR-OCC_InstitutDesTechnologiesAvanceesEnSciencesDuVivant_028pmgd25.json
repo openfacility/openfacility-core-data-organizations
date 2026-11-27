@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/028pmgd25",
+  "name": "Institut des Technologies Avancées en sciences du Vivant",
+  "alternateName": [
+    "ITAV",
+    "Institute for Advanced Technology in life science"
+  ],
+  "url": "http://www.itav.fr/en/#itav",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2972315/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2972315/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.493857.4",
+      "url": "https://identifiers.org/grid:grid.493857.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ITAV"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/042t83k43",
+      "name": "Délégation Midi Pyrénées"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02v6kpv12",
+      "name": "Université Toulouse III - Paul Sabatier"
+    }
+  ]
+}

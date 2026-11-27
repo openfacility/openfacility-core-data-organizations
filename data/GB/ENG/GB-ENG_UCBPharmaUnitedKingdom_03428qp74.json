@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03428qp74",
+  "name": "UCB Pharma (United Kingdom)",
+  "alternateName": [
+    "Union chimique belge"
+  ],
+  "url": "http://www.ucbpharma.co.uk/home",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2637627/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2637627/"
+      }
+    }
+  ],
+  "foundingDate": "1928",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418727.f",
+      "url": "https://identifiers.org/grid:grid.418727.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459033819",
+      "url": "https://isni.org/isni/0000000459033819"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29123916",
+      "url": "https://www.wikidata.org/wiki/Q29123916"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015661",
+      "url": "https://doi.org/10.13039/100015661"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n029866",
+      "name": "UCB Pharma (Belgium)"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01x441g73",
+  "name": "Centrale Lille Institut",
+  "alternateName": [
+    "CLI",
+    "Centrale Lille",
+    "EC-Lille",
+    "École Centrale de Lille"
+  ],
+  "url": "https://centralelille.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6543862/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6543862/"
+      }
+    }
+  ],
+  "foundingDate": "1854",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462145.0",
+      "url": "https://identifiers.org/grid:grid.462145.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122034461",
+      "url": "https://isni.org/isni/0000000122034461"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q273461",
+      "url": "https://www.wikidata.org/wiki/Q273461"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CLI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0186z1m53",
+      "name": "Laboratoire d'Électrotechnique et d'Électronique de Puissance de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02w8awt17",
+      "name": "Laboratoire de Mécanique des Fluides de Lille - Kampé de Fériet"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vrqzz54",
+      "name": "Unité de Catalyse et Chimie du Solide"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vrs3189",
+      "name": "Centre de Recherche en Informatique, Signal et Automatique de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04f5rw142",
+      "name": "Laboratoire de Mécanique, Multiphysique, Multiéchelle"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041yg4h55",
+      "name": "École Nationale Supérieure de Chimie de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02q4res37",
+      "name": "Institut d'Electronique, de Microélectronique et de Nanotechnologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03q99v794",
+      "name": "Unité Matériaux et Transformations"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048k52v18",
+      "name": "Institut Michel-Eugène Chevreul"
+    }
+  ]
+}

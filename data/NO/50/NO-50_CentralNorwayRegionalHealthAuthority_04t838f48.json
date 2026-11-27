@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04t838f48",
+  "name": "Central Norway Regional Health Authority",
+  "alternateName": [
+    "Helse Midt-Norge"
+  ],
+  "url": "http://www.helse-midt.no/EN/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6951004/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6951004/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.453770.2",
+      "url": "https://identifiers.org/grid:grid.453770.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404678898",
+      "url": "https://isni.org/isni/0000000404678898"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5061531",
+      "url": "https://www.wikidata.org/wiki/Q5061531"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004590",
+      "url": "https://doi.org/10.13039/501100004590"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05czzgv88",
+      "name": "Namsos Hospital"
+    }
+  ]
+}

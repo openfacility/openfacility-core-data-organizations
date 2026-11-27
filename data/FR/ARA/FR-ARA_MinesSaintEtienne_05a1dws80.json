@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05a1dws80",
+  "name": "Mines Saint-Étienne",
+  "alternateName": [
+    "ENSMSE",
+    "École des Mines de Saint-Étienne",
+    "École Nationale Supérieure des Mines de Saint-Étienne"
+  ],
+  "url": "https://www.mines-stetienne.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2980291/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2980291/"
+      }
+    }
+  ],
+  "foundingDate": "1816",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424462.2",
+      "url": "https://identifiers.org/grid:grid.424462.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121847997",
+      "url": "https://isni.org/isni/0000000121847997"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3578252",
+      "url": "https://www.wikidata.org/wiki/Q3578252"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ENSMSE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rk35k63",
+      "name": "Université de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/025vp2923",
+      "name": "Institut Mines-Télécom"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0256r1e04",
+      "name": "Environnement, ville, société"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01prxdf57",
+      "name": "Georges Friedel Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00t3fpp34",
+      "name": "Laboratoire d'Informatique, de Modélisation et d'Optimisation des Systèmes"
+    }
+  ]
+}

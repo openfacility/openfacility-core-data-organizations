@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05jg9pj51",
+  "name": "Plant Industry",
+  "url": "https://csiropedia.csiro.au/plant-industry-1929/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2172517/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2172517/"
+      }
+    }
+  ],
+  "foundingDate": "1927",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417667.5",
+      "url": "https://identifiers.org/grid:grid.417667.5"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qn8fb07",
+      "name": "Commonwealth Scientific and Industrial Research Organisation"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03fqqe674",
+  "name": "Davao Oriental State University",
+  "alternateName": [
+    "DOSCST",
+    "Davao Oriental State College of Science and Technology"
+  ],
+  "url": "https://www.dorsu.edu.ph",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1700360/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1700360/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.468759.1",
+      "url": "https://identifiers.org/grid:grid.468759.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405667453",
+      "url": "https://isni.org/isni/0000000405667453"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5228153",
+      "url": "https://www.wikidata.org/wiki/Q5228153"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DOSCST"
+    }
+  ]
+}

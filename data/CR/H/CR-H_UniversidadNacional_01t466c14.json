@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01t466c14",
+  "name": "Universidad Nacional",
+  "alternateName": [
+    "UNA",
+    "Universidad Nacional de Costa Rica",
+    "Universidad Nacional, Costa Rica",
+    "National University of Costa Rica"
+  ],
+  "url": "https://www.una.ac.cr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3623486/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3623486/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10729.3d",
+      "url": "https://identifiers.org/grid:grid.10729.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121663813",
+      "url": "https://isni.org/isni/0000000121663813"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q31867",
+      "url": "https://www.wikidata.org/wiki/Q31867"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100018951",
+      "url": "https://doi.org/10.13039/100018951"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNA"
+    }
+  ]
+}

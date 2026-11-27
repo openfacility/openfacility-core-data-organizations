@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/030ffke25",
+  "name": "Guangdong University of Petrochemical Technology",
+  "alternateName": [
+    "广东石油化工学院"
+  ],
+  "url": "http://www.gdupt.edu.cn/eng/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1801180/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1801180/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.459577.d",
+      "url": "https://identifiers.org/grid:grid.459577.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417576559",
+      "url": "https://isni.org/isni/0000000417576559"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008963",
+      "url": "https://doi.org/10.13039/100008963"
+    }
+  ]
+}

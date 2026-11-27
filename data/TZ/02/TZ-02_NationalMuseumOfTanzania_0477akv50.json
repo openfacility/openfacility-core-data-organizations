@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0477akv50",
+  "name": "National Museum of Tanzania",
+  "alternateName": [
+    "NMT",
+    "Makumbusho ya Taifa",
+    "Makumbusho ya Taifa la Tanzania"
+  ],
+  "url": "https://www.nmt.go.tz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/160263/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/160263/"
+      }
+    }
+  ],
+  "foundingDate": "1938",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012297981X",
+      "url": "https://isni.org/isni/000000012297981X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1960827",
+      "url": "https://www.wikidata.org/wiki/Q1960827"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NMT"
+    }
+  ]
+}

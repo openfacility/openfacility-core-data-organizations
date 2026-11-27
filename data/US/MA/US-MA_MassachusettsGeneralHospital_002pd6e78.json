@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/002pd6e78",
+  "name": "Massachusetts General Hospital",
+  "alternateName": [
+    "MGH",
+    "Mass General",
+    "Hospital General de Massachusetts"
+  ],
+  "url": "http://www.massgeneral.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4930956/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4930956/"
+      }
+    }
+  ],
+  "foundingDate": "1811",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.32224.35",
+      "url": "https://identifiers.org/grid:grid.32224.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403869924",
+      "url": "https://isni.org/isni/0000000403869924"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q126412",
+      "url": "https://www.wikidata.org/wiki/Q126412"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100005294",
+      "url": "https://doi.org/10.13039/100005294"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MGH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04py2rh25",
+      "name": "Mass General Brigham"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/032q5ym94",
+      "name": "Athinoula A. Martinos Center for Biomedical Imaging"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kvhs631",
+      "name": "Benson-Henry Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zxw0v05",
+      "name": "Center for Pain and the Brain"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05r3dyn47",
+      "name": "Center for Systems Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004y4rj95",
+      "name": "Gordon Center for Medical Imaging"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005m2at17",
+      "name": "Harvard Affiliated Emergency Medicine Residency"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053r20n13",
+      "name": "Ragon Institute of MGH, MIT and Harvard"
+    }
+  ]
+}

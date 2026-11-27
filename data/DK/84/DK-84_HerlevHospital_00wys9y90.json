@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wys9y90",
+  "name": "Herlev Hospital",
+  "alternateName": [
+    "Amtssygehuset i Herlev"
+  ],
+  "url": "https://www.herlevhospital.dk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2620431/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2620431/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411900.d",
+      "url": "https://identifiers.org/grid:grid.411900.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406468325",
+      "url": "https://isni.org/isni/0000000406468325"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3375948",
+      "url": "https://www.wikidata.org/wiki/Q3375948"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003491",
+      "url": "https://doi.org/10.13039/501100003491"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bpbnx46",
+      "name": "Copenhagen University Hospital"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0344x6030",
+  "name": "Institute of Experimental Medicine",
+  "alternateName": [
+    "FSBSI \"IEM\"",
+    "Federal State Budgetary Scientific Institution \"Institute of Experimental Medicine\"",
+    "Federal State Scientific Institution \"Research Institute of Experimental Medicine\" of the Northwest Branch of the Russian Academy of Medical Sciences",
+    "Федеральное государственное бюджетное научное учреждение Институт экспериментальной медицины"
+  ],
+  "url": "https://iemspb.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "1890",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465311.4",
+      "url": "https://identifiers.org/grid:grid.465311.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404828489",
+      "url": "https://isni.org/isni/0000000404828489"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FSBSI \"IEM\""
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/019zcmj26",
+      "name": "Department of Medical Sciences"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/042pgcv68",
+  "name": "China Academy of Chinese Medical Sciences",
+  "alternateName": [
+    "CACMS",
+    "中国中医科学院"
+  ],
+  "url": "http://www.cacms.ac.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410318.f",
+      "url": "https://identifiers.org/grid:grid.410318.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406323409",
+      "url": "https://isni.org/isni/0000000406323409"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005892",
+      "url": "https://doi.org/10.13039/501100005892"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CACMS"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038z7hb11",
+      "name": "Institute of Laboratory Animal Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052nj8f19",
+      "name": "Institute of Medicinal Plant Development"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02szepc22",
+      "name": "Suzhou Institute of Systems Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00bh09c15",
+      "name": "Guang'anmen Hospital Jinan Hospital, China Academy of Chinese Medical Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kf82e36",
+      "name": "Institute of Basic Theory for Chinese Medicine"
+    }
+  ]
+}

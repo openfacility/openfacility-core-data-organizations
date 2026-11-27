@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01fjw1d15",
+  "name": "Radiation and Nuclear Safety Authority",
+  "alternateName": [
+    "STUK",
+    "Strålsäkerhetscentralen",
+    "Säteilyturvakeskus"
+  ],
+  "url": "http://www.stuk.fi/web/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/658225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/658225/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15935.3b",
+      "url": "https://identifiers.org/grid:grid.15935.3b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011534674X",
+      "url": "https://isni.org/isni/000000011534674X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2753932",
+      "url": "https://www.wikidata.org/wiki/Q2753932"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "STUK"
+    }
+  ]
+}

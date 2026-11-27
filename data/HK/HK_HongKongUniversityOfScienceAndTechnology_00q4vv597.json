@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00q4vv597",
+  "name": "Hong Kong University of Science and Technology",
+  "alternateName": [
+    "HKUST",
+    "香港科技大學"
+  ],
+  "url": "https://hkust.edu.hk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1819729/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1819729/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.24515.37",
+      "url": "https://identifiers.org/grid:grid.24515.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419371450",
+      "url": "https://isni.org/isni/0000000419371450"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1333303",
+      "url": "https://www.wikidata.org/wiki/Q1333303"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005950",
+      "url": "https://doi.org/10.13039/501100005950"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HKUST"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0373ev724",
+      "name": "Chinese National Engineering Research Center for Control and Treatment of Heavy Metal Pollution"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gwsx029",
+      "name": "Guangdong-Hongkong-Macau Joint Laboratory of Collaborative Innovation for Environmental Quality"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05cvbj479",
+      "name": "Guangzhou HKUST Fok Ying Tung Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00sz56h79",
+      "name": "HKUST Shenzhen Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qfke340",
+      "name": "Institute of Molecular Functional Materials"
+    }
+  ]
+}

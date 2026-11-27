@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02crff812",
+  "name": "University of Zurich",
+  "alternateName": [
+    "UZH",
+    "Università di Zurigo",
+    "Universität Zürich",
+    "Université de Zurich"
+  ],
+  "url": "https://uzh.ch/de.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657896/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2657896/"
+      }
+    }
+  ],
+  "foundingDate": "1833",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7400.3",
+      "url": "https://identifiers.org/grid:grid.7400.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370650",
+      "url": "https://isni.org/isni/0000000419370650"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q206702",
+      "url": "https://www.wikidata.org/wiki/Q206702"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006447",
+      "url": "https://doi.org/10.13039/501100006447"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UZH"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00baskk38",
+      "name": "Institute for Biomedical Engineering"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021p56f43",
+      "name": "Laboratory for Social and Neural Systems Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04pazve79",
+      "name": "Wyss Zurich Translational Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0431s8639",
+      "name": "AgroVet-Strickhof"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04a7xee56",
+      "name": "Institute of Neuroinformatics"
+    }
+  ]
+}

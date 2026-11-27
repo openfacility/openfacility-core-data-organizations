@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00jsjm362",
+  "name": "University of Abou Bekr Belkaïd",
+  "alternateName": [
+    "جامعة أبي بكر بلقايد"
+  ],
+  "url": "https://www.univ-tlemcen.dz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2475687/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2475687/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12319.38",
+      "url": "https://identifiers.org/grid:grid.12319.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403701320",
+      "url": "https://isni.org/isni/0000000403701320"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551363",
+      "url": "https://www.wikidata.org/wiki/Q3551363"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015679",
+      "url": "https://doi.org/10.13039/501100015679"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qe65e37",
+      "name": "Pan African University Institute of Water and Energy Science"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/059n54003",
+  "name": "École nationale supérieure de techniques avancées Bretagne",
+  "alternateName": [
+    "ENSIETA",
+    "ENSTA Bretagne",
+    "National Institute of Advanced Technologies of Brittany"
+  ],
+  "url": "http://www.ensta-bretagne.eu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3030300/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3030300/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462182.b",
+      "url": "https://identifiers.org/grid:grid.462182.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122878728",
+      "url": "https://isni.org/isni/0000000122878728"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3578240",
+      "url": "https://www.wikidata.org/wiki/Q3578240"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0309cs235",
+      "name": "École Nationale Supérieure de Techniques Avancées"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05k9wmt43",
+      "name": "Formation et apprentissages professionnels"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03011gg73",
+      "name": "Institut de Recherche Dupuy de Lôme"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0266kfd37",
+      "name": "Laboratoire des Sciences et Techniques de l’Information de la Communication et de la Connaissance"
+    }
+  ]
+}

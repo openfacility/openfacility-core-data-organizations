@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04q95ej23",
+  "name": "Quantum Science Center",
+  "url": "https://qscience.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4662170/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4662170/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.512115.3",
+      "url": "https://identifiers.org/grid:grid.512115.3"
+    }
+  ]
+}

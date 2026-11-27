@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0064kty71",
+  "name": "Sun Yat-sen University",
+  "alternateName": [
+    "中山大学"
+  ],
+  "url": "https://www.sysu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809858/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1809858/"
+      }
+    }
+  ],
+  "foundingDate": "1924",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12981.33",
+      "url": "https://identifiers.org/grid:grid.12981.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012360039X",
+      "url": "https://isni.org/isni/000000012360039X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q178972",
+      "url": "https://www.wikidata.org/wiki/Q178972"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002402",
+      "url": "https://doi.org/10.13039/501100002402"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04dn2ax39",
+      "name": "State Key Laboratory of Oncology in South China"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003mfbe21",
+      "name": "State Key Laboratory of Ophthalmology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010fszt18",
+      "name": "State Key Laboratory of Optoelectronic Materials and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bs5br94",
+      "name": "State Key Laboratory of Pest Control and Resource Utilization"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02z2yec16",
+      "name": "Zhongshan Ophthalmic Center, Sun Yat-sen University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/042999n30",
+      "name": "National Supercomputer Center in Guangzhou"
+    }
+  ]
+}

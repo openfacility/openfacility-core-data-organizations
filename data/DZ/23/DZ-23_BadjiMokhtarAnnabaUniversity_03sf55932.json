@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03sf55932",
+  "name": "Badji Mokhtar-Annaba University",
+  "alternateName": [
+    "UBMA",
+    "Annaba University",
+    "Badji Mokhtar University",
+    "Université Badji Mokhtar-Annaba",
+    "جامعة باجي مختار-عنابة"
+  ],
+  "url": "https://www.univ-annaba.dz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2506999/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2506999/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440473.0",
+      "url": "https://identifiers.org/grid:grid.440473.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404101298",
+      "url": "https://isni.org/isni/0000000404101298"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4118237",
+      "url": "https://www.wikidata.org/wiki/Q4118237"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UBMA"
+    }
+  ]
+}

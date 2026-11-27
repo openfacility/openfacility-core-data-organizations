@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03vzbgh69",
+  "name": "University Medical Center Freiburg",
+  "alternateName": [
+    "Freiburg University Hospital",
+    "Freiburg University Medical Center",
+    "Universitaetsklinikum Freiburg",
+    "University Hospital Freiburg",
+    "University Medical Centre Freiburg",
+    "Universitätsklinikum Freiburg"
+  ],
+  "url": "https://www.uniklinik-freiburg.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2925177/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2925177/"
+      }
+    }
+  ],
+  "foundingDate": "1457",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7708.8",
+      "url": "https://identifiers.org/grid:grid.7708.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094287911",
+      "url": "https://isni.org/isni/0000000094287911"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q127773",
+      "url": "https://www.wikidata.org/wiki/Q127773"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00a0bqh48",
+      "name": "Klinik für Frauenheilkunde"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cba0s60",
+      "name": "Klinik für Neuropädiatrie und Muskelerkrankungen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02w6m7e50",
+      "name": "Universitäts-Herzzentrum Freiburg-Bad Krozingen"
+    }
+  ]
+}

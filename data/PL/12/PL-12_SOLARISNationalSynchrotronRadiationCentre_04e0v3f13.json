@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04e0v3f13",
+  "name": "SOLARIS National Synchrotron Radiation Centre",
+  "alternateName": [
+    "SOLARIS",
+    "National Synchrotron Radiation Centre SOLARIS",
+    "Narodowe Centrum Promieniowania Synchrotronowego SOLARIS"
+  ],
+  "url": "https://synchrotron.uj.edu.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3094802/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3094802/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16605140",
+      "url": "https://www.wikidata.org/wiki/Q16605140"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SOLARIS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03bqmcz70",
+      "name": "Jagiellonian University"
+    }
+  ]
+}

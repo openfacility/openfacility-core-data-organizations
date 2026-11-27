@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02b5d8509",
+  "name": "Natural Environment Research Council",
+  "alternateName": [
+    "NERC"
+  ],
+  "url": "https://www.ukri.org/councils/nerc/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2636389/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2636389/"
+      }
+    }
+  ],
+  "foundingDate": "1965",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8682.4",
+      "url": "https://identifiers.org/grid:grid.8682.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094781573",
+      "url": "https://isni.org/isni/0000000094781573"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4272261",
+      "url": "https://www.wikidata.org/wiki/Q4272261"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000270",
+      "url": "https://doi.org/10.13039/501100000270"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NERC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001aqnf71",
+      "name": "UK Research and Innovation"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rhff309",
+      "name": "British Antarctic Survey"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04a7gbp98",
+      "name": "British Geological Survey"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03102fn17",
+      "name": "British Oceanographic Data Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047d2d387",
+      "name": "Centre for the Observation and Modelling of Earthquakes, Volcanoes and Tectonics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xw4m193",
+      "name": "Environmental Information Data Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01wwwe276",
+      "name": "National Centre for Atmospheric Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0375jbm11",
+      "name": "National Centre for Earth Observation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036g3b009",
+      "name": "NERC Environmental Omics Facility"
+    }
+  ]
+}

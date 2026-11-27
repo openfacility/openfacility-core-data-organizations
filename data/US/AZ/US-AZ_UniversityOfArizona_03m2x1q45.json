@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03m2x1q45",
+  "name": "University of Arizona",
+  "alternateName": [
+    "UA",
+    "Universidad de Arizona"
+  ],
+  "url": "http://www.arizona.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5318313/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5308655/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5318313/"
+      }
+    }
+  ],
+  "foundingDate": "1885",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.134563.6",
+      "url": "https://identifiers.org/grid:grid.134563.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012168186X",
+      "url": "https://isni.org/isni/000000012168186X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q503419",
+      "url": "https://www.wikidata.org/wiki/Q503419"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019981",
+      "url": "https://doi.org/10.13039/100019981"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0054f1w39",
+      "name": "Arizona's Public Universities"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054zw2979",
+      "name": "Arizona Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053sq3902",
+      "name": "Arizona Experiment Station"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023drta67",
+      "name": "BIO5 Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02drhvq25",
+      "name": "University of Arizona College of Medicine- Phoenix"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0302kbs89",
+      "name": "Interdisciplinary and Global Environmental Studies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00msg2n84",
+      "name": "Lowell Institute for Mineral Resources"
+    }
+  ]
+}

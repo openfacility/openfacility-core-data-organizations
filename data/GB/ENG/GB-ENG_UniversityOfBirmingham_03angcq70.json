@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03angcq70",
+  "name": "University of Birmingham",
+  "alternateName": [
+    "Birmingham University",
+    "Prifysgol Birmingham"
+  ],
+  "url": "http://www.birmingham.ac.uk/index.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2655603/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2655603/"
+      }
+    }
+  ],
+  "foundingDate": "1900",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6572.6",
+      "url": "https://identifiers.org/grid:grid.6572.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367486",
+      "url": "https://isni.org/isni/0000000419367486"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q223429",
+      "url": "https://www.wikidata.org/wiki/Q223429"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000855",
+      "url": "https://doi.org/10.13039/501100000855"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qxptw71",
+      "name": "Cancer Research UK Clinical Trials Unit"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05a9avq33",
+      "name": "Centre for Printing History and Culture"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05c24ew78",
+      "name": "Walsall College"
+    }
+  ]
+}

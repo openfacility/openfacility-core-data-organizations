@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01d2xqw69",
+  "name": "Technologiezentrum Halbleitermaterialien",
+  "alternateName": [
+    "THM",
+    "Fraunhofer THM",
+    "Fraunhofer Technology Center for Semiconductor Materials"
+  ],
+  "url": "http://www.thm.fraunhofer.de/de?set_language=de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2925192/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2925192/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.506228.b",
+      "url": "https://identifiers.org/grid:grid.506228.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q77075626",
+      "url": "https://www.wikidata.org/wiki/Q77075626"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "THM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04q5rka56",
+      "name": "Fraunhofer Institute for Integrated Systems and Device Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kfzvh91",
+      "name": "Fraunhofer Institute for Solar Energy Systems"
+    }
+  ]
+}

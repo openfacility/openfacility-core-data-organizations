@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02x2gk324",
+  "name": "Abbott (Germany)",
+  "alternateName": [
+    "Abbott Laboratories",
+    "Abbott Deutschland"
+  ],
+  "url": "http://www.abbott.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2809346/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2809346/"
+      }
+    }
+  ],
+  "foundingDate": "1888",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472830.a",
+      "url": "https://identifiers.org/grid:grid.472830.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405356583",
+      "url": "https://isni.org/isni/0000000405356583"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28974642",
+      "url": "https://www.wikidata.org/wiki/Q28974642"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0052svj16",
+      "name": "Abbott (United States)"
+    }
+  ]
+}

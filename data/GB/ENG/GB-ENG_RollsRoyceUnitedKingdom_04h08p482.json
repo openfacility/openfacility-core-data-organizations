@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04h08p482",
+  "name": "Rolls-Royce (United Kingdom)",
+  "alternateName": [
+    "Rolls-Royce"
+  ],
+  "url": "https://www.rolls-royce.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "1904",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1121.3",
+      "url": "https://identifiers.org/grid:grid.1121.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403961069",
+      "url": "https://isni.org/isni/0000000403961069"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q243278",
+      "url": "https://www.wikidata.org/wiki/Q243278"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000767",
+      "url": "https://doi.org/10.13039/501100000767"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x3p5p96",
+      "name": "Rolls-Royce (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jeza980",
+      "name": "Rolls-Royce (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018a0bk66",
+      "name": "Rolls-Royce (Norway)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/055ef6019",
+      "name": "Rolls-Royce (Sweden)"
+    }
+  ]
+}

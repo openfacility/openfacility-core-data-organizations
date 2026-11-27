@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/010jn4k46",
+  "name": "Frantsevich Institute for Problems in Materials Science",
+  "alternateName": [
+    "IPMS",
+    "IPMS NASU",
+    "Institut for Problems of Material Sciences NAS of Ukraine",
+    "Institute for Problems in Materials Science",
+    "Інституту проблем матеріалознавства ім. І.М. Францевича"
+  ],
+  "url": "http://www.materials.kiev.ua/vo/indexVO(e).html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/703448/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/703448/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425103.1",
+      "url": "https://identifiers.org/grid:grid.425103.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404517381",
+      "url": "https://isni.org/isni/0000000404517381"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPMS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPMS NASU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00je4t102",
+      "name": "National Academy of Sciences of Ukraine"
+    }
+  ]
+}

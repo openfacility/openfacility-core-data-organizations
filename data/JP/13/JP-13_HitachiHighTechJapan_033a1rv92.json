@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/033a1rv92",
+  "name": "Hitachi High-Tech (Japan)",
+  "alternateName": [
+    "Hitachi High-Tech",
+    "日立ハイテクノロジーズ"
+  ],
+  "url": "https://www.hitachi-hightech.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417559134",
+      "url": "https://isni.org/isni/0000000417559134"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11510002",
+      "url": "https://www.wikidata.org/wiki/Q11510002"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031117",
+      "url": "https://doi.org/10.13039/100031117"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02exqgm79",
+      "name": "Hitachi (Japan)"
+    }
+  ]
+}

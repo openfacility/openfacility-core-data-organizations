@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03cv31q28",
+  "name": "Centre d'Etudes Supérieures de la Renaissance",
+  "alternateName": [
+    "CESR",
+    "UMR 7323",
+    "UMR7323"
+  ],
+  "url": "http://www.cesr.cnrs.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2972191/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2972191/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463834.e",
+      "url": "https://identifiers.org/grid:grid.463834.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121966515",
+      "url": "https://isni.org/isni/0000000121966515"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CESR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02wwzvj46",
+      "name": "Université de Tours"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04b0z7q78",
+      "name": "Institut des Sciences Humaines et Sociales"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017rnyz40",
+      "name": "Ministère de la Culture"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

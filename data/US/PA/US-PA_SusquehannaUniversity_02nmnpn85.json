@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02nmnpn85",
+  "name": "Susquehanna University",
+  "alternateName": [
+    "Université de Susquehanna"
+  ],
+  "url": "http://www.susqu.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5211411/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5211411/"
+      }
+    }
+  ],
+  "foundingDate": "1858",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.264414.1",
+      "url": "https://identifiers.org/grid:grid.264414.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123222253",
+      "url": "https://isni.org/isni/0000000123222253"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7649352",
+      "url": "https://www.wikidata.org/wiki/Q7649352"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016501",
+      "url": "https://doi.org/10.13039/100016501"
+    }
+  ]
+}

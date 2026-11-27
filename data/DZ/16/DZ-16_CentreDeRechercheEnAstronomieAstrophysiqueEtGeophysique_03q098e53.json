@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03q098e53",
+  "name": "Centre de Recherche en Astronomie Astrophysique et Géophysique",
+  "alternateName": [
+    "CRAAG",
+    "observatoire astronomique"
+  ],
+  "url": "http://www.craag.dz/pesentation.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2507480/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2507480/"
+      }
+    }
+  ],
+  "foundingDate": "1890",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463182.a",
+      "url": "https://identifiers.org/grid:grid.463182.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404754774",
+      "url": "https://isni.org/isni/0000000404754774"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CRAAG"
+    }
+  ]
+}

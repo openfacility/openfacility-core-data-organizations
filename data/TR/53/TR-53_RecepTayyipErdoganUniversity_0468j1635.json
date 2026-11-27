@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0468j1635",
+  "name": "Recep Tayyip Erdoğan University",
+  "alternateName": [
+    "RTEU",
+    "Rize University",
+    "University of Recep Tayyip Erdoğan",
+    "Recep Tayyip Erdoğan Üniversitesi"
+  ],
+  "url": "https://erdogan.edu.tr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/740483/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/740483/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412216.2",
+      "url": "https://identifiers.org/grid:grid.412216.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403864162",
+      "url": "https://isni.org/isni/0000000403864162"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4276748",
+      "url": "https://www.wikidata.org/wiki/Q4276748"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005322",
+      "url": "https://doi.org/10.13039/501100005322"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RTEU"
+    }
+  ]
+}

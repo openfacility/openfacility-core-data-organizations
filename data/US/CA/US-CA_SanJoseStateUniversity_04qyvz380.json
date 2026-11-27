@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04qyvz380",
+  "name": "San Jose State University",
+  "alternateName": [
+    "SJSU",
+    "San Jose State",
+    "Universidad Estatal de San José",
+    "Université d'État de san josé"
+  ],
+  "url": "https://sjsu.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5392171/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5392171/"
+      }
+    }
+  ],
+  "foundingDate": "1857",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.186587.5",
+      "url": "https://identifiers.org/grid:grid.186587.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107223678",
+      "url": "https://isni.org/isni/0000000107223678"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q498526",
+      "url": "https://www.wikidata.org/wiki/Q498526"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016181",
+      "url": "https://doi.org/10.13039/100016181"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SJSU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020qm1538",
+      "name": "California State University System"
+    }
+  ]
+}

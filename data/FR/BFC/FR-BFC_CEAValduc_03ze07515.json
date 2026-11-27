@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ze07515",
+  "name": "CEA Valduc",
+  "alternateName": [
+    "Valduc",
+    "Valduc Centre for Nuclear Studies"
+  ],
+  "url": "https://www-dam.cea.fr/valduc/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3012652/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3012652/"
+      }
+    }
+  ],
+  "foundingDate": "1957",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457345.4",
+      "url": "https://identifiers.org/grid:grid.457345.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406480308",
+      "url": "https://isni.org/isni/0000000406480308"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3553525",
+      "url": "https://www.wikidata.org/wiki/Q3553525"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00kn4eb29",
+      "name": "CEA DAM Île-de-France"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01d5pah27",
+      "name": "Direction des Applications Militaires"
+    }
+  ]
+}

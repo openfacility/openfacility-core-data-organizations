@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01qpw1b93",
+  "name": "Wroclaw Medical University",
+  "alternateName": [
+    "Universitas Medicus Vratislaviensis",
+    "Uniwersytet Medyczny im Piastów Śląskich we Wrocławiu",
+    "Uniwersytet Medyczny we Wrocławiu",
+    "Wrocław Medical University",
+    "Uniwersytet Medyczny im. Piastów Śląskich we Wrocławiu"
+  ],
+  "url": "https://www.umw.edu.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3081368/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3081368/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4495.c",
+      "url": "https://identifiers.org/grid:grid.4495.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011090049X",
+      "url": "https://isni.org/isni/000000011090049X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1916589",
+      "url": "https://www.wikidata.org/wiki/Q1916589"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009687",
+      "url": "https://doi.org/10.13039/501100009687"
+    }
+  ]
+}

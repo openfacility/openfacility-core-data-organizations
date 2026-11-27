@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/021e5j056",
+  "name": "Kuwait University",
+  "alternateName": [
+    "KU",
+    "Kuniv",
+    "جامعة الكويت"
+  ],
+  "url": "https://ku.edu.kw",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/285787/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/285787/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411196.a",
+      "url": "https://identifiers.org/grid:grid.411196.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000112403921",
+      "url": "https://isni.org/isni/0000000112403921"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3273657",
+      "url": "https://www.wikidata.org/wiki/Q3273657"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004482",
+      "url": "https://doi.org/10.13039/501100004482"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KU"
+    }
+  ]
+}

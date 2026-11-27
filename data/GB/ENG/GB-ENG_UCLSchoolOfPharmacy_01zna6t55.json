@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01zna6t55",
+  "name": "UCL School of Pharmacy",
+  "alternateName": [
+    "The School of Pharmacy, University of London"
+  ],
+  "url": "https://www.ucl.ac.uk/life-sciences/pharmacy",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "1842",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jx3x895",
+      "name": "University College London"
+    }
+  ]
+}

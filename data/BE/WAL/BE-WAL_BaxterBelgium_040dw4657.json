@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040dw4657",
+  "name": "Baxter (Belgium)",
+  "url": "http://www.baxter.be/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2792567/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2792567/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.488298.7",
+      "url": "https://identifiers.org/grid:grid.488298.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406451769",
+      "url": "https://isni.org/isni/0000000406451769"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02d6ew870",
+      "name": "Baxter (United States)"
+    }
+  ]
+}

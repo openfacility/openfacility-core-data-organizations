@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00c3ta789",
+  "name": "Histoire Naturelle des Humanités Préhistoriques",
+  "alternateName": [
+    "HNHP",
+    "Histoire Naturelle de l’Homme Préhistorique",
+    "UMR 7194",
+    "UMR7194"
+  ],
+  "url": "https://hnhp.mnhn.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503218.d",
+      "url": "https://identifiers.org/grid:grid.503218.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403831918",
+      "url": "https://isni.org/isni/0000000403831918"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51782970",
+      "url": "https://www.wikidata.org/wiki/Q51782970"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HNHP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q76b368",
+      "name": "CNRS Écologie & Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wkt5x30",
+      "name": "Muséum national d'Histoire naturelle"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03am2jy38",
+      "name": "Université de Perpignan"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

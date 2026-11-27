@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mghma93",
+  "name": "Heriot-Watt University",
+  "url": "https://www.hw.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2650225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2650225/"
+      }
+    }
+  ],
+  "foundingDate": "1821",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9531.e",
+      "url": "https://identifiers.org/grid:grid.9531.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106567444",
+      "url": "https://isni.org/isni/0000000106567444"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1610024",
+      "url": "https://www.wikidata.org/wiki/Q1610024"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009767",
+      "url": "https://doi.org/10.13039/100009767"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ab8zv57",
+      "name": "International Centre for Mathematical Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02tsqtg57",
+      "name": "Maxwell Institute for Mathematical Sciences"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01fcjzv38",
+  "name": "Laboratory for Atmospheric and Space Physics",
+  "alternateName": [
+    "LASP",
+    "Upper Air Laboratory"
+  ],
+  "url": "http://lasp.colorado.edu/home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5574991/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5574991/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.498048.9",
+      "url": "https://identifiers.org/grid:grid.498048.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6467281",
+      "url": "https://www.wikidata.org/wiki/Q6467281"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LASP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ttsq026",
+      "name": "University of Colorado Boulder"
+    }
+  ]
+}

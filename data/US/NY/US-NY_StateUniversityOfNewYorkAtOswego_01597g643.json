@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01597g643",
+  "name": "State University of New York at Oswego",
+  "alternateName": [
+    "SUNY Oswego",
+    "Universidad Estatal de Nueva York en Oswego"
+  ],
+  "url": "https://ww1.oswego.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5130081/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5130081/"
+      }
+    }
+  ],
+  "foundingDate": "1861",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.264273.6",
+      "url": "https://identifiers.org/grid:grid.264273.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000008999307X",
+      "url": "https://isni.org/isni/000000008999307X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7603627",
+      "url": "https://www.wikidata.org/wiki/Q7603627"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010967",
+      "url": "https://doi.org/10.13039/100010967"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q1z8k08",
+      "name": "State University of New York"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ak7b142",
+      "name": "Rice Creek Field Station"
+    }
+  ]
+}

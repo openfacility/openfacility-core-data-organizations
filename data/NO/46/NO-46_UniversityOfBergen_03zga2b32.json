@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03zga2b32",
+  "name": "University of Bergen",
+  "alternateName": [
+    "UiB",
+    "Bergenin Yliopisto",
+    "Universitas Bergensis",
+    "Universitetet i Bergen"
+  ],
+  "url": "https://www4.uib.no/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3161732/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3161732/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7914.b",
+      "url": "https://identifiers.org/grid:grid.7914.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367443",
+      "url": "https://isni.org/isni/0000000419367443"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q204457",
+      "url": "https://www.wikidata.org/wiki/Q204457"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005036",
+      "url": "https://doi.org/10.13039/501100005036"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UiB"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kmggt55",
+      "name": "Simula UiB"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04jthgw29",
+      "name": "Center for Digital Narrative"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/011n96f14",
+      "name": "Bjerknes Centre for Climate Research"
+    }
+  ]
+}

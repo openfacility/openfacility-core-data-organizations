@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01c9rqr26",
+  "name": "VA Tennessee Valley Healthcare System",
+  "alternateName": [
+    "TVHS"
+  ],
+  "url": "http://www.tennesseevalley.va.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4644585/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4644585/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452900.a",
+      "url": "https://identifiers.org/grid:grid.452900.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404204633",
+      "url": "https://isni.org/isni/0000000404204633"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TVHS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/025yjfh46",
+      "name": "VA MidSouth Healthcare Network"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028rr8292",
+      "name": "Alvin C. York VA Medical Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/024xyyq03",
+      "name": "Nashville VA Medical Center"
+    }
+  ]
+}

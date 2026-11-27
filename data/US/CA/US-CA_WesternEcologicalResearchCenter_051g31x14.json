@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/051g31x14",
+  "name": "Western Ecological Research Center",
+  "alternateName": [
+    "WERC",
+    "US Geological Survey Western Ecological Research Center",
+    "USGS Western Ecological Research Center",
+    "Western Ecological Research Center, U.S. Geological Survey"
+  ],
+  "url": "https://www.usgs.gov/centers/werc",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5389489/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5389489/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097679857",
+      "url": "https://isni.org/isni/0000000097679857"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q114733538",
+      "url": "https://www.wikidata.org/wiki/Q114733538"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019105",
+      "url": "https://doi.org/10.13039/100019105"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WERC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035a68863",
+      "name": "United States Geological Survey"
+    }
+  ]
+}

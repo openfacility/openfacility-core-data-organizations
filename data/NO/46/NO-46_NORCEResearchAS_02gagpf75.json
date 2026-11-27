@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02gagpf75",
+  "name": "NORCE Research AS",
+  "alternateName": [
+    "NORCE",
+    "NORCE Norwegian Research Centre",
+    "NORCE Norwegian Research Centre AS",
+    "Norwegian Research Centre"
+  ],
+  "url": "https://www.norceresearch.no",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3161732/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3161732/"
+      }
+    }
+  ],
+  "foundingDate": "2017",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509009.5",
+      "url": "https://identifiers.org/grid:grid.509009.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q56407219",
+      "url": "https://www.wikidata.org/wiki/Q56407219"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NORCE"
+    }
+  ]
+}

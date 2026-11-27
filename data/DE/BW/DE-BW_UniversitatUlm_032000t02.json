@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/032000t02",
+  "name": "Universität Ulm",
+  "alternateName": [
+    "University of Ulm",
+    "Ulm University"
+  ],
+  "url": "https://www.uni-ulm.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2820256/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2820256/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6582.9",
+      "url": "https://identifiers.org/grid:grid.6582.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369748",
+      "url": "https://isni.org/isni/0000000419369748"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q835662",
+      "url": "https://www.wikidata.org/wiki/Q835662"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008977",
+      "url": "https://doi.org/10.13039/501100008977"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01z25am55",
+      "name": "Center for Integrated Quantum Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04s7shc55",
+      "name": "Forschungsinstitut für Anwendungsorientierte Wissensverarbeitung"
+    }
+  ]
+}

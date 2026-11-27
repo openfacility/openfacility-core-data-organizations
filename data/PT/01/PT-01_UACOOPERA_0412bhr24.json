@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0412bhr24",
+  "name": "UACOOPERA",
+  "alternateName": [
+    "Universidade de Aveiro UACOOPERA"
+  ],
+  "url": "https://www.ua.pt/pt/uacoopera",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2742611/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2742611/"
+      }
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00nt41z93",
+      "name": "University of Aveiro"
+    }
+  ]
+}

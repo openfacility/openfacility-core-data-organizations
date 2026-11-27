@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/050113w36",
+  "name": "SRM Institute of Science and Technology",
+  "alternateName": [
+    "Sri Ramaswamy Memorial University",
+    "திரு. இராமசாமி நினைவுப் பல்கலைக்கழகம்"
+  ],
+  "url": "https://www.srmist.edu.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264527/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1264527/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412742.6",
+      "url": "https://identifiers.org/grid:grid.412742.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406355080",
+      "url": "https://isni.org/isni/0000000406355080"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7392844",
+      "url": "https://www.wikidata.org/wiki/Q7392844"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037skf023",
+      "name": "SRM University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bd1sf38",
+      "name": "SRM Dental College"
+    }
+  ]
+}

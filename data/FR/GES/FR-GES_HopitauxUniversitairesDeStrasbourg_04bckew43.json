@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04bckew43",
+  "name": "Hôpitaux Universitaires de Strasbourg",
+  "alternateName": [
+    "HUS",
+    "University Hospital of Strasbourg"
+  ],
+  "url": "https://www.chru-strasbourg.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2973783/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2973783/"
+      }
+    }
+  ],
+  "foundingDate": "1119",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412220.7",
+      "url": "https://identifiers.org/grid:grid.412220.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012177138X",
+      "url": "https://isni.org/isni/000000012177138X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HUS"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05fkq4848",
+      "name": "Hôpital Civil, Strasbourg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04e1w6923",
+      "name": "Hôpital d'Hautepierre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03zsnyg10",
+      "name": "Centre d’Investigation Clinique des Hôpitaux Universitaires de Strasbourg"
+    }
+  ]
+}

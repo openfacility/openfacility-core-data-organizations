@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00hn7w693",
+  "name": "Southwest Jiaotong University",
+  "alternateName": [
+    "SWJTU",
+    "Xīnán Jiāotōng Dàxué",
+    "西南交通大学"
+  ],
+  "url": "https://swjtu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1815286/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1815286/"
+      }
+    }
+  ],
+  "foundingDate": "1896",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.263901.f",
+      "url": "https://identifiers.org/grid:grid.263901.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417917667",
+      "url": "https://isni.org/isni/0000000417917667"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551422",
+      "url": "https://www.wikidata.org/wiki/Q3551422"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004536",
+      "url": "https://doi.org/10.13039/501100004536"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SWJTU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023as1815",
+      "name": "State Key Laboratory of Traction Power"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01yymex05",
+      "name": "Southwest Jiaotong University Hope College"
+    }
+  ]
+}

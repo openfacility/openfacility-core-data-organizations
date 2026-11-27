@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gnjpq42",
+  "name": "National and Kapodistrian University of Athens",
+  "alternateName": [
+    "University of Athens",
+    "Université nationale et capodistrienne d'athènes",
+    "Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών"
+  ],
+  "url": "https://www.uoa.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/264371/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/264371/"
+      }
+    }
+  ],
+  "foundingDate": "1837",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5216.0",
+      "url": "https://identifiers.org/grid:grid.5216.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121550800",
+      "url": "https://isni.org/isni/0000000121550800"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q547867",
+      "url": "https://www.wikidata.org/wiki/Q547867"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005187",
+      "url": "https://doi.org/10.13039/501100005187"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01927vf62",
+      "name": "Zoology Museum of the University of Athens"
+    }
+  ]
+}

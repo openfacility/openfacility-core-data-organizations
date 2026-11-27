@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04fme8709",
+  "name": "Center for Free-Electron Laser Science",
+  "alternateName": [
+    "CFEL"
+  ],
+  "url": "https://www.cfel.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2911298/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2911298/"
+      }
+    }
+  ],
+  "foundingDate": "1895",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466493.a",
+      "url": "https://identifiers.org/grid:grid.466493.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403901787",
+      "url": "https://isni.org/isni/0000000403901787"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CFEL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01js2sh04",
+      "name": "Deutsches Elektronen-Synchrotron DESY"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00g30e956",
+      "name": "Universität Hamburg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0411b0f77",
+      "name": "Max Planck Institute for the Structure and Dynamics of Matter"
+    }
+  ]
+}

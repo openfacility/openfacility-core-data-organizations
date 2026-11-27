@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0120cx869",
+  "name": "Earth Science Institute of the Slovak Academy of Sciences",
+  "alternateName": [
+    "Earth Science Institute",
+    "Earth Science Institute SAS",
+    "Ústav Vied o Zemi",
+    "Ústav Vied o Zemi SAV",
+    "Ústav vied o Zemi Slovenskej akadémie vied, v.v.i.",
+    "Ústav vied o Zemi Slovenskej akadémie vied"
+  ],
+  "url": "https://geo.sav.sk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3060972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3060972/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510256.5",
+      "url": "https://identifiers.org/grid:grid.510256.5"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h7qq074",
+      "name": "Slovak Academy of Sciences"
+    }
+  ]
+}

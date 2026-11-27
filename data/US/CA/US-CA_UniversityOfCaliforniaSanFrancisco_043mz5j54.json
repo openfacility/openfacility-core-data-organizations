@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043mz5j54",
+  "name": "University of California, San Francisco",
+  "alternateName": [
+    "UCSF",
+    "UC San Francisco",
+    "Universidad de California en San Francisco",
+    "Université de Californie à San Francisco"
+  ],
+  "url": "https://www.ucsf.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5391959/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5391959/"
+      }
+    }
+  ],
+  "foundingDate": "1873",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266102.1",
+      "url": "https://identifiers.org/grid:grid.266102.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122976811",
+      "url": "https://isni.org/isni/0000000122976811"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1061104",
+      "url": "https://www.wikidata.org/wiki/Q1061104"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008069",
+      "url": "https://doi.org/10.13039/100008069"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCSF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pjdza24",
+      "name": "University of California System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01r4tcq81",
+      "name": "Innovative Genomics Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05yndxy10",
+      "name": "UCSF Helen Diller Family Comprehensive Cancer Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00knt4f32",
+      "name": "Chan Zuckerberg Biohub San Francisco"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04n1n3n22",
+      "name": "QB3"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0570qwq18",
+      "name": "Philip R. Lee Institute for Health Policy Studies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01402g791",
+      "name": "UCSF Institute for Global Health Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004ajh286",
+      "name": "UCSF Edward and Pearl Fein Memory and Aging Center"
+    }
+  ]
+}

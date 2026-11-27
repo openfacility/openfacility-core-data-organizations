@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/030qxdf23",
+  "name": "Instituto de Fisica de Liquidos y Sistemas Biologicos",
+  "alternateName": [
+    "IFLYSIB"
+  ],
+  "url": "http://iflysib.unlp.edu.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3435910/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3432043/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3432043/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472566.4",
+      "url": "https://identifiers.org/grid:grid.472566.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417963591",
+      "url": "https://isni.org/isni/0000000417963591"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30266612",
+      "url": "https://www.wikidata.org/wiki/Q30266612"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFLYSIB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qan4b12",
+      "name": "Centro Científico Tecnológico - La Plata"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tjs6929",
+      "name": "Universidad Nacional de La Plata"
+    }
+  ]
+}

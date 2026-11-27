@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05mk27574",
+  "name": "Adimab (United States)",
+  "url": "https://adimab.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5088597/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5088597/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.508569.7",
+      "url": "https://identifiers.org/grid:grid.508569.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417949693",
+      "url": "https://isni.org/isni/0000000417949693"
+    }
+  ]
+}

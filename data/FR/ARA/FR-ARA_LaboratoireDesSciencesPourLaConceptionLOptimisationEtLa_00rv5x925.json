@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00rv5x925",
+  "name": "Laboratoire des Sciences pour la Conception, l'Optimisation et la Production",
+  "alternateName": [
+    "G-SCOP",
+    "Laboratoire G-SCOP",
+    "UMR 5272",
+    "UMR5272",
+    "Laboratory of Grenoble for Sciences of Conception, Optimisation and Production"
+  ],
+  "url": "https://g-scop.grenoble-inp.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3014728/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3014728/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503409.b",
+      "url": "https://identifiers.org/grid:grid.503409.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51784961",
+      "url": "https://www.wikidata.org/wiki/Q51784961"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "G-SCOP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05sbt2524",
+      "name": "Institut polytechnique de Grenoble"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04z22qz54",
+      "name": "Institut des Sciences de l'Information et de leurs Interactions"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rx3b187",
+      "name": "Université Grenoble Alpes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

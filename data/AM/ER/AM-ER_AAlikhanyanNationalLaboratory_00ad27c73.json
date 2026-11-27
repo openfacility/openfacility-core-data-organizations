@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ad27c73",
+  "name": "A. Alikhanyan National Laboratory",
+  "alternateName": [
+    "AANL",
+    "Alikhanyan National Laboratory",
+    "YerPhI",
+    "Yerevan Physics Institute",
+    "Երևանի ֆիզիկայի ինստիտուտ",
+    "Ա. Ի. Ալիխանյանի անվան ազգային գիտական լաբորատորիա"
+  ],
+  "url": "https://www.aanl.am",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/616052/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/616052/"
+      }
+    }
+  ],
+  "foundingDate": "1944",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.48507.3e",
+      "url": "https://identifiers.org/grid:grid.48507.3e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404827128",
+      "url": "https://isni.org/isni/0000000404827128"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4176238",
+      "url": "https://www.wikidata.org/wiki/Q4176238"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AANL"
+    }
+  ]
+}

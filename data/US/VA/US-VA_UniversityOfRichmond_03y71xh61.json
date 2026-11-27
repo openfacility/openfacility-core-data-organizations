@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03y71xh61",
+  "name": "University of Richmond",
+  "alternateName": [
+    "UR",
+    "Universidad de Richmond",
+    "Université de richmond"
+  ],
+  "url": "https://www.richmond.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4781708/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4781708/"
+      }
+    }
+  ],
+  "foundingDate": "1830",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267065.0",
+      "url": "https://identifiers.org/grid:grid.267065.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000096098938",
+      "url": "https://isni.org/isni/0000000096098938"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1115878",
+      "url": "https://www.wikidata.org/wiki/Q1115878"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017395",
+      "url": "https://doi.org/10.13039/100017395"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UR"
+    }
+  ]
+}

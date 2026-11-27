@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/054yf8v46",
+  "name": "U.S. Air Force Research Laboratory Sensors Directorate",
+  "alternateName": [
+    "AFRL/RY",
+    "AFRL Sensors Directorate",
+    "Air Force Research Laboratory Sensors Directorate"
+  ],
+  "url": "https://www.afrl.af.mil/RY/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7701733/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7701733/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040648056X",
+      "url": "https://isni.org/isni/000000040648056X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020795",
+      "url": "https://doi.org/10.13039/100020795"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AFRL/RY"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02e2egq70",
+      "name": "United States Air Force Research Laboratory"
+    }
+  ]
+}

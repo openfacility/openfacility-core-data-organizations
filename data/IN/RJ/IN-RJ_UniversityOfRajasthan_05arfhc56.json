@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05arfhc56",
+  "name": "University of Rajasthan",
+  "alternateName": [
+    "Université du rajasthan",
+    "राजस्थान विश्वविद्यालय",
+    "ਰਾਜਸਥਾਨ ਯੂਨੀਵਰਸਿਟੀ"
+  ],
+  "url": "https://www.uniraj.ac.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269515/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1269515/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412746.2",
+      "url": "https://identifiers.org/grid:grid.412746.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000084987826",
+      "url": "https://isni.org/isni/0000000084987826"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7896201",
+      "url": "https://www.wikidata.org/wiki/Q7896201"
+    }
+  ]
+}

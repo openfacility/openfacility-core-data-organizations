@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04xrjem68",
+  "name": "Institute of Virology of the Slovak Academy of Sciences",
+  "alternateName": [
+    "Institute of Virology",
+    "Institute of Virology SAS",
+    "Institute of Virology SAV",
+    "Virologického ústavu SAV",
+    "Virologického ústavu Slovenská akadémia vied, v. v. i.",
+    "Virologického ústavu Slovenská akadémia vied, verejná výskumná inštitúcia",
+    "Virologického ústavu, v. v. i.",
+    "Virologického ústavu Slovenská akadémia vied"
+  ],
+  "url": "http://virology.sav.sk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3060972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3060972/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426602.4",
+      "url": "https://identifiers.org/grid:grid.426602.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403887743",
+      "url": "https://isni.org/isni/0000000403887743"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s3ds748",
+      "name": "Biomedical Research Center of the Slovak Academy of Sciences"
+    }
+  ]
+}

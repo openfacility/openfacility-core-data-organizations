@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04zhhva53",
+  "name": "Thomas Jefferson University Hospital",
+  "alternateName": [
+    "Jefferson Health"
+  ],
+  "url": "http://hospitals.jefferson.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4560349/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4560349/"
+      }
+    }
+  ],
+  "foundingDate": "1825",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412726.4",
+      "url": "https://identifiers.org/grid:grid.412726.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404428581",
+      "url": "https://isni.org/isni/0000000404428581"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q14956773",
+      "url": "https://www.wikidata.org/wiki/Q14956773"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028gm7992",
+      "name": "Jefferson University Hospitals"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05km9hp38",
+      "name": "Jefferson Hospital for Neuroscience"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02c1c4p76",
+      "name": "Magee Rehabilitation Hospital"
+    }
+  ]
+}

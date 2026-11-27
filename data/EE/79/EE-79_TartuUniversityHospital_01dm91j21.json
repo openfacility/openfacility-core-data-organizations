@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01dm91j21",
+  "name": "Tartu University Hospital",
+  "alternateName": [
+    "Tartu Hospital",
+    "Tartu University Clinic",
+    "Tartu Ülikooli Kliinikum"
+  ],
+  "url": "https://www.kliinikum.ee",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/588335/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/588335/"
+      }
+    }
+  ],
+  "foundingDate": "1804",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412269.a",
+      "url": "https://identifiers.org/grid:grid.412269.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105857044",
+      "url": "https://isni.org/isni/0000000105857044"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7686870",
+      "url": "https://www.wikidata.org/wiki/Q7686870"
+    }
+  ]
+}

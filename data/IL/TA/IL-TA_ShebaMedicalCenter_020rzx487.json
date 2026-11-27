@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/020rzx487",
+  "name": "Sheba Medical Center",
+  "url": "http://eng.sheba.co.il/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293788/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/293788/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413795.d",
+      "url": "https://identifiers.org/grid:grid.413795.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121072845",
+      "url": "https://isni.org/isni/0000000121072845"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2915012",
+      "url": "https://www.wikidata.org/wiki/Q2915012"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100024017",
+      "url": "https://doi.org/10.13039/501100024017"
+    }
+  ]
+}

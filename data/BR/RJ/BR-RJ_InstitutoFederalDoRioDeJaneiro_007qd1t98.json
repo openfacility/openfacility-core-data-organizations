@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/007qd1t98",
+  "name": "Instituto Federal do Rio de Janeiro",
+  "alternateName": [
+    "IFRJ",
+    "Centro Federal de Educação Tecnológica de Química de Nilópolis",
+    "Federal Institute of Rio de Janeiro",
+    "Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro",
+    "Rio de Janeiro Federal Institute of Education, Science and Technology"
+  ],
+  "url": "https://www.ifrj.edu.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3451190/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3451190/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452549.b",
+      "url": "https://identifiers.org/grid:grid.452549.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446479280",
+      "url": "https://isni.org/isni/0000000446479280"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7335377",
+      "url": "https://www.wikidata.org/wiki/Q7335377"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFRJ"
+    }
+  ]
+}

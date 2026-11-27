@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05k4ema52",
+  "name": "Institut de Pharmacologie Moléculaire et Cellulaire",
+  "alternateName": [
+    "IPMC",
+    "UMR 7275",
+    "UMR7275",
+    "Institute of Molecular and Cellular Pharmacology"
+  ],
+  "url": "https://www.ipmc.cnrs.fr/cgi-bin/site.cgi",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2971117/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2971117/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.429194.3",
+      "url": "https://identifiers.org/grid:grid.429194.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406380649",
+      "url": "https://isni.org/isni/0000000406380649"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPMC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rydyx93",
+      "name": "Institut des Sciences Biologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/019tgvf94",
+      "name": "Université Côte d'Azur"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

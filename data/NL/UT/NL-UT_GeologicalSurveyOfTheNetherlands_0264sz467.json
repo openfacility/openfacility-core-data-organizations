@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0264sz467",
+  "name": "Geological Survey of the Netherlands",
+  "alternateName": [
+    "Geologische Dienst Nederland"
+  ],
+  "url": "https://www.geologischedienst.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745912/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2745912/"
+      }
+    }
+  ],
+  "foundingDate": "1918",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123753206",
+      "url": "https://isni.org/isni/0000000123753206"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15229195",
+      "url": "https://www.wikidata.org/wiki/Q15229195"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bnjb948",
+      "name": "Netherlands Organisation for Applied Scientific Research"
+    }
+  ]
+}

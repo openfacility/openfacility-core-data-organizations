@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00kx1jb78",
+  "name": "Temple University",
+  "alternateName": [
+    "Universidad de Temple"
+  ],
+  "url": "https://www.temple.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4560349/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4560349/"
+      }
+    }
+  ],
+  "foundingDate": "1884",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.264727.2",
+      "url": "https://identifiers.org/grid:grid.264727.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122483398",
+      "url": "https://isni.org/isni/0000000122483398"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1420239",
+      "url": "https://www.wikidata.org/wiki/Q1420239"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010842",
+      "url": "https://doi.org/10.13039/100010842"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zzmzt85",
+      "name": "Temple University Ambler"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040w2dm02",
+  "name": "Interuniversity Institute for High Energies",
+  "alternateName": [
+    "IIHE"
+  ],
+  "url": "http://www.iihe.ac.be/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2800866/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482765.a",
+      "url": "https://identifiers.org/grid:grid.482765.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IIHE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01r9htc13",
+      "name": "Université Libre de Bruxelles"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006e5kg04",
+      "name": "Vrije Universiteit Brussel"
+    }
+  ]
+}

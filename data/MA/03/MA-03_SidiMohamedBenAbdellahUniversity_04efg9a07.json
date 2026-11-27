@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04efg9a07",
+  "name": "Sidi Mohamed Ben Abdellah University",
+  "alternateName": [
+    "Université Sidi Mohamed Ben Abdellah",
+    "جامعة سيدي محمد بن عبد الله"
+  ],
+  "url": "https://www.usmba.ac.ma/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2548885/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2548885/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.20715.31",
+      "url": "https://identifiers.org/grid:grid.20715.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123371523",
+      "url": "https://isni.org/isni/0000000123371523"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551490",
+      "url": "https://www.wikidata.org/wiki/Q3551490"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021819",
+      "url": "https://doi.org/10.13039/501100021819"
+    }
+  ]
+}

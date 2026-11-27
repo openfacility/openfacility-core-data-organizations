@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ndjfz59",
+  "name": "Flanders Make (Belgium)",
+  "url": "https://www.flandersmake.be",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2792179/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2792179/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434127.7",
+      "url": "https://identifiers.org/grid:grid.434127.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30256445",
+      "url": "https://www.wikidata.org/wiki/Q30256445"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020468",
+      "url": "https://doi.org/10.13039/100020468"
+    }
+  ]
+}

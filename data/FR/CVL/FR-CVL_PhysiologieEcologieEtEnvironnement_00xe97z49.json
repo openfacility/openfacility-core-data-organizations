@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00xe97z49",
+  "name": "Physiologie, Ecologie et Environnement",
+  "alternateName": [
+    "LBLGC",
+    "P2E",
+    "Laboratoire de Biologie des Ligneux et des Grandes Cultures",
+    "Laboratory of Woody Plants and Crops Biology",
+    "Physiology, Ecology, Environment"
+  ],
+  "url": "https://www.univ-orleans.fr/fr/p2e",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2989317/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2989317/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503325.2",
+      "url": "https://identifiers.org/grid:grid.503325.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51782243",
+      "url": "https://www.wikidata.org/wiki/Q51782243"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LBLGC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "P2E"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014zrew76",
+      "name": "Université d'Orléans"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    }
+  ]
+}

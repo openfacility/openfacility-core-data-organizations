@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/052czxv31",
+  "name": "Massey University",
+  "url": "https://www.massey.ac.nz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2185018/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2185018/"
+      }
+    }
+  ],
+  "foundingDate": "1927",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.148374.d",
+      "url": "https://identifiers.org/grid:grid.148374.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106969806",
+      "url": "https://isni.org/isni/0000000106969806"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1134606",
+      "url": "https://www.wikidata.org/wiki/Q1134606"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001554",
+      "url": "https://doi.org/10.13039/501100001554"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gbgwz87",
+      "name": "Allan Wilson Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053336823",
+      "name": "Riddet Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05p61mv27",
+      "name": "The Dodd-Walls Centre for Photonic and Quantum Technologies"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01g5pq328",
+  "name": "Laboratoire d’Etudes du Rayonnement et de la Matière en Astrophysique et Atmosphères",
+  "alternateName": [
+    "LERMA",
+    "UMR 8112",
+    "UMR8112",
+    "Laboratory for Studies of Radiation and Matter in Astrophysics and Atmospheres"
+  ],
+  "url": "https://lerma.obspm.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503281.d",
+      "url": "https://identifiers.org/grid:grid.503281.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403708645",
+      "url": "https://isni.org/isni/0000000403708645"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51780993",
+      "url": "https://www.wikidata.org/wiki/Q51780993"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LERMA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043htjv09",
+      "name": "CY Cergy Paris Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kdfz702",
+      "name": "Institut National des Sciences de l'Univers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029nkcm90",
+      "name": "Observatoire de Paris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05a0dhs15",
+      "name": "École Normale Supérieure - PSL"
+    }
+  ]
+}

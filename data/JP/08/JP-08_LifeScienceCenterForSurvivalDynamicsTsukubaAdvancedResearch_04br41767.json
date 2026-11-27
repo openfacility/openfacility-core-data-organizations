@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04br41767",
+  "name": "Life Science Center for Survival Dynamics, Tsukuba Advanced Research Alliance (TARA)",
+  "alternateName": [
+    "TARA",
+    "Life Science Center for Survival Dynamics",
+    "Life Science Center for Survival Dynamics, Tsukuba Advanced Research Alliance",
+    "Tsukuba Advanced Research Alliance",
+    "生存ダイナミクス研究センター",
+    "筑波大学 生存ダイナミクス研究センター"
+  ],
+  "url": "https://www1.tara.tsukuba.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110683/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2110683/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404781289",
+      "url": "https://isni.org/isni/0000000404781289"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012109",
+      "url": "https://doi.org/10.13039/501100012109"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TARA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02956yf07",
+      "name": "University of Tsukuba"
+    }
+  ]
+}

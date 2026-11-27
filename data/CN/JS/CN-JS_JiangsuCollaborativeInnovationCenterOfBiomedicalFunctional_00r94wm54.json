@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00r94wm54",
+  "name": "Jiangsu Collaborative Innovation Center of Biomedical Functional Materials",
+  "alternateName": [
+    "Jiangsu Collaborative Innovation Center for Biomedical Functional Materials",
+    "生物医药功能材料协同创新中心"
+  ],
+  "url": "http://biomat.njnu.edu.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1799962/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1799962/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017330",
+      "url": "https://doi.org/10.13039/100017330"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036trcv74",
+      "name": "Nanjing Normal University"
+    }
+  ]
+}

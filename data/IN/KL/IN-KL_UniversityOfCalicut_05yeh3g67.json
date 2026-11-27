@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05yeh3g67",
+  "name": "University of Calicut",
+  "alternateName": [
+    "യൂനിവേഴ്സിറ്റി ഓഫ് കാലിക്കറ്റ്",
+    "Université de calicut",
+    "கோழிக்கோடு பல்கலைக்கழகம்",
+    "കാലിക്കറ്റ് സർവ്വകലാശാല"
+  ],
+  "url": "https://uoc.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1264154/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1264154/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413100.7",
+      "url": "https://identifiers.org/grid:grid.413100.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000103539464",
+      "url": "https://isni.org/isni/0000000103539464"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7895155",
+      "url": "https://www.wikidata.org/wiki/Q7895155"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014744",
+      "url": "https://doi.org/10.13039/501100014744"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049n7x086",
+      "name": "Government College Kodanchery"
+    }
+  ]
+}

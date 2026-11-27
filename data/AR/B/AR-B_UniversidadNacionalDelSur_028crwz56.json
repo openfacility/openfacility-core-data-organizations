@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/028crwz56",
+  "name": "Universidad Nacional del Sur",
+  "url": "https://www.uns.edu.ar",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3865086/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3865086/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412236.0",
+      "url": "https://identifiers.org/grid:grid.412236.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121679444",
+      "url": "https://isni.org/isni/0000000121679444"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5484518",
+      "url": "https://www.wikidata.org/wiki/Q5484518"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005740",
+      "url": "https://doi.org/10.13039/501100005740"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00g04a530",
+      "name": "Instituto de Física del Sur"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xpayr72",
+      "name": "Planta Piloto de Ingeniería Química"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02skrr217",
+      "name": "Centro de Recursos Naturales Renovables de la Zona Semiárida"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041ttmq60",
+      "name": "Instituto de Matemática de Bahía Blanca"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021rr7t48",
+      "name": "Instituto de Investigaciones Bioquímicas de Bahía Blanca, CONICET-UNS"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033xgn512",
+      "name": "Instituto de Investigaciones Económicas y Sociales del Sur"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029sqvy31",
+      "name": "Laboratorio de Geotecnologías"
+    }
+  ]
+}

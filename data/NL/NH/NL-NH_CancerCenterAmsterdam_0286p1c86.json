@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0286p1c86",
+  "name": "Cancer Center Amsterdam",
+  "alternateName": [
+    "CCA"
+  ],
+  "url": "https://www.amsterdamumc.org/en/research/institutes/cancer-center-amsterdam.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759794/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2759794/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q112085479",
+      "url": "https://www.wikidata.org/wiki/Q112085479"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100017636",
+      "url": "https://doi.org/10.13039/501100017636"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CCA"
+    }
+  ]
+}

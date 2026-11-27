@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01gw3d370",
+  "name": "University of Windsor",
+  "alternateName": [
+    "Assumption University of Windsor",
+    "UWindsor",
+    "Université de windsor"
+  ],
+  "url": "https://www.uwindsor.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6182962/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6182962/"
+      }
+    }
+  ],
+  "foundingDate": "1857",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267455.7",
+      "url": "https://identifiers.org/grid:grid.267455.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369596",
+      "url": "https://isni.org/isni/0000000419369596"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2065769",
+      "url": "https://www.wikidata.org/wiki/Q2065769"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009154",
+      "url": "https://doi.org/10.13039/100009154"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qt18q04",
+      "name": "Cross-Border Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01nbs8061",
+      "name": "Fluid Dynamics Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0579c5n38",
+      "name": "Institute for Diagnostic Imaging Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03eqyg336",
+      "name": "Great Lakes Institute for Environmental Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/046jmn968",
+      "name": "WE-SPARK Health Institute"
+    }
+  ]
+}

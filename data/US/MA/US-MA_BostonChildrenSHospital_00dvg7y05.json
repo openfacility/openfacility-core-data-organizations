@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00dvg7y05",
+  "name": "Boston Children's Hospital",
+  "alternateName": [
+    "Children's Hospital Boston",
+    "The Boston Children's Hospital"
+  ],
+  "url": "https://www.childrenshospital.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4930956/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4930956/"
+      }
+    }
+  ],
+  "foundingDate": "1869",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.2515.3",
+      "url": "https://identifiers.org/grid:grid.2515.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403788438",
+      "url": "https://isni.org/isni/0000000403788438"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1000479",
+      "url": "https://www.wikidata.org/wiki/Q1000479"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006823",
+      "url": "https://doi.org/10.13039/100006823"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zxw0v05",
+      "name": "Center for Pain and the Brain"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05k11pb55",
+      "name": "Dana-Farber/Boston Children's Cancer and Blood Disorders Center"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04a7rxb17",
+  "name": "University of Hyderabad",
+  "alternateName": [
+    "UoH",
+    "Hyderabad Central University",
+    "हैदराबाद विश्वविद्यालय",
+    "হায়দ্রাবাদ বিশ্ববিদ্যালয়",
+    "హైదరాబాదు విశ్వవిద్యాలయము"
+  ],
+  "url": "https://uohyd.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269843/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1269843/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.18048.35",
+      "url": "https://identifiers.org/grid:grid.18048.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099515557",
+      "url": "https://isni.org/isni/0000000099515557"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1191166",
+      "url": "https://www.wikidata.org/wiki/Q1191166"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007741",
+      "url": "https://doi.org/10.13039/501100007741"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UoH"
+    }
+  ]
+}

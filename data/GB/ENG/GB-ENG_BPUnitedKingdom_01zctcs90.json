@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01zctcs90",
+  "name": "BP (United Kingdom)",
+  "alternateName": [
+    "BP Amoco",
+    "The British Petroleum Company"
+  ],
+  "url": "https://www.bp.com/en-US",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "1909",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1236.6",
+      "url": "https://identifiers.org/grid:grid.1236.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107909434",
+      "url": "https://isni.org/isni/0000000107909434"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q152057",
+      "url": "https://www.wikidata.org/wiki/Q152057"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000775",
+      "url": "https://doi.org/10.13039/501100000775"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051177492",
+      "name": "BP (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03f9m1k43",
+      "name": "BP (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048q66y67",
+      "name": "BP (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05dfvhh79",
+      "name": "BP (Spain)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051659894",
+      "name": "BP (United States)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0503ft796",
+      "name": "Castrol (United Kingdom)"
+    }
+  ]
+}

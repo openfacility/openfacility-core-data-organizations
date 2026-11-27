@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01hjhm267",
+  "name": "CEA Le Ripault",
+  "alternateName": [
+    "Le Ripault",
+    "Ripault"
+  ],
+  "url": "https://www-dam.cea.fr/ripault/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992008/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992008/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457343.2",
+      "url": "https://identifiers.org/grid:grid.457343.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406480316",
+      "url": "https://isni.org/isni/0000000406480316"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30299476",
+      "url": "https://www.wikidata.org/wiki/Q30299476"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00kn4eb29",
+      "name": "CEA DAM Île-de-France"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01d5pah27",
+      "name": "Direction des Applications Militaires"
+    }
+  ]
+}

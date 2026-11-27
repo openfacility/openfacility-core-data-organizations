@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041yg4h55",
+  "name": "École Nationale Supérieure de Chimie de Lille",
+  "alternateName": [
+    "ENSCL",
+    "Institut de Chimie de la Faculté des Sciences de Lille",
+    "National Graduate School of Engineering Chemistry of Lille"
+  ],
+  "url": "https://www.ensc-lille.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6543862/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6543862/"
+      }
+    }
+  ],
+  "foundingDate": "1894",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424455.6",
+      "url": "https://identifiers.org/grid:grid.424455.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121658686",
+      "url": "https://isni.org/isni/0000000121658686"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q654784",
+      "url": "https://www.wikidata.org/wiki/Q654784"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ENSCL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x441g73",
+      "name": "Centrale Lille Institut"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vrqzz54",
+      "name": "Unité de Catalyse et Chimie du Solide"
+    }
+  ]
+}

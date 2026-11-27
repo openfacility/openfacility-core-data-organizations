@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ejxf797",
+  "name": "Mohamed I University",
+  "alternateName": [
+    "Université Mohammed Ier",
+    "جامعة محمد الأول"
+  ],
+  "url": "https://www.ump.ma",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2540483/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2540483/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410890.4",
+      "url": "https://identifiers.org/grid:grid.410890.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417728348",
+      "url": "https://isni.org/isni/0000000417728348"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551445",
+      "url": "https://www.wikidata.org/wiki/Q3551445"
+    }
+  ]
+}

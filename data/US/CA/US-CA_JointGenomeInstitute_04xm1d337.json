@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04xm1d337",
+  "name": "Joint Genome Institute",
+  "alternateName": [
+    "DOE JGI",
+    "JGI",
+    "Lawrence Berkeley National Laboratory Joint Genome Institute",
+    "U.S. Department of Energy Joint Genome Institute",
+    "U.S. Department of Energy Office of Science Lawrence Berkeley National Laboratory Joint Genome Institute",
+    "United States Department of Energy Joint Genome Institute",
+    "United States Department of Energy Office of Science Lawrence Berkeley National Laboratory Joint Genome Institute"
+  ],
+  "url": "https://jgi.doe.gov",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5327684/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5327684/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.451309.a",
+      "url": "https://identifiers.org/grid:grid.451309.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040449479X",
+      "url": "https://isni.org/isni/000000040449479X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3183039",
+      "url": "https://www.wikidata.org/wiki/Q3183039"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015911",
+      "url": "https://doi.org/10.13039/100015911"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DOE JGI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JGI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jbv0t02",
+      "name": "Lawrence Berkeley National Laboratory"
+    }
+  ]
+}

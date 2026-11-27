@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03k8zj440",
+  "name": "Servicio de Salud de Castilla La Mancha",
+  "alternateName": [
+    "SESCAM"
+  ],
+  "url": "http://sescam.castillalamancha.es/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2510409/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2510409/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426047.3",
+      "url": "https://identifiers.org/grid:grid.426047.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000115308903",
+      "url": "https://isni.org/isni/0000000115308903"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SESCAM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04a5hr295",
+      "name": "Complejo Hospitalario Universitario de Albacete"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04q4ppz72",
+      "name": "Complejo Hospitalario Universitario de Toledo"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00k5pj069",
+      "name": "Hospital General Nuestra Señora del Prado"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02f30ff69",
+      "name": "Hospital General Universitario de Ciudad Real"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01wc63152",
+      "name": "Hospital General de Almansa"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zbsrk34",
+      "name": "Hospital General de Tomelloso"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xzgfg07",
+      "name": "Hospital Nacional de Parapléjicos"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jkz9152",
+      "name": "Hospital Universitario de Guadalajara"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00k49k182",
+      "name": "Hospital Virgen de la Luz"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gaptw32",
+      "name": "Hospital de Hellín"
+    }
+  ]
+}

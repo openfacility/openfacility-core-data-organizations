@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jn38r85",
+  "name": "Collaborative Innovation Center of Quantum Matter",
+  "alternateName": [
+    "量子物质科学协同创新中心"
+  ],
+  "url": "http://www.phy.pku.edu.cn/research/bcqm/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.495569.2",
+      "url": "https://identifiers.org/grid:grid.495569.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50513074",
+      "url": "https://www.wikidata.org/wiki/Q50513074"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02v51f717",
+      "name": "Peking University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cve4549",
+      "name": "Tsinghua University"
+    }
+  ]
+}

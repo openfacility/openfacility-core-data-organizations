@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04bk7v425",
+  "name": "Mercer University",
+  "alternateName": [
+    "Université de Mercer"
+  ],
+  "url": "https://www.mercer.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4207400/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4207400/"
+      }
+    }
+  ],
+  "foundingDate": "1833",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.259906.1",
+      "url": "https://identifiers.org/grid:grid.259906.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121629738",
+      "url": "https://isni.org/isni/0000000121629738"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1798612",
+      "url": "https://www.wikidata.org/wiki/Q1798612"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016747",
+      "url": "https://doi.org/10.13039/100016747"
+    }
+  ]
+}

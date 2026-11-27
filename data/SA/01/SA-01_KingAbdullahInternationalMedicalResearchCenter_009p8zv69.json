@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/009p8zv69",
+  "name": "King Abdullah International Medical Research Center",
+  "alternateName": [
+    "KAIMRC",
+    "كيمارك",
+    "مركز الملك عبد الله العالمي للأبحاث الطبية"
+  ],
+  "url": "https://kaimrc.med.sa/En",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/108410/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/108410/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452607.2",
+      "url": "https://identifiers.org/grid:grid.452607.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405800891",
+      "url": "https://isni.org/isni/0000000405800891"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30296296",
+      "url": "https://www.wikidata.org/wiki/Q30296296"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013302",
+      "url": "https://doi.org/10.13039/501100013302"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KAIMRC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "كيمارك"
+    }
+  ]
+}

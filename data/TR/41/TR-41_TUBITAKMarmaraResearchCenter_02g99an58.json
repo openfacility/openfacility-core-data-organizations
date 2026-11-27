@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02g99an58",
+  "name": "TÜBİTAK Marmara Research Center",
+  "alternateName": [
+    "TUBITAK MAM",
+    "TÜBİTAK Marmara Araştırma Merkezi"
+  ],
+  "url": "https://mam.tubitak.gov.tr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/747014/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/747014/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.508834.2",
+      "url": "https://identifiers.org/grid:grid.508834.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406449538",
+      "url": "https://isni.org/isni/0000000406449538"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6054596",
+      "url": "https://www.wikidata.org/wiki/Q6054596"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TUBITAK MAM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04w9kkr77",
+      "name": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu"
+    }
+  ]
+}

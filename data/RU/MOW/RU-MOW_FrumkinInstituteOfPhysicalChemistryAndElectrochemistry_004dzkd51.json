@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/004dzkd51",
+  "name": "Frumkin Institute of Physical Chemistry and Electrochemistry Russian Academy of Sciences",
+  "alternateName": [
+    "IPCE RAS",
+    "Federal State Institution of Science Institute of Physical Chemistry and Electrochemistry. AN Frumkin, Russian Academy of Sciences",
+    "Frumkin Institute of Physical Chemistry and Electrochemistry",
+    "Федеральное государственное бюджетное учреждение науки Институт физической химии и электрохимии им. А. Н. Фрумкина Российской академии наук"
+  ],
+  "url": "http://eng.phyche.ac.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465278.a",
+      "url": "https://identifiers.org/grid:grid.465278.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406203386",
+      "url": "https://isni.org/isni/0000000406203386"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPCE RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059tqvg48",
+      "name": "Department of Chemistry and Material Sciences"
+    }
+  ]
+}

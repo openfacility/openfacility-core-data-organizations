@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00r71zw23",
+  "name": "Institute of Materials and Environmental Chemistry",
+  "alternateName": [
+    "IMEC",
+    "MTA Természettudományi Kutatóközpont Anyag- és Környezetkémiai Intézet",
+    "Anyag- és Környezetkémiai Intézet"
+  ],
+  "url": "http://www.ttk.hu/aki/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3054643/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3054643/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.481811.5",
+      "url": "https://identifiers.org/grid:grid.481811.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30273422",
+      "url": "https://www.wikidata.org/wiki/Q30273422"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMEC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03zwxja46",
+      "name": "HUN-REN Research Centre for Natural Sciences"
+    }
+  ]
+}

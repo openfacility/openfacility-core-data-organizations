@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02p702482",
+  "name": "Institute of Molecular Biology and Biophysics",
+  "alternateName": [
+    "IMB",
+    "Inst. Molecular Biology and Biophysics",
+    "Inst. f. Molekularbiologie u. Biophysik",
+    "Institut für Molekularbiologie und Biophysik"
+  ],
+  "url": "http://www.mol.biol.ethz.ch",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657896/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2657896/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05a28rw58",
+      "name": "ETH Zurich"
+    }
+  ]
+}

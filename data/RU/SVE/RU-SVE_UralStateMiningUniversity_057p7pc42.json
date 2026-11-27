@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/057p7pc42",
+  "name": "Ural State Mining University",
+  "alternateName": [
+    "Уральский государственный горный университет"
+  ],
+  "url": "http://www.ursmu.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1486209/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1486209/"
+      }
+    }
+  ],
+  "foundingDate": "1914",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.446243.3",
+      "url": "https://identifiers.org/grid:grid.446243.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040646288X",
+      "url": "https://isni.org/isni/000000040646288X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3135719",
+      "url": "https://www.wikidata.org/wiki/Q3135719"
+    }
+  ]
+}

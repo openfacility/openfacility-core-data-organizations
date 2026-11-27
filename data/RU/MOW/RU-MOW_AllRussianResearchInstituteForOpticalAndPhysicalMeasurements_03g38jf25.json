@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03g38jf25",
+  "name": "All-Russian Research Institute for Optical and Physical Measurements",
+  "alternateName": [
+    "VNIIOFI",
+    "All-Russian Research Institute for Optical and Physical Measurements Federal State Unitary Enterprise",
+    "Всероссийский научно-исследовательский институт оптико-физических измерений"
+  ],
+  "url": "http://www.vniiofi.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1965",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469899.3",
+      "url": "https://identifiers.org/grid:grid.469899.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404074955",
+      "url": "https://isni.org/isni/0000000404074955"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30265096",
+      "url": "https://www.wikidata.org/wiki/Q30265096"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VNIIOFI"
+    }
+  ]
+}

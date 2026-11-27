@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04njjy449",
+  "name": "Universidad de Granada",
+  "alternateName": [
+    "UGR",
+    "Granadako Unibertsitatea",
+    "University of Granada"
+  ],
+  "url": "https://www.ugr.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2517117/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2517117/"
+      }
+    }
+  ],
+  "foundingDate": "1531",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4489.1",
+      "url": "https://identifiers.org/grid:grid.4489.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370263",
+      "url": "https://isni.org/isni/0000000419370263"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1232180",
+      "url": "https://www.wikidata.org/wiki/Q1232180"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006393",
+      "url": "https://doi.org/10.13039/501100006393"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UGR"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hn2ae91",
+      "name": "Grupo de Investigación en Comunicación Educativa"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051r21g65",
+      "name": "Centro de Investigación Mente, Cerebro y Comportamiento"
+    }
+  ]
+}

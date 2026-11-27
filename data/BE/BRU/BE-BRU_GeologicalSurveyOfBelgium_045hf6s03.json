@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/045hf6s03",
+  "name": "Geological Survey of Belgium",
+  "alternateName": [
+    "BGD",
+    "GSB",
+    "SGB",
+    "BELGIAN GEOLOGICAL SURVEY",
+    "Belgischer Geologischer Dienst",
+    "Service Geological De Belgique",
+    "Belgische Geologische Dienst",
+    "Service géologique de Belgique"
+  ],
+  "url": "https://gsb.naturalsciences.be",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2800866/"
+      }
+    }
+  ],
+  "foundingDate": "1896",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019192",
+      "url": "https://doi.org/10.13039/501100019192"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BGD"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GSB"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SGB"
+    }
+  ]
+}

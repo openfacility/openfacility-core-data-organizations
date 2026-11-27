@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02qyf5152",
+  "name": "Indian Institute of Technology Bombay",
+  "alternateName": [
+    "IITB",
+    "IIT Bombay",
+    "Institut indien de technologie de bombay",
+    "भारतीय तंत्रज्ञान संस्था, मुंबई",
+    "भारतीय प्रौद्योगिकी संस्थान मुम्बई",
+    "ਇੰਡੀਅਨ ਇੰਸਟੀਚਿਊਟ ਆਫ਼ ਟੈਕਨਾਲੋਜੀ",
+    "இந்திய தொழில்நுட்பக் கழகம் மும்பை",
+    "ఐఐటీ బాంబే",
+    "ഇന്ത്യൻ ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് ടെക്നോളജി ബോംബെ"
+  ],
+  "url": "http://www.iitb.ac.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275339/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1275339/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417971.d",
+      "url": "https://identifiers.org/grid:grid.417971.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121987527",
+      "url": "https://isni.org/isni/0000000121987527"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1661242",
+      "url": "https://www.wikidata.org/wiki/Q1661242"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005808",
+      "url": "https://doi.org/10.13039/501100005808"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IITB"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02r3nf527",
+      "name": "IITB-Monash Research Academy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01202fx60",
+      "name": "National Centre for Photovoltaic Research and Education"
+    }
+  ]
+}

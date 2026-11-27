@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001x4vz59",
+  "name": "St Mary's Hospital",
+  "url": "http://www.cmft.nhs.uk/saint-marys.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643123/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643123/"
+      }
+    }
+  ],
+  "foundingDate": "1790",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416523.7",
+      "url": "https://identifiers.org/grid:grid.416523.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406412620",
+      "url": "https://isni.org/isni/0000000406412620"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7594497",
+      "url": "https://www.wikidata.org/wiki/Q7594497"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00he80998",
+      "name": "Manchester University NHS Foundation Trust"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fsd0842",
+      "name": "Solent NHS Trust"
+    }
+  ]
+}

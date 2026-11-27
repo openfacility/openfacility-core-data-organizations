@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/019yxat94",
+  "name": "University of Applied Health Sciences",
+  "alternateName": [
+    "Zdravstveno veleučilište u Zagrebu"
+  ],
+  "url": "https://www.zvu.hr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6618983/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6618983/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466138.e",
+      "url": "https://identifiers.org/grid:grid.466138.e"
+    }
+  ]
+}

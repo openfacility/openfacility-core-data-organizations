@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/051054y87",
+  "name": "DuPont (Denmark)",
+  "alternateName": [
+    "E. I. du Pont de Nemours and Company"
+  ],
+  "url": "http://www.dupont-danmark.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2618425/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2618425/"
+      }
+    }
+  ],
+  "foundingDate": "1802",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423926.8",
+      "url": "https://identifiers.org/grid:grid.423926.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28971329",
+      "url": "https://www.wikidata.org/wiki/Q28971329"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03g3m1w62",
+      "name": "DuPont (United States)"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00s730510",
+  "name": "Soitec (France)",
+  "url": "https://www.soitec.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3033269/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3033269/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.437359.f",
+      "url": "https://identifiers.org/grid:grid.437359.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404931486",
+      "url": "https://isni.org/isni/0000000404931486"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3488995",
+      "url": "https://www.wikidata.org/wiki/Q3488995"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02x9y0j10",
+  "name": "Centre François Baclesse",
+  "alternateName": [
+    "CRLCC François Baclesse",
+    "Centre Francois Baclesse",
+    "Centre Régional de Lutte contre le Cancer François Baclesse",
+    "François Baclesse Regional Cancer Center"
+  ],
+  "url": "https://www.baclesse.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3029241/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3029241/"
+      }
+    }
+  ],
+  "foundingDate": "1923",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.476192.f",
+      "url": "https://identifiers.org/grid:grid.476192.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121067843",
+      "url": "https://isni.org/isni/0000000121067843"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2944815",
+      "url": "https://www.wikidata.org/wiki/Q2944815"
+    }
+  ]
+}

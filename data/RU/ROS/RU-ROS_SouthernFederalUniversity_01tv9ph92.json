@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01tv9ph92",
+  "name": "Southern Federal University",
+  "alternateName": [
+    "Rostov State University",
+    "Южный федеральный университет"
+  ],
+  "url": "https://sfedu.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/501175/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/501175/"
+      }
+    }
+  ],
+  "foundingDate": "1915",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.182798.d",
+      "url": "https://identifiers.org/grid:grid.182798.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121728170",
+      "url": "https://isni.org/isni/0000000121728170"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2065921",
+      "url": "https://www.wikidata.org/wiki/Q2065921"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015659",
+      "url": "https://doi.org/10.13039/501100015659"
+    }
+  ]
+}

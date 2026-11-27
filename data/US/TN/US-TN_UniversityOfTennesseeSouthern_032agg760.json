@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/032agg760",
+  "name": "University of Tennessee Southern",
+  "alternateName": [
+    "Martin Methodist College",
+    "UT Southern"
+  ],
+  "url": "https://utsouthern.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4651648/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4651648/"
+      }
+    }
+  ],
+  "foundingDate": "1870",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462503.6",
+      "url": "https://identifiers.org/grid:grid.462503.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405885477",
+      "url": "https://isni.org/isni/0000000405885477"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6776185",
+      "url": "https://www.wikidata.org/wiki/Q6776185"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xzqjh13",
+      "name": "University of Tennessee System"
+    }
+  ]
+}

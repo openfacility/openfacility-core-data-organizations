@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02nr0ka47",
+  "name": "OpenAlex",
+  "alternateName": [
+    "Impactstory",
+    "OurResearch"
+  ],
+  "url": "https://openalex.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6173331/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4490329/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4490329/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.431715.5",
+      "url": "https://identifiers.org/grid:grid.431715.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q107507571",
+      "url": "https://www.wikidata.org/wiki/Q107507571"
+    }
+  ]
+}

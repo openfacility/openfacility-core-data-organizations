@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04txyc737",
+  "name": "Novo Nordisk Foundation",
+  "alternateName": [
+    "NNF",
+    "Novo Nordisk Fonden"
+  ],
+  "url": "https://novonordiskfonden.dk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2618425/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2618425/"
+      }
+    }
+  ],
+  "foundingDate": "1922",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.487026.f",
+      "url": "https://identifiers.org/grid:grid.487026.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099227627",
+      "url": "https://isni.org/isni/0000000099227627"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009708",
+      "url": "https://doi.org/10.13039/501100009708"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NNF"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04sfxgz72",
+      "name": "Novo Holdings (Denmark)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03nqjyg83",
+      "name": "Novo Nordisk Foundation Center for Stem Cell Medicine"
+    }
+  ]
+}

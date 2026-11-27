@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05807ba92",
+  "name": "National Institutes for Cultural Heritage",
+  "alternateName": [
+    "National Cultural Properties climate",
+    "独立行政法人国立文化財"
+  ],
+  "url": "http://www.nich.go.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.471613.6",
+      "url": "https://identifiers.org/grid:grid.471613.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012233726X",
+      "url": "https://isni.org/isni/000000012233726X"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01exsz891",
+      "name": "The Museum of the Imperial Collections, Sannomaru Shozokan"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/024tyfj35",
+      "name": "National Center for the Promotion of Cultural Properties"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04hbbbd55",
+      "name": "Cultural Heritage Disaster Risk Management Center"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05c2p1f98",
+  "name": "Devi Ahilya Vishwavidyalaya",
+  "alternateName": [
+    "Indore University",
+    "देवि अहिल्या विश्वविद्यालय"
+  ],
+  "url": "https://www.dauniv.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1269743/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412015.3",
+      "url": "https://identifiers.org/grid:grid.412015.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405039107",
+      "url": "https://isni.org/isni/0000000405039107"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15649262",
+      "url": "https://www.wikidata.org/wiki/Q15649262"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006100",
+      "url": "https://doi.org/10.13039/501100006100"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0223apb60",
+      "name": "Mahatma Gandhi Memorial Medical College"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01a4hbq44",
+  "name": "St Olav's University Hospital",
+  "alternateName": [
+    "St. Olavs Hospital Universitetssykehuset i Trondheim"
+  ],
+  "url": "https://www.stolav.no/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3133880/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3133880/"
+      }
+    }
+  ],
+  "foundingDate": "1902",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.52522.32",
+      "url": "https://identifiers.org/grid:grid.52522.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406273560",
+      "url": "https://isni.org/isni/0000000406273560"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3446347",
+      "url": "https://www.wikidata.org/wiki/Q3446347"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011769",
+      "url": "https://doi.org/10.13039/501100011769"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05x8b4491",
+  "name": "DKFZ-ZMBH Alliance",
+  "url": "http://www.dkfz-zmbh-allianz.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2907911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2907911/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509524.f",
+      "url": "https://identifiers.org/grid:grid.509524.f"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cdgtt98",
+      "name": "German Cancer Research Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038t36y30",
+      "name": "Heidelberg University"
+    }
+  ]
+}

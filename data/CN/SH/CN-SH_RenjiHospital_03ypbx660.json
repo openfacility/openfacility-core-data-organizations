@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ypbx660",
+  "name": "Renji Hospital",
+  "alternateName": [
+    "Rénjì Yīyuàn",
+    "上海交通大学医学院附属仁济医院"
+  ],
+  "url": "http://www.renji.com/Index.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1796236/"
+      }
+    }
+  ],
+  "foundingDate": "1844",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.415869.7",
+      "url": "https://identifiers.org/grid:grid.415869.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7313272",
+      "url": "https://www.wikidata.org/wiki/Q7313272"
+    }
+  ]
+}

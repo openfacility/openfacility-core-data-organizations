@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/023hj5876",
+  "name": "Dalian University of Technology",
+  "alternateName": [
+    "DUT",
+    "Dàlián Lǐgōng Dàxué",
+    "大连理工大学"
+  ],
+  "url": "https://www.dlut.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1814087/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1814087/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.30055.33",
+      "url": "https://identifiers.org/grid:grid.30055.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092477930",
+      "url": "https://isni.org/isni/0000000092477930"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1477368",
+      "url": "https://www.wikidata.org/wiki/Q1477368"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002980",
+      "url": "https://doi.org/10.13039/501100002980"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DUT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00adjwa30",
+      "name": "Joint Institute of the Dalian University of Technology and Belarusian State University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013x79k46",
+      "name": "State Key Laboratory of Coastal and Offshore Engineering"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00b6h0x02",
+      "name": "State Key Laboratory of Structural Analysis for Industrial Equipment"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03j33bp92",
+      "name": "State Key Laboratory of Fine Chemicals"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04ccm0n64",
+      "name": "City Institute, Dalian University of Technology"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05syd6y78",
+  "name": "Universidade Federal do Paraná",
+  "alternateName": [
+    "UFPR",
+    "Federal University of Paraná"
+  ],
+  "url": "https://ufpr.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3464975/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3464975/"
+      }
+    }
+  ],
+  "foundingDate": "1912",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.20736.30",
+      "url": "https://identifiers.org/grid:grid.20736.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011941472X",
+      "url": "https://isni.org/isni/000000011941472X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1232831",
+      "url": "https://www.wikidata.org/wiki/Q1232831"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008223",
+      "url": "https://doi.org/10.13039/501100008223"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFPR"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02eb9s474",
+      "name": "Centro de Microscopia Eletrônica"
+    }
+  ]
+}

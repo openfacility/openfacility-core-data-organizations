@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0145fw131",
+  "name": "Hong Kong Baptist University",
+  "alternateName": [
+    "HKBU",
+    "Hong Kong Baptist College"
+  ],
+  "url": "https://www.hkbu.edu.hk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1819729/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1819729/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.221309.b",
+      "url": "https://identifiers.org/grid:grid.221309.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417645980",
+      "url": "https://isni.org/isni/0000000417645980"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q603686",
+      "url": "https://www.wikidata.org/wiki/Q603686"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001747",
+      "url": "https://doi.org/10.13039/501100001747"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HKBU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qfke340",
+      "name": "Institute of Molecular Functional Materials"
+    }
+  ]
+}

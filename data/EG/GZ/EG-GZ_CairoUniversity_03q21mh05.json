@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03q21mh05",
+  "name": "Cairo University",
+  "alternateName": [
+    "King Fuad I University",
+    "Université du Caire",
+    "جامعة القاهرة"
+  ],
+  "url": "http://cu.edu.eg/Home",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/360995/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/360995/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7776.1",
+      "url": "https://identifiers.org/grid:grid.7776.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406399286",
+      "url": "https://isni.org/isni/0000000406399286"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q194445",
+      "url": "https://www.wikidata.org/wiki/Q194445"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002386",
+      "url": "https://doi.org/10.13039/501100002386"
+    }
+  ]
+}

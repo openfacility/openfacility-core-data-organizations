@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006ae1882",
+  "name": "Institute of Polymers",
+  "alternateName": [
+    "Институт по Полимери"
+  ],
+  "url": "http://www.polymer.bas.bg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/727011/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/727011/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434875.9",
+      "url": "https://identifiers.org/grid:grid.434875.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405600128",
+      "url": "https://isni.org/isni/0000000405600128"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30256992",
+      "url": "https://www.wikidata.org/wiki/Q30256992"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x8hew03",
+      "name": "Bulgarian Academy of Sciences"
+    }
+  ]
+}

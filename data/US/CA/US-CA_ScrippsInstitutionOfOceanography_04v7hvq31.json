@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04v7hvq31",
+  "name": "Scripps Institution of Oceanography",
+  "alternateName": [
+    "SIO",
+    "Scripps",
+    "Scripps Oceanography"
+  ],
+  "url": "https://scripps.ucsd.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5363943/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5363943/"
+      }
+    }
+  ],
+  "foundingDate": "1903",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.217200.6",
+      "url": "https://identifiers.org/grid:grid.217200.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406272787",
+      "url": "https://isni.org/isni/0000000406272787"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q604029",
+      "url": "https://www.wikidata.org/wiki/Q604029"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100023638",
+      "url": "https://doi.org/10.13039/100023638"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SIO"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0168r3w48",
+      "name": "University of California San Diego"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010dcp921",
+      "name": "California Current Ecosystem Long Term Ecological Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04c3j6v84",
+      "name": "California Cooperative Oceanic Fisheries Investigations"
+    }
+  ]
+}

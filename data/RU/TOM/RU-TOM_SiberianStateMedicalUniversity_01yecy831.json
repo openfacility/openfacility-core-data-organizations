@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01yecy831",
+  "name": "Siberian State Medical University",
+  "alternateName": [
+    "Tomsk Medical Institute",
+    "Сибирский государственный медицинский университет"
+  ],
+  "url": "https://www.ssmu.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1489425/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1489425/"
+      }
+    }
+  ],
+  "foundingDate": "1878",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412593.8",
+      "url": "https://identifiers.org/grid:grid.412593.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100271685",
+      "url": "https://isni.org/isni/0000000100271685"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1493008",
+      "url": "https://www.wikidata.org/wiki/Q1493008"
+    }
+  ]
+}

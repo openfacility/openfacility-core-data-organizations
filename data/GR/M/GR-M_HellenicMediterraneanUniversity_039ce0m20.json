@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/039ce0m20",
+  "name": "Hellenic Mediterranean University",
+  "alternateName": [
+    "HMU",
+    "Ελληνικό Μεσογειακό Πανεπιστήμιο"
+  ],
+  "url": "https://hmu.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/261745/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/261745/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419879.a",
+      "url": "https://identifiers.org/grid:grid.419879.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403938299",
+      "url": "https://isni.org/isni/0000000403938299"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q63479721",
+      "url": "https://www.wikidata.org/wiki/Q63479721"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100032633",
+      "url": "https://doi.org/10.13039/100032633"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HMU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bkx5q50",
+      "name": "Centre for Technological Research of Crete"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/044pewz69",
+      "name": "Hellenic Mediterranean University Research and Innovation Center"
+    }
+  ]
+}

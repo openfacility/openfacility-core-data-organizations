@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00pv45a02",
+  "name": "FH Münster University of Applied Sciences",
+  "alternateName": [
+    "FHMS",
+    "FH Muenster",
+    "FH Muenster University of Applied Sciences",
+    "Fachhochschule Muenster",
+    "Muenster University of Applied Sciences",
+    "Münster University of Applied Sciences",
+    "FH Münster",
+    "Fachhochschule Münster"
+  ],
+  "url": "https://www.fh-muenster.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867543/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867543/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440964.b",
+      "url": "https://identifiers.org/grid:grid.440964.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094775237",
+      "url": "https://isni.org/isni/0000000094775237"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q554425",
+      "url": "https://www.wikidata.org/wiki/Q554425"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FHMS"
+    }
+  ]
+}

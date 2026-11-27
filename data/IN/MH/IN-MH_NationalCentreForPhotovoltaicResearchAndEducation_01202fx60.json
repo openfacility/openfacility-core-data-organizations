@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01202fx60",
+  "name": "National Centre for Photovoltaic Research and Education",
+  "alternateName": [
+    "NCPRE"
+  ],
+  "url": "http://www.ncpre.iitb.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275339/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1275339/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q112085449",
+      "url": "https://www.wikidata.org/wiki/Q112085449"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013343",
+      "url": "https://doi.org/10.13039/501100013343"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NCPRE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qyf5152",
+      "name": "Indian Institute of Technology Bombay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052detg56",
+      "name": "Ministry of New and Renewable Energy"
+    }
+  ]
+}

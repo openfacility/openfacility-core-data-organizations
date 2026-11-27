@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04f7vj627",
+  "name": "University of Kragujevac",
+  "alternateName": [
+    "Univerzitet u Kragujevcu",
+    "Универзитет у Крагујевцу"
+  ],
+  "url": "https://en.kg.ac.rs/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/789128/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3188434/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/792078/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/789923/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/789128/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413004.2",
+      "url": "https://identifiers.org/grid:grid.413004.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000086150106",
+      "url": "https://isni.org/isni/0000000086150106"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2303907",
+      "url": "https://www.wikidata.org/wiki/Q2303907"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010301",
+      "url": "https://doi.org/10.13039/501100010301"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01mzbks65",
+      "name": "Institute for Information Technologies Kragujevac"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0420zvk78",
+  "name": "Concordia University",
+  "alternateName": [
+    "Concordia",
+    "Université Concordia"
+  ],
+  "url": "https://www.concordia.ca/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6077243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6077243/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410319.e",
+      "url": "https://identifiers.org/grid:grid.410319.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368630",
+      "url": "https://isni.org/isni/0000000419368630"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q326342",
+      "url": "https://www.wikidata.org/wiki/Q326342"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002914",
+      "url": "https://doi.org/10.13039/501100002914"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0397a5g27",
+      "name": "Concordia University Press"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rs1vy21",
+      "name": "Gail and Stephen A. Jarislowsky Institute for Studies in Canadian Art"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03stczj73",
+      "name": "Simone de Beauvoir Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tdhkb92",
+      "name": "Azrieli Institute of Israel Studies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005dhxa89",
+      "name": "Karl Polanyi Institute of Political Economy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05k0zcj57",
+      "name": "Milieux Institute for Arts, Culture and Technology"
+    }
+  ]
+}

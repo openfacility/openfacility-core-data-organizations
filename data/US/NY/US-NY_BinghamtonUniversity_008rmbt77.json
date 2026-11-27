@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/008rmbt77",
+  "name": "Binghamton University",
+  "alternateName": [
+    "BU",
+    "SUNY Binghamton",
+    "State University of New York, Binghamton",
+    "Universidad de Binghamton"
+  ],
+  "url": "https://www.binghamton.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5109177/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5142296/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5142296/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.264260.4",
+      "url": "https://identifiers.org/grid:grid.264260.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121644508",
+      "url": "https://isni.org/isni/0000000121644508"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q863813",
+      "url": "https://www.wikidata.org/wiki/Q863813"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008451",
+      "url": "https://doi.org/10.13039/100008451"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q1z8k08",
+      "name": "State University of New York"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003d3xx08",
+  "name": "University of Almería",
+  "alternateName": [
+    "Universidad de Almería"
+  ],
+  "url": "https://www.ual.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2521886/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2521886/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.28020.38",
+      "url": "https://identifiers.org/grid:grid.28020.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101969356",
+      "url": "https://isni.org/isni/0000000101969356"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1218488",
+      "url": "https://www.wikidata.org/wiki/Q1218488"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021713",
+      "url": "https://doi.org/10.13039/501100021713"
+    }
+  ]
+}

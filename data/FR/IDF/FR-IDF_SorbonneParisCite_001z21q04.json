@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001z21q04",
+  "name": "Sorbonne Paris Cité",
+  "alternateName": [
+    "PRES",
+    "Center for Research and Higher Education Sorbonne Paris Cité",
+    "Université Sorbonne Paris Cité",
+    "Pôle de Recherche et d’Enseignement Supérieur Sorbonne Paris Cité"
+  ],
+  "url": "http://www.sorbonne-paris-cite.fr/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469994.f",
+      "url": "https://identifiers.org/grid:grid.469994.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417886194",
+      "url": "https://isni.org/isni/0000000417886194"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3491149",
+      "url": "https://www.wikidata.org/wiki/Q3491149"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009516",
+      "url": "https://doi.org/10.13039/501100009516"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PRES"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03saykv37",
+      "name": "Laboratoire Vision Action Cognition"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00kneq391",
+      "name": "Laboratory Orofacial Pathologies, Imaging and Biotherapies"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003s3dn82",
+  "name": "Shenkar College of Engineering and Design",
+  "alternateName": [
+    "Shenkar",
+    "שנקר - הנדסה, עיצוב ואמנות"
+  ],
+  "url": "https://www.shenkar.ac.il/he/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293788/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/293788/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.468041.f",
+      "url": "https://identifiers.org/grid:grid.468041.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040636610X",
+      "url": "https://isni.org/isni/000000040636610X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5176480",
+      "url": "https://www.wikidata.org/wiki/Q5176480"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004313",
+      "url": "https://doi.org/10.13039/501100004313"
+    }
+  ]
+}

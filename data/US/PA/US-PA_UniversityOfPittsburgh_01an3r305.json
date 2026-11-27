@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01an3r305",
+  "name": "University of Pittsburgh",
+  "alternateName": [
+    "Universidad de Pittsburgh",
+    "Université de Pittsburgh"
+  ],
+  "url": "https://www.pitt.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5206379/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5206379/"
+      }
+    }
+  ],
+  "foundingDate": "1787",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21925.3d",
+      "url": "https://identifiers.org/grid:grid.21925.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369000",
+      "url": "https://isni.org/isni/0000000419369000"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q235034",
+      "url": "https://www.wikidata.org/wiki/Q235034"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007921",
+      "url": "https://doi.org/10.13039/100007921"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jfeg660",
+      "name": "Center for the Neural Basis of Cognition"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04js6xx21",
+      "name": "McGowan Institute for Regenerative Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0019bf448",
+      "name": "University of Pittsburgh at Bradford"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02b394754",
+      "name": "University of Pittsburgh at Greensburg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03n9scz70",
+      "name": "University of Pittsburgh at Johnstown"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0242vta36",
+      "name": "University of Pittsburgh at Titusville"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03bw34a45",
+      "name": "UPMC Hillman Cancer Center"
+    }
+  ]
+}

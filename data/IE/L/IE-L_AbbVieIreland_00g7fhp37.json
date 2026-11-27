@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00g7fhp37",
+  "name": "AbbVie (Ireland)",
+  "url": "http://www.abbvie.ie/?trackingSelection=Yes",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2964574/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2964574/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482396.2",
+      "url": "https://identifiers.org/grid:grid.482396.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30274053",
+      "url": "https://www.wikidata.org/wiki/Q30274053"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02g5p4n58",
+      "name": "AbbVie (United States)"
+    }
+  ]
+}

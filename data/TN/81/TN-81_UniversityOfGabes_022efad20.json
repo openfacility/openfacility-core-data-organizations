@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022efad20",
+  "name": "University of Gabès",
+  "alternateName": [
+    "Université de gabès",
+    "جامعة قابس"
+  ],
+  "url": "http://www.univgb.rnu.tn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2468369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2468369/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.442508.f",
+      "url": "https://identifiers.org/grid:grid.442508.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094438935",
+      "url": "https://isni.org/isni/0000000094438935"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q649578",
+      "url": "https://www.wikidata.org/wiki/Q649578"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016002",
+      "url": "https://doi.org/10.13039/501100016002"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zp4f313",
+      "name": "Laboratory for Research on Enterprise and Decisions"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03mstc592",
+  "name": "European Molecular Biology Laboratory",
+  "alternateName": [
+    "EMBL",
+    "EMBL Heidelberg",
+    "Europäisches Laboratorium für Molekularbiologie"
+  ],
+  "url": "https://www.embl.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2907911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2907911/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4709.a",
+      "url": "https://identifiers.org/grid:grid.4709.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040495846X",
+      "url": "https://isni.org/isni/000000040495846X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q695267",
+      "url": "https://www.wikidata.org/wiki/Q695267"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EMBL"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02catss52",
+      "name": "European Bioinformatics Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zjc6908",
+      "name": "European Molecular Biology Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01yr73893",
+      "name": "European Molecular Biology Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050589e39",
+      "name": "European Molecular Biology Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010jaxs89",
+      "name": "European Molecular Biology Laboratory"
+    }
+  ]
+}

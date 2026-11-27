@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04pzmmv39",
+  "name": "WSL Institute for Snow and Avalanche Research SLF",
+  "alternateName": [
+    "SLF",
+    "WSL",
+    "Eidgenössisches Institut für Schnee- und Lawinenforschung",
+    "WSL Institut pour l'étude de la neige et des avalanches SLF",
+    "WSL Istituto per lo studio della neve e delle valanghe SLF",
+    "WSL-Institut für Schnee-und Lawinenforschung SLF"
+  ],
+  "url": "https://www.slf.ch",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661039/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661039/"
+      }
+    }
+  ],
+  "foundingDate": "1936",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110193166",
+      "url": "https://isni.org/isni/0000000110193166"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2537688",
+      "url": "https://www.wikidata.org/wiki/Q2537688"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016052",
+      "url": "https://doi.org/10.13039/100016052"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SLF"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WSL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bs5yc70",
+      "name": "Swiss Federal Institute for Forest, Snow and Landscape Research"
+    }
+  ]
+}

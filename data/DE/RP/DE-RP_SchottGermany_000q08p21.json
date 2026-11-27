@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/000q08p21",
+  "name": "Schott (Germany)",
+  "url": "https://www.schott.com/en-us",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2874225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2874225/"
+      }
+    }
+  ],
+  "foundingDate": "1884",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425878.4",
+      "url": "https://identifiers.org/grid:grid.425878.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406433544",
+      "url": "https://isni.org/isni/0000000406433544"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q565558",
+      "url": "https://www.wikidata.org/wiki/Q565558"
+    }
+  ]
+}

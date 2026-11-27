@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05fz2yc38",
+  "name": "Ospedale Bellaria",
+  "alternateName": [
+    "Ospedale Bellaria \"Carlo Alberto Pizzardi\""
+  ],
+  "url": "https://www.ausl.bologna.it/ufficio-stampa/archivio-fotografico/strutture/ospedali/bellaria",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181928/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3181928/"
+      }
+    }
+  ],
+  "foundingDate": "1927",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414405.0",
+      "url": "https://identifiers.org/grid:grid.414405.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417845501",
+      "url": "https://isni.org/isni/0000000417845501"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02mby1820",
+      "name": "Azienda USL di Bologna"
+    }
+  ]
+}

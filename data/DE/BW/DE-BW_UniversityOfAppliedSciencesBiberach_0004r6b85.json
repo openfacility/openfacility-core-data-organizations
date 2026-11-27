@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0004r6b85",
+  "name": "University of Applied Sciences Biberach",
+  "alternateName": [
+    "Hochschule Biberach"
+  ],
+  "url": "https://www.hochschule-biberach.de/web/english",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2949423/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2949423/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440922.9",
+      "url": "https://identifiers.org/grid:grid.440922.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099204986",
+      "url": "https://isni.org/isni/0000000099204986"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1622079",
+      "url": "https://www.wikidata.org/wiki/Q1622079"
+    }
+  ]
+}

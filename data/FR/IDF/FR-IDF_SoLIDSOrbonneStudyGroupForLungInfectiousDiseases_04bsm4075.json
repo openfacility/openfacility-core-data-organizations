@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04bsm4075",
+  "name": "SoLID : SOrbonne study group for Lung Infectious Diseases",
+  "alternateName": [
+    "GRC 40",
+    "GRC SoLID"
+  ],
+  "url": "https://sante.sorbonne-universite.fr/structures-de-recherche/grc-40-solid",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2025",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04e3ktk27",
+  "name": "Laboratoire de Recherche en Informatique",
+  "alternateName": [
+    "LRI"
+  ],
+  "url": "https://www.lri.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3016078/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3016078/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464180.f",
+      "url": "https://identifiers.org/grid:grid.464180.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406386522",
+      "url": "https://isni.org/isni/0000000406386522"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kvxyf05",
+      "name": "Institut national de recherche en sciences et technologies du numérique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04z22qz54",
+      "name": "Institut des Sciences de l'Information et de leurs Interactions"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028rypz17",
+      "name": "Université Paris-Sud"
+    }
+  ]
+}

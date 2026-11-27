@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02q1spa57",
+  "name": "Tunis University",
+  "alternateName": [
+    "University of Tunis",
+    "Université de Tunis",
+    "جامعة تونس"
+  ],
+  "url": "http://www.utunis.rnu.tn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2464470/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2464470/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.265234.4",
+      "url": "https://identifiers.org/grid:grid.265234.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121779066",
+      "url": "https://isni.org/isni/0000000121779066"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551686",
+      "url": "https://www.wikidata.org/wiki/Q3551686"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007521",
+      "url": "https://doi.org/10.13039/501100007521"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04w9mdw91",
+      "name": "Institut Supérieur de Gestion de Tunis"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02a6s9190",
+      "name": "ENSIT"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0084vrs13",
+  "name": "Clariant (Germany)",
+  "url": "http://www.clariant.com/en/Corporate",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2925533/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2925533/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.433370.0",
+      "url": "https://identifiers.org/grid:grid.433370.0"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0465c8g46",
+      "name": "Clariant (Switzerland)"
+    }
+  ]
+}

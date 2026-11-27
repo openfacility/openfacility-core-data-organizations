@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04rvw0k47",
+  "name": "University of Shizuoka",
+  "alternateName": [
+    "Shizuoka College of Pharmacy",
+    "Shizuoka Kenritsu Daigaku",
+    "静岡県立大学"
+  ],
+  "url": "https://www.u-shizuoka-ken.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1851717/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1851717/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469280.1",
+      "url": "https://identifiers.org/grid:grid.469280.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092099298",
+      "url": "https://isni.org/isni/0000000092099298"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2114730",
+      "url": "https://www.wikidata.org/wiki/Q2114730"
+    }
+  ]
+}

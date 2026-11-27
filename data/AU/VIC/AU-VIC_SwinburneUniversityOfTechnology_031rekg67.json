@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/031rekg67",
+  "name": "Swinburne University of Technology",
+  "alternateName": [
+    "Swinburne"
+  ],
+  "url": "https://www.swinburne.edu.au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2158177/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2158177/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1027.4",
+      "url": "https://identifiers.org/grid:grid.1027.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404092862",
+      "url": "https://isni.org/isni/0000000404092862"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q787234",
+      "url": "https://www.wikidata.org/wiki/Q787234"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001781",
+      "url": "https://doi.org/10.13039/501100001781"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014cjmc76",
+      "name": "Swinburne University of Technology Sarawak Campus"
+    }
+  ]
+}

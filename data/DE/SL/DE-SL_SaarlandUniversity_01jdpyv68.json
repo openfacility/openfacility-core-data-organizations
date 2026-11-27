@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01jdpyv68",
+  "name": "Saarland University",
+  "alternateName": [
+    "Universität des Saarlandes"
+  ],
+  "url": "https://www.uni-saarland.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2842647/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2842647/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11749.3a",
+      "url": "https://identifiers.org/grid:grid.11749.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121677588",
+      "url": "https://isni.org/isni/0000000121677588"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q700758",
+      "url": "https://www.wikidata.org/wiki/Q700758"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005690",
+      "url": "https://doi.org/10.13039/501100005690"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02dm92c46",
+      "name": "Europa-Institut"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/002n9qz56",
+      "name": "European School of Materials"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00g656d67",
+      "name": "Leibniz-Institute for New Materials"
+    }
+  ]
+}

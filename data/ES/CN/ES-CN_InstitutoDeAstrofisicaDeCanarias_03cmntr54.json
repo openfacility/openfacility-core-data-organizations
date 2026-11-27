@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03cmntr54",
+  "name": "Instituto de Astrofísica de Canarias",
+  "alternateName": [
+    "IAC",
+    "Institut Astrofísic de les Illes Canàries"
+  ],
+  "url": "https://www.iac.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2511174/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2511174/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.17423.33",
+      "url": "https://identifiers.org/grid:grid.17423.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417676621",
+      "url": "https://isni.org/isni/0000000417676621"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1583495",
+      "url": "https://www.wikidata.org/wiki/Q1583495"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022432",
+      "url": "https://doi.org/10.13039/501100022432"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IAC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01r9z8p25",
+      "name": "Universidad de La Laguna"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054tmk179",
+      "name": "Isaac Newton Group"
+    }
+  ]
+}

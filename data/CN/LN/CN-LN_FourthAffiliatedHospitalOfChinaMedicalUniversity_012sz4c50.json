@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/012sz4c50",
+  "name": "Fourth Affiliated Hospital of China Medical University",
+  "alternateName": [
+    "中国医科大学附属第四医院"
+  ],
+  "url": "http://www.cmu4h.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2034937/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2034937/"
+      }
+    }
+  ],
+  "foundingDate": "1909",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412644.1",
+      "url": "https://identifiers.org/grid:grid.412644.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459090696",
+      "url": "https://isni.org/isni/0000000459090696"
+    }
+  ]
+}

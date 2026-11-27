@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04850rm18",
+  "name": "Baikal Institute of Nature Management",
+  "alternateName": [
+    "BINM",
+    "Baikal Institute of rational nature management SB RAS",
+    "Baykalskiy institut prirodopolzovaniya SO RAN",
+    "Federal State Institution of Science Baikal Institute of Nature, Siberian Branch of the Russian Academy of Sciences",
+    "природопользования Сибирского отделения Российской академии наук"
+  ],
+  "url": "http://www.binm.ru/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2014407/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2014407/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465428.9",
+      "url": "https://identifiers.org/grid:grid.465428.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417654596",
+      "url": "https://isni.org/isni/0000000417654596"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BINM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0554h7e84",
+      "name": "Department of Earth Sciences"
+    }
+  ]
+}

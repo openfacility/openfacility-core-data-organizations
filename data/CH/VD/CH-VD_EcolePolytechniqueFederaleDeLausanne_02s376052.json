@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02s376052",
+  "name": "École Polytechnique Fédérale de Lausanne",
+  "alternateName": [
+    "EPFL",
+    "EPF Lausanne",
+    "ETH Lausanne",
+    "Eidgenössische Technische Hochschule Lausanne",
+    "Federal Institute of Technology Lausanne",
+    "PF di Losanna",
+    "Politecnico Federale di Losanna",
+    "SPF Losanna",
+    "Scola politecnica federala Losanna",
+    "Swiss Federal Institute of Technology in Lausanne",
+    "Swiss Federal Institute of Technology in Lausanne"
+  ],
+  "url": "https://www.epfl.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659994/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659994/"
+      }
+    }
+  ],
+  "foundingDate": "1853",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5333.6",
+      "url": "https://identifiers.org/grid:grid.5333.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121839049",
+      "url": "https://isni.org/isni/0000000121839049"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q262760",
+      "url": "https://www.wikidata.org/wiki/Q262760"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001703",
+      "url": "https://doi.org/10.13039/501100001703"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EPFL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rvn4p91",
+      "name": "Board of the Swiss Federal Institutes of Technology"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033f9yy33",
+      "name": "NCCR Chemical Biology - Visualisation and Control of Biological Processes Using Chemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02hdt9m26",
+      "name": "Swiss Data Science Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04pfa1v97",
+      "name": "Swiss Centre for Applied Ecotoxicology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bq85e09",
+      "name": "Max Planck-EPFL Center for Molecular Nanoscience and Technology"
+    }
+  ]
+}

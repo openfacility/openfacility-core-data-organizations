@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/017wgkd42",
+  "name": "Rajiv Gandhi University",
+  "alternateName": [
+    "RGU",
+    "Arunachal University",
+    "राजीव गांधी विश्वविद्यालय",
+    "ৰাজীৱ গান্ধী বিশ্ববিদ্যালয়"
+  ],
+  "url": "https://rgu.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269655/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1269655/"
+      }
+    }
+  ],
+  "foundingDate": "1984",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462714.2",
+      "url": "https://identifiers.org/grid:grid.462714.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098898728",
+      "url": "https://isni.org/isni/0000000098898728"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q14160833",
+      "url": "https://www.wikidata.org/wiki/Q14160833"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RGU"
+    }
+  ]
+}

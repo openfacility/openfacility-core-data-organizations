@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/053j10c72",
+  "name": "Instituto Murciano de Investigación Biosanitaria",
+  "alternateName": [
+    "IMIB"
+  ],
+  "url": "https://www.imib.es/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2513416/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2513416/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452553.0",
+      "url": "https://identifiers.org/grid:grid.452553.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000485047077",
+      "url": "https://isni.org/isni/0000000485047077"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30296271",
+      "url": "https://www.wikidata.org/wiki/Q30296271"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMIB"
+    }
+  ]
+}

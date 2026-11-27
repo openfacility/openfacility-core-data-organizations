@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02se2k984",
+  "name": "All-Russian Scientific Research Institute of Technical Physics",
+  "alternateName": [
+    "VNIITF",
+    "Всероссийский научно-исследовательский институт технической физики"
+  ],
+  "url": "https://vniitf.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1536289/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1536289/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.494530.f",
+      "url": "https://identifiers.org/grid:grid.494530.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4386632",
+      "url": "https://www.wikidata.org/wiki/Q4386632"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VNIITF"
+    }
+  ]
+}

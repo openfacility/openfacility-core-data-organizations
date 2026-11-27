@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/025kb2624",
+  "name": "University of Medicine and Pharmacy at Ho Chi Minh City",
+  "alternateName": [
+    "Ho Chi Minh City Medicine and Pharmacy University",
+    "Trường Đại học Y Dược Thành phố Hồ Chí Minh",
+    "University of Medicine and Pharmacy Ho Chi Minh City",
+    "University of Medicine and Pharmacy at HCMC",
+    "Université de pharmacie et médecine d'hô-chi-minh-ville",
+    "Đại học Y Dược Thành phố Hồ Chí Minh"
+  ],
+  "url": "https://ump.edu.vn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1566083/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1566083/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413054.7",
+      "url": "https://identifiers.org/grid:grid.413054.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404689247",
+      "url": "https://isni.org/isni/0000000404689247"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q986462",
+      "url": "https://www.wikidata.org/wiki/Q986462"
+    }
+  ]
+}

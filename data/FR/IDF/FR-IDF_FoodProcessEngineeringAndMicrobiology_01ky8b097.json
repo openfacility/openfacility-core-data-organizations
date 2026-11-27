@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ky8b097",
+  "name": "Food Process Engineering and Microbiology",
+  "alternateName": [
+    "GMPA",
+    "Génie et Microbiologie des Procédés Alimentaires"
+  ],
+  "url": "https://www6.versailles-grignon.inrae.fr/gmpa_eng/Research-teams",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503184.b",
+      "url": "https://identifiers.org/grid:grid.503184.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51785578",
+      "url": "https://www.wikidata.org/wiki/Q51785578"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GMPA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kbmgc12",
+      "name": "AgroParisTech"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/032k75171",
+      "name": "Carnot Institute Qualiment"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    }
+  ]
+}

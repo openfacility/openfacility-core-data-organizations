@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01bv1r935",
+  "name": "MBDA (France)",
+  "url": "http://www.mbda-systems.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3002650/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3002650/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425530.5",
+      "url": "https://identifiers.org/grid:grid.425530.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417921164",
+      "url": "https://isni.org/isni/0000000417921164"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1475070",
+      "url": "https://www.wikidata.org/wiki/Q1475070"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05nz79105",
+      "name": "MBDA (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00afj9w65",
+      "name": "MBDA (United Kingdom)"
+    }
+  ]
+}

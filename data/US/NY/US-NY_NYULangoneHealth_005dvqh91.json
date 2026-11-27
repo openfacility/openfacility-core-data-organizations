@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/005dvqh91",
+  "name": "NYU Langone Health",
+  "alternateName": [
+    "NYU Langone Medical Center",
+    "NYU Medical Center",
+    "New York University Langone Medical Center"
+  ],
+  "url": "https://nyulangone.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5128581/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5128581/"
+      }
+    }
+  ],
+  "foundingDate": "1841",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.240324.3",
+      "url": "https://identifiers.org/grid:grid.240324.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121094251",
+      "url": "https://isni.org/isni/0000000121094251"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6956114",
+      "url": "https://www.wikidata.org/wiki/Q6956114"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006962",
+      "url": "https://doi.org/10.13039/100006962"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ky34z31",
+      "name": "Bellevue Hospital Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05d789537",
+      "name": "New York University Langone Orthopedic Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bk0c386",
+      "name": "Rusk Rehabilitation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gkddr41",
+      "name": "Tisch Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jtcg420",
+      "name": "Woodhull Medical and Mental Health Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00sa8g751",
+      "name": "NYU Langone’s Laura and Isaac Perlmutter Cancer Center"
+    }
+  ]
+}

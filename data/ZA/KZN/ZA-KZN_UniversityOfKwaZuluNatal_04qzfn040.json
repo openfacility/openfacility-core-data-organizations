@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04qzfn040",
+  "name": "University of KwaZulu-Natal",
+  "alternateName": [
+    "UKZN "
+  ],
+  "url": "https://www.ukzn.ac.za",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1007311/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1007311/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.16463.36",
+      "url": "https://identifiers.org/grid:grid.16463.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107234123",
+      "url": "https://isni.org/isni/0000000107234123"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q727516",
+      "url": "https://www.wikidata.org/wiki/Q727516"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004695",
+      "url": "https://doi.org/10.13039/501100004695"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UKZN "
+    }
+  ]
+}

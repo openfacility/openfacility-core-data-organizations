@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02mbd5571",
+  "name": "University of Bergamo",
+  "alternateName": [
+    "UniBg",
+    "Bergamo University",
+    "Università degli Studi di Bergamo",
+    "Universität Bergamo",
+    "Université de bergame"
+  ],
+  "url": "https://www.unibg.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182164/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3182164/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.33236.37",
+      "url": "https://identifiers.org/grid:grid.33236.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106929556",
+      "url": "https://isni.org/isni/0000000106929556"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q45855",
+      "url": "https://www.wikidata.org/wiki/Q45855"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015968",
+      "url": "https://doi.org/10.13039/100015968"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UniBg"
+    }
+  ]
+}

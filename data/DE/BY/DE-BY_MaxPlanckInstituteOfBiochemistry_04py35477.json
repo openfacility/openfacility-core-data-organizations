@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04py35477",
+  "name": "Max Planck Institute of Biochemistry",
+  "alternateName": [
+    "Max-Planck-Institut für Biochemie"
+  ],
+  "url": "https://www.biochem.mpg.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2873111/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2873111/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418615.f",
+      "url": "https://identifiers.org/grid:grid.418615.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040491845X",
+      "url": "https://isni.org/isni/000000040491845X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q878218",
+      "url": "https://www.wikidata.org/wiki/Q878218"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ]
+}

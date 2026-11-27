@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04yrkc140",
+  "name": "University of Nebraska at Omaha",
+  "alternateName": [
+    "UNO",
+    "Université du nebraska à omaha"
+  ],
+  "url": "https://www.unomaha.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5074472/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5074472/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266815.e",
+      "url": "https://identifiers.org/grid:grid.266815.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107755412",
+      "url": "https://isni.org/isni/0000000107755412"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2495890",
+      "url": "https://www.wikidata.org/wiki/Q2495890"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009499",
+      "url": "https://doi.org/10.13039/100009499"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNO"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0238rvs44",
+      "name": "University of Nebraska System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03kd4bc94",
+      "name": "National Space Grant Alliance"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02w20cr42",
+      "name": "Nebraska Space Grant Consortium"
+    }
+  ]
+}

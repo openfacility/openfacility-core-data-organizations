@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xptf671",
+  "name": "Kurt-Schwabe-Institut für Mess- und Sensortechnik Meinsberg",
+  "url": "https://ksi-sensors.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2814956/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2814956/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482493.0",
+      "url": "https://identifiers.org/grid:grid.482493.0"
+    }
+  ]
+}

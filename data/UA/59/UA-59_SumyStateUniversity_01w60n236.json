@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01w60n236",
+  "name": "Sumy State University",
+  "alternateName": [
+    "SSU",
+    "Сумский государственный университет",
+    "Сумський державний університет"
+  ],
+  "url": "https://sumdu.edu.ua/int/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/692194/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/692194/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.446019.e",
+      "url": "https://identifiers.org/grid:grid.446019.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105709340",
+      "url": "https://isni.org/isni/0000000105709340"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4446047",
+      "url": "https://www.wikidata.org/wiki/Q4446047"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004852",
+      "url": "https://doi.org/10.13039/501100004852"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SSU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03y9k0767",
+      "name": "Classic Professional College of Sumy State University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033dv0755",
+      "name": "Shostka Vocational College named after Ivan Kozhedub of Sumy State University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02tppds17",
+      "name": "Machine Building College of Sumy State University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ec5pj52",
+      "name": "Konotop Industrial Pedagogical Professional College"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ahsfa75",
+      "name": "Shostka Institute of Sumy State University"
+    }
+  ]
+}

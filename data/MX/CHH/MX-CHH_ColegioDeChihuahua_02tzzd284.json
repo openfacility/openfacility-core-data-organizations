@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02tzzd284",
+  "name": "Colegio de Chihuahua",
+  "alternateName": [
+    "El Colech",
+    "El Colegio de Chihuahua",
+    "College of Chihuahua"
+  ],
+  "url": "https://www.colech.edu.mx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4013708/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4013708/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099952044",
+      "url": "https://isni.org/isni/0000000099952044"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5640316",
+      "url": "https://www.wikidata.org/wiki/Q5640316"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02dte5569",
+  "name": "LyondellBasell (Italy)",
+  "url": "https://www.lyondellbasell.com/en/ferrara-site/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3177090/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3177090/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.479994.e",
+      "url": "https://identifiers.org/grid:grid.479994.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50363518",
+      "url": "https://www.wikidata.org/wiki/Q50363518"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rbf8960",
+      "name": "LyondellBasell (United States)"
+    }
+  ]
+}

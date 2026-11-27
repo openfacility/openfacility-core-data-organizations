@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03r8nwp71",
+  "name": "Technical University of Cluj-Napoca",
+  "alternateName": [
+    "UTC-N",
+    "Universitatea Tehnică din Cluj-Napoca",
+    "Műszaki Egyetem",
+    "Universitatea Tehnică Cluj-Napoca"
+  ],
+  "url": "http://www.utcluj.ro",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/681290/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/681290/"
+      }
+    }
+  ],
+  "foundingDate": "1920",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6827.b",
+      "url": "https://identifiers.org/grid:grid.6827.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122901764",
+      "url": "https://isni.org/isni/0000000122901764"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q729296",
+      "url": "https://www.wikidata.org/wiki/Q729296"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018987",
+      "url": "https://doi.org/10.13039/501100018987"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UTC-N"
+    }
+  ]
+}

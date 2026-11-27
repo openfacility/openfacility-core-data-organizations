@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04n9eyw42",
+  "name": "Archéologie des Sociétés Méditerranéennes",
+  "alternateName": [
+    "ASM",
+    "UMR 5140",
+    "UMR5140"
+  ],
+  "url": "http://www.asm.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992166/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992166/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122963893",
+      "url": "https://isni.org/isni/0000000122963893"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q47008460",
+      "url": "https://www.wikidata.org/wiki/Q47008460"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ASM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017rnyz40",
+      "name": "Ministère de la Culture"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05pbb8783",
+      "name": "Université de Montpellier Paul-Valéry"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02f0cra24",
+  "name": "Geological Institute",
+  "alternateName": [
+    "GIN",
+    "Federal State Institution of Science Geological Institute of the Russian Academy of Sciences",
+    "ГЕОЛОГИЧЕСКИЙ ИНСТИТУТ"
+  ],
+  "url": "http://www.ginras.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465388.4",
+      "url": "https://identifiers.org/grid:grid.465388.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122651531",
+      "url": "https://isni.org/isni/0000000122651531"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GIN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0554h7e84",
+      "name": "Department of Earth Sciences"
+    }
+  ]
+}

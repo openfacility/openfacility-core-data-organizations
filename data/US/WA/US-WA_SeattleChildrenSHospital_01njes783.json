@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01njes783",
+  "name": "Seattle Children's Hospital",
+  "alternateName": [
+    "Children's Hospital and Regional Medical Center"
+  ],
+  "url": "https://www.seattlechildrens.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5809844/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5809844/"
+      }
+    }
+  ],
+  "foundingDate": "1907",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.240741.4",
+      "url": "https://identifiers.org/grid:grid.240741.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090264165",
+      "url": "https://isni.org/isni/0000000090264165"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7442069",
+      "url": "https://www.wikidata.org/wiki/Q7442069"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010514",
+      "url": "https://doi.org/10.13039/100010514"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cz0md82",
+      "name": "Seattle Children's Research Institute"
+    }
+  ]
+}

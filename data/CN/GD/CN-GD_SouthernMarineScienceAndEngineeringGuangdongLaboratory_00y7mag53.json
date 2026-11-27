@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00y7mag53",
+  "name": "Southern Marine Science and Engineering Guangdong Laboratory (Guangzhou)",
+  "alternateName": [
+    "南方海洋科学与工程广东省实验室 (广州)"
+  ],
+  "url": "https://www.gmlab.ac.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809858/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1809858/"
+      }
+    }
+  ],
+  "foundingDate": "2018",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511004.1",
+      "url": "https://identifiers.org/grid:grid.511004.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019651",
+      "url": "https://doi.org/10.13039/501100019651"
+    }
+  ]
+}

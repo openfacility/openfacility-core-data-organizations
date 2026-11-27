@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02j983531",
+  "name": "Scientific Center of RAS in Chernogolovka",
+  "alternateName": [
+    "Federal State Institution of Science Research Centre of RAS in Chernogolovka",
+    "Федеральное государственное бюджетное учреждение науки Научный центр Российской академии наук в Черноголовке"
+  ],
+  "url": "http://www.chg.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/568808/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/568808/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465407.4",
+      "url": "https://identifiers.org/grid:grid.465407.4"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rbd6k73",
+      "name": "Regional Research Centres"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05kkv3f82",
+  "name": "Universität der Bundeswehr München",
+  "alternateName": [
+    "UniBw M",
+    "Universitaet Der Bundeswehr Muenchen",
+    "University of the Bundeswehr Munich"
+  ],
+  "url": "https://www.unibw.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7752.7",
+      "url": "https://identifiers.org/grid:grid.7752.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088011556",
+      "url": "https://isni.org/isni/0000000088011556"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q283099",
+      "url": "https://www.wikidata.org/wiki/Q283099"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100032090",
+      "url": "https://doi.org/10.13039/100032090"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UniBw M"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00nmgny79",
+      "name": "Bundeswehr"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03g7eh380",
+      "name": "Federal Ministry of Defence"
+    }
+  ]
+}

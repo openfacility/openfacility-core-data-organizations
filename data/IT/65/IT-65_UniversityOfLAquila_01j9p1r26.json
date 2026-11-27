@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01j9p1r26",
+  "name": "University of L'Aquila",
+  "alternateName": [
+    "Università degli Studi dell'Aquila",
+    "Université de l'aquila"
+  ],
+  "url": "https://www.univaq.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3175121/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3175121/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.158820.6",
+      "url": "https://identifiers.org/grid:grid.158820.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417572611",
+      "url": "https://isni.org/isni/0000000417572611"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1494671",
+      "url": "https://www.wikidata.org/wiki/Q1494671"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006256",
+      "url": "https://doi.org/10.13039/501100006256"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00eb1e195",
+  "name": "Institute of Physical Chemistry",
+  "alternateName": [
+    "IPC",
+    "Institute of Physical Chemistry \"Rostislaw Kaischew\"",
+    "Институт по физикохимия"
+  ],
+  "url": "http://www.ipc.bas.bg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/727011/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/727011/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425063.6",
+      "url": "https://identifiers.org/grid:grid.425063.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449118130",
+      "url": "https://isni.org/isni/0000000449118130"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30254762",
+      "url": "https://www.wikidata.org/wiki/Q30254762"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x8hew03",
+      "name": "Bulgarian Academy of Sciences"
+    }
+  ]
+}

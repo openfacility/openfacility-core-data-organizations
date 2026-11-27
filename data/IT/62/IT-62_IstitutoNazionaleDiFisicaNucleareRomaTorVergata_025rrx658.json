@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/025rrx658",
+  "name": "Istituto Nazionale di Fisica Nucleare, Roma Tor Vergata",
+  "alternateName": [
+    "INFN-RM2",
+    "INFN Roma II",
+    "INFN Roma Tor Vergata",
+    "INFN Rome 2 Division",
+    "INFN Rome II",
+    "INFN Rome II Division",
+    "INFN Rome Tor Vergata",
+    "INFN Sezione di Roma 2",
+    "INFN Sezione di Roma II",
+    "Istituto Nazionale di Fisica Nucleare, Sezione di Roma II",
+    "National Institute for Nuclear Physics, Rome II Division",
+    "National Institute for Nuclear Physics, Rome Tor Vergata"
+  ],
+  "url": "https://www.roma2.infn.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169070/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3169070/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470219.9",
+      "url": "https://identifiers.org/grid:grid.470219.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30265300",
+      "url": "https://www.wikidata.org/wiki/Q30265300"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INFN-RM2"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005ta0471",
+      "name": "Istituto Nazionale di Fisica Nucleare"
+    }
+  ]
+}

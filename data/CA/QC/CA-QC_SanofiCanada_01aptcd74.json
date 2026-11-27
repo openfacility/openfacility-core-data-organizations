@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01aptcd74",
+  "name": "Sanofi (Canada)",
+  "url": "http://www.sanofi.ca/l/ca/en/index.jsp?storecookiefavlng=true",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6050610/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6050610/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418933.4",
+      "url": "https://identifiers.org/grid:grid.418933.4"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02n6c9837",
+      "name": "Sanofi (France)"
+    }
+  ]
+}

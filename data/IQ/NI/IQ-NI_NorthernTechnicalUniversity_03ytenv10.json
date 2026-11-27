@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ytenv10",
+  "name": "Northern Technical University",
+  "alternateName": [
+    "NTU",
+    "الجامعة التقنية الشمالية"
+  ],
+  "url": "https://ntu.edu.iq/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/99072/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/99072/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510463.5",
+      "url": "https://identifiers.org/grid:grid.510463.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474749241",
+      "url": "https://isni.org/isni/0000000474749241"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q25450423",
+      "url": "https://www.wikidata.org/wiki/Q25450423"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NTU"
+    }
+  ]
+}

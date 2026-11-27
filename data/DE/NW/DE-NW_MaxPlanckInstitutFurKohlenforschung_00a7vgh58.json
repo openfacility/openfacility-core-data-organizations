@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00a7vgh58",
+  "name": "Max-Planck-Institut für Kohlenforschung",
+  "alternateName": [
+    "Max Planck Institute for Coal Research"
+  ],
+  "url": "http://www.kofo.mpg.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867838/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867838/"
+      }
+    }
+  ],
+  "foundingDate": "1912",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419607.d",
+      "url": "https://identifiers.org/grid:grid.419607.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120969941",
+      "url": "https://isni.org/isni/0000000120969941"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q895960",
+      "url": "https://www.wikidata.org/wiki/Q895960"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ]
+}

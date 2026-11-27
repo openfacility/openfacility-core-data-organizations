@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00f1zfq44",
+  "name": "Central South University",
+  "alternateName": [
+    "CSU",
+    "中南大学"
+  ],
+  "url": "https://www.csu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1815577/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1815577/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.216417.7",
+      "url": "https://identifiers.org/grid:grid.216417.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000103797164",
+      "url": "https://isni.org/isni/0000000103797164"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5061828",
+      "url": "https://www.wikidata.org/wiki/Q5061828"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002822",
+      "url": "https://doi.org/10.13039/501100002822"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CSU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xjtqb36",
+      "name": "State Key Laboratory of High Performance Complex Manufacturing"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04r12t513",
+      "name": "State Key Laboratory of Powder Metallurgy"
+    }
+  ]
+}

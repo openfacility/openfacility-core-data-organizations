@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/013s89d74",
+  "name": "St James's University Hospital",
+  "alternateName": [
+    "Jimmy's "
+  ],
+  "url": "http://www.leedsth.nhs.uk/patients-and-visitors/our-hospitals/st-james-university-hospital/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2644688/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2644688/"
+      }
+    }
+  ],
+  "foundingDate": "1925",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.443984.6",
+      "url": "https://identifiers.org/grid:grid.443984.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7593476",
+      "url": "https://www.wikidata.org/wiki/Q7593476"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00v4dac24",
+      "name": "Leeds Teaching Hospitals NHS Trust"
+    }
+  ]
+}

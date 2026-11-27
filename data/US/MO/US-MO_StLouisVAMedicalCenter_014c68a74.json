@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/014c68a74",
+  "name": "St. Louis VA Medical Center",
+  "alternateName": [
+    "St. Louis VAMC"
+  ],
+  "url": "http://www.va.gov/directory/guide/facility.asp?id=5362",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4407066/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4407066/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416785.9",
+      "url": "https://identifiers.org/grid:grid.416785.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30281014",
+      "url": "https://www.wikidata.org/wiki/Q30281014"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qmkfe11",
+      "name": "VA St. Louis Health Care System"
+    }
+  ]
+}

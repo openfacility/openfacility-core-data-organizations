@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04dv4he91",
+  "name": "Laboratoire d'Informatique en Images et Systèmes d'Information",
+  "alternateName": [
+    "LIRIS",
+    "UMR 5205",
+    "UMR5205"
+  ],
+  "url": "https://liris.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2968254/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3029931/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3020392/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2980291/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2968254/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482747.a",
+      "url": "https://identifiers.org/grid:grid.482747.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122577669",
+      "url": "https://isni.org/isni/0000000122577669"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3214426",
+      "url": "https://www.wikidata.org/wiki/Q3214426"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LIRIS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029brtt94",
+      "name": "Lyon 1 Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050jn9y42",
+      "name": "Institut National des Sciences Appliquées de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05s6rge65",
+      "name": "École Centrale de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rth4p18",
+      "name": "Université Lumière Lyon 2"
+    }
+  ]
+}

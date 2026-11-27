@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02evec030",
+  "name": "JUNIA",
+  "alternateName": [
+    "JUNIA - Grande école d'ingénieurs",
+    "Yncréa Hauts-de-France"
+  ],
+  "url": "https://www.junia.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2998324/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2998324/"
+      }
+    }
+  ],
+  "foundingDate": "1963",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466329.c",
+      "url": "https://identifiers.org/grid:grid.466329.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474344981",
+      "url": "https://isni.org/isni/0000000474344981"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3117452",
+      "url": "https://www.wikidata.org/wiki/Q3117452"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0018c4h73",
+      "name": "Institut Charles Viollette"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02q4res37",
+      "name": "Institut d'Electronique, de Microélectronique et de Nanotechnologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/032v67m28",
+      "name": "UMR Transfrontalière BioEcoAgro"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00fh1dw28",
+      "name": "Laboratoire de Génie Civil et Géo-Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0186z1m53",
+      "name": "Laboratoire d'Électrotechnique et d'Électronique de Puissance de Lille"
+    }
+  ]
+}

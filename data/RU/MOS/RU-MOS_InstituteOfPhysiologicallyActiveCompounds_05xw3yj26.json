@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xw3yj26",
+  "name": "Institute of Physiologically Active Compounds",
+  "alternateName": [
+    "IPAC RAS",
+    "Ifav RAN",
+    "ИФАВ РАН",
+    "Federal State Institution of Science Institute of Physiologically Active Compounds, Russian Academy of Sciences ( Centre of Russian Academy of Sciences )",
+    "Fiziologicheski Aktivnykh Veshchestv Institut RAN",
+    "Институт физиологически активных веществ"
+  ],
+  "url": "http://www.ipac.ac.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/568808/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/568808/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465340.0",
+      "url": "https://identifiers.org/grid:grid.465340.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406383137",
+      "url": "https://isni.org/isni/0000000406383137"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPAC RAS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "Ifav RAN"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ИФАВ РАН"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059tqvg48",
+      "name": "Department of Chemistry and Material Sciences"
+    }
+  ]
+}

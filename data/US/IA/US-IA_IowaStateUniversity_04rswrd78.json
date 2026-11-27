@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04rswrd78",
+  "name": "Iowa State University",
+  "alternateName": [
+    "ISU",
+    "Iowa State",
+    "Iowa State University of Science and Technology",
+    "Universidad Estatal de Iowa",
+    "Université d'État de l'Iowa"
+  ],
+  "url": "https://www.iastate.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4846834/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4846834/"
+      }
+    }
+  ],
+  "foundingDate": "1858",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.34421.30",
+      "url": "https://identifiers.org/grid:grid.34421.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367312",
+      "url": "https://isni.org/isni/0000000419367312"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1136919",
+      "url": "https://www.wikidata.org/wiki/Q1136919"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009227",
+      "url": "https://doi.org/10.13039/100009227"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00fe3cc74",
+      "name": "Iowa Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041m9xr71",
+      "name": "Ames National Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00dnave42",
+      "name": "Iowa State University Digital Press"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xztc839",
+      "name": "Plant Sciences Institute"
+    }
+  ]
+}

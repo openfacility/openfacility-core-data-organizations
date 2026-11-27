@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01rtq8t93",
+  "name": "National Institute for Research and Development in Microtechnologies",
+  "alternateName": [
+    "IMT"
+  ],
+  "url": "http://www.imt.ro/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/683506/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/683506/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.436311.2",
+      "url": "https://identifiers.org/grid:grid.436311.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122373324",
+      "url": "https://isni.org/isni/0000000122373324"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3152424",
+      "url": "https://www.wikidata.org/wiki/Q3152424"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMT"
+    }
+  ]
+}

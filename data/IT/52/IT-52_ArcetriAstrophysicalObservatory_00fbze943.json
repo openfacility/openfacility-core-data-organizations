@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00fbze943",
+  "name": "Arcetri Astrophysical Observatory",
+  "alternateName": [
+    "Osservatorio Astrofisico di Arcetri"
+  ],
+  "url": "http://www.arcetri.astro.it/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176959/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3176959/"
+      }
+    }
+  ],
+  "foundingDate": "1859",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426239.8",
+      "url": "https://identifiers.org/grid:grid.426239.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091764495",
+      "url": "https://isni.org/isni/0000000091764495"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q631933",
+      "url": "https://www.wikidata.org/wiki/Q631933"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gh4kt33",
+      "name": "National Institute for Astrophysics"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05gzmn429",
+  "name": "SLAC National Accelerator Laboratory",
+  "alternateName": [
+    "SLAC",
+    "Office of Science SLAC National Accelerator Laboratory",
+    "Stanford Linear Accelerator Center",
+    "United States Department of Energy Office of Science SLAC National Accelerator Laboratory",
+    "Centre de l'Accélérateur Linéaire de Stanford"
+  ],
+  "url": "https://www6.slac.stanford.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5372223/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5372223/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.445003.6",
+      "url": "https://identifiers.org/grid:grid.445003.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107257771",
+      "url": "https://isni.org/isni/0000000107257771"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q915217",
+      "url": "https://www.wikidata.org/wiki/Q915217"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011664",
+      "url": "https://doi.org/10.13039/100011664"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SLAC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mmn6b08",
+      "name": "Office of Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00f54p054",
+      "name": "Stanford University"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pwqz914",
+      "name": "Kavli Institute for Particle Astrophysics and Cosmology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vkaa689",
+      "name": "Linac Coherent Light Source"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vzbm991",
+      "name": "Stanford Synchrotron Radiation Lightsource"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023py8175",
+      "name": "Facility for Advanced Accelerator Experimental Tests-II"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048g3cy84",
+      "name": "NSF-DOE Vera C. Rubin Observatory"
+    }
+  ]
+}

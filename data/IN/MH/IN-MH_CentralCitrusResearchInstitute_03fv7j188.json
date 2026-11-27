@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03fv7j188",
+  "name": "Central Citrus Research Institute",
+  "alternateName": [
+    "CCRI",
+    "केन्द्रीय लिंबूवर्गीय संशोधन केंद्र"
+  ],
+  "url": "http://www.ccringp.org.in/ccringp/#",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1262180/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1262180/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.506018.a",
+      "url": "https://identifiers.org/grid:grid.506018.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CCRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fw54a43",
+      "name": "Indian Council of Agricultural Research"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01741jv66",
+  "name": "Institute of Physics, Bhubaneshwar",
+  "alternateName": [
+    "IOP"
+  ],
+  "url": "https://www.iopb.res.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1275817/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418915.0",
+      "url": "https://identifiers.org/grid:grid.418915.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405041311",
+      "url": "https://isni.org/isni/0000000405041311"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15228723",
+      "url": "https://www.wikidata.org/wiki/Q15228723"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IOP"
+    }
+  ]
+}

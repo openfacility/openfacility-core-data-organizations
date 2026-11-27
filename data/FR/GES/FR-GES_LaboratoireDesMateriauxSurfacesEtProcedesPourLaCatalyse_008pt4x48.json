@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/008pt4x48",
+  "name": "Laboratoire des Matériaux Surfaces et Procédés pour la Catalyse",
+  "alternateName": [
+    "LMSPC"
+  ],
+  "url": "https://chimie.unistra.fr/recherche/les-equipes-de-recherche-par-domaine/domaine-de-chimie-du-solide-et-catalyse/laboratoire-des-materiaux-surfaces-et-procedes-pour-la-catalyse-lmspc/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2973783/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2973783/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463759.a",
+      "url": "https://identifiers.org/grid:grid.463759.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LMSPC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02wy4ac67",
+      "name": "Délégation Alsace"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pg6eq24",
+      "name": "Université de Strasbourg"
+    }
+  ]
+}

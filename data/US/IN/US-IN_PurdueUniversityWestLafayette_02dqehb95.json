@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02dqehb95",
+  "name": "Purdue University West Lafayette",
+  "alternateName": [
+    "Université de Purdue"
+  ],
+  "url": "http://www.purdue.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4928096/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4928096/"
+      }
+    }
+  ],
+  "foundingDate": "1869",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.169077.e",
+      "url": "https://identifiers.org/grid:grid.169077.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419372197",
+      "url": "https://isni.org/isni/0000000419372197"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q217741",
+      "url": "https://www.wikidata.org/wiki/Q217741"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006377",
+      "url": "https://doi.org/10.13039/100006377"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05p8z3f47",
+      "name": "Purdue University System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vg14f79",
+      "name": "Illinois Indiana Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wks2x74",
+      "name": "Indiana Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0482ksk80",
+      "name": "Purdue University in Indianapolis"
+    }
+  ]
+}

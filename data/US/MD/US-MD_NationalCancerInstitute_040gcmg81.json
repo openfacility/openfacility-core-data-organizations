@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040gcmg81",
+  "name": "National Cancer Institute",
+  "alternateName": [
+    "NCI",
+    "Institut National du Cancer",
+    "Instituto Nacional del Cáncer"
+  ],
+  "url": "http://www.cancer.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4348599/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4348599/"
+      }
+    }
+  ],
+  "foundingDate": "1937",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.48336.3a",
+      "url": "https://identifiers.org/grid:grid.48336.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368075",
+      "url": "https://isni.org/isni/0000000419368075"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q664846",
+      "url": "https://www.wikidata.org/wiki/Q664846"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100000054",
+      "url": "https://doi.org/10.13039/100000054"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NCI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cwqze88",
+      "name": "National Institutes of Health"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bjen692",
+      "name": "Center for Cancer Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v6m3209",
+      "name": "Frederick National Laboratory for Cancer Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05n6zrm60",
+      "name": "SWOG Cancer Research Network"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vkwep27",
+      "name": "Division of Cancer Epidemiology and Genetics"
+    }
+  ]
+}

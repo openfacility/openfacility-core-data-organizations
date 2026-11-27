@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00pqz0q24",
+  "name": "Institute for Life and Medical Sciences, Kyoto University",
+  "alternateName": [
+    "LiMe",
+    "Kyoto University Institute for Life and Medical Sciences",
+    "京都大学医生物学研究所"
+  ],
+  "url": "https://www.infront.kyoto-u.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1857910/"
+      }
+    }
+  ],
+  "foundingDate": "2022",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q130394915",
+      "url": "https://www.wikidata.org/wiki/Q130394915"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LiMe"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kpeqv85",
+      "name": "Kyoto University"
+    }
+  ]
+}

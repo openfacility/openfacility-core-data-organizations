@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02w9pcv48",
+  "name": "Orenburg Regional Clinical Oncology Center",
+  "alternateName": [
+    "Оренбургский областной клинический онкологический диспансер"
+  ],
+  "url": "http://ookod.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/515003/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/515003/"
+      }
+    }
+  ],
+  "foundingDate": "1885",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.489249.a",
+      "url": "https://identifiers.org/grid:grid.489249.a"
+    }
+  ]
+}

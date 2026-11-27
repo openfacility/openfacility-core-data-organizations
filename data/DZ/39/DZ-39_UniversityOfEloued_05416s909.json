@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05416s909",
+  "name": "University of Eloued",
+  "alternateName": [
+    "Eloued University",
+    "Hamma Lakhdar Eloued University",
+    "University of El Oeud",
+    "Université d'El Oued",
+    "جامعة الوادي"
+  ],
+  "url": "https://www.univ-eloued.dz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2497411/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2497411/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.442435.0",
+      "url": "https://identifiers.org/grid:grid.442435.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417863961",
+      "url": "https://isni.org/isni/0000000417863961"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30294225",
+      "url": "https://www.wikidata.org/wiki/Q30294225"
+    }
+  ]
+}

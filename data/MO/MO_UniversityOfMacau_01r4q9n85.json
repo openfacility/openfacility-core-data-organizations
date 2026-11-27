@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01r4q9n85",
+  "name": "University of Macau",
+  "alternateName": [
+    "UM",
+    "University of East Asia",
+    "Universidade de Macau"
+  ],
+  "url": "https://www.um.edu.mo",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1821274/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1821274/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.437123.0",
+      "url": "https://identifiers.org/grid:grid.437123.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417948068",
+      "url": "https://isni.org/isni/0000000417948068"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1563050",
+      "url": "https://www.wikidata.org/wiki/Q1563050"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004733",
+      "url": "https://doi.org/10.13039/501100004733"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00zrhxy58",
+      "name": "University of Macau Advanced Research Institute in Hengqin"
+    }
+  ]
+}

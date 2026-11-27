@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/014ja3n03",
+  "name": "University Hospitals Birmingham NHS Foundation Trust",
+  "alternateName": [
+    "UHB"
+  ],
+  "url": "https://www.uhb.nhs.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2655603/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2655603/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412563.7",
+      "url": "https://identifiers.org/grid:grid.412563.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403766589",
+      "url": "https://isni.org/isni/0000000403766589"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7894775",
+      "url": "https://www.wikidata.org/wiki/Q7894775"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100013963",
+      "url": "https://doi.org/10.13039/100013963"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UHB"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048emj907",
+      "name": "Queen Elizabeth Hospital Birmingham"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015hfw664",
+      "name": "Good Hope Hospital"
+    }
+  ]
+}

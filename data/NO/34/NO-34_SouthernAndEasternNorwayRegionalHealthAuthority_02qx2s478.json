@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02qx2s478",
+  "name": "Southern and Eastern Norway Regional Health Authority",
+  "alternateName": [
+    "Helse Sør-Øst RHF"
+  ],
+  "url": "http://www.helse-sorost.no/omoss_/english_/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3154084/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3154084/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454198.5",
+      "url": "https://identifiers.org/grid:grid.454198.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404084328",
+      "url": "https://isni.org/isni/0000000404084328"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7570642",
+      "url": "https://www.wikidata.org/wiki/Q7570642"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006095",
+      "url": "https://doi.org/10.13039/501100006095"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kn5wf75",
+      "name": "Innlandet Hospital Trust"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02fafrk51",
+      "name": "Telemark Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04wpcxa25",
+      "name": "Østfold Hospital Trust"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/025fw7a54",
+  "name": "Friedrich-Loeffler-Institut",
+  "alternateName": [
+    "FLI",
+    "Friedrich-Loeffler-Institut Bundesforschungsinstitut für Tiergesundheit",
+    "Friedrich-Loeffler-Institut Federal Research Institute for Animal Health"
+  ],
+  "url": "https://www.fli.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2917788/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2917788/"
+      }
+    }
+  ],
+  "foundingDate": "1910",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417834.d",
+      "url": "https://identifiers.org/grid:grid.417834.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107106404",
+      "url": "https://isni.org/isni/0000000107106404"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1457808",
+      "url": "https://www.wikidata.org/wiki/Q1457808"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100024886",
+      "url": "https://doi.org/10.13039/501100024886"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FLI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04jw21793",
+      "name": "Bundesministerium für Landwirtschaft, Ernährung und Heimat"
+    }
+  ]
+}

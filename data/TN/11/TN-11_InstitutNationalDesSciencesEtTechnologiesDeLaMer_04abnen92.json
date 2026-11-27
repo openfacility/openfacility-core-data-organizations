@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04abnen92",
+  "name": "Institut National des Sciences et Technologies de la Mer",
+  "alternateName": [
+    "INSTM",
+    "National Institute of Marine Sciences and Technologies",
+    "المعهد الوطني لعلوم وتكنولوجيا البحار"
+  ],
+  "url": "http://www.instm.agrinet.tn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2467344/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2467344/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434873.f",
+      "url": "https://identifiers.org/grid:grid.434873.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121917692",
+      "url": "https://isni.org/isni/0000000121917692"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30256990",
+      "url": "https://www.wikidata.org/wiki/Q30256990"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INSTM"
+    }
+  ]
+}

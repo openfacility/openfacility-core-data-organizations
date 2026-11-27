@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00sjd5653",
+  "name": "Ibaraki University",
+  "alternateName": [
+    "茨城大学"
+  ],
+  "url": "https://www.ibaraki.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2111901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2111901/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410773.6",
+      "url": "https://identifiers.org/grid:grid.410773.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099490476",
+      "url": "https://isni.org/isni/0000000099490476"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1209685",
+      "url": "https://www.wikidata.org/wiki/Q1209685"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017431",
+      "url": "https://doi.org/10.13039/100017431"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03mrj6b49",
+      "name": "Ibaraki University Mito Campus"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vcfhx88",
+      "name": "Ibaraki University Hitachi Campus"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bmhbg56",
+      "name": "Ibaraki University Ami Campus"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tcjrn45",
+      "name": "Ibaraki University Tokai Satellite Campus"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/023bq8521",
+  "name": "Saint Petersburg State Electrotechnical University",
+  "alternateName": [
+    "ETU",
+    "Санкт-Петербургский государственный электротехнический университет"
+  ],
+  "url": "https://etu.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "1886",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9905.5",
+      "url": "https://identifiers.org/grid:grid.9905.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106162244",
+      "url": "https://isni.org/isni/0000000106162244"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4407708",
+      "url": "https://www.wikidata.org/wiki/Q4407708"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ETU"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05tg57g61",
+  "name": "Azrieli College of Engineering Jerusalem",
+  "alternateName": [
+    "ACE",
+    "Jerusalem College of Engineering",
+    "עזריאלי-המכללה להנדסה ירושלים"
+  ],
+  "url": "http://english.jce.ac.il/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/281184/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/281184/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.468701.c",
+      "url": "https://identifiers.org/grid:grid.468701.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406366126",
+      "url": "https://isni.org/isni/0000000406366126"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q13639277",
+      "url": "https://www.wikidata.org/wiki/Q13639277"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ACE"
+    }
+  ]
+}

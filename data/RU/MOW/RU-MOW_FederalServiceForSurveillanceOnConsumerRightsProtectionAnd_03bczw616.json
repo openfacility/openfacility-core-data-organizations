@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03bczw616",
+  "name": "Federal Service for Surveillance on Consumer Rights Protection and Human Wellbeing",
+  "alternateName": [
+    "Rospotrebnadzor",
+    "Федеральная служба по надзору в сфере защиты прав потребителей и благополучия человека"
+  ],
+  "url": "https://rospotrebnadzor.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.508047.e",
+      "url": "https://identifiers.org/grid:grid.508047.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403811300",
+      "url": "https://isni.org/isni/0000000403811300"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4736878",
+      "url": "https://www.wikidata.org/wiki/Q4736878"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01w15bh65",
+      "name": "St. Petersburg Research Institute of Radiation Hygiene"
+    }
+  ]
+}

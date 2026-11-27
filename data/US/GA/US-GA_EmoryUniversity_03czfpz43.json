@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03czfpz43",
+  "name": "Emory University",
+  "url": "https://www.emory.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4180439/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4180439/"
+      }
+    }
+  ],
+  "foundingDate": "1836",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.189967.8",
+      "url": "https://identifiers.org/grid:grid.189967.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367398",
+      "url": "https://isni.org/isni/0000000419367398"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q621043",
+      "url": "https://www.wikidata.org/wiki/Q621043"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006939",
+      "url": "https://doi.org/10.13039/100006939"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qx6zf82",
+      "name": "Center for Translational Research in Neuroimaging and Data Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hr6kp69",
+      "name": "Emory Eye Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02j15s898",
+      "name": "The Wallace H. Coulter Department of Biomedical Engineering"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xm4tt59",
+      "name": "Woodruff Health Sciences Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043s0sy92",
+      "name": "Emory Global Health Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034hw7m59",
+      "name": "Georgia Clinical and Translational Science Alliance"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038kr2d80",
+      "name": "Emory National Primate Research Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00yksxf10",
+      "name": "Emory Healthcare"
+    }
+  ]
+}

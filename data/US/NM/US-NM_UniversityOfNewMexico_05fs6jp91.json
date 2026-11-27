@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05fs6jp91",
+  "name": "University of New Mexico",
+  "alternateName": [
+    "UNM",
+    "Universitatis Novus Mexico",
+    "Universidad de Nuevo México",
+    "Université du Nouveau-Mexique"
+  ],
+  "url": "https://www.unm.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5454711/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5454711/"
+      }
+    }
+  ],
+  "foundingDate": "1889",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266832.b",
+      "url": "https://identifiers.org/grid:grid.266832.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121888502",
+      "url": "https://isni.org/isni/0000000121888502"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1190812",
+      "url": "https://www.wikidata.org/wiki/Q1190812"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007179",
+      "url": "https://doi.org/10.13039/100007179"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qcacz92",
+      "name": "Sevilleta Long Term Ecological Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kx2e072",
+      "name": "UNM Comprehensive Cancer Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jvjmd55",
+      "name": "University of New Mexico Health Sciences Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jp62t23",
+      "name": "UNM Sandoval Regional Medical Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01aq2mh35",
+      "name": "UNM Children's Hospital"
+    }
+  ]
+}

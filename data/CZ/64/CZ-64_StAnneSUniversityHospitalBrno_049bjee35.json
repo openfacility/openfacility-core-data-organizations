@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049bjee35",
+  "name": "St. Anne's University Hospital Brno",
+  "alternateName": [
+    "FNUSA",
+    "St. Anne's University Hospital"
+  ],
+  "url": "https://www.fnusa.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3078610/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3078610/"
+      }
+    }
+  ],
+  "foundingDate": "1786",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412752.7",
+      "url": "https://identifiers.org/grid:grid.412752.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406087557",
+      "url": "https://isni.org/isni/0000000406087557"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30287084",
+      "url": "https://www.wikidata.org/wiki/Q30287084"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FNUSA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027v97282",
+      "name": "International Clinical Research Center, St. Anne's University Hospital Brno"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0286qer95",
+      "name": "Czech National Infrastructure for Biological Data"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xsmz457",
+      "name": "Czech National Node to the European Infrastructure for Translational Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0001a1c49",
+      "name": "Czech National Node to the European Clinical Research Infrastructure Network"
+    }
+  ]
+}

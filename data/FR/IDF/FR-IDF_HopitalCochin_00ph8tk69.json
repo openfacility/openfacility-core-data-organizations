@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ph8tk69",
+  "name": "Hôpital Cochin",
+  "alternateName": [
+    "CHU Cochin",
+    "Hôpital Cochin-Saint Vincent de Paul"
+  ],
+  "url": "https://www.aphp.fr/contenu/hopital-cochin-3",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411784.f",
+      "url": "https://identifiers.org/grid:grid.411784.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000102743893",
+      "url": "https://isni.org/isni/0000000102743893"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1131080",
+      "url": "https://www.wikidata.org/wiki/Q1131080"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02v5bgz72",
+      "name": "Groupe Hospitalier Cochin - Port-Royal, Hôtel-Dieu, Broca - La Collégiale"
+    }
+  ]
+}

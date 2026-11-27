@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ejags36",
+  "name": "Sciensano (Belgium)",
+  "url": "https://www.sciensano.be/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2795011/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2795011/"
+      }
+    }
+  ],
+  "foundingDate": "1904",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.508031.f",
+      "url": "https://identifiers.org/grid:grid.508031.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q55508919",
+      "url": "https://www.wikidata.org/wiki/Q55508919"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031951",
+      "url": "https://doi.org/10.13039/100031951"
+    }
+  ]
+}

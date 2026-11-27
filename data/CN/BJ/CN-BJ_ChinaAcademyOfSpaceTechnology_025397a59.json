@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/025397a59",
+  "name": "China Academy of Space Technology",
+  "alternateName": [
+    "CAST",
+    "中国空间技术研究院"
+  ],
+  "url": "http://www.cast.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464215.0",
+      "url": "https://identifiers.org/grid:grid.464215.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010243138X",
+      "url": "https://isni.org/isni/000000010243138X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5099557",
+      "url": "https://www.wikidata.org/wiki/Q5099557"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010574",
+      "url": "https://doi.org/10.13039/501100010574"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CAST"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01z8tr155",
+      "name": "China Aerospace Science and Technology Corporation"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qx47e88",
+      "name": "Beijing Institute of Control Engineering"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x6ceq41",
+      "name": "Institute of Spacecraft System Engineering"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05nd9wg41",
+      "name": "Xi'an Institute of Space Radio Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vhdxq63",
+      "name": "Beijing Orient Institute of Measurement and Test"
+    }
+  ]
+}

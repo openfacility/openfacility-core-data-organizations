@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001c8pb03",
+  "name": "Laboratoire de Biologie Intégrative des Modèles Marins",
+  "alternateName": [
+    "LBI2M",
+    "UMR 8227",
+    "UMR8227",
+    "Laboratory of Integrative Biology of Marine Model"
+  ],
+  "url": "https://www.sb-roscoff.fr/fr/laboratoire-de-biologie-integrative-des-modeles-marins",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2982809/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2982809/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463731.4",
+      "url": "https://identifiers.org/grid:grid.463731.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403671600",
+      "url": "https://isni.org/isni/0000000403671600"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262133",
+      "url": "https://www.wikidata.org/wiki/Q30262133"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LBI2M"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rydyx93",
+      "name": "Institut des Sciences Biologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03s0pzj56",
+      "name": "Station Biologique de Roscoff"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

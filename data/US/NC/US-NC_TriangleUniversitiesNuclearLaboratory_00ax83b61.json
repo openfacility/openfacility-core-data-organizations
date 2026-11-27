@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ax83b61",
+  "name": "Triangle Universities Nuclear Laboratory",
+  "alternateName": [
+    "TUNL"
+  ],
+  "url": "http://www.tunl.duke.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4464368/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4464368/"
+      }
+    }
+  ],
+  "foundingDate": "1965",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440684.a",
+      "url": "https://identifiers.org/grid:grid.440684.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7840092",
+      "url": "https://www.wikidata.org/wiki/Q7840092"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TUNL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00py81415",
+      "name": "Duke University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0130frc33",
+      "name": "University of North Carolina at Chapel Hill"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051r3tx83",
+      "name": "North Carolina Central University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tj63d06",
+      "name": "North Carolina State University"
+    }
+  ]
+}

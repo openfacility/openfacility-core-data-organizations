@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02bprcs59",
+  "name": "Mariano Marcos State University",
+  "alternateName": [
+    "Pambansang Pamantasan ng Mariano Marcos"
+  ],
+  "url": "https://www.mmsu.edu.ph/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1726339/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1726339/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.442928.1",
+      "url": "https://identifiers.org/grid:grid.442928.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101720497",
+      "url": "https://isni.org/isni/0000000101720497"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551574",
+      "url": "https://www.wikidata.org/wiki/Q3551574"
+    }
+  ]
+}

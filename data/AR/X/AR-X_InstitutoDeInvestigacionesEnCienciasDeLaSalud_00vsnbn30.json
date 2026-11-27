@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00vsnbn30",
+  "name": "Instituto de Investigaciones en Ciencias de la Salud",
+  "alternateName": [
+    "INICSA"
+  ],
+  "url": "http://inicsa.webs.fcm.unc.edu.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3860259/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3860259/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.502016.0",
+      "url": "https://identifiers.org/grid:grid.502016.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q61931740",
+      "url": "https://www.wikidata.org/wiki/Q61931740"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INICSA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vxkne37",
+      "name": "Centro Científico Tecnológico - Córdoba"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/056tb7j80",
+      "name": "Universidad Nacional de Córdoba"
+    }
+  ]
+}

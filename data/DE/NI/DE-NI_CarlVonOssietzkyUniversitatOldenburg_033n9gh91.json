@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/033n9gh91",
+  "name": "Carl von Ossietzky Universität Oldenburg",
+  "alternateName": [
+    "Carl von Ossietzky University of Oldenburg",
+    "University of Oldenburg"
+  ],
+  "url": "https://uol.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2857458/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2857458/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5560.6",
+      "url": "https://identifiers.org/grid:grid.5560.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110093608",
+      "url": "https://isni.org/isni/0000000110093608"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q597758",
+      "url": "https://www.wikidata.org/wiki/Q597758"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019559",
+      "url": "https://doi.org/10.13039/100019559"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00tea5y39",
+      "name": "Helmholtz Institute for Functional Marine Biodiversity"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/025t8vx68",
+      "name": "Institute for Economic Education"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0060pja03",
+      "name": "Institute for Chemistry and Biology of the Marine Environment"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003sav189",
+      "name": "Oldenburger Institut für Informatik"
+    }
+  ]
+}

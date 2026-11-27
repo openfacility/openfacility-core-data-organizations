@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038g7dk46",
+  "name": "University of Miskolc",
+  "alternateName": [
+    "Technical University of Heavy Industry",
+    "Miskolci Egyetem"
+  ],
+  "url": "https://www.uni-miskolc.hu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/717582/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/717582/"
+      }
+    }
+  ],
+  "foundingDate": "1735",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10334.35",
+      "url": "https://identifiers.org/grid:grid.10334.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122542845",
+      "url": "https://isni.org/isni/0000000122542845"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q729786",
+      "url": "https://www.wikidata.org/wiki/Q729786"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031666",
+      "url": "https://doi.org/10.13039/100031666"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/031qdnt50",
+      "name": "Central European Academy of the University of Miskolc"
+    }
+  ]
+}

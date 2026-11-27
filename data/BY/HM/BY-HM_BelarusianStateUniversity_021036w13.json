@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/021036w13",
+  "name": "Belarusian State University",
+  "alternateName": [
+    "BSU",
+    "Belarus State University",
+    "Беларускі дзяржаўны ўніверсітэт",
+    "Белорусский государственный университет"
+  ],
+  "url": "https://bsu.by",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/625144/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/625144/"
+      }
+    }
+  ],
+  "foundingDate": "1921",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.17678.3f",
+      "url": "https://identifiers.org/grid:grid.17678.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011092255X",
+      "url": "https://isni.org/isni/000000011092255X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2418908",
+      "url": "https://www.wikidata.org/wiki/Q2418908"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007609",
+      "url": "https://doi.org/10.13039/501100007609"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BSU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05198a862",
+      "name": "International Sakharov Environmental Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00adjwa30",
+      "name": "Joint Institute of the Dalian University of Technology and Belarusian State University"
+    }
+  ]
+}

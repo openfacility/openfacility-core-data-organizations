@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038vd2393",
+  "name": "Aichi Synchrotron Radiation Center",
+  "alternateName": [
+    "AichiSR",
+    "あいちSR",
+    "あいちシンクロトロン光センター"
+  ],
+  "url": "https://www.aichisr.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1852663/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1852663/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q83371886",
+      "url": "https://www.wikidata.org/wiki/Q83371886"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04855bv47",
+  "name": "National University of Mongolia",
+  "alternateName": [
+    "MUIS",
+    "NUM",
+    "Mongol Ulsyn Ikh Surguuli",
+    "Монгол Улсын Их Сургууль",
+    "Монгольский государственный университет"
+  ],
+  "url": "https://www.num.edu.mn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2028462/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2028462/"
+      }
+    }
+  ],
+  "foundingDate": "1942",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.260731.1",
+      "url": "https://identifiers.org/grid:grid.260731.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123240259",
+      "url": "https://isni.org/isni/0000000123240259"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1349150",
+      "url": "https://www.wikidata.org/wiki/Q1349150"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016993",
+      "url": "https://doi.org/10.13039/100016993"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MUIS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NUM"
+    }
+  ]
+}

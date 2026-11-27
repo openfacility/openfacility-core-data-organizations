@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02nkdxk79",
+  "name": "Virginia Commonwealth University",
+  "alternateName": [
+    "VCU",
+    "Universidad de la Commonwealth de Virginia"
+  ],
+  "url": "https://vcu.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4781708/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4781708/"
+      }
+    }
+  ],
+  "foundingDate": "1838",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.224260.0",
+      "url": "https://identifiers.org/grid:grid.224260.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404588737",
+      "url": "https://isni.org/isni/0000000404588737"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2303536",
+      "url": "https://www.wikidata.org/wiki/Q2303536"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009238",
+      "url": "https://doi.org/10.13039/100009238"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VCU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00k6x1e94",
+      "name": "VCUQatar"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0173y3036",
+      "name": "VCU Massey Comprehensive Cancer Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03k69wj69",
+      "name": "VCU Rice Rivers Center"
+    }
+  ]
+}

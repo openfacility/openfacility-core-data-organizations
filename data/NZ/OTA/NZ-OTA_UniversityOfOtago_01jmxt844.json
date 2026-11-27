@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01jmxt844",
+  "name": "University of Otago",
+  "url": "http://www.otago.ac.nz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2191562/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2191562/"
+      }
+    }
+  ],
+  "foundingDate": "1869",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.29980.3a",
+      "url": "https://identifiers.org/grid:grid.29980.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367830",
+      "url": "https://isni.org/isni/0000000419367830"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1201513",
+      "url": "https://www.wikidata.org/wiki/Q1201513"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008247",
+      "url": "https://doi.org/10.13039/100008247"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053336823",
+      "name": "Riddet Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05p61mv27",
+      "name": "The Dodd-Walls Centre for Photonic and Quantum Technologies"
+    }
+  ]
+}

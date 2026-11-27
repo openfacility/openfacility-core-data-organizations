@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01fv1ds98",
+  "name": "Yuan Ze University",
+  "alternateName": [
+    "YZU",
+    "Yuánzhì Dàxué",
+    "元智大學"
+  ],
+  "url": "http://www.yzu.edu.tw/index_en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6696918/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6696918/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413050.3",
+      "url": "https://identifiers.org/grid:grid.413050.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417703669",
+      "url": "https://isni.org/isni/0000000417703669"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q8060057",
+      "url": "https://www.wikidata.org/wiki/Q8060057"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "YZU"
+    }
+  ]
+}

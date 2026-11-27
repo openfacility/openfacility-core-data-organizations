@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01vq13895",
+  "name": "State Key Laboratory of Fire Science",
+  "alternateName": [
+    "State Key Lab of Fire Science",
+    "火灾科学国家重点实验室"
+  ],
+  "url": "https://www.sklfs.ustc.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808722/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1808722/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000460084816",
+      "url": "https://isni.org/isni/0000000460084816"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011294",
+      "url": "https://doi.org/10.13039/501100011294"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04c4dkn09",
+      "name": "University of Science and Technology of China"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03z27es23",
+  "name": "Universidad Mayor de San Simón",
+  "alternateName": [
+    "UMSS",
+    "University of San Simón"
+  ],
+  "url": "https://www.umss.edu.bo",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3919968/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3919968/"
+      }
+    }
+  ],
+  "foundingDate": "1832",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10491.3d",
+      "url": "https://identifiers.org/grid:grid.10491.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121764059",
+      "url": "https://isni.org/isni/0000000121764059"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1767912",
+      "url": "https://www.wikidata.org/wiki/Q1767912"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMSS"
+    }
+  ]
+}

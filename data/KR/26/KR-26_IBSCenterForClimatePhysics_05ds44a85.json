@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ds44a85",
+  "name": "IBS Center for Climate Physics",
+  "alternateName": [
+    "Center for Climate Physics, Busan"
+  ],
+  "url": "https://ibsclimate.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1838524/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1838524/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000050822265X",
+      "url": "https://isni.org/isni/000000050822265X"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02b82hk77",
+  "name": "Technical University of Moldova",
+  "alternateName": [
+    "UTM",
+    "Universitatea Tehnică a Moldovei",
+    "Технический Университет Молдовы"
+  ],
+  "url": "http://www.utm.md/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/618426/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/618426/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.77354.32",
+      "url": "https://identifiers.org/grid:grid.77354.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012215835X",
+      "url": "https://isni.org/isni/000000012215835X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1098106",
+      "url": "https://www.wikidata.org/wiki/Q1098106"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UTM"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02xyxvc90",
+  "name": "VRVis GmbH (Austria)",
+  "alternateName": [
+    "VRVis",
+    "VRVis Zentrum für Virtual Reality und Visualisierung Forschungs-GmbH",
+    "VRVis GmbH"
+  ],
+  "url": "https://www.vrvis.at",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761369/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.438971.0",
+      "url": "https://identifiers.org/grid:grid.438971.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16857664",
+      "url": "https://www.wikidata.org/wiki/Q16857664"
+    }
+  ]
+}

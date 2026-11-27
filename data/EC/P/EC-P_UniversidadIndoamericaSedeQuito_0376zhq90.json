@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0376zhq90",
+  "name": "Universidad Indoamérica, Sede Quito",
+  "alternateName": [
+    "Universidad Indoamérica, Campus Eugenio Espejo",
+    "Universidad Tecnológica Indoamérica, Sede Quito"
+  ],
+  "url": "https://www.indoamerica.edu.ec/eugenio-espejo/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3652462/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3652462/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02nn67a65",
+      "name": "Universidad Indoamérica"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01pp0fx48",
+  "name": "Valparaiso University",
+  "alternateName": [
+    "VU",
+    "Northern Indiana Normal School and Business Institute",
+    "Valparaiso College",
+    "Valparaiso Male and Female College"
+  ],
+  "url": "https://www.valpo.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4927537/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4927537/"
+      }
+    }
+  ],
+  "foundingDate": "1859",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267748.8",
+      "url": "https://identifiers.org/grid:grid.267748.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010617355X",
+      "url": "https://isni.org/isni/000000010617355X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q186047",
+      "url": "https://www.wikidata.org/wiki/Q186047"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007205",
+      "url": "https://doi.org/10.13039/100007205"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VU"
+    }
+  ]
+}

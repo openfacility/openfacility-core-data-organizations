@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/019z9dk17",
+  "name": "Mount Elizabeth Hospital",
+  "alternateName": [
+    "Mount E",
+    "மவுண்ட் எலிசபெத் மருத்துவமனை"
+  ],
+  "url": "https://www.mountelizabeth.com.sg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1880252/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1880252/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416159.e",
+      "url": "https://identifiers.org/grid:grid.416159.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406209323",
+      "url": "https://isni.org/isni/0000000406209323"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1320916",
+      "url": "https://www.wikidata.org/wiki/Q1320916"
+    }
+  ]
+}

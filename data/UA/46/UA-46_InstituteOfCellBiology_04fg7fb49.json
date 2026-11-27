@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04fg7fb49",
+  "name": "Institute of Cell Biology",
+  "url": "http://www.cellbiol.lviv.ua/eng-home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/702550/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/702550/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466769.c",
+      "url": "https://identifiers.org/grid:grid.466769.c"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00je4t102",
+      "name": "National Academy of Sciences of Ukraine"
+    }
+  ]
+}

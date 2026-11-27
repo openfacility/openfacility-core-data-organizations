@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001rdaz60",
+  "name": "Bavarian Academy of Sciences and Humanities",
+  "alternateName": [
+    "BADW",
+    "Bayerische Akademie der Wissenschaften"
+  ],
+  "url": "https://badw.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "foundingDate": "1759",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423977.c",
+      "url": "https://identifiers.org/grid:grid.423977.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000109403517",
+      "url": "https://isni.org/isni/0000000109403517"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q684415",
+      "url": "https://www.wikidata.org/wiki/Q684415"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007306",
+      "url": "https://doi.org/10.13039/501100007306"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BADW"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00h539j16",
+      "name": "Bavarian Research Institute for Digital Transformation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05558nw16",
+      "name": "Leibniz Supercomputing Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/008ebma82",
+      "name": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dex6p39",
+      "name": "Walther Meissner Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00c7cyc56",
+      "name": "Kommission für bayerische Landesgeschichte bei der Bayerischen Akademie der Wissenschaften"
+    }
+  ]
+}

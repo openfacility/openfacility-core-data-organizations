@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01nyv7k26",
+  "name": "Oita University",
+  "alternateName": [
+    "Ōita daigaku",
+    "大分大学"
+  ],
+  "url": "https://www.oita-u.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854487/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1854487/"
+      }
+    }
+  ],
+  "foundingDate": "1921",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412334.3",
+      "url": "https://identifiers.org/grid:grid.412334.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106653553",
+      "url": "https://isni.org/isni/0000000106653553"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1201044",
+      "url": "https://www.wikidata.org/wiki/Q1201044"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007510",
+      "url": "https://doi.org/10.13039/501100007510"
+    }
+  ]
+}

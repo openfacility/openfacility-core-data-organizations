@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006vxbq87",
+  "name": "HUN-REN Institute for Nuclear Research",
+  "alternateName": [
+    "ATOMKI",
+    "Atommagkutató Intézet",
+    "Institute for Nuclear Research",
+    "HUN-REN Atommagkutató Intézet"
+  ],
+  "url": "https://atomki.hu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/721472/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/721472/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418861.2",
+      "url": "https://identifiers.org/grid:grid.418861.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106747808",
+      "url": "https://isni.org/isni/0000000106747808"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1161067",
+      "url": "https://www.wikidata.org/wiki/Q1161067"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04w6pnc49",
+      "name": "Hungarian Research Network"
+    }
+  ]
+}

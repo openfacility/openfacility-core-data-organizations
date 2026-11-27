@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01pj4nt72",
+  "name": "Nordland Hospital",
+  "alternateName": [
+    "NLSH"
+  ],
+  "url": "http://www.nordlandssykehuset.no/?lang=en_US",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3160881/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3160881/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416371.6",
+      "url": "https://identifiers.org/grid:grid.416371.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105580946",
+      "url": "https://isni.org/isni/0000000105580946"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NLSH"
+    }
+  ]
+}

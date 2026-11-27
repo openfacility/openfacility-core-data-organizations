@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041m6k425",
+  "name": "OCP Group (Morocco)",
+  "alternateName": [
+    "OCP",
+    "Office Chérifien des Phosphates",
+    "Office chérifien des phosphates",
+    "المكتب الشريف للفوسفاط"
+  ],
+  "url": "http://www.ocpgroup.ma/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2553604/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2553604/"
+      }
+    }
+  ],
+  "foundingDate": "1920",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.460966.b",
+      "url": "https://identifiers.org/grid:grid.460966.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121553948",
+      "url": "https://isni.org/isni/0000000121553948"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q501605",
+      "url": "https://www.wikidata.org/wiki/Q501605"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022668",
+      "url": "https://doi.org/10.13039/501100022668"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OCP"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/011s40y19",
+      "name": "Fondation OCP"
+    }
+  ]
+}

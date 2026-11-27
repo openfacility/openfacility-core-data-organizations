@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00q7fqf35",
+  "name": "California NanoSystems Institute",
+  "alternateName": [
+    "CNSI"
+  ],
+  "url": "http://www.cnsi.ucla.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5368361/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5368361/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509979.b",
+      "url": "https://identifiers.org/grid:grid.509979.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000476666191",
+      "url": "https://isni.org/isni/0000000476666191"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5020704",
+      "url": "https://www.wikidata.org/wiki/Q5020704"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100018432",
+      "url": "https://doi.org/10.13039/100018432"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNSI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/046rm7j60",
+      "name": "University of California, Los Angeles"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02t274463",
+      "name": "University of California, Santa Barbara"
+    }
+  ]
+}

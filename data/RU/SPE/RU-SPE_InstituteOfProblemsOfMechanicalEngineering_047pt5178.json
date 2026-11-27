@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/047pt5178",
+  "name": "Institute of Problems of Mechanical Engineering",
+  "alternateName": [
+    "IPME",
+    "Federal State Institution of Science Institute of Problems of Mechanical Engineering of the Russian Academy of Sciences ( SPbNTs RAS )",
+    "Leningrad branch of the Institute of Mechanical Engineering named Blagonravov USSR Academy of Sciences",
+    "Федеральное государственное бюджетное учреждение науки Институт проблем машиностроения Российской академии наук"
+  ],
+  "url": "http://ipme.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462405.1",
+      "url": "https://identifiers.org/grid:grid.462405.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000096554278",
+      "url": "https://isni.org/isni/0000000096554278"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4201676",
+      "url": "https://www.wikidata.org/wiki/Q4201676"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPME"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kknxr83",
+      "name": "Department of Energy, Engineering, Mechanics and Control Processes"
+    }
+  ]
+}

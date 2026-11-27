@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0355p2e87",
+  "name": "Agilent Technologies (Germany)",
+  "url": "http://www.agilent.com/home",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2925533/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2925533/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472745.7",
+      "url": "https://identifiers.org/grid:grid.472745.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406250764",
+      "url": "https://isni.org/isni/0000000406250764"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30338444",
+      "url": "https://www.wikidata.org/wiki/Q30338444"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02tryst02",
+      "name": "Agilent Technologies (United States)"
+    }
+  ]
+}

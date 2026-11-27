@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/058t6p923",
+  "name": "Laboratoire Leprince-Ringuet",
+  "alternateName": [
+    "LLR",
+    "LPNHE-X",
+    "Laboratoire de Physique Nucléaire des Hautes Énergies",
+    "Laboratoire de Physique Nucléaire des Hautes Énergies de l’École polytechnique",
+    "Leprince-Ringuet Laboratory",
+    "UMR 7638",
+    "UMR7638"
+  ],
+  "url": "https://llr.in2p3.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988758/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988758/"
+      }
+    }
+  ],
+  "foundingDate": "1936",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463805.c",
+      "url": "https://identifiers.org/grid:grid.463805.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091568355",
+      "url": "https://isni.org/isni/0000000091568355"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3214371",
+      "url": "https://www.wikidata.org/wiki/Q3214371"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LLR"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LPNHE-X"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hy3tk52",
+      "name": "École Polytechnique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

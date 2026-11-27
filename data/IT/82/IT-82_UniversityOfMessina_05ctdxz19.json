@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ctdxz19",
+  "name": "University of Messina",
+  "alternateName": [
+    "UNIME",
+    "Università degli Studi di Messina",
+    "Universität Messina",
+    "Université de messine"
+  ],
+  "url": "https://www.unime.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2524170/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2524170/"
+      }
+    }
+  ],
+  "foundingDate": "1548",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10438.3e",
+      "url": "https://identifiers.org/grid:grid.10438.3e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121788421",
+      "url": "https://isni.org/isni/0000000121788421"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1245318",
+      "url": "https://www.wikidata.org/wiki/Q1245318"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008908",
+      "url": "https://doi.org/10.13039/501100008908"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNIME"
+    }
+  ]
+}

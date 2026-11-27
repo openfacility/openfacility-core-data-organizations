@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01qg3j183",
+  "name": "University of Ioannina",
+  "alternateName": [
+    "Panepistimio Ioanninon",
+    "Université d'ioannina",
+    "Πανεπιστήμιο Ιωαννίνων"
+  ],
+  "url": "https://uoi.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/261779/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/261779/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9594.1",
+      "url": "https://identifiers.org/grid:grid.9594.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121087481",
+      "url": "https://isni.org/isni/0000000121087481"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1229924",
+      "url": "https://www.wikidata.org/wiki/Q1229924"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021855",
+      "url": "https://doi.org/10.13039/501100021855"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02f34aa13",
+  "name": "National Deuteration Facility",
+  "alternateName": [
+    "NDF"
+  ],
+  "url": "https://www.ansto.gov.au/facilities/national-deuteration-facility",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/12277000/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/12277000/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000465038720",
+      "url": "https://isni.org/isni/0000000465038720"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NDF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05j7fep28",
+      "name": "Australian Nuclear Science and Technology Organisation"
+    }
+  ]
+}

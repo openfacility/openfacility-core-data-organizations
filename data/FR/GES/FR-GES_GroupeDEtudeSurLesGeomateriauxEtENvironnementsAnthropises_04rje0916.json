@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04rje0916",
+  "name": "Groupe d'Étude sur les Géomatériaux et ENvironnements Anthropisés",
+  "alternateName": [
+    "GEGENA",
+    "GEGENAA",
+    "Laboratoire GEGENA",
+    "Laboratoire GEGENAA"
+  ],
+  "url": "https://www.univ-reims.fr/gegenaa/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2984114/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2984114/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GEGENA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GEGENAA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hypw319",
+      "name": "Université de Reims Champagne-Ardenne"
+    }
+  ]
+}

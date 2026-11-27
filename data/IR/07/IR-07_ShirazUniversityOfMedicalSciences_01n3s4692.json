@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01n3s4692",
+  "name": "Shiraz University of Medical Sciences",
+  "alternateName": [
+    "SUMS",
+    "Dāneshgāh-e Olum Pezeshki-e Shirāz",
+    "Shiraz Medical University",
+    "دانشگاه علوم پزشکی شیراز"
+  ],
+  "url": "https://sums.ac.ir/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/115019/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/115019/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412571.4",
+      "url": "https://identifiers.org/grid:grid.412571.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088194698",
+      "url": "https://isni.org/isni/0000000088194698"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10320942",
+      "url": "https://www.wikidata.org/wiki/Q10320942"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004320",
+      "url": "https://doi.org/10.13039/501100004320"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SUMS"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034akh239",
+      "name": "Stem Cell Technology Research Center"
+    }
+  ]
+}

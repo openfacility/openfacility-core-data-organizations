@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02m82p074",
+  "name": "Suez Canal University",
+  "alternateName": [
+    "Université du Canal de Suez",
+    "جامعة قناة السويس"
+  ],
+  "url": "https://suez.edu.eg/ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/361055/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/361055/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.33003.33",
+      "url": "https://identifiers.org/grid:grid.33003.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098895690",
+      "url": "https://isni.org/isni/0000000098895690"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1161619",
+      "url": "https://www.wikidata.org/wiki/Q1161619"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100024743",
+      "url": "https://doi.org/10.13039/501100024743"
+    }
+  ]
+}

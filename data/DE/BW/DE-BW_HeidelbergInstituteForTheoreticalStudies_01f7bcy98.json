@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01f7bcy98",
+  "name": "Heidelberg Institute for Theoretical Studies",
+  "alternateName": [
+    "HITS",
+    "Heidelberger Institut für Theoretische Studien"
+  ],
+  "url": "https://www.h-its.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2907911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2907911/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424699.4",
+      "url": "https://identifiers.org/grid:grid.424699.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122752842",
+      "url": "https://isni.org/isni/0000000122752842"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1555500",
+      "url": "https://www.wikidata.org/wiki/Q1555500"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HITS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038t36y30",
+      "name": "Heidelberg University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04t3en479",
+      "name": "Karlsruhe Institute of Technology"
+    }
+  ]
+}

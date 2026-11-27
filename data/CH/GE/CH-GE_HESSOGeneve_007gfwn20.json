@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/007gfwn20",
+  "name": "HES-SO Genève",
+  "alternateName": [
+    "Fachhochschule Westschweiz - Genf",
+    "Haute École Spécialisée de Suisse Occidentale - Genève",
+    "University of Applied Sciences and Arts Western Switzerland – Geneva"
+  ],
+  "url": "https://www.hesge.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660646/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2660646/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.483305.9",
+      "url": "https://identifiers.org/grid:grid.483305.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000085647305",
+      "url": "https://isni.org/isni/0000000085647305"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q33121303",
+      "url": "https://www.wikidata.org/wiki/Q33121303"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xkakk17",
+      "name": "HES-SO University of Applied Sciences and Arts Western Switzerland"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ta25k06",
+  "name": "Universidade Estadual de Goiás",
+  "alternateName": [
+    "UEG",
+    "Goiás State University"
+  ],
+  "url": "https://www.ueg.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3472287/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3472287/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473007.7",
+      "url": "https://identifiers.org/grid:grid.473007.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122257569",
+      "url": "https://isni.org/isni/0000000122257569"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10387810",
+      "url": "https://www.wikidata.org/wiki/Q10387810"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UEG"
+    }
+  ]
+}

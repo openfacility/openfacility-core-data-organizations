@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02n415q13",
+  "name": "Curtin University",
+  "alternateName": [
+    "Curtin University of Technology"
+  ],
+  "url": "https://www.curtin.edu.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2063523/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2076752/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2076752/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1032.0",
+      "url": "https://identifiers.org/grid:grid.1032.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403754078",
+      "url": "https://isni.org/isni/0000000403754078"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1145497",
+      "url": "https://www.wikidata.org/wiki/Q1145497"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001797",
+      "url": "https://doi.org/10.13039/501100001797"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05sd1pp77",
+      "name": "International Centre for Radio Astronomy Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hjft591",
+      "name": "Curtin Hub for Immersive Visualisation and eResearch"
+    }
+  ]
+}

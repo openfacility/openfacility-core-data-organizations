@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/039t32v17",
+  "name": "SR University",
+  "alternateName": [
+    "SREC",
+    "SRU",
+    "S R Engineering College",
+    "S. R. University",
+    "S.R Engineering College",
+    "SR Engineering College",
+    "ఎస్ఆర్ విశ్వవిద్యాలయం, తెలంగాణ"
+  ],
+  "url": "https://sru.edu.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1252948/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1252948/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000505883495",
+      "url": "https://isni.org/isni/0000000505883495"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28173944",
+      "url": "https://www.wikidata.org/wiki/Q28173944"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SREC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SRU"
+    }
+  ]
+}

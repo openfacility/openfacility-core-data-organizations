@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04wtq2305",
+  "name": "China Geological Survey",
+  "alternateName": [
+    "CGS",
+    "Wuhan Institute of Geology and Mineral Resources",
+    "中国地质调查局水文地质环境地质调查中心"
+  ],
+  "url": "http://en.cgs.gov.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452954.b",
+      "url": "https://identifiers.org/grid:grid.452954.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403685009",
+      "url": "https://isni.org/isni/0000000403685009"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5099694",
+      "url": "https://www.wikidata.org/wiki/Q5099694"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004613",
+      "url": "https://doi.org/10.13039/501100004613"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CGS"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jaxam28",
+      "name": "Guangzhou Marine Geological Survey"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02aybg366",
+      "name": "Qingdao Institute of Marine Geology"
+    }
+  ]
+}

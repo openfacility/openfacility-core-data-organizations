@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ect4e57",
+  "name": "Louisiana State University",
+  "alternateName": [
+    "LSU",
+    "Louisiana State University and Agricultural and Mechanical College",
+    "Universidad Estatal de Luisiana",
+    "Université d'État de Louisiane"
+  ],
+  "url": "http://www.lsu.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4315588/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4315588/"
+      }
+    }
+  ],
+  "foundingDate": "1860",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.64337.35",
+      "url": "https://identifiers.org/grid:grid.64337.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106627451",
+      "url": "https://isni.org/isni/0000000106627451"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1521725",
+      "url": "https://www.wikidata.org/wiki/Q1521725"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008294",
+      "url": "https://doi.org/10.13039/100008294"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LSU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022gnbj15",
+      "name": "Louisiana State University System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045by4v54",
+      "name": "Louisiana Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04wdffz43",
+      "name": "Louisiana Geological Survey"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040cnym54",
+      "name": "Pennington Biomedical Research Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01b8rza40",
+      "name": "Louisiana State University Agricultural Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03151rh82",
+      "name": "Louisiana State University Health Sciences Center Shreveport"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qv8fp92",
+      "name": "Louisiana State University Health Sciences Center New Orleans"
+    }
+  ]
+}

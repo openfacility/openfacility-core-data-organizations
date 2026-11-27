@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01j6drw72",
+  "name": "Institute of Science, Technology and Sustainability for Ceramics",
+  "alternateName": [
+    "ISSMC",
+    "ISTEC-CNR",
+    "Institute of Science and Technology for Ceramics",
+    "Istituto di Scienza e Tecnologia dei Materiali Ceramici",
+    "Istituto di Scienza, Tecnologia e Sostenibilità per lo Sviluppo dei Materiali Ceramici"
+  ],
+  "url": "https://www.issmc.cnr.it/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3177300/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3177300/"
+      }
+    }
+  ],
+  "foundingDate": "1965",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.494561.b",
+      "url": "https://identifiers.org/grid:grid.494561.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107523128",
+      "url": "https://isni.org/isni/0000000107523128"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q39063771",
+      "url": "https://www.wikidata.org/wiki/Q39063771"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISSMC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

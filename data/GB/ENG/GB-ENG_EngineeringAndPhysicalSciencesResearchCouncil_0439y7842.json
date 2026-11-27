@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0439y7842",
+  "name": "Engineering and Physical Sciences Research Council",
+  "alternateName": [
+    "EPSRC"
+  ],
+  "url": "https://www.ukri.org/councils/epsrc/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2636389/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2636389/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421091.f",
+      "url": "https://identifiers.org/grid:grid.421091.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403948681",
+      "url": "https://isni.org/isni/0000000403948681"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5377871",
+      "url": "https://www.wikidata.org/wiki/Q5377871"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000266",
+      "url": "https://doi.org/10.13039/501100000266"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EPSRC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001aqnf71",
+      "name": "UK Research and Innovation"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03r42r570",
+      "name": "Wellcome / EPSRC Centre for Interventional and Surgical Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04s9kfd63",
+      "name": "Wellcome EPSRC Centre for Medical Engineering"
+    }
+  ]
+}

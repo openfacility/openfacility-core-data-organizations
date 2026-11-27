@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00613ak93",
+  "name": "University of Wuppertal",
+  "alternateName": [
+    "BUW",
+    "Bergische Universität Wuppertal"
+  ],
+  "url": "https://www.uni-wuppertal.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2805753/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2805753/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7787.f",
+      "url": "https://identifiers.org/grid:grid.7787.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123645811",
+      "url": "https://isni.org/isni/0000000123645811"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q447953",
+      "url": "https://www.wikidata.org/wiki/Q447953"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012325",
+      "url": "https://doi.org/10.13039/100012325"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BUW"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04aqjf708",
+  "name": "New York State Psychiatric Institute",
+  "alternateName": [
+    "NYSPI",
+    "NY State Psychiatric Institute"
+  ],
+  "url": "https://www.nyspi.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5125771/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5125771/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106908560",
+      "url": "https://isni.org/isni/0000000106908560"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q9008737",
+      "url": "https://www.wikidata.org/wiki/Q9008737"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100014546",
+      "url": "https://doi.org/10.13039/100014546"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NYSPI"
+    }
+  ]
+}

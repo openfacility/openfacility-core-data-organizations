@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00k5pte35",
+  "name": "NIHR Birmingham Liver Biomedical Research Unit",
+  "url": "http://www.birmingham.ac.uk/research/activity/mds/centres/liver/BRU/index.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2655603/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2655603/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454366.6",
+      "url": "https://identifiers.org/grid:grid.454366.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404964050",
+      "url": "https://isni.org/isni/0000000404964050"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30297177",
+      "url": "https://www.wikidata.org/wiki/Q30297177"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0187kwz08",
+      "name": "National Institute for Health and Care Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014ja3n03",
+      "name": "University Hospitals Birmingham NHS Foundation Trust"
+    }
+  ]
+}

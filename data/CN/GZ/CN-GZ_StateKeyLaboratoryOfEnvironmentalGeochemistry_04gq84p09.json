@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gq84p09",
+  "name": "State Key Laboratory of Environmental Geochemistry",
+  "alternateName": [
+    "State Key Lab of Environmental Geochemistry",
+    "环境地球化学国家重点实验室"
+  ],
+  "url": "http://www.skleg.gyig.cas.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809461/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1809461/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011370",
+      "url": "https://doi.org/10.13039/501100011370"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049d6bh38",
+      "name": "Institute of Geochemistry"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/039gdg280",
+  "name": "Stuttgart Technical University of Applied Sciences",
+  "alternateName": [
+    "Stuttgart University of Applied Sciences",
+    "Hochschule für Technik Stuttgart"
+  ],
+  "url": "https://www.hft-stuttgart.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2825297/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2825297/"
+      }
+    }
+  ],
+  "foundingDate": "1832",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434950.f",
+      "url": "https://identifiers.org/grid:grid.434950.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122706264",
+      "url": "https://isni.org/isni/0000000122706264"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1540704",
+      "url": "https://www.wikidata.org/wiki/Q1540704"
+    }
+  ]
+}

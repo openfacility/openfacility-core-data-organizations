@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02k3smh20",
+  "name": "University of Kentucky",
+  "alternateName": [
+    "Universidad de Kentucky",
+    "Université du kentucky"
+  ],
+  "url": "https://www.uky.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4297983/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4297983/"
+      }
+    }
+  ],
+  "foundingDate": "1865",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266539.d",
+      "url": "https://identifiers.org/grid:grid.266539.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368438",
+      "url": "https://isni.org/isni/0000000419368438"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1360303",
+      "url": "https://www.wikidata.org/wiki/Q1360303"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007472",
+      "url": "https://doi.org/10.13039/100007472"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051ksdh55",
+      "name": "Kentucky Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01v2b7f40",
+      "name": "Kentucky Geological Survey"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vvzn852",
+      "name": "University of Kentucky HealthCare"
+    }
+  ]
+}

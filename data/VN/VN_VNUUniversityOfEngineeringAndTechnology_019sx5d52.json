@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/019sx5d52",
+  "name": "VNU University of Engineering and Technology",
+  "alternateName": [
+    "UET",
+    "VNU-UET",
+    "College of Technology",
+    "Coltech",
+    "University of Engineering and Technology, Vietnam National University, Hanoi",
+    "Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội"
+  ],
+  "url": "https://uet.vnu.edu.vn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1581130/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1581130/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10829028",
+      "url": "https://www.wikidata.org/wiki/Q10829028"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UET"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VNU-UET"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jmfj006",
+      "name": "Vietnam National University, Hanoi"
+    }
+  ]
+}

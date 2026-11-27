@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01dhvva97",
+  "name": "Markey Cancer Center",
+  "alternateName": [
+    "MCC"
+  ],
+  "url": "http://ukhealthcare.uky.edu/markey/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4297999/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4297999/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.478547.d",
+      "url": "https://identifiers.org/grid:grid.478547.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404024587",
+      "url": "https://isni.org/isni/0000000404024587"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q19864787",
+      "url": "https://www.wikidata.org/wiki/Q19864787"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015087",
+      "url": "https://doi.org/10.13039/100015087"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MCC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vvzn852",
+      "name": "University of Kentucky HealthCare"
+    }
+  ]
+}

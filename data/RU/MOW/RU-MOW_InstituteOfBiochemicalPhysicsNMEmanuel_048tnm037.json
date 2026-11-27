@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048tnm037",
+  "name": "Institute of Biochemical Physics NM Emanuel",
+  "alternateName": [
+    "Federal State Institution of Science Institute of Biochemical Physics. NM Emanuel of the Russian Academy of Sciences",
+    "Institut Biokhimicheskoy Fiziki im. N.M. Eminuelya RAN",
+    "Институт биохимической физики РАН"
+  ],
+  "url": "http://ibcp.chph.ras.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473785.a",
+      "url": "https://identifiers.org/grid:grid.473785.a"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059tqvg48",
+      "name": "Department of Chemistry and Material Sciences"
+    }
+  ]
+}

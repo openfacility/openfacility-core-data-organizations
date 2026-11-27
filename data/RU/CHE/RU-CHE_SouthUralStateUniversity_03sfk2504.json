@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03sfk2504",
+  "name": "South Ural State University",
+  "alternateName": [
+    "SUSU",
+    "Chelyabinsk Mechanics and Technology Institute",
+    "Chelyabinsk State Technical University",
+    "Южно-Уральский государственный университет"
+  ],
+  "url": "https://www.susu.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1508291/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1508291/"
+      }
+    }
+  ],
+  "foundingDate": "1943",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440724.1",
+      "url": "https://identifiers.org/grid:grid.440724.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099585862",
+      "url": "https://isni.org/isni/0000000099585862"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1777988",
+      "url": "https://www.wikidata.org/wiki/Q1777988"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SUSU"
+    }
+  ]
+}

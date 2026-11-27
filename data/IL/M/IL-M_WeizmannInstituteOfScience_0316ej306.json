@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0316ej306",
+  "name": "Weizmann Institute of Science",
+  "alternateName": [
+    "Machon Weizmann LeMada",
+    "מכון ויצמן למדע",
+    "معهد وايزمان للعلوم"
+  ],
+  "url": "https://www.weizmann.ac.il",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293725/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/293725/"
+      }
+    }
+  ],
+  "foundingDate": "1934",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.13992.30",
+      "url": "https://identifiers.org/grid:grid.13992.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406047563",
+      "url": "https://isni.org/isni/0000000406047563"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4182",
+      "url": "https://www.wikidata.org/wiki/Q4182"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001735",
+      "url": "https://doi.org/10.13039/501100001735"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s50ft61",
+      "name": "Yeda Research and Development (Israel)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015wtqn87",
+      "name": "CRC183 - Entangled States of Matter"
+    }
+  ]
+}

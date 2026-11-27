@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02tvxad59",
+  "name": "Peter Lang",
+  "alternateName": [
+    "Peter Lang AG",
+    "Peter Lang Group",
+    "Peter Lang International Academic Publishers",
+    "Peter Lang Publishers",
+    "Peter Lang Publishing Group",
+    "Peter Lang Verlag"
+  ],
+  "url": "https://www.peterlang.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659994/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659994/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404996773",
+      "url": "https://isni.org/isni/0000000404996773"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q669937",
+      "url": "https://www.wikidata.org/wiki/Q669937"
+    }
+  ]
+}

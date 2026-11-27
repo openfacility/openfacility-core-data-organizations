@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01q47ea17",
+  "name": "National Synchrotron Light Source II",
+  "alternateName": [
+    "NSLS-II",
+    "NSLS2",
+    "Brookhaven National Laboratory National Synchotron Light Source II",
+    "National Synchrotron Light Source 2",
+    "U.S. Department of Energy National Synchotron Light Source II",
+    "U.S. Department of Energy Office of Science Brookhaven National Laboratory National Synchotron Light Source II",
+    "United States Department of Energy National Synchotron Light Source II",
+    "United States Department of Energy Office of Science Brookhaven National Laboratory National Synchotron Light Source II"
+  ],
+  "url": "https://www.bnl.gov/nsls2",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5142042/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5142042/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6978801",
+      "url": "https://www.wikidata.org/wiki/Q6978801"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NSLS-II"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NSLS2"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ex6cf31",
+      "name": "Brookhaven National Laboratory"
+    }
+  ]
+}

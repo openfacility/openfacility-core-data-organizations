@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02vkaa689",
+  "name": "Linac Coherent Light Source",
+  "alternateName": [
+    "LCLS",
+    "SLAC National Accelerator Laboratory Linac Coherent Light Source",
+    "U.S. Department of Energy Linac Coherent Light Source",
+    "U.S. Department of Energy Office of Science SLAC National Accelerator Laboratory Linac Coherent Light Source",
+    "United States Department of Energy Linac Coherent Light Source",
+    "United States Department of Energy Office of Science SLAC National Accelerator Laboratory Linac Coherent Light Source"
+  ],
+  "url": "https://lcls.slac.stanford.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5372223/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5372223/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.512023.7",
+      "url": "https://identifiers.org/grid:grid.512023.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000460479447",
+      "url": "https://isni.org/isni/0000000460479447"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q20826880",
+      "url": "https://www.wikidata.org/wiki/Q20826880"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LCLS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05gzmn429",
+      "name": "SLAC National Accelerator Laboratory"
+    }
+  ]
+}

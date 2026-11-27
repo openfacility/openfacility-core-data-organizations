@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/028hv5492",
+  "name": "University Hospital Leipzig",
+  "alternateName": [
+    "Leipzig University Hospital",
+    "Universitaetsklinikum Leipzig AoeR",
+    "University Hospital of Leipzig",
+    "Universitätsklinikum Leipzig AöR",
+    "Universitätsklinikum Leipzig"
+  ],
+  "url": "https://www.uniklinikum-leipzig.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2879139/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2879139/"
+      }
+    }
+  ],
+  "foundingDate": "1415",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411339.d",
+      "url": "https://identifiers.org/grid:grid.411339.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000085179062",
+      "url": "https://isni.org/isni/0000000085179062"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02sy3xj90",
+      "name": "IFB Adiposity Diseases"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cr5e788",
+      "name": "Klinik und Poliklinik für Hals-, Nasen-, Ohrenheilkunde"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04gpj3340",
+      "name": "Poliklinik für Zahnerhaltung und Parodontologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020f8h126",
+      "name": "Poliklinik für Zahnärztliche Prothetik und Werkstoffkunde"
+    }
+  ]
+}

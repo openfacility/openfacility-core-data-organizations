@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00mh9zx15",
+  "name": "Field Museum of Natural History",
+  "alternateName": [
+    "Chicago Natural History Museum",
+    "Columbian Museum of Chicago",
+    "Field Columbian Museum",
+    "Field Museum",
+    "Museo Field de Historia Natural",
+    "Muséum field"
+  ],
+  "url": "https://www.fieldmuseum.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4887398/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4887398/"
+      }
+    }
+  ],
+  "foundingDate": "1893",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.299784.9",
+      "url": "https://identifiers.org/grid:grid.299784.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104768496",
+      "url": "https://isni.org/isni/0000000104768496"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1122595",
+      "url": "https://www.wikidata.org/wiki/Q1122595"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009304",
+      "url": "https://doi.org/10.13039/100009304"
+    }
+  ]
+}

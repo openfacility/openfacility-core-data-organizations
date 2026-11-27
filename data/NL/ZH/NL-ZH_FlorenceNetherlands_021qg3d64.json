@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/021qg3d64",
+  "name": "Florence (Netherlands)",
+  "alternateName": [
+    "Stichting Zorggroep Florence"
+  ],
+  "url": "https://www.florence.nl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2748076/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2748076/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.491467.9",
+      "url": "https://identifiers.org/grid:grid.491467.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000476845413",
+      "url": "https://isni.org/isni/0000000476845413"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05cvf7v30",
+  "name": "Institute of Physics",
+  "alternateName": [
+    "IOP",
+    "Institute of Applied Physics of the Chinese Academy of Sciences",
+    "中国科学院物理研究所"
+  ],
+  "url": "http://english.iop.cas.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.458438.6",
+      "url": "https://identifiers.org/grid:grid.458438.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406056806",
+      "url": "https://isni.org/isni/0000000406056806"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10874032",
+      "url": "https://www.wikidata.org/wiki/Q10874032"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IOP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05tekqt96",
+      "name": "National Laboratory for Superconductivity"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020vtf184",
+      "name": "Songshan Lake Materials Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04dshd728",
+      "name": "State Key Laboratory of Magnetism"
+    }
+  ]
+}

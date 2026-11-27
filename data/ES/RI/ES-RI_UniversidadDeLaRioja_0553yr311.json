@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0553yr311",
+  "name": "Universidad de La Rioja",
+  "alternateName": [
+    "UR",
+    "Errioxako Unibertsitatea",
+    "Universidade da Rioxa",
+    "University of La Rioja"
+  ],
+  "url": "https://www.unirioja.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3118150/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3118150/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.119021.a",
+      "url": "https://identifiers.org/grid:grid.119021.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121746969",
+      "url": "https://isni.org/isni/0000000121746969"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q120795",
+      "url": "https://www.wikidata.org/wiki/Q120795"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018811",
+      "url": "https://doi.org/10.13039/501100018811"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UR"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rm2sw78",
+      "name": "Instituto de Ciencias de la Vid y del Vino"
+    }
+  ]
+}

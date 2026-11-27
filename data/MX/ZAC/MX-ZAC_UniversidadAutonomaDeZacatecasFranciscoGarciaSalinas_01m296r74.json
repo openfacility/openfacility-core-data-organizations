@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01m296r74",
+  "name": "Universidad Autónoma de Zacatecas \"Francisco García Salinas\"",
+  "alternateName": [
+    "UAZ",
+    "Autonomous University of Zacatecas",
+    "Universidad Autónoma de Zacatecas"
+  ],
+  "url": "https://www.uaz.edu.mx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3979844/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3979844/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412865.c",
+      "url": "https://identifiers.org/grid:grid.412865.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121051788",
+      "url": "https://isni.org/isni/0000000121051788"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1266514",
+      "url": "https://www.wikidata.org/wiki/Q1266514"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007506",
+      "url": "https://doi.org/10.13039/501100007506"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAZ"
+    }
+  ]
+}

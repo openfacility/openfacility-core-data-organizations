@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/050rg6t21",
+  "name": "Prokhorov General Physics Institute",
+  "alternateName": [
+    "GPI RAS",
+    "Federal State Institution of Science General Physics Institute named after AM Prokhorov, Russian Academy of Sciences",
+    "General Physics Institute named after AM Prokhorov, Russian Academy of Sciences",
+    "Федеральное государственное бюджетное учреждение науки Институт общей физики им. А.М. Прохорова Российской академии наук"
+  ],
+  "url": "https://www.gpi.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1982",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424964.9",
+      "url": "https://identifiers.org/grid:grid.424964.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406379699",
+      "url": "https://isni.org/isni/0000000406379699"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016000",
+      "url": "https://doi.org/10.13039/501100016000"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GPI RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ns9pc83",
+      "name": "Physical Sciences Division"
+    }
+  ]
+}

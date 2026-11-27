@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04tjemt46",
+  "name": "Institute of Genetics",
+  "alternateName": [
+    "Genetikai Intézet Szegedi Biológiai Kutatóközpont Magyar Tudományos Akadémia"
+  ],
+  "url": "http://www.brc.hu/genetics.php?change_lang=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/715429/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/715429/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.481815.1",
+      "url": "https://identifiers.org/grid:grid.481815.1"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/016gb1631",
+      "name": "HUN-REN Szegedi Biológiai Kutatóközpont"
+    }
+  ]
+}

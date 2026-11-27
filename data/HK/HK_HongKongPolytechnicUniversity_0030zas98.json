@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0030zas98",
+  "name": "Hong Kong Polytechnic University",
+  "alternateName": [
+    "HKPU",
+    "PolyU",
+    "香港理工大學"
+  ],
+  "url": "https://www.polyu.edu.hk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1819729/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1819729/"
+      }
+    }
+  ],
+  "foundingDate": "1937",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.16890.36",
+      "url": "https://identifiers.org/grid:grid.16890.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417646123",
+      "url": "https://isni.org/isni/0000000417646123"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1187271",
+      "url": "https://www.wikidata.org/wiki/Q1187271"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004377",
+      "url": "https://doi.org/10.13039/501100004377"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HKPU"
+    }
+  ]
+}

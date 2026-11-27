@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/027pk6j83",
+  "name": "Madrid Institute for Advanced Studies",
+  "alternateName": [
+    "IMDEA"
+  ],
+  "url": "https://www.imdea.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3117735/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3117735/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.429045.e",
+      "url": "https://identifiers.org/grid:grid.429045.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405005230",
+      "url": "https://isni.org/isni/0000000405005230"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6041359",
+      "url": "https://www.wikidata.org/wiki/Q6041359"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMDEA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/002tzev63",
+      "name": "IMDEA Energy Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04g4ezh90",
+      "name": "IMDEA Food"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/009s53a61",
+      "name": "IMDEA Materials"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02skytd81",
+      "name": "IMDEA Nanoscience"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04mm9fg30",
+      "name": "IMDEA Networks"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xvfkh51",
+      "name": "IMDEA Software Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04rhps755",
+      "name": "IMDEA Water"
+    }
+  ]
+}

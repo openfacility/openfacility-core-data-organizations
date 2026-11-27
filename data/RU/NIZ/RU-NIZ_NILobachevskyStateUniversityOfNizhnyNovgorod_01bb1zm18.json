@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01bb1zm18",
+  "name": "N. I. Lobachevsky State University of Nizhny Novgorod",
+  "alternateName": [
+    "UNN",
+    "Lobachevsky State University of Nizhni Novgorod - National Research University",
+    "Lobachevsky University",
+    "Нижегородский государственный университет имени Н. И. Лобачевского"
+  ],
+  "url": "http://eng.unn.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/520555/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/520555/"
+      }
+    }
+  ],
+  "foundingDate": "1916",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.28171.3d",
+      "url": "https://identifiers.org/grid:grid.28171.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010344908X",
+      "url": "https://isni.org/isni/000000010344908X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q492766",
+      "url": "https://www.wikidata.org/wiki/Q492766"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019784",
+      "url": "https://doi.org/10.13039/501100019784"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNN"
+    }
+  ]
+}

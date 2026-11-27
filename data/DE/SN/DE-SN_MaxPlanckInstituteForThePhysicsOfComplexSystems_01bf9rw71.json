@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01bf9rw71",
+  "name": "Max Planck Institute for the Physics of Complex Systems",
+  "alternateName": [
+    "Max-Planck-Institut für Physik Komplexer Systeme"
+  ],
+  "url": "https://www.pks.mpg.de/institute/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2935022/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2935022/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419560.f",
+      "url": "https://identifiers.org/grid:grid.419560.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121543117",
+      "url": "https://isni.org/isni/0000000121543117"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6795124",
+      "url": "https://www.wikidata.org/wiki/Q6795124"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007767",
+      "url": "https://doi.org/10.13039/501100007767"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hrn3e05",
+      "name": "Center for Systems Biology Dresden"
+    }
+  ]
+}

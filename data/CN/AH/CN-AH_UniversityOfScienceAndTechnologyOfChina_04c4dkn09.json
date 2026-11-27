@@ -1,0 +1,103 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04c4dkn09",
+  "name": "University of Science and Technology of China",
+  "alternateName": [
+    "USTC",
+    "中国科学技术大学"
+  ],
+  "url": "https://ustc.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808722/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1808722/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.59053.3a",
+      "url": "https://identifiers.org/grid:grid.59053.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121679639",
+      "url": "https://isni.org/isni/0000000121679639"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1074103",
+      "url": "https://www.wikidata.org/wiki/Q1074103"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009076",
+      "url": "https://doi.org/10.13039/501100009076"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USTC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02w5xy446",
+      "name": "CAS Key Laboratory of Urban Pollutant Conversion"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04ttadj76",
+      "name": "Collaborative Innovation Center of Advanced Microstructures"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030ebc654",
+      "name": "Hefei Material Science and Technology Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jeedh73",
+      "name": "Hefei National Center for Physical Sciences at Nanoscale"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rx2tr07",
+      "name": "National Synchrotron Radiation Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01vq13895",
+      "name": "State Key Laboratory of Fire Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0303gny42",
+      "name": "State Key Laboratory of Nuclear Detection and Nuclear Electronics"
+    }
+  ]
+}

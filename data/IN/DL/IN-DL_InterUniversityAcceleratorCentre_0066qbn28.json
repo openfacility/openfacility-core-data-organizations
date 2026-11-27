@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0066qbn28",
+  "name": "Inter-University Accelerator Centre",
+  "alternateName": [
+    "IUAC",
+    "Inter-University Centre",
+    "Nuclear Science Centre"
+  ],
+  "url": "https://iuac.res.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1261481/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1261481/"
+      }
+    }
+  ],
+  "foundingDate": "1984",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440694.b",
+      "url": "https://identifiers.org/grid:grid.440694.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417963049",
+      "url": "https://isni.org/isni/0000000417963049"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013777",
+      "url": "https://doi.org/10.13039/501100013777"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IUAC"
+    }
+  ]
+}

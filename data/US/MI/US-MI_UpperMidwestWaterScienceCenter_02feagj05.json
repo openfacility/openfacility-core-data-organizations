@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02feagj05",
+  "name": "Upper Midwest Water Science Center",
+  "alternateName": [
+    "U.S. Geological Survey Upper Midwest Water Science Center",
+    "USGS Upper Midwest Water Science Center",
+    "United States Geological Survey Upper Midwest Water Science Center"
+  ],
+  "url": "https://www.usgs.gov/centers/upper-midwest-water-science-center",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4998830/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5045360/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5261457/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4998830/"
+      }
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035a68863",
+      "name": "United States Geological Survey"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02z749649",
+  "name": "Universidad Pablo de Olavide",
+  "alternateName": [
+    "UPO",
+    "Pablo de Olavide University"
+  ],
+  "url": "https://www.upo.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2510911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2510911/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15449.3d",
+      "url": "https://identifiers.org/grid:grid.15449.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122002355",
+      "url": "https://isni.org/isni/0000000122002355"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q477988",
+      "url": "https://www.wikidata.org/wiki/Q477988"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100032107",
+      "url": "https://doi.org/10.13039/100032107"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPO"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01v5e3436",
+      "name": "Centro Andaluz de Biología del Desarrollo"
+    }
+  ]
+}

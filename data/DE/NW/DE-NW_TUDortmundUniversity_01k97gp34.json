@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01k97gp34",
+  "name": "TU Dortmund University",
+  "alternateName": [
+    "TU Dortmund",
+    "Technical University Dortmund",
+    "Technical University of Dortmund",
+    "Universitaet Dortmund",
+    "Universitat Dortmund",
+    "University of Dortmund",
+    "Universität Dortmund",
+    "Technische Universität Dortmund"
+  ],
+  "url": "https://www.tu-dortmund.de/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2935517/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2935517/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5675.1",
+      "url": "https://identifiers.org/grid:grid.5675.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104169637",
+      "url": "https://isni.org/isni/0000000104169637"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q685557",
+      "url": "https://www.wikidata.org/wiki/Q685557"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016378",
+      "url": "https://doi.org/10.13039/501100016378"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01z1qnm06",
+      "name": "Institute for Advanced Study in the Humanities Essen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04s11ea33",
+      "name": "Lamarr Institute for Machine Learning and Artificial Intelligence"
+    }
+  ]
+}

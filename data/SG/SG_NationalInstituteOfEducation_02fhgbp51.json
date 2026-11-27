@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02fhgbp51",
+  "name": "National Institute of Education",
+  "url": "https://www.nie.edu.sg",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1881955/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1881955/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6973642",
+      "url": "https://www.wikidata.org/wiki/Q6973642"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019564",
+      "url": "https://doi.org/10.13039/501100019564"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02e7b5302",
+      "name": "Nanyang Technological University"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03r9r2649",
+  "name": "Laboratoire de chimie des substances naturelles",
+  "alternateName": [
+    "LCSN",
+    "EA 1069",
+    "EA1069"
+  ],
+  "url": "https://www.unilim.fr/recherche/lcsn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2998286/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2998286/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51780888",
+      "url": "https://www.wikidata.org/wiki/Q51780888"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LCSN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cp04407",
+      "name": "Université de Limoges"
+    }
+  ]
+}

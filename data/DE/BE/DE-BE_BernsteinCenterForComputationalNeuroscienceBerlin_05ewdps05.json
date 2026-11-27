@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ewdps05",
+  "name": "Bernstein Center for Computational Neuroscience Berlin",
+  "alternateName": [
+    "BCCN",
+    "BCCN Berlin"
+  ],
+  "url": "https://www.bccn-berlin.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2950159/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2950159/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.455089.5",
+      "url": "https://identifiers.org/grid:grid.455089.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BCCN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00n8pjn35",
+      "name": "National Bernstein Network Computational Neuroscience"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001w7jn25",
+      "name": "Charité – Universitätsmedizin Berlin"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hcx6992",
+      "name": "Humboldt-Universität zu Berlin"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v4gjf40",
+      "name": "Technische Universität Berlin"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035cj2961",
+  "name": "National Ignition Facility",
+  "alternateName": [
+    "DOE NIF",
+    "NIF",
+    "U.S. Department of Energy National Ignition Facility",
+    "United States Department of Energy National Ignition Facility",
+    "United States Department of Energy National Nuclear Security Administration National Ignition Facility"
+  ],
+  "url": "https://lasers.llnl.gov",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5367440/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5367440/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404209258",
+      "url": "https://isni.org/isni/0000000404209258"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1431014",
+      "url": "https://www.wikidata.org/wiki/Q1431014"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DOE NIF"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041nk4h53",
+      "name": "Lawrence Livermore National Laboratory"
+    }
+  ]
+}

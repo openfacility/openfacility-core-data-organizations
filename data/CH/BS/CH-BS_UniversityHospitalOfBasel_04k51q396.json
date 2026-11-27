@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04k51q396",
+  "name": "University Hospital of Basel",
+  "alternateName": [
+    "USB",
+    "Hôpital universitaire de Bâle",
+    "Universitätsspital Basel"
+  ],
+  "url": "https://www.unispital-basel.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661604/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661604/"
+      }
+    }
+  ],
+  "foundingDate": "1083",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410567.1",
+      "url": "https://identifiers.org/grid:grid.410567.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011882505X",
+      "url": "https://isni.org/isni/000000011882505X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1689257",
+      "url": "https://www.wikidata.org/wiki/Q1689257"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016015",
+      "url": "https://doi.org/10.13039/100016015"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USB"
+    }
+  ]
+}

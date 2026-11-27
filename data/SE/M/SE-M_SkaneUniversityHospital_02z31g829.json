@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02z31g829",
+  "name": "Skåne University Hospital",
+  "alternateName": [
+    "SUS",
+    "Skånes universitetssjukhus"
+  ],
+  "url": "http://www.skane.se/sv/Webbplatser/Skanes-universitetssjukhus/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2693678/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2693678/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411843.b",
+      "url": "https://identifiers.org/grid:grid.411843.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406239987",
+      "url": "https://isni.org/isni/0000000406239987"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q781200",
+      "url": "https://www.wikidata.org/wiki/Q781200"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011077",
+      "url": "https://doi.org/10.13039/501100011077"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SUS"
+    }
+  ]
+}

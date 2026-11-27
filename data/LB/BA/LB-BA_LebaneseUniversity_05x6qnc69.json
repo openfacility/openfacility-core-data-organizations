@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05x6qnc69",
+  "name": "Lebanese University",
+  "alternateName": [
+    "Université Libanaise",
+    "الجامعة اللبنانية"
+  ],
+  "url": "http://www.ul.edu.lb/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/276781/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/276781/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411324.1",
+      "url": "https://identifiers.org/grid:grid.411324.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123243572",
+      "url": "https://isni.org/isni/0000000123243572"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q975461",
+      "url": "https://www.wikidata.org/wiki/Q975461"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004113",
+      "url": "https://doi.org/10.13039/501100004113"
+    }
+  ]
+}

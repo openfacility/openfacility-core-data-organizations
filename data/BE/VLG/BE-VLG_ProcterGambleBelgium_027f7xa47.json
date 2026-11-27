@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/027f7xa47",
+  "name": "Procter & Gamble (Belgium)",
+  "alternateName": [
+    "P&G"
+  ],
+  "url": "http://www.pg.com/nl_BE/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2797114/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2797114/"
+      }
+    }
+  ],
+  "foundingDate": "1837",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425582.c",
+      "url": "https://identifiers.org/grid:grid.425582.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30338321",
+      "url": "https://www.wikidata.org/wiki/Q30338321"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "P&G"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04dkns738",
+      "name": "Procter & Gamble (United States)"
+    }
+  ]
+}

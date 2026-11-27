@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00se2k293",
+  "name": "National Yang Ming Chiao Tung University",
+  "alternateName": [
+    "NYCU"
+  ],
+  "url": "https://www.nycu.edu.tw/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1675151/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1675151/"
+      }
+    }
+  ],
+  "foundingDate": "1896",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.260539.b",
+      "url": "https://identifiers.org/grid:grid.260539.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120597017",
+      "url": "https://isni.org/isni/0000000120597017"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q43401",
+      "url": "https://www.wikidata.org/wiki/Q43401"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100024990",
+      "url": "https://doi.org/10.13039/501100024990"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NYCU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054kvr030",
+      "name": "University System of Taiwan"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01e7m5196",
+      "name": "Disaster Prevention & Water Environment Research Center"
+    }
+  ]
+}

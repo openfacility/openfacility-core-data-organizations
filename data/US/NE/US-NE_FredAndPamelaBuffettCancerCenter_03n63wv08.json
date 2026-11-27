@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03n63wv08",
+  "name": "Fred and Pamela Buffett Cancer Center",
+  "alternateName": [
+    "Buffett Cancer Center",
+    "Buffett Cancer Center Omaha",
+    "Buffett Cancer Center at the University of Nebraska Medical Center",
+    "Fred and Pamela Buffett Cancer Center at the University of Nebraska Medical Center",
+    "UNMC Buffett Cancer Center",
+    "UNMC Fred and Pamela Buffett Cancer",
+    "University of Nebraska Medical Center Buffett Cancer Center",
+    "University of Nebraska Medical Center Fred and Pamela Buffett Cancer Center",
+    "University of Nebraska Medical Center Fred and Pamela Buffett Cancer Center Omaha"
+  ],
+  "url": "https://www.nebraskamed.com/nebraska-medical-center/fred-pamela-buffett-cancer-center",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5074472/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5074472/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000502814080",
+      "url": "https://isni.org/isni/0000000502814080"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q112085349",
+      "url": "https://www.wikidata.org/wiki/Q112085349"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016764",
+      "url": "https://doi.org/10.13039/100016764"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03azxga02",
+      "name": "Nebraska Medical Center"
+    }
+  ]
+}

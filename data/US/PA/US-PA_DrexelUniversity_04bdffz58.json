@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04bdffz58",
+  "name": "Drexel University",
+  "alternateName": [
+    "Drexel Institute",
+    "Drexel Institute of Technology"
+  ],
+  "url": "https://drexel.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4560349/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4560349/"
+      }
+    }
+  ],
+  "foundingDate": "1891",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.166341.7",
+      "url": "https://identifiers.org/grid:grid.166341.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121813113",
+      "url": "https://isni.org/isni/0000000121813113"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q603034",
+      "url": "https://www.wikidata.org/wiki/Q603034"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008211",
+      "url": "https://doi.org/10.13039/100008211"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00p82hn55",
+      "name": "Drexel University Elkins Park Campus"
+    }
+  ]
+}

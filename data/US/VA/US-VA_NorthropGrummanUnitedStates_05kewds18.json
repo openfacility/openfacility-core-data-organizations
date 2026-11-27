@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05kewds18",
+  "name": "Northrop Grumman (United States)",
+  "url": "http://www.northropgrumman.com/Pages/default.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4758390/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4758390/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421350.1",
+      "url": "https://identifiers.org/grid:grid.421350.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406344349",
+      "url": "https://isni.org/isni/0000000406344349"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q329953",
+      "url": "https://www.wikidata.org/wiki/Q329953"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100005014",
+      "url": "https://doi.org/10.13039/100005014"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02083pn15",
+      "name": "Northrop Grumman (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043wc6127",
+      "name": "Northrop Grumman (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02sr8z564",
+      "name": "Northrop Grumman (Norway)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qjwrc97",
+      "name": "Northrop Grumman (United Kingdom)"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/028fhxy95",
+  "name": "Novartis (United States)",
+  "alternateName": [
+    "NPC"
+  ],
+  "url": "https://www.novartis.us/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5128581/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5346462/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5346462/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418424.f",
+      "url": "https://identifiers.org/grid:grid.418424.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404392056",
+      "url": "https://isni.org/isni/0000000404392056"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1074758",
+      "url": "https://www.wikidata.org/wiki/Q1074758"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008272",
+      "url": "https://doi.org/10.13039/100008272"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NPC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02f9zrr09",
+      "name": "Novartis (Switzerland)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017136v53",
+      "name": "Genomics Institute of the Novartis Research Foundation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02dgwnb72",
+      "name": "Novartis-MIT Center for Continuous Manufacturing"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gd4zp35",
+      "name": "Novartis Gene Therapies, Inc. (United States)"
+    }
+  ]
+}

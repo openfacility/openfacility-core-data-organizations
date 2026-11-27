@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/010x8gc63",
+  "name": "University of Saskatchewan",
+  "alternateName": [
+    "USASK",
+    "Université de la saskatchewan"
+  ],
+  "url": "https://www.usask.ca/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6141256/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6141256/"
+      }
+    }
+  ],
+  "foundingDate": "1907",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.25152.31",
+      "url": "https://identifiers.org/grid:grid.25152.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012154235X",
+      "url": "https://isni.org/isni/000000012154235X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1514848",
+      "url": "https://www.wikidata.org/wiki/Q1514848"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008920",
+      "url": "https://doi.org/10.13039/100008920"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USASK"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001bvc968",
+      "name": "Canadian Light Source (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05997db74",
+      "name": "Global Institute for Water Security"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05nxfgx76",
+      "name": "The Indigenous Healing and Wellness Research Hub"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jjgym94",
+      "name": "Saskatchewan Population Health and Evaluation Research Unit"
+    }
+  ]
+}

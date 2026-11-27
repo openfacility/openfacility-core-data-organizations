@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04j9rp686",
+  "name": "Benaroya Research Institute",
+  "alternateName": [
+    "BRI",
+    "Benaroya Research Institute at Virginia Mason"
+  ],
+  "url": "https://www.benaroyaresearch.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5809844/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5809844/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404443749",
+      "url": "https://isni.org/isni/0000000404443749"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4886865",
+      "url": "https://www.wikidata.org/wiki/Q4886865"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02r1wpw81",
+      "name": "Virginia Mason Franciscan Health"
+    }
+  ]
+}

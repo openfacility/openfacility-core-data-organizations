@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00kcctq66",
+  "name": "Saint Petersburg Pasteur Institute",
+  "alternateName": [
+    "Федеральное бюджетное учреждение науки Санкт-Петербургский научно-исследовательский институт эпидемиологии и микробиологии им. Пастера"
+  ],
+  "url": "https://pasteurorg.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "1887",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419591.1",
+      "url": "https://identifiers.org/grid:grid.419591.1"
+    }
+  ]
+}

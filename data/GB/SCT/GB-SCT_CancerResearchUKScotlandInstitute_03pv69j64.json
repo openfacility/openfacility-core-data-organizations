@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03pv69j64",
+  "name": "Cancer Research UK Scotland Institute",
+  "alternateName": [
+    "CRUK Beatson Institute",
+    "CRUK Scotland Institute",
+    "Cancer Research UK Beatson Institute",
+    "The Beatson Institute for Cancer Research"
+  ],
+  "url": "https://www.crukscotlandinstitute.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2648579/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2648579/"
+      }
+    }
+  ],
+  "foundingDate": "1890",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.23636.32",
+      "url": "https://identifiers.org/grid:grid.23636.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088215196",
+      "url": "https://isni.org/isni/0000000088215196"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q25188472",
+      "url": "https://www.wikidata.org/wiki/Q25188472"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018703",
+      "url": "https://doi.org/10.13039/501100018703"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054225q67",
+      "name": "Cancer Research UK"
+    }
+  ]
+}

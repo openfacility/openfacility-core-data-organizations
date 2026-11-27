@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03rc6as71",
+  "name": "Tongji University",
+  "alternateName": [
+    "Tóngjì Dàxué",
+    "同濟大學",
+    "Tongji-Universität",
+    "同济大学"
+  ],
+  "url": "https://www.tongji.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1796236/"
+      }
+    }
+  ],
+  "foundingDate": "1907",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.24516.34",
+      "url": "https://identifiers.org/grid:grid.24516.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123704535",
+      "url": "https://isni.org/isni/0000000123704535"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16947",
+      "url": "https://www.wikidata.org/wiki/Q16947"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004204",
+      "url": "https://doi.org/10.13039/501100004204"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05pzhab84",
+      "name": "ENN-Tongji Advanced Institute of Clean Energy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00073tb80",
+      "name": "State Key Laboratory of Pollution Control and Resource Reuse"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03m2x2m55",
+      "name": "State Key Laboratory of Concrete Materials Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02r92js74",
+      "name": "State Key Laboratory of Civil Engineering Disaster Prevention"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02bxj9z30",
+      "name": "State Key Laboratory of Marine Geology"
+    }
+  ]
+}

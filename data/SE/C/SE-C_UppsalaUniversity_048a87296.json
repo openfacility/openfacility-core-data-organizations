@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048a87296",
+  "name": "Uppsala University",
+  "alternateName": [
+    "Uppsala universitet",
+    "Uppsalan yliopisto"
+  ],
+  "url": "https://www.uu.se/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2666199/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2666199/"
+      }
+    }
+  ],
+  "foundingDate": "1477",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8993.b",
+      "url": "https://identifiers.org/grid:grid.8993.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369457",
+      "url": "https://isni.org/isni/0000000419369457"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q185246",
+      "url": "https://www.wikidata.org/wiki/Q185246"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007051",
+      "url": "https://doi.org/10.13039/501100007051"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qp8ma69",
+      "name": "Center for Clinical Research Dalarna"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00enajs79",
+      "name": "National Bioinformatics Infrastructure Sweden"
+    }
+  ]
+}

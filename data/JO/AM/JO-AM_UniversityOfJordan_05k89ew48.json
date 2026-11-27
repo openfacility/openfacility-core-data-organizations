@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05k89ew48",
+  "name": "University of Jordan",
+  "alternateName": [
+    "UJ",
+    "Jordan University",
+    "الجامعة الأردنية"
+  ],
+  "url": "http://ju.edu.jo/home.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/250441/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/250441/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9670.8",
+      "url": "https://identifiers.org/grid:grid.9670.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121744509",
+      "url": "https://isni.org/isni/0000000121744509"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q610253",
+      "url": "https://www.wikidata.org/wiki/Q610253"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005712",
+      "url": "https://doi.org/10.13039/501100005712"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UJ"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03x7rhv94",
+      "name": "National Center for Diabetes, Endocrinology and Genetic Diseases"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05fr27x71",
+      "name": "Jordan University Hospital"
+    }
+  ]
+}

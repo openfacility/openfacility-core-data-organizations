@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03z6rzn36",
+  "name": "Ngorongoro Conservation Area Authority",
+  "alternateName": [
+    "NCAA",
+    "Mamlaka ya Hifadhi ya Ngorongoro"
+  ],
+  "url": "https://www.ncaa.go.tz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/161325/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/161325/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1217726",
+      "url": "https://www.wikidata.org/wiki/Q1217726"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NCAA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ezwn594",
+      "name": "Ministry of Natural Resources and Tourism"
+    }
+  ]
+}

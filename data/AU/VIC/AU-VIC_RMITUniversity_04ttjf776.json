@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ttjf776",
+  "name": "RMIT University",
+  "alternateName": [
+    "RMIT",
+    "Royal Melbourne Institute of Technology University"
+  ],
+  "url": "https://www.rmit.edu.au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2158177/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2158177/"
+      }
+    }
+  ],
+  "foundingDate": "1887",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1017.7",
+      "url": "https://identifiers.org/grid:grid.1017.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121633550",
+      "url": "https://isni.org/isni/0000000121633550"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1057890",
+      "url": "https://www.wikidata.org/wiki/Q1057890"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001780",
+      "url": "https://doi.org/10.13039/501100001780"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RMIT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039p7nx39",
+      "name": "ARC Centre of Excellence for Automated Decision-Making and Society"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03m3ca021",
+      "name": "RMIT Europe"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004axh929",
+      "name": "RMIT Vietnam"
+    }
+  ]
+}

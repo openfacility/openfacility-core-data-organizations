@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04wncat98",
+  "name": "The Wistar Institute",
+  "alternateName": [
+    "The Wistar Institute Cancer Center",
+    "Wistar Cancer Center",
+    "Wistar Institute",
+    "Wistar Institute Cancer Center"
+  ],
+  "url": "https://www.wistar.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4560349/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4560349/"
+      }
+    }
+  ],
+  "foundingDate": "1892",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.251075.4",
+      "url": "https://identifiers.org/grid:grid.251075.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119566678",
+      "url": "https://isni.org/isni/0000000119566678"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4112246",
+      "url": "https://www.wikidata.org/wiki/Q4112246"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017119",
+      "url": "https://doi.org/10.13039/100017119"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047939x15",
+      "name": "Penn Center for AIDS Research"
+    }
+  ]
+}

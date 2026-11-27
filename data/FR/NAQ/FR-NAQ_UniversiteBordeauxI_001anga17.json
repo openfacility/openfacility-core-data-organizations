@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001anga17",
+  "name": "Université Bordeaux-I",
+  "alternateName": [
+    "UB1",
+    "University of Bordeaux 1",
+    "Université Bordeaux 1",
+    "Université de Bordeaux 1"
+  ],
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2973495/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3031582/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3031582/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120977044",
+      "url": "https://isni.org/isni/0000000120977044"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q13338",
+      "url": "https://www.wikidata.org/wiki/Q13338"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UB1"
+    }
+  ]
+}

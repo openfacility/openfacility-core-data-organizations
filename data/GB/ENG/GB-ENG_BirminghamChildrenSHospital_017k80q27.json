@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/017k80q27",
+  "name": "Birmingham Children's Hospital",
+  "url": "https://bwc.nhs.uk/birmingham-childrens-hospital",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2655603/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2655603/"
+      }
+    }
+  ],
+  "foundingDate": "1862",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.415246.0",
+      "url": "https://identifiers.org/grid:grid.415246.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403997272",
+      "url": "https://isni.org/isni/0000000403997272"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4916640",
+      "url": "https://www.wikidata.org/wiki/Q4916640"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/056ajev02",
+      "name": "Birmingham Women’s and Children’s NHS Foundation Trust"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02qa5kg76",
+  "name": "Australian Regenerative Medicine Institute",
+  "alternateName": [
+    "ARMI"
+  ],
+  "url": "http://www.armi.org.au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2171400/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2171400/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.484852.7",
+      "url": "https://identifiers.org/grid:grid.484852.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405280478",
+      "url": "https://isni.org/isni/0000000405280478"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4824605",
+      "url": "https://www.wikidata.org/wiki/Q4824605"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ARMI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02xvc5r05",
+      "name": "Government of Victoria"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02bfwt286",
+      "name": "Monash University"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05bn3m307",
+  "name": "Université de technologie de belfort-montbéliard",
+  "alternateName": [
+    "UTBM",
+    "University of Technology of Belfort-Montbéliard"
+  ],
+  "url": "https://www.utbm.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3033791/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3033791/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.23082.3b",
+      "url": "https://identifiers.org/grid:grid.23082.3b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121758847",
+      "url": "https://isni.org/isni/0000000121758847"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2399264",
+      "url": "https://www.wikidata.org/wiki/Q2399264"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UTBM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004fmxv66",
+      "name": "Franche-Comté Électronique Mécanique Thermique et Optique - Sciences et Technologies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01kvxx237",
+      "name": "Fédération de Recherche FCLAB"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cw28e72",
+      "name": "Institut de Recherche sur les ArchéoMATériaux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04w8f9k94",
+      "name": "Maison des sciences humaines et environnementales Claude Nicolas Ledoux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ch21j41",
+      "name": "Connaissance & Intelligence Artificielle Distribuées"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0557mft23",
+      "name": "Formation, Innovation, Recherche, Services et Transfert en Temps-Fréquence"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02b6c1039",
+      "name": "Laboratoire Interdisciplinaire Carnot de Bourgogne"
+    }
+  ]
+}

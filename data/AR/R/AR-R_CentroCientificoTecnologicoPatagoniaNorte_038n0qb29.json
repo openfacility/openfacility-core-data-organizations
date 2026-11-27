@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038n0qb29",
+  "name": "Centro Científico Tecnológico - Patagonia Norte",
+  "alternateName": [
+    "CONICET-PATAGONIA NORTE",
+    "Centro Científico Tecnológico del Consejo Nacional de Investigaciones Científicas y Técnicas"
+  ],
+  "url": "https://patagonianorte.conicet.gov.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7647007/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7647007/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507431.4",
+      "url": "https://identifiers.org/grid:grid.507431.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459133959",
+      "url": "https://isni.org/isni/0000000459133959"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CONICET-PATAGONIA NORTE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cqe8w59",
+      "name": "Consejo Nacional de Investigaciones Científicas y Técnicas"
+    }
+  ]
+}

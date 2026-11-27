@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02378jc90",
+  "name": "Raja Ramanna Centre for Advanced Technology",
+  "alternateName": [
+    "RRCAT",
+    "राजा रामण्णा अत्याधुनिक तंत्रज्ञान केंद्र",
+    "राजा रामन्ना प्रगत प्रौद्योगिकी केन्द्र",
+    "രാജാ രാമണ്ണ സെന്റർ ഫോർ അഡ്വാൻസ്ഡ് ടെക്നോളജി"
+  ],
+  "url": "https://www.rrcat.gov.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1269743/"
+      }
+    }
+  ],
+  "foundingDate": "1984",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.250590.b",
+      "url": "https://identifiers.org/grid:grid.250590.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406361456",
+      "url": "https://isni.org/isni/0000000406361456"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5070453",
+      "url": "https://www.wikidata.org/wiki/Q5070453"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RRCAT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02m388s04",
+      "name": "Department of Atomic Energy"
+    }
+  ]
+}

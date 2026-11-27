@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03es66g06",
+  "name": "Leiden Observatory",
+  "alternateName": [
+    "Sterrewacht Leiden"
+  ],
+  "url": "https://www.universiteitleiden.nl/en/science/astronomy",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751773/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2751773/"
+      }
+    }
+  ],
+  "foundingDate": "1633",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110139063",
+      "url": "https://isni.org/isni/0000000110139063"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q186244",
+      "url": "https://www.wikidata.org/wiki/Q186244"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027bh9e22",
+      "name": "Leiden University"
+    }
+  ]
+}

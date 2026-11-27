@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01s8z1w25",
+  "name": "Australian Radiation Protection and Nuclear Safety Agency",
+  "alternateName": [
+    "ARPANSA"
+  ],
+  "url": "https://www.arpansa.gov.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8349070/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2157495/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2157495/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000008672611X",
+      "url": "https://isni.org/isni/000000008672611X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4824596",
+      "url": "https://www.wikidata.org/wiki/Q4824596"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ARPANSA"
+    }
+  ]
+}

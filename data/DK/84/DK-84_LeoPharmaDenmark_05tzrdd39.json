@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05tzrdd39",
+  "name": "Leo Pharma (Denmark)",
+  "url": "https://www.leo-pharma.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2624341/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2624341/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420009.f",
+      "url": "https://identifiers.org/grid:grid.420009.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110107950",
+      "url": "https://isni.org/isni/0000000110107950"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1798020",
+      "url": "https://www.wikidata.org/wiki/Q1798020"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100023331",
+      "url": "https://doi.org/10.13039/501100023331"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rgsr590",
+      "name": "LEO Foundation"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vvs5b96",
+      "name": "Leo Pharma (Australia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02wvemr05",
+      "name": "Leo Pharma (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04h9drp94",
+      "name": "Leo Pharma (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04c6jsb22",
+      "name": "Leo Pharma (Ireland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057w77e54",
+      "name": "Leo Pharma (United States)"
+    }
+  ]
+}

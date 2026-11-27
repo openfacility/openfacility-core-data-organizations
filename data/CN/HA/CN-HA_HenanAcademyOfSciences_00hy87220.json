@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00hy87220",
+  "name": "Henan Academy of Sciences",
+  "alternateName": [
+    "河南省科学院"
+  ],
+  "url": "https://www.hnskxy.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1784658/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1784658/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418515.c",
+      "url": "https://identifiers.org/grid:grid.418515.c"
+    }
+  ]
+}

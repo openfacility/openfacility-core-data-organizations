@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03zbnzt98",
+  "name": "Woods Hole Oceanographic Institution",
+  "alternateName": [
+    "WHOI"
+  ],
+  "url": "https://www.whoi.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4936174/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4936174/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.56466.37",
+      "url": "https://identifiers.org/grid:grid.56466.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405047510",
+      "url": "https://isni.org/isni/0000000405047510"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1404053",
+      "url": "https://www.wikidata.org/wiki/Q1404053"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100005991",
+      "url": "https://doi.org/10.13039/100005991"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WHOI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05370mv03",
+      "name": "Woods Hole Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04sj20m66",
+      "name": "Northeast U.S. Shelf Long Term Ecological Research"
+    }
+  ]
+}

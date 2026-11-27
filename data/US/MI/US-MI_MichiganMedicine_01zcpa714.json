@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01zcpa714",
+  "name": "Michigan Medicine",
+  "alternateName": [
+    "UMHS",
+    "University of Michigan Health System",
+    "Système de santé de l'université du michigan"
+  ],
+  "url": "http://www.uofmhealth.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4984247/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4984247/"
+      }
+    }
+  ],
+  "foundingDate": "1850",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412590.b",
+      "url": "https://identifiers.org/grid:grid.412590.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090812336",
+      "url": "https://isni.org/isni/0000000090812336"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7895758",
+      "url": "https://www.wikidata.org/wiki/Q7895758"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMHS"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rh00978",
+      "name": "A. Alfred Taubman Health Care Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05h0f1d70",
+      "name": "C. S. Mott Children's Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027t4kk23",
+      "name": "Michigan Center for Translational Pathology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00raa0r66",
+      "name": "Women's Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05asdy483",
+      "name": "U-M Rogel Cancer Center"
+    }
+  ]
+}

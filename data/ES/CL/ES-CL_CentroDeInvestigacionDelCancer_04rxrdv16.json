@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04rxrdv16",
+  "name": "Centro de Investigación del Cáncer",
+  "alternateName": [
+    "CIC",
+    "Cancer Research Center"
+  ],
+  "url": "http://www.cicancer.org/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3111108/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3111108/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428472.f",
+      "url": "https://identifiers.org/grid:grid.428472.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417942467",
+      "url": "https://isni.org/isni/0000000417942467"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5761898",
+      "url": "https://www.wikidata.org/wiki/Q5761898"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02f40zc51",
+      "name": "Universidad de Salamanca"
+    }
+  ]
+}

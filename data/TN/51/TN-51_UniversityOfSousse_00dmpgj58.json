@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00dmpgj58",
+  "name": "University of Sousse",
+  "alternateName": [
+    "Université de Sousse",
+    "جامعة سوسة"
+  ],
+  "url": "http://www.uc.rnu.tn/index.php?option=com_content&task=blogcategory&id=38&Itemid=189&lang=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2464915/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2464915/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7900.e",
+      "url": "https://identifiers.org/grid:grid.7900.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121144570",
+      "url": "https://isni.org/isni/0000000121144570"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551673",
+      "url": "https://www.wikidata.org/wiki/Q3551673"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021097",
+      "url": "https://doi.org/10.13039/501100021097"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05k9ds907",
+      "name": "Institut Supérieur d'Informatique et des Technologies de Communication de Hammam Sousse"
+    }
+  ]
+}

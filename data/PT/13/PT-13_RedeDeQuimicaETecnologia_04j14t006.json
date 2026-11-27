@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04j14t006",
+  "name": "Rede de Química e Tecnologia",
+  "alternateName": [
+    "REQUIMTE"
+  ],
+  "url": "https://www.requimte.pt/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2735943/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2735943/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421461.4",
+      "url": "https://identifiers.org/grid:grid.421461.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449034607",
+      "url": "https://isni.org/isni/0000000449034607"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018885",
+      "url": "https://doi.org/10.13039/501100018885"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "REQUIMTE"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047td8p12",
+      "name": "LAQV Requimte"
+    }
+  ]
+}

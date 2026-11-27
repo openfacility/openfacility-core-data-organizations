@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03y8mtb59",
+  "name": "Jordan University of Science and Technology",
+  "alternateName": [
+    "JUST",
+    "جامعة العلوم والتكنولوجيا الأردنية"
+  ],
+  "url": "https://www.just.edu.jo/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/248946/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/248946/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.37553.37",
+      "url": "https://identifiers.org/grid:grid.37553.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100975797",
+      "url": "https://isni.org/isni/0000000100975797"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2919325",
+      "url": "https://www.wikidata.org/wiki/Q2919325"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004035",
+      "url": "https://doi.org/10.13039/501100004035"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JUST"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02f2g4464",
+      "name": "Jordan Research and Training Reactor"
+    }
+  ]
+}

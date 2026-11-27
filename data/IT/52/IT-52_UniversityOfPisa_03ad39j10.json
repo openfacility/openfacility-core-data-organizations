@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ad39j10",
+  "name": "University of Pisa",
+  "alternateName": [
+    "UniPi",
+    "Università di Pisa",
+    "Universität Pisa",
+    "Université de Pise"
+  ],
+  "url": "https://www.unipi.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170647/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3170647/"
+      }
+    }
+  ],
+  "foundingDate": "1343",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5395.a",
+      "url": "https://identifiers.org/grid:grid.5395.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417573729",
+      "url": "https://isni.org/isni/0000000417573729"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q645663",
+      "url": "https://www.wikidata.org/wiki/Q645663"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007514",
+      "url": "https://doi.org/10.13039/501100007514"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UniPi"
+    }
+  ]
+}

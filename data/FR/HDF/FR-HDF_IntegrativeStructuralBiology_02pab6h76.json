@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02pab6h76",
+  "name": "Integrative Structural Biology",
+  "alternateName": [
+    "BSI",
+    "UMR 9031",
+    "UMR9031",
+    "Biologie structurale intégrative"
+  ],
+  "url": "https://bsi-lille.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6543862/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6543862/"
+      }
+    }
+  ],
+  "foundingDate": "2026",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BSI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kzqn938",
+      "name": "Université de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05k9skc85",
+      "name": "Institut Pasteur de Lille"
+    }
+  ]
+}

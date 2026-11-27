@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03paz2a60",
+  "name": "Moscow Polytechnic University",
+  "alternateName": [
+    "MAMI",
+    "Moscow Automechanical Institute",
+    "Moscow Polytech",
+    "Moscow State University of Mechanical Engineering",
+    "Московский государственный машиностроительный университет"
+  ],
+  "url": "https://mospolytech.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1866",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.446100.7",
+      "url": "https://identifiers.org/grid:grid.446100.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000460885904",
+      "url": "https://isni.org/isni/0000000460885904"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4304083",
+      "url": "https://www.wikidata.org/wiki/Q4304083"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MAMI"
+    }
+  ]
+}

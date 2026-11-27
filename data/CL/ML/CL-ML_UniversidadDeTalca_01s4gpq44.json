@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01s4gpq44",
+  "name": "Universidad de Talca",
+  "alternateName": [
+    "UTalca",
+    "University of Talca"
+  ],
+  "url": "https://www.utalca.cl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3870294/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3870294/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10999.38",
+      "url": "https://identifiers.org/grid:grid.10999.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100362536",
+      "url": "https://isni.org/isni/0000000100362536"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551328",
+      "url": "https://www.wikidata.org/wiki/Q3551328"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010599",
+      "url": "https://doi.org/10.13039/501100010599"
+    }
+  ]
+}

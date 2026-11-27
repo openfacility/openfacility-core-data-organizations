@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05emabm63",
+  "name": "University Hospital Ulm",
+  "alternateName": [
+    "Universitätsklinikum Ulm"
+  ],
+  "url": "https://www.uniklinik-ulm.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2820256/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2820256/"
+      }
+    }
+  ],
+  "foundingDate": "1982",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410712.1",
+      "url": "https://identifiers.org/grid:grid.410712.1"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043yx1v14",
+      "name": "University and Rehabilitation Clinics Ulm"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/024ye7w89",
+  "name": "CNR-IMIOT – Consiglio Nazionale delle Ricerche - Istituto di Metodologie Integrate per l’Osservazione della Terra",
+  "alternateName": [
+    "CNR-IMAA",
+    "CNR-IMIOT",
+    "IMAA",
+    "IMIOT",
+    "Consiglio Nazionale delle Ricerche - Istituto di Metodologie per l’Analisi Ambientale",
+    "Institute of Methodologies for Environmental Analysis",
+    "Istituto di Metodologie Integrate per l’Osservazione della Terra",
+    "Istituto di Metodologie per l’Analisi Ambientale",
+    "National Research Council - Institute of Methodologies for Environmental Analysis",
+    "National Research Council - Institute of Integrated Methodologies for Earth Observation"
+  ],
+  "url": "https://imiot.cnr.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165627/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3165627/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466609.b",
+      "url": "https://identifiers.org/grid:grid.466609.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417745906",
+      "url": "https://isni.org/isni/0000000417745906"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30263758",
+      "url": "https://www.wikidata.org/wiki/Q30263758"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNR-IMAA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNR-IMIOT"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMAA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMIOT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

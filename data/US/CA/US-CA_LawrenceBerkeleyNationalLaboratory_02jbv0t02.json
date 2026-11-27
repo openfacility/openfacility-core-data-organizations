@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jbv0t02",
+  "name": "Lawrence Berkeley National Laboratory",
+  "alternateName": [
+    "LBL",
+    "LBNL",
+    "Berkeley Lab",
+    "United States Department of Energy Office of Science Lawrence Berkeley National Laboratory",
+    "Laboratoire national lawrence-berkeley"
+  ],
+  "url": "https://www.lbl.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5327684/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5327684/"
+      }
+    }
+  ],
+  "foundingDate": "1931",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.184769.5",
+      "url": "https://identifiers.org/grid:grid.184769.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122314551",
+      "url": "https://isni.org/isni/0000000122314551"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1133630",
+      "url": "https://www.wikidata.org/wiki/Q1133630"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006235",
+      "url": "https://doi.org/10.13039/100006235"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LBL"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LBNL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pjdza24",
+      "name": "University of California System"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mmn6b08",
+      "name": "Office of Science"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jtgpc57",
+      "name": "Joint Center for Artificial Photosynthesis"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00319zh75",
+      "name": "Advanced Light Source"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xm1d337",
+      "name": "Joint Genome Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01t14bp54",
+      "name": "Environmental System Science Data Infrastructure for a Virtual Ecosystem"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01fdhpk75",
+      "name": "Molecular Foundry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05v3mvq14",
+      "name": "National Energy Research Scientific Computing Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0382bxa43",
+      "name": "Energy Sciences Network"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05cwx3318",
+      "name": "National Microbiome Data Collaborative"
+    }
+  ]
+}

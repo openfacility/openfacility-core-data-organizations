@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03sd35x91",
+  "name": "Nanjing Tech University",
+  "alternateName": [
+    "NJTech",
+    "Nanjing University of Technology",
+    "南京工业大学"
+  ],
+  "url": "https://www.njtech.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1799962/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1799962/"
+      }
+    }
+  ],
+  "foundingDate": "1902",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412022.7",
+      "url": "https://identifiers.org/grid:grid.412022.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093895210",
+      "url": "https://isni.org/isni/0000000093895210"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10906760",
+      "url": "https://www.wikidata.org/wiki/Q10906760"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008256",
+      "url": "https://doi.org/10.13039/501100008256"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NJTech"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05nzc1r88",
+      "name": "The Synergetic Innovation Center for Advanced Materials"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s0wpd42",
+      "name": "State Key Laboratory of Materials-Oriented Chemical Engineering"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bwmbm93",
+      "name": "NJTU Membrane Application Institute Co., Ltd (China)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029vc9344",
+      "name": "Pujiang Institute"
+    }
+  ]
+}

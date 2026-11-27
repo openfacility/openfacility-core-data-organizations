@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04kk13p96",
+  "name": "Reading Hospital",
+  "alternateName": [
+    "Reading Hospital And Medical Center"
+  ],
+  "url": "https://www.readinghealth.org/physician-network/stchris-care-at-reading-hospital/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5207728/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5207728/"
+      }
+    }
+  ],
+  "foundingDate": "1867",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.415736.2",
+      "url": "https://identifiers.org/grid:grid.415736.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404580145",
+      "url": "https://isni.org/isni/0000000404580145"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16899212",
+      "url": "https://www.wikidata.org/wiki/Q16899212"
+    }
+  ]
+}

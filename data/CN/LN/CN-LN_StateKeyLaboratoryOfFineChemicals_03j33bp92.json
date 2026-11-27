@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03j33bp92",
+  "name": "State Key Laboratory of Fine Chemicals",
+  "alternateName": [
+    "State Key Lab of Fine Chemicals",
+    "精细化工国家重点实验室"
+  ],
+  "url": "https://finechem.dlut.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1814087/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1814087/"
+      }
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023hj5876",
+      "name": "Dalian University of Technology"
+    }
+  ]
+}

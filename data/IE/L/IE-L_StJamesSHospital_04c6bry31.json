@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04c6bry31",
+  "name": "St. James's Hospital",
+  "alternateName": [
+    "SJH",
+    "Ospidéal Naomh Séamas"
+  ],
+  "url": "https://www.stjames.ie/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2964574/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2964574/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416409.e",
+      "url": "https://identifiers.org/grid:grid.416409.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406178280",
+      "url": "https://isni.org/isni/0000000406178280"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7588411",
+      "url": "https://www.wikidata.org/wiki/Q7588411"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SJH"
+    }
+  ]
+}

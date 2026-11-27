@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/005hdgp31",
+  "name": "Basque Center for Materials, Applications and Nanostructures",
+  "alternateName": [
+    "BCMaterials"
+  ],
+  "url": "http://www.bcmaterials.net/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3118554/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3118554/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473251.6",
+      "url": "https://identifiers.org/grid:grid.473251.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000464757301",
+      "url": "https://isni.org/isni/0000000464757301"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4835207",
+      "url": "https://www.wikidata.org/wiki/Q4835207"
+    }
+  ]
+}

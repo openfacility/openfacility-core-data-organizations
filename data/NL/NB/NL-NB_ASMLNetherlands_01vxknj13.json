@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01vxknj13",
+  "name": "ASML (Netherlands)",
+  "url": "https://www.asml.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2745706/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2745706/"
+      }
+    }
+  ],
+  "foundingDate": "1984",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424262.4",
+      "url": "https://identifiers.org/grid:grid.424262.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405362334",
+      "url": "https://isni.org/isni/0000000405362334"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q297879",
+      "url": "https://www.wikidata.org/wiki/Q297879"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006339",
+      "url": "https://doi.org/10.13039/501100006339"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/002yxfz10",
+      "name": "ASM International (Netherlands)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gtpjy03",
+      "name": "ASML (United States)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xe7ws48",
+      "name": "Advanced Research Center for Nanolithography (Netherlands)"
+    }
+  ]
+}

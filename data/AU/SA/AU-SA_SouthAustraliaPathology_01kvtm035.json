@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01kvtm035",
+  "name": "South Australia Pathology",
+  "alternateName": [
+    "Institute of Medical and Veterinary Science",
+    "SA Pathology"
+  ],
+  "url": "http://www.sapathology.sa.gov.au/wps/wcm/connect/SA+Pathology+Internet+Content+New/Content/Home",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2078025/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2078025/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414733.6",
+      "url": "https://identifiers.org/grid:grid.414733.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012294430X",
+      "url": "https://isni.org/isni/000000012294430X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q17093529",
+      "url": "https://www.wikidata.org/wiki/Q17093529"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03yg7hz06",
+      "name": "Centre for Cancer Biology"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02f2wk572",
+  "name": "Institute of Technical Sciences of SASA",
+  "alternateName": [
+    "Institute of Technical Sciences of the  Serbian Academy of Sciences and Arts",
+    "Institut tehničkih nauka SANU",
+    "Институт техничких наука САНУ"
+  ],
+  "url": "https://itn.sanu.ac.rs",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/792680/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/792680/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419857.6",
+      "url": "https://identifiers.org/grid:grid.419857.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122219722",
+      "url": "https://isni.org/isni/0000000122219722"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30282286",
+      "url": "https://www.wikidata.org/wiki/Q30282286"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05m1y4204",
+      "name": "Serbian Academy of Sciences and Arts"
+    }
+  ]
+}

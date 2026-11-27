@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00nj8ry09",
+  "name": "Fraunhofer Institute for Environmental, Safety and Energy Technology UMSICHT",
+  "alternateName": [
+    "UMSICHT",
+    "Fraunhofer Institute for Environmental, Safety and Energy Technology",
+    "Fraunhofer UMSICHT",
+    "Fraunhofer-Institut für Umwelt-, Sicherheits- und Energietechnik",
+    "Fraunhofer-Institut für Umwelt-, Sicherheits- und Energietechnik UMSICHT"
+  ],
+  "url": "https://www.umsicht.fraunhofer.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2860410/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2860410/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424428.c",
+      "url": "https://identifiers.org/grid:grid.424428.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404944690",
+      "url": "https://isni.org/isni/0000000404944690"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1452038",
+      "url": "https://www.wikidata.org/wiki/Q1452038"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMSICHT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hkkdn48",
+      "name": "Fraunhofer-Gesellschaft"
+    }
+  ]
+}

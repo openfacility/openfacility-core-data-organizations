@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04jswqb94",
+  "name": "Defence Science and Technology Laboratory",
+  "alternateName": [
+    "DSTL"
+  ],
+  "url": "https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2638664/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2638664/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417845.b",
+      "url": "https://identifiers.org/grid:grid.417845.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403761104",
+      "url": "https://isni.org/isni/0000000403761104"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5251253",
+      "url": "https://www.wikidata.org/wiki/Q5251253"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010418",
+      "url": "https://doi.org/10.13039/100010418"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DSTL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bvxzn29",
+      "name": "Ministry of Defence"
+    }
+  ]
+}

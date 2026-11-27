@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00d973h41",
+  "name": "Södertörn University",
+  "alternateName": [
+    "SH",
+    "Södertörns Högskola",
+    "Södertörns högskola"
+  ],
+  "url": "https://www.sh.se/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2704620/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2704620/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412654.0",
+      "url": "https://identifiers.org/grid:grid.412654.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106792457",
+      "url": "https://isni.org/isni/0000000106792457"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3110979",
+      "url": "https://www.wikidata.org/wiki/Q3110979"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100032174",
+      "url": "https://doi.org/10.13039/100032174"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SH"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05dk0ce17",
+  "name": "Washington State University",
+  "alternateName": [
+    "WSU",
+    "Universidad Estatal de Washington",
+    "Université d'État de washington"
+  ],
+  "url": "https://wsu.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5807540/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5807540/"
+      }
+    }
+  ],
+  "foundingDate": "1890",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.30064.31",
+      "url": "https://identifiers.org/grid:grid.30064.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121576568",
+      "url": "https://isni.org/isni/0000000121576568"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q597236",
+      "url": "https://www.wikidata.org/wiki/Q597236"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007588",
+      "url": "https://doi.org/10.13039/100007588"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WSU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vfs5h36",
+      "name": "Washington State University Spokane"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02sjef319",
+      "name": "Washington State University Tri-Cities"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00g2fk805",
+      "name": "Washington State University Vancouver"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wpv8896",
+      "name": "Bioproducts Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039fx6g98",
+      "name": "Nuclear Science and Technology Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014vdsh37",
+      "name": "Advanced Grid Institute"
+    }
+  ]
+}

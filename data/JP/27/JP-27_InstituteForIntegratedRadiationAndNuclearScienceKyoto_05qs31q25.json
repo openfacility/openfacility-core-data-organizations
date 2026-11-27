@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05qs31q25",
+  "name": "Institute for Integrated Radiation and Nuclear Science, Kyoto University",
+  "alternateName": [
+    "KURNS",
+    "KURRI",
+    "Institute for Integrated Radiation and Nuclear Science",
+    "Kyoto University Research Reactor Institute",
+    "京都大学複合原子力科学研究所",
+    "京都大学原子炉実験所"
+  ],
+  "url": "https://www.rri.kyoto-u.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1853909/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1853909/"
+      }
+    }
+  ],
+  "foundingDate": "1963",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440908.1",
+      "url": "https://identifiers.org/grid:grid.440908.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107414423",
+      "url": "https://isni.org/isni/0000000107414423"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11374912",
+      "url": "https://www.wikidata.org/wiki/Q11374912"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KURNS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KURRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kpeqv85",
+      "name": "Kyoto University"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00rafd796",
+  "name": "Instituto de Ciencia de Materiales de Sevilla",
+  "alternateName": [
+    "ICMS",
+    "Institute of Materials Science of Seville",
+    "Seville Institute of Materials Science"
+  ],
+  "url": "https://www.icms.us-csic.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2510911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2510911/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466777.3",
+      "url": "https://identifiers.org/grid:grid.466777.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417612302",
+      "url": "https://isni.org/isni/0000000417612302"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30263814",
+      "url": "https://www.wikidata.org/wiki/Q30263814"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICMS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03yxnpp24",
+      "name": "Universidad de Sevilla"
+    }
+  ]
+}

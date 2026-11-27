@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/036b2ww28",
+  "name": "Universidad de Málaga",
+  "alternateName": [
+    "UMA",
+    "Universitat de Màlaga",
+    "University of Malaga"
+  ],
+  "url": "https://www.uma.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2514256/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2514256/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10215.37",
+      "url": "https://identifiers.org/grid:grid.10215.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122987828",
+      "url": "https://isni.org/isni/0000000122987828"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q958650",
+      "url": "https://www.wikidata.org/wiki/Q958650"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009473",
+      "url": "https://doi.org/10.13039/100009473"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04nrv3s86",
+      "name": "Instituto de Hortofruticultura Subtropical y Mediterránea \"La Mayora\""
+    }
+  ]
+}

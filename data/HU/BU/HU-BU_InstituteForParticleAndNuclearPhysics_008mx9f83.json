@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/008mx9f83",
+  "name": "Institute for Particle and Nuclear Physics",
+  "alternateName": [
+    "RMI",
+    "RMKI",
+    "HUN-REN Wigner FK RMI",
+    "HUN-REN Wigner Fizikai Kutatóközpont Részecske- és Magfizikai Intézet",
+    "Institute for Particle and Nuclear Physics, HUN-REN Wigner RCP",
+    "KFKI Research Institute for Particle and Nuclear Physics",
+    "MTA KFKI Részecske- és Magfizikai Kutatóintézet",
+    "MTA Központi Fizikai Kutatóintézet Részecske- és Magfizikai Kutatóintézet",
+    "Részecske és Magfizikai Kutatóintézet"
+  ],
+  "url": "https://wigner.hu/en/institute-particle-and-nuclear-physics",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3054643/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3054643/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.481809.c",
+      "url": "https://identifiers.org/grid:grid.481809.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RMI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RMKI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035dsb084",
+      "name": "HUN-REN Wigner Research Centre for Physics"
+    }
+  ]
+}

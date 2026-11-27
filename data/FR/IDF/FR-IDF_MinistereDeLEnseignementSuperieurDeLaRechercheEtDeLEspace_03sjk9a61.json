@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03sjk9a61",
+  "name": "Ministère de l'Enseignement Supérieur, de la Recherche et de l'Espace",
+  "alternateName": [
+    "MESR",
+    "MESRE",
+    "Ministeri d'Educació Superior i Recerca francès",
+    "Ministry of Higher Education and Research",
+    "Ministère de l’Enseignement Supérieur et de la Recherche",
+    "Ministry of Higher Education, Research and Space"
+  ],
+  "url": "https://www.enseignementsup-recherche.gouv.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425729.f",
+      "url": "https://identifiers.org/grid:grid.425729.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123695464",
+      "url": "https://isni.org/isni/0000000123695464"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2726949",
+      "url": "https://www.wikidata.org/wiki/Q2726949"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004792",
+      "url": "https://doi.org/10.13039/501100004792"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MESR"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MESRE"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027defw95",
+      "name": "Centre de Compétences NanoSciences Ile-de-France"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05q3vnk25",
+      "name": "Institut de Recherche pour le Développement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027xymc69",
+      "name": "Agence Bibliographique de l'Enseignement Supérieur"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049mjq378",
+      "name": "Sous-direction des systèmes d'information et des études statistiques"
+    }
+  ]
+}

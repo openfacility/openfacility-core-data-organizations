@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03n7yzv56",
+  "name": "Adnan Menderes University",
+  "alternateName": [
+    "Adnan Menderes Üniversitesi"
+  ],
+  "url": "https://www.adu.edu.tr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/322830/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/322830/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.34517.34",
+      "url": "https://identifiers.org/grid:grid.34517.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405954313",
+      "url": "https://isni.org/isni/0000000405954313"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q359735",
+      "url": "https://www.wikidata.org/wiki/Q359735"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002679",
+      "url": "https://doi.org/10.13039/501100002679"
+    }
+  ]
+}

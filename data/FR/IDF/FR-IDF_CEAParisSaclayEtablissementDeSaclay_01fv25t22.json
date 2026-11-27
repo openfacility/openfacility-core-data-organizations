@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01fv25t22",
+  "name": "CEA Paris-Saclay - Etablissement de Saclay",
+  "alternateName": [
+    "Centre CEA de Saclay",
+    "Saclay Nuclear Research Centre"
+  ],
+  "url": "https://www.cea.fr/Pages/le-cea/les-centres-cea/paris-saclay.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2982043/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2982043/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462763.2",
+      "url": "https://identifiers.org/grid:grid.462763.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098532953",
+      "url": "https://isni.org/isni/0000000098532953"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4393524",
+      "url": "https://www.wikidata.org/wiki/Q4393524"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03n15ch10",
+      "name": "CEA Paris-Saclay"
+    }
+  ]
+}

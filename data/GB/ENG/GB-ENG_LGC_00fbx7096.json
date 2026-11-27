@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00fbx7096",
+  "name": "LGC",
+  "alternateName": [
+    "LGC Group",
+    "Laboratory of the Government Chemist"
+  ],
+  "url": "https://www.lgcgroup.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2636147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2636147/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.500424.7",
+      "url": "https://identifiers.org/grid:grid.500424.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121957176",
+      "url": "https://isni.org/isni/0000000121957176"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30512311",
+      "url": "https://www.wikidata.org/wiki/Q30512311"
+    }
+  ]
+}

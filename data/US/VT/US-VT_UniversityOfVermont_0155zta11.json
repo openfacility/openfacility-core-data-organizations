@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0155zta11",
+  "name": "University of Vermont",
+  "alternateName": [
+    "UVM",
+    "University of Vermont and State Agricultural College",
+    "Universidad de Vermont",
+    "Université du vermont"
+  ],
+  "url": "https://www.uvm.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5234372/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5234372/"
+      }
+    }
+  ],
+  "foundingDate": "1791",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.59062.38",
+      "url": "https://identifiers.org/grid:grid.59062.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367689",
+      "url": "https://isni.org/isni/0000000419367689"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1048898",
+      "url": "https://www.wikidata.org/wiki/Q1048898"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010941",
+      "url": "https://doi.org/10.13039/100010941"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UVM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05k70qf45",
+      "name": "Lake Champlain Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03024dz78",
+      "name": "Vermont Space Grant Consortium"
+    }
+  ]
+}

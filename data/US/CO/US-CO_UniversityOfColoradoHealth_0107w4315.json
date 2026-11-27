@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0107w4315",
+  "name": "University of Colorado Health",
+  "alternateName": [
+    "UCHealth"
+  ],
+  "url": "https://www.uchealth.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5412347/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5412347/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.429325.b",
+      "url": "https://identifiers.org/grid:grid.429325.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000045373135X",
+      "url": "https://isni.org/isni/000000045373135X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q60772453",
+      "url": "https://www.wikidata.org/wiki/Q60772453"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jhpk184",
+      "name": "Memorial Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038c5sp60",
+      "name": "Poudre Valley Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02nxw7t86",
+      "name": "UCHealth Yampa Valley Medical Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006jjmw19",
+      "name": "University of Colorado Hospital"
+    }
+  ]
+}

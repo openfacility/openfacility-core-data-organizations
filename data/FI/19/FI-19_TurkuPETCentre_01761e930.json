@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01761e930",
+  "name": "Turku PET Centre",
+  "url": "http://www.turkupetcentre.fi/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/633679/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/633679/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470895.7",
+      "url": "https://identifiers.org/grid:grid.470895.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403914481",
+      "url": "https://isni.org/isni/0000000403914481"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05dbzj528",
+      "name": "Turku University Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vghhr25",
+      "name": "University of Turku"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029pk6x14",
+      "name": "Åbo Akademi University"
+    }
+  ]
+}

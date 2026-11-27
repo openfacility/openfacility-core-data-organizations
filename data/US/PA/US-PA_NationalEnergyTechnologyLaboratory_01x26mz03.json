@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01x26mz03",
+  "name": "National Energy Technology Laboratory",
+  "alternateName": [
+    "NETL",
+    "Office of Fossil Energy National Energy Technology Laboratory",
+    "US Department of Energy Hydrocarbons and Geothermal Energy Office National Energy Technology Laboratory",
+    "United States Department of Energy Office of Fossil Energy National Energy Technology Laboratory"
+  ],
+  "url": "http://www.netl.doe.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7259013/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7259013/"
+      }
+    }
+  ],
+  "foundingDate": "1910",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.451363.6",
+      "url": "https://identifiers.org/grid:grid.451363.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122063094",
+      "url": "https://isni.org/isni/0000000122063094"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6972453",
+      "url": "https://www.wikidata.org/wiki/Q6972453"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100013165",
+      "url": "https://doi.org/10.13039/100013165"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NETL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vc7s830",
+      "name": "Hydrocarbons and Geothermal Office"
+    }
+  ]
+}

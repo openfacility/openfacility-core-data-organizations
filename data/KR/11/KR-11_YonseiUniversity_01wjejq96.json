@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01wjejq96",
+  "name": "Yonsei University",
+  "alternateName": [
+    "연세대학교"
+  ],
+  "url": "https://www.yonsei.ac.kr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835848/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835848/"
+      }
+    }
+  ],
+  "foundingDate": "1885",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15444.30",
+      "url": "https://identifiers.org/grid:grid.15444.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404705454",
+      "url": "https://isni.org/isni/0000000404705454"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q39988",
+      "url": "https://www.wikidata.org/wiki/Q39988"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002573",
+      "url": "https://doi.org/10.13039/501100002573"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00tfaab58",
+      "name": "Yonsei University College of Dentistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0160gc229",
+      "name": "Yonsei University Mirae Campus"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04sze3c15",
+      "name": "Yonsei University Health System"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03avf6522",
+  "name": "Norwegian Polar Institute",
+  "alternateName": [
+    "Norsk Polarinstitutt"
+  ],
+  "url": "https://www.npolar.no",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3133895/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3133895/"
+      }
+    }
+  ],
+  "foundingDate": "1928",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418676.a",
+      "url": "https://identifiers.org/grid:grid.418676.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121947912",
+      "url": "https://isni.org/isni/0000000121947912"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q962986",
+      "url": "https://www.wikidata.org/wiki/Q962986"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013265",
+      "url": "https://doi.org/10.13039/501100013265"
+    }
+  ]
+}

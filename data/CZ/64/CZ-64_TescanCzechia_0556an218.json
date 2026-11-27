@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0556an218",
+  "name": "Tescan (Czechia)",
+  "url": "https://tescan.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3078610/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3078610/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.438681.0",
+      "url": "https://identifiers.org/grid:grid.438681.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446919418",
+      "url": "https://isni.org/isni/0000000446919418"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3498908",
+      "url": "https://www.wikidata.org/wiki/Q3498908"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02zz8mw60",
+  "name": "GlaxoSmithKline (Canada)",
+  "alternateName": [
+    "GSK"
+  ],
+  "url": "http://www.gsk.ca/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6075357/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6075357/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420846.c",
+      "url": "https://identifiers.org/grid:grid.420846.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GSK"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xsqw823",
+      "name": "GlaxoSmithKline (United Kingdom)"
+    }
+  ]
+}

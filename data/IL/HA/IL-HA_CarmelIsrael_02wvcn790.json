@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02wvcn790",
+  "name": "Carmel (Israel)",
+  "alternateName": [
+    "כרמל בע\"מ"
+  ],
+  "url": "http://carmel-ltd.haifa.ac.il/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/294801/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/294801/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.471000.2",
+      "url": "https://identifiers.org/grid:grid.471000.2"
+    }
+  ]
+}

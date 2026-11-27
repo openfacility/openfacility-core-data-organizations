@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04bs5yc70",
+  "name": "Swiss Federal Institute for Forest, Snow and Landscape Research",
+  "alternateName": [
+    "WSL",
+    "Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft",
+    "Institut Fédéral de Recherches sur la Forêt, la Neige et le Paysage",
+    "Istituto Federale di Ricerca per la Foresta, la Neve e il Paesaggio"
+  ],
+  "url": "https://www.wsl.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661496/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661496/"
+      }
+    }
+  ],
+  "foundingDate": "1888",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419754.a",
+      "url": "https://identifiers.org/grid:grid.419754.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122595533",
+      "url": "https://isni.org/isni/0000000122595533"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1302497",
+      "url": "https://www.wikidata.org/wiki/Q1302497"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015742",
+      "url": "https://doi.org/10.13039/501100015742"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WSL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rvn4p91",
+      "name": "Board of the Swiss Federal Institutes of Technology"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021f7p178",
+      "name": "Lib4RI - Library for the Research Institutes within the ETH Domain: Eawag, Empa, PSI & WSL"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04pzmmv39",
+      "name": "WSL Institute for Snow and Avalanche Research SLF"
+    }
+  ]
+}

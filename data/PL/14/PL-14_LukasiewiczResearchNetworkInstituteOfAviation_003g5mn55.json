@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003g5mn55",
+  "name": "Łukasiewicz Research Network - Institute of Aviation",
+  "alternateName": [
+    "Instytut Lotnictwa",
+    "Warsaw Institute of Aviation",
+    "Sieć Badawcza Łukasiewicz - Instytut Lotnictwa"
+  ],
+  "url": "https://ilot.lukasiewicz.gov.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "foundingDate": "1926",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424915.f",
+      "url": "https://identifiers.org/grid:grid.424915.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107403468",
+      "url": "https://isni.org/isni/0000000107403468"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6039917",
+      "url": "https://www.wikidata.org/wiki/Q6039917"
+    }
+  ]
+}

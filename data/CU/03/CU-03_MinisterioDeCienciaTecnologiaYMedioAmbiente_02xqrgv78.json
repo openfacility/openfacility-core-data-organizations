@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02xqrgv78",
+  "name": "Ministerio de Ciencia, Tecnología y Medio Ambiente",
+  "alternateName": [
+    "CITMA"
+  ],
+  "url": "https://www.citma.gob.cu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3553478/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3553478/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.494353.c",
+      "url": "https://identifiers.org/grid:grid.494353.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106937855",
+      "url": "https://isni.org/isni/0000000106937855"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008807",
+      "url": "https://doi.org/10.13039/501100008807"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CITMA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ww6px69",
+      "name": "Centro de Desarrollo de la Montaña"
+    }
+  ]
+}

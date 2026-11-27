@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/020g3wn65",
+  "name": "ARC Centre of Excellence for Electromaterials Science",
+  "alternateName": [
+    "ACES"
+  ],
+  "url": "http://www.electromaterials.edu.au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2171507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2171507/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.481971.2",
+      "url": "https://identifiers.org/grid:grid.481971.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30273556",
+      "url": "https://www.wikidata.org/wiki/Q30273556"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008811",
+      "url": "https://doi.org/10.13039/501100008811"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ACES"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05mmh0f86",
+      "name": "Australian Research Council"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jtmb277",
+      "name": "University of Wollongong"
+    }
+  ]
+}

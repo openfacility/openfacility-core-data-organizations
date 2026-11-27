@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0556kt608",
+  "name": "International Institute of Tropical Agriculture",
+  "alternateName": [
+    "IITA",
+    "IITA-Benin",
+    "Institut International d'Agriculture Tropicale"
+  ],
+  "url": "http://www.iita.org/iita-benin",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2394819/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2394819/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419367.e",
+      "url": "https://identifiers.org/grid:grid.419367.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50376881",
+      "url": "https://www.wikidata.org/wiki/Q50376881"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IITA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00va88c89",
+      "name": "International Institute of Tropical Agriculture"
+    }
+  ]
+}

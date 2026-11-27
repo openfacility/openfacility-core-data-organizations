@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049am9t04",
+  "name": "Hôpital Saint-Louis",
+  "alternateName": [
+    "CHU Saint-Louis",
+    "CHU St-Louis",
+    "Hôpital St-Louis"
+  ],
+  "url": "http://hopital-saintlouis.aphp.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1607",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413328.f",
+      "url": "https://identifiers.org/grid:grid.413328.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123006614",
+      "url": "https://isni.org/isni/0000000123006614"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1569396",
+      "url": "https://www.wikidata.org/wiki/Q1569396"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pg5jh14",
+      "name": "Assistance Publique – Hôpitaux de Paris"
+    }
+  ]
+}

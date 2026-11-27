@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02npm8404",
+  "name": "Swiss Federal Nuclear Safety Inspectorate",
+  "alternateName": [
+    "ENSI",
+    "Eidgenössisches Nuklearsicherheitsinspektorat"
+  ],
+  "url": "https://ensi.admin.ch/de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661374/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661374/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.484686.0",
+      "url": "https://identifiers.org/grid:grid.484686.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012084353X",
+      "url": "https://isni.org/isni/000000012084353X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1302638",
+      "url": "https://www.wikidata.org/wiki/Q1302638"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011070",
+      "url": "https://doi.org/10.13039/501100011070"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ENSI"
+    }
+  ]
+}

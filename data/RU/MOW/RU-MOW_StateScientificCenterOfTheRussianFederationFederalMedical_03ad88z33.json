@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ad88z33",
+  "name": "State Scientific Center of the Russian Federation - Federal Medical Biophysical Center named after A.I. Burnazyan",
+  "alternateName": [
+    "Государственный научный центр Российской Федерации – Федеральный медицинский биофизический центр имени А.И. Бурназяна"
+  ],
+  "url": "http://www.fmbafmbc.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.490040.9",
+      "url": "https://identifiers.org/grid:grid.490040.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040478691X",
+      "url": "https://isni.org/isni/000000040478691X"
+    }
+  ]
+}

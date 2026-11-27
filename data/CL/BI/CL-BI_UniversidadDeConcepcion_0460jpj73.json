@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0460jpj73",
+  "name": "Universidad de Concepción",
+  "alternateName": [
+    "UdeC",
+    "University of Concepción"
+  ],
+  "url": "https://www.udec.cl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3893894/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3893894/"
+      }
+    }
+  ],
+  "foundingDate": "1919",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5380.e",
+      "url": "https://identifiers.org/grid:grid.5380.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122989663",
+      "url": "https://isni.org/isni/0000000122989663"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q199948",
+      "url": "https://www.wikidata.org/wiki/Q199948"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006255",
+      "url": "https://doi.org/10.13039/501100006255"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UdeC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02db2t754",
+      "name": "Instituto de Biodiversidad de Ecosistemas Antárticos y Subantárticos"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jmj5g35",
+      "name": "Instituto Profesional Virginio Gómez"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02v5jxh60",
+      "name": "Centro de Ciencias Ambientales EULA-Chile de la Universidad de Concepción"
+    }
+  ]
+}

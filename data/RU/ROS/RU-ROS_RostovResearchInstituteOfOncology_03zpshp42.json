@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03zpshp42",
+  "name": "Rostov Research Institute of Oncology",
+  "alternateName": [
+    "RRIO",
+    "РНИОИ",
+    "Ростовский научно-исследовательский онкологический институт"
+  ],
+  "url": "http://www.rnioi.ru/a",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/501175/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/501175/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482632.9",
+      "url": "https://identifiers.org/grid:grid.482632.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406201591",
+      "url": "https://isni.org/isni/0000000406201591"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30274268",
+      "url": "https://www.wikidata.org/wiki/Q30274268"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RRIO"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "РНИОИ"
+    }
+  ]
+}

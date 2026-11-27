@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01m2pas06",
+  "name": "NTT Basic Research Laboratories",
+  "alternateName": [
+    "NTT 物性科学基礎研究所"
+  ],
+  "url": "http://www.brl.ntt.co.jp/e/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1847963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1847963/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510989.c",
+      "url": "https://identifiers.org/grid:grid.510989.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11236166",
+      "url": "https://www.wikidata.org/wiki/Q11236166"
+    }
+  ]
+}

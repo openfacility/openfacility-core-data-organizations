@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00g6kte47",
+  "name": "Ospedale \"Santa Maria delle Croci\" di Ravenna",
+  "alternateName": [
+    "S.Maria delle Croci Hospital",
+    "Santa Maria delle Croci Hospital"
+  ],
+  "url": "https://www.auslromagna.it/luoghi/ospedali/ospedale-ravenna",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169561/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3169561/"
+      }
+    }
+  ],
+  "foundingDate": "1827",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.415207.5",
+      "url": "https://identifiers.org/grid:grid.415207.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417603756",
+      "url": "https://isni.org/isni/0000000417603756"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30280383",
+      "url": "https://www.wikidata.org/wiki/Q30280383"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rqq3d62",
+      "name": "Azienda Unità Sanitaria Locale Della Romagna"
+    }
+  ]
+}

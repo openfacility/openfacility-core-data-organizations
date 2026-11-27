@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/027arzy69",
+  "name": "Centre Hospitalier Universitaire de Caen Normandie",
+  "alternateName": [
+    "CHU Caen",
+    "CHU Caen Normandie",
+    "CHU Côte de Nacre",
+    "Centre Hospitalier Universitaire de Caen"
+  ],
+  "url": "https://www.chu-caen.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3029241/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3029241/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411149.8",
+      "url": "https://identifiers.org/grid:grid.411149.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404720160",
+      "url": "https://isni.org/isni/0000000404720160"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02qb3f692",
+  "name": "St Anna Children's Hospital",
+  "alternateName": [
+    "St. Anna Kinderspital - Zentrum für Kinder- und Jugendheilkunde",
+    "St. Anna Kinderspital"
+  ],
+  "url": "https://www.stanna.at/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761369/"
+      }
+    }
+  ],
+  "foundingDate": "1837",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416346.2",
+      "url": "https://identifiers.org/grid:grid.416346.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2317163",
+      "url": "https://www.wikidata.org/wiki/Q2317163"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00p9h0053",
+  "name": "Natural History Museum of Los Angeles County",
+  "alternateName": [
+    "NHM"
+  ],
+  "url": "http://www.nhm.org/site/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5368361/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5368361/"
+      }
+    }
+  ],
+  "foundingDate": "1913",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.243983.7",
+      "url": "https://identifiers.org/grid:grid.243983.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123024724",
+      "url": "https://isni.org/isni/0000000123024724"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2502709",
+      "url": "https://www.wikidata.org/wiki/Q2502709"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NHM"
+    }
+  ]
+}

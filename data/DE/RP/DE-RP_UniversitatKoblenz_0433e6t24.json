@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0433e6t24",
+  "name": "Universität Koblenz",
+  "alternateName": [
+    "University Koblenz",
+    "University of Koblenz"
+  ],
+  "url": "https://www.uni-koblenz.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2886946/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2886946/"
+      }
+    }
+  ],
+  "foundingDate": "2023",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q113633597",
+      "url": "https://www.wikidata.org/wiki/Q113633597"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100032840",
+      "url": "https://doi.org/10.13039/100032840"
+    }
+  ]
+}

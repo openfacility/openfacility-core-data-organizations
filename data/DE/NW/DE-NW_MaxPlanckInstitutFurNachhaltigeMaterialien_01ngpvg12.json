@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ngpvg12",
+  "name": "Max-Planck-Institut für Nachhaltige Materialien",
+  "alternateName": [
+    "MPIE",
+    "Max Planck Institute for Iron Research",
+    "Max-Planck-Institut für Eisenforschung",
+    "Max Planck Institute for Sustainable Materials"
+  ],
+  "url": "https://www.mpie.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2934246/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2934246/"
+      }
+    }
+  ],
+  "foundingDate": "1917",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.13829.31",
+      "url": "https://identifiers.org/grid:grid.13829.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040491378X",
+      "url": "https://isni.org/isni/000000040491378X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q881977",
+      "url": "https://www.wikidata.org/wiki/Q881977"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020531",
+      "url": "https://doi.org/10.13039/501100020531"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MPIE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ]
+}

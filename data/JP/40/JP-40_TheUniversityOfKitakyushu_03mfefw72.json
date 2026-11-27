@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03mfefw72",
+  "name": "The University of Kitakyushu",
+  "alternateName": [
+    "Kitakyūshū shiritsu daigaku",
+    "北九州市立大学"
+  ],
+  "url": "https://www.kitakyu-u.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859307/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1859307/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412586.c",
+      "url": "https://identifiers.org/grid:grid.412586.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000096784401",
+      "url": "https://isni.org/isni/0000000096784401"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q195546",
+      "url": "https://www.wikidata.org/wiki/Q195546"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019499",
+      "url": "https://doi.org/10.13039/100019499"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rathw13",
+      "name": "Instrumentation Center, The University of Kitakyushu"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00478gw10",
+      "name": "Institute of Environmental Science and Technology, The University of Kitakyushu"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/026cqtc18",
+      "name": "Research Center for Life Science and Bio-information, The University of Kitakyushu"
+    }
+  ]
+}

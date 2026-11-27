@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01hq89f96",
+  "name": "Centre Hospitalier Universitaire de Bordeaux",
+  "alternateName": [
+    "CHU",
+    "CHU de Bordeaux",
+    "University Hospital of Bordeaux"
+  ],
+  "url": "http://www.chu-bordeaux.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3031582/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3031582/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.42399.35",
+      "url": "https://identifiers.org/grid:grid.42399.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405937118",
+      "url": "https://isni.org/isni/0000000405937118"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010457",
+      "url": "https://doi.org/10.13039/501100010457"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CHU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vgc9p51",
+      "name": "Centre de Recherche Cardio-Thoracique de Bordeaux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jsv7j98",
+      "name": "Electrophysiology and Heart Modeling Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02bf3a828",
+      "name": "Hôpital Cardiologique du Haut-Lévêque"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02x581406",
+      "name": "Hôpital Pellegrin"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021959v84",
+      "name": "Hôpital Saint-André"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03d532p87",
+      "name": "Hôpital Xavier Arnozan"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05367a632",
+      "name": "Plateforme Technologique d'Innovation Biomédicale"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/000bbyx17",
+      "name": "Centre d'Investigation Clinique Plurithématique de Bordeaux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001695n52",
+      "name": "Institut des Maladies Neurodégénératives"
+    }
+  ]
+}

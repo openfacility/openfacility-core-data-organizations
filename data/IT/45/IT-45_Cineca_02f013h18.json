@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02f013h18",
+  "name": "Cineca",
+  "url": "http://www.cineca.it/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3180224/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3180224/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.431603.3",
+      "url": "https://identifiers.org/grid:grid.431603.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3648736",
+      "url": "https://www.wikidata.org/wiki/Q3648736"
+    }
+  ]
+}

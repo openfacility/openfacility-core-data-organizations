@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05d3ntb42",
+  "name": "Mossakowski Medical Research Institute,  Polish Academy of Sciences",
+  "alternateName": [
+    "IMDiK PAN",
+    "MMRC",
+    "MMRI PAS",
+    "Instytut Medycyny Doświadczalnej i Klinicznej im. M. Mossakowskiego PAN",
+    "Mossakowski Medical Research Centre",
+    "Mossakowski Medical Research Institute",
+    "Instytut Medycyny Doświadczalnej i Klinicznej im. Mirosława Mossakowskiego Polskiej Akademii Nauk"
+  ],
+  "url": "https://www.imdik.pan.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.415028.a",
+      "url": "https://identifiers.org/grid:grid.415028.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406208558",
+      "url": "https://isni.org/isni/0000000406208558"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004821",
+      "url": "https://doi.org/10.13039/501100004821"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMDiK PAN"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MMRC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MMRI PAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dr6c206",
+      "name": "Polish Academy of Sciences"
+    }
+  ]
+}

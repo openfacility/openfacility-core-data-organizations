@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/015ff4823",
+  "name": "Sci-Tech Daresbury",
+  "alternateName": [
+    "Daresbury Science and Innovation Campus",
+    "Sci-Tech Daresbury Enterprise Zone"
+  ],
+  "url": "https://www.sci-techdaresbury.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2651521/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2651521/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.498189.5",
+      "url": "https://identifiers.org/grid:grid.498189.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406479753",
+      "url": "https://isni.org/isni/0000000406479753"
+    }
+  ]
+}

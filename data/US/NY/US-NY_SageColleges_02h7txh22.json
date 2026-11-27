@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02h7txh22",
+  "name": "Sage Colleges",
+  "url": "https://www.sage.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5106834/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5106834/"
+      }
+    }
+  ],
+  "foundingDate": "1916",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.438538.1",
+      "url": "https://identifiers.org/grid:grid.438538.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404743805",
+      "url": "https://isni.org/isni/0000000404743805"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7762029",
+      "url": "https://www.wikidata.org/wiki/Q7762029"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02bm6g618",
+      "name": "Russell Sage College"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035dpw102",
+      "name": "Sage College of Albany"
+    }
+  ]
+}

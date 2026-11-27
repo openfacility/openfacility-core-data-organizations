@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ct0te27",
+  "name": "Phosphorylation de protéines et Pathologies Humaines",
+  "alternateName": [
+    "P3H"
+  ],
+  "url": "http://www.sb-roscoff.fr/fr/phosphorylation-de-proteines-et-pathologies-humaines",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2982809/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2982809/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.493859.a",
+      "url": "https://identifiers.org/grid:grid.493859.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "P3H"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02t220m45",
+      "name": "Délégation Bretagne et Pays de la Loire"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    }
+  ]
+}

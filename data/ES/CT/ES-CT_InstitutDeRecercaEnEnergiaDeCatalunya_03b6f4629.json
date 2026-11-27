@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03b6f4629",
+  "name": "Institut de Recerca en Energia de Catalunya",
+  "alternateName": [
+    "IREC",
+    "IREC-CERCA",
+    "Catalonia Institute for Energy Research",
+    "IREC - Fundació Institut de Recerca en Energia de Catalunya",
+    "Institut de Recerca de l'Energia de Catalunya",
+    "Fundació Institut de Recerca en Energia de Catalunya"
+  ],
+  "url": "https://www.irec.cat",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3128760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3128760/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424742.3",
+      "url": "https://identifiers.org/grid:grid.424742.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417685181",
+      "url": "https://isni.org/isni/0000000417685181"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IREC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IREC-CERCA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bkbaq61",
+      "name": "CERCA Institution"
+    }
+  ]
+}

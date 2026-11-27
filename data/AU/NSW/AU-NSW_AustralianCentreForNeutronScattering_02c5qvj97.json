@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02c5qvj97",
+  "name": "Australian Centre for Neutron Scattering",
+  "alternateName": [
+    "ACNS",
+    "Bragg Institute"
+  ],
+  "url": "https://www.ansto.gov.au/facilities/australian-centre-for-neutron-scattering",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/12277000/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/12277000/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4201388",
+      "url": "https://www.wikidata.org/wiki/Q4201388"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009156",
+      "url": "https://doi.org/10.13039/100009156"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ACNS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05j7fep28",
+      "name": "Australian Nuclear Science and Technology Organisation"
+    }
+  ]
+}

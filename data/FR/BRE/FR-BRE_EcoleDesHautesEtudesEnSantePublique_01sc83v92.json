@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01sc83v92",
+  "name": "École des Hautes Études en Santé Publique",
+  "alternateName": [
+    "EHESP",
+    "École des hautes études en santé publique"
+  ],
+  "url": "https://www.ehesp.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2983990/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2983990/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414412.6",
+      "url": "https://identifiers.org/grid:grid.414412.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119435037",
+      "url": "https://isni.org/isni/0000000119435037"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1587855",
+      "url": "https://www.wikidata.org/wiki/Q1587855"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012519",
+      "url": "https://doi.org/10.13039/501100012519"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EHESP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015m7wh34",
+      "name": "Université de Rennes"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00m4rxj18",
+      "name": "Arènes: politique, santé publique, environnement, médias"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01p178v10",
+      "name": "Institut de Recherche en Santé, Environnement et Travail"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jwwzm25",
+      "name": "Maison des sciences humaines et sociales en Bretagne"
+    }
+  ]
+}

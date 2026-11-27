@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/036j6yj81",
+  "name": "Carl R. Woese Institute for Genomic Biology",
+  "alternateName": [
+    "IGB",
+    "Illinois IGB",
+    "Institute for Genomic Biology",
+    "The Carl R. Woese Institute for Genomic Biology",
+    "Woese Institute for Genomic Biology"
+  ],
+  "url": "https://www.igb.illinois.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4914570/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4914570/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017185",
+      "url": "https://doi.org/10.13039/100017185"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IGB"
+    }
+  ]
+}

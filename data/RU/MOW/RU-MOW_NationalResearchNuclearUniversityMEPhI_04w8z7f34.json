@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04w8z7f34",
+  "name": "National Research Nuclear University MEPhI",
+  "alternateName": [
+    "MEPhI",
+    "Moscow Engineering Physics Institute",
+    "Moscow Engineering and Physics Institute",
+    "Moscow Mechanical Institute of Munitions",
+    "National Research Nuclear University",
+    "Национальный исследовательский ядерный университет МИФИ"
+  ],
+  "url": "https://eng.mephi.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1942",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.183446.c",
+      "url": "https://identifiers.org/grid:grid.183446.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088685198",
+      "url": "https://isni.org/isni/0000000088685198"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q56837",
+      "url": "https://www.wikidata.org/wiki/Q56837"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010334",
+      "url": "https://doi.org/10.13039/501100010334"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MEPhI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05e94de73",
+      "name": "Sarov Institute of Physics and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kt5vk53",
+      "name": "Obninsk Institute for Nuclear Power Engineering"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00se1zw92",
+      "name": "Seversk Technological Institute"
+    }
+  ]
+}

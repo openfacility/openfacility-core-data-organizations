@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03r5zec51",
+  "name": "HES-SO Valais-Wallis",
+  "alternateName": [
+    "University of Applied Sciences and Arts Western Switzerland Valais",
+    "Fachhochschule Westschweiz - Wallis",
+    "Haute École Spécialisée de Suisse Occidentale - Valais"
+  ],
+  "url": "https://www.hevs.ch/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658576/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2658576/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.483301.d",
+      "url": "https://identifiers.org/grid:grid.483301.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404532100",
+      "url": "https://isni.org/isni/0000000404532100"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3128597",
+      "url": "https://www.wikidata.org/wiki/Q3128597"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010743",
+      "url": "https://doi.org/10.13039/501100010743"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xkakk17",
+      "name": "HES-SO University of Applied Sciences and Arts Western Switzerland"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00x1rrc95",
+      "name": "Institute of Life Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04wz3qh02",
+      "name": "School of Health Sciences - HES-SO Valais-Wallis"
+    }
+  ]
+}

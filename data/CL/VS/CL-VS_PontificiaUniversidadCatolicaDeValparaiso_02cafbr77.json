@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02cafbr77",
+  "name": "Pontificia Universidad Católica de Valparaíso",
+  "alternateName": [
+    "PUCV",
+    "UCV",
+    "Pontifical Catholic University of Valparaiso",
+    "Universidad Católica de Valparaíso",
+    "Pontifical Catholic University of Valparaíso"
+  ],
+  "url": "https://pucv.cl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3868626/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3868626/"
+      }
+    }
+  ],
+  "foundingDate": "1928",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8170.e",
+      "url": "https://identifiers.org/grid:grid.8170.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000115375962",
+      "url": "https://isni.org/isni/0000000115375962"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1284408",
+      "url": "https://www.wikidata.org/wiki/Q1284408"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007776",
+      "url": "https://doi.org/10.13039/501100007776"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PUCV"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCV"
+    }
+  ]
+}

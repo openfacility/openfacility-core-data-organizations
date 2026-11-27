@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001q4kn48",
+  "name": "University of Hassan II Casablanca",
+  "alternateName": [
+    "Université hassan ii de casablanca",
+    "جامعة الحسن الثاني"
+  ],
+  "url": "http://www.univh2c.ma/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2553604/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2553604/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412148.a",
+      "url": "https://identifiers.org/grid:grid.412148.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121802473",
+      "url": "https://isni.org/isni/0000000121802473"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q82826",
+      "url": "https://www.wikidata.org/wiki/Q82826"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016992",
+      "url": "https://doi.org/10.13039/501100016992"
+    }
+  ]
+}

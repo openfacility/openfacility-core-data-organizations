@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/031wwwj55",
+  "name": "University of Žilina",
+  "alternateName": [
+    "Žilinská Univerzita v Žiline",
+    "Žilinská univerzita v Žiline"
+  ],
+  "url": "https://www.uniza.sk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3056508/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3056508/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7960.8",
+      "url": "https://identifiers.org/grid:grid.7960.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106114592",
+      "url": "https://isni.org/isni/0000000106114592"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2003858",
+      "url": "https://www.wikidata.org/wiki/Q2003858"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031994",
+      "url": "https://doi.org/10.13039/100031994"
+    }
+  ]
+}

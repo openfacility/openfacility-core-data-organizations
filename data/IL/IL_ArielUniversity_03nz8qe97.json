@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03nz8qe97",
+  "name": "Ariel University",
+  "url": "https://www.ariel.ac.il/wp/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8199394/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/8199394/"
+      }
+    }
+  ],
+  "foundingDate": "1982",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411434.7",
+      "url": "https://identifiers.org/grid:grid.411434.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098246981",
+      "url": "https://isni.org/isni/0000000098246981"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q201325",
+      "url": "https://www.wikidata.org/wiki/Q201325"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013043",
+      "url": "https://doi.org/10.13039/501100013043"
+    }
+  ]
+}

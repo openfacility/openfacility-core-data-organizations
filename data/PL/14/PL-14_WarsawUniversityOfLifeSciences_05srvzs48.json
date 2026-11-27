@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05srvzs48",
+  "name": "Warsaw University of Life Sciences",
+  "alternateName": [
+    "SGGW",
+    "Szkoła Główna Gospodarstwa Wiejskiego",
+    "Szkoła Główna Gospodarstwa Wiejskiego w Warszawie"
+  ],
+  "url": "https://www.sggw.edu.pl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "foundingDate": "1816",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.13276.31",
+      "url": "https://identifiers.org/grid:grid.13276.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119557966",
+      "url": "https://isni.org/isni/0000000119557966"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q681",
+      "url": "https://www.wikidata.org/wiki/Q681"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012705",
+      "url": "https://doi.org/10.13039/501100012705"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SGGW"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05qk4xh70",
+      "name": "Center for Translational Medicine"
+    }
+  ]
+}

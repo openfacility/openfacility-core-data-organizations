@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01cgtm828",
+  "name": "Santé Orale",
+  "alternateName": [
+    "U 1333",
+    "U1333",
+    "UMRS 1333",
+    "UMRS1333",
+    "Oral Health"
+  ],
+  "url": "https://oral-health.u-pariscite.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992017/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992017/"
+      }
+    }
+  ],
+  "foundingDate": "2025",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05f82e368",
+      "name": "Université Paris Cité"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0199hds37",
+      "name": "Université Sorbonne Paris Nord"
+    }
+  ]
+}

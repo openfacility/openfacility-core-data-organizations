@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04xtpdj18",
+  "name": "Institute of Mathematical Problems of Biology",
+  "alternateName": [
+    "IMPB RAS",
+    "RCC",
+    "Federal State Institution of Science Institute of Mathematical Problems of Biology, Russian Academy of Sciences",
+    "Research Computing Center",
+    "Институт математических проблем биологии (ИМПБ РАН)"
+  ],
+  "url": "http://www.impb.ru/index.php?l=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/504042/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/504042/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435288.0",
+      "url": "https://identifiers.org/grid:grid.435288.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040638149X",
+      "url": "https://isni.org/isni/000000040638149X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMPB RAS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RCC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02xkdev90",
+      "name": "Department of Mathematical Sciences"
+    }
+  ]
+}

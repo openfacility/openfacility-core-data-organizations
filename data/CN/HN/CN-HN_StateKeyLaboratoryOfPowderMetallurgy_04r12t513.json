@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04r12t513",
+  "name": "State Key Laboratory of Powder Metallurgy",
+  "alternateName": [
+    "State Key Lab of Powder Metallurgy",
+    "粉末冶金国家重点实验室"
+  ],
+  "url": "https://sklpm.csu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1815577/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1815577/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000506323262",
+      "url": "https://isni.org/isni/0000000506323262"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q112085424",
+      "url": "https://www.wikidata.org/wiki/Q112085424"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011353",
+      "url": "https://doi.org/10.13039/501100011353"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00f1zfq44",
+      "name": "Central South University"
+    }
+  ]
+}

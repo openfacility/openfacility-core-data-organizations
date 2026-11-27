@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02p1jz666",
+  "name": "Czech Academy of Sciences, Institute of Microbiology",
+  "alternateName": [
+    "MBÚ AV ČR",
+    "Czech Acad Sci, Inst Microbiol",
+    "Institute of Microbiology CAS",
+    "Institute of Microbiology of the Czech Academy of Sciences",
+    "Mikrobiologický ústav AV ČR",
+    "Mikrobiologický ústav AV ČR, v. v. i.",
+    "Mikrobiologický ústav AV ČR, veřejná výzkumná instituce"
+  ],
+  "url": "https://mbu.cas.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3067696/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3067696/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418800.5",
+      "url": "https://identifiers.org/grid:grid.418800.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405554846",
+      "url": "https://isni.org/isni/0000000405554846"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30281865",
+      "url": "https://www.wikidata.org/wiki/Q30281865"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019563",
+      "url": "https://doi.org/10.13039/501100019563"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MBÚ AV ČR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053avzc18",
+      "name": "Czech Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0286qer95",
+      "name": "Czech National Infrastructure for Biological Data"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xsmz457",
+      "name": "Czech National Node to the European Infrastructure for Translational Medicine"
+    }
+  ]
+}

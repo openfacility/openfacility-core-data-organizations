@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/050f22e89",
+  "name": "Laboratoire d'Excellence Canaux Ioniques d'Intérêt Thérapeutique",
+  "alternateName": [
+    "LabEx ICST",
+    "Laboratory of Excellence in Ion Channel Science and Therapeutics"
+  ],
+  "url": "https://www.labex-icst.fr/fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2971117/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2971117/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510992.6",
+      "url": "https://identifiers.org/grid:grid.510992.6"
+    }
+  ]
+}

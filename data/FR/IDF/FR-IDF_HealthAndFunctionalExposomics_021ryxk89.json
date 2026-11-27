@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/021ryxk89",
+  "name": "Health and Functional Exposomics",
+  "alternateName": [
+    "T3S",
+    "Toxicité environnementale, cibles thérapeutiques, signalisation cellulaire",
+    "Toxicologie, Pharmacologie et Signalisation Cellulaire",
+    "Toxicology, Pharmacology and Cellular Signaling",
+    "U 1124",
+    "U1124",
+    "UMRS 1124",
+    "UMRS1124",
+    "HealthFex"
+  ],
+  "url": "http://umrs1124.biomedicale.parisdescartes.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464107.0",
+      "url": "https://identifiers.org/grid:grid.464107.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262463",
+      "url": "https://www.wikidata.org/wiki/Q30262463"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "T3S"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05f82e368",
+      "name": "Université Paris Cité"
+    }
+  ]
+}

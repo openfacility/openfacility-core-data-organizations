@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03vkzdt31",
+  "name": "Institut interdisciplinaire d'innovation technologique",
+  "alternateName": [
+    "3IT",
+    "Interdisciplinary institute for technological innovation"
+  ],
+  "url": "https://www.usherbrooke.ca/3it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6146143/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6146143/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "3IT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00kybxq39",
+      "name": "Université de Sherbrooke"
+    }
+  ]
+}

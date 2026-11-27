@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/007ebp326",
+  "name": "Krasnoyarsk Scientific Center",
+  "alternateName": [
+    "KSC",
+    "Federal State Institution of Science Krasnoyarsk Scientific Center of the Siberian Branch of the Russian Academy of Sciences",
+    "Красноярский научный центр"
+  ],
+  "url": "http://ksc.krasn.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1512086/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1512086/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465441.6",
+      "url": "https://identifiers.org/grid:grid.465441.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406379250",
+      "url": "https://isni.org/isni/0000000406379250"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KSC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02frkq021",
+      "name": "Siberian Branch of the Russian Academy of Sciences"
+    }
+  ]
+}

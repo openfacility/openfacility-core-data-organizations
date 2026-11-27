@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038b8e254",
+  "name": "Addis Ababa University",
+  "alternateName": [
+    "AAU",
+    "Haile Selassie I University ",
+    "University College of Addis Ababa"
+  ],
+  "url": "https://www.aau.edu.et/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/344979/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/344979/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7123.7",
+      "url": "https://identifiers.org/grid:grid.7123.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000112505688",
+      "url": "https://isni.org/isni/0000000112505688"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1238770",
+      "url": "https://www.wikidata.org/wiki/Q1238770"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007941",
+      "url": "https://doi.org/10.13039/501100007941"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AAU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00n1dhm50",
+      "name": "Ethiopian Institute of Water Resources"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/046bpyp15",
+      "name": "Institute for Peace and Security Studies"
+    }
+  ]
+}

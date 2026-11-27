@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00yxpmx15",
+  "name": "Royal British Columbia Museum",
+  "alternateName": [
+    "RBCM",
+    "Royal BC Museum"
+  ],
+  "url": "http://royalbcmuseum.bc.ca/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6174041/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6174041/"
+      }
+    }
+  ],
+  "foundingDate": "1886",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452733.4",
+      "url": "https://identifiers.org/grid:grid.452733.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121608611",
+      "url": "https://isni.org/isni/0000000121608611"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1542695",
+      "url": "https://www.wikidata.org/wiki/Q1542695"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RBCM"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02vbxt202",
+  "name": "ThyssenKrupp (Germany)",
+  "url": "https://www.thyssenkrupp.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2928810/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2928810/"
+      }
+    }
+  ],
+  "foundingDate": "1842",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6615.4",
+      "url": "https://identifiers.org/grid:grid.6615.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123643824",
+      "url": "https://isni.org/isni/0000000123643824"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q137910",
+      "url": "https://www.wikidata.org/wiki/Q137910"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005895",
+      "url": "https://doi.org/10.13039/501100005895"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00akjja53",
+      "name": "Atlas Elektronik (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04y0ypp13",
+      "name": "ThyssenKrupp (Brazil)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0034dyb91",
+      "name": "ThyssenKrupp (China)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zbqc597",
+      "name": "ThyssenKrupp (Italy)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/026kmj910",
+      "name": "ThyssenKrupp (Liechtenstein)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03w3b4f85",
+      "name": "ThyssenKrupp (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hcney72",
+      "name": "Thyssenkrupp (Slovakia)"
+    }
+  ]
+}

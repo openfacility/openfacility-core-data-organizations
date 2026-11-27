@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02kb89c09",
+  "name": "University of Sciences and Technology Houari Boumediene",
+  "alternateName": [
+    "USTHB",
+    "Université des Sciences et de la Technologie Houari-Boumediene",
+    "جامعة العلوم والتكنولوجيا هواري بومدين"
+  ],
+  "url": "https://www.usthb.dz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2507480/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2507480/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420190.e",
+      "url": "https://identifiers.org/grid:grid.420190.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122931293",
+      "url": "https://isni.org/isni/0000000122931293"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3181219",
+      "url": "https://www.wikidata.org/wiki/Q3181219"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USTHB"
+    }
+  ]
+}

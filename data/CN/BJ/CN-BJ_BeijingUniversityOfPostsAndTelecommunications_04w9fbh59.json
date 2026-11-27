@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04w9fbh59",
+  "name": "Beijing University of Posts and Telecommunications",
+  "alternateName": [
+    "BUPT",
+    "北京邮电大学"
+  ],
+  "url": "https://www.bupt.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.31880.32",
+      "url": "https://identifiers.org/grid:grid.31880.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000087801230",
+      "url": "https://isni.org/isni/0000000087801230"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4881210",
+      "url": "https://www.wikidata.org/wiki/Q4881210"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002766",
+      "url": "https://doi.org/10.13039/501100002766"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BUPT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02v9wg343",
+      "name": "State Key Laboratory of Information Photonics and Optical Communications"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qtv5q45",
+      "name": "State Key Laboratory of Networking and Switching Technology"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05t8y2r12",
+  "name": "Soochow University",
+  "alternateName": [
+    "Sūzhōu Dàxué",
+    "苏州大学"
+  ],
+  "url": "https://www.suda.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1886760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1886760/"
+      }
+    }
+  ],
+  "foundingDate": "1900",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.263761.7",
+      "url": "https://identifiers.org/grid:grid.263761.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101980694",
+      "url": "https://isni.org/isni/0000000101980694"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1639978",
+      "url": "https://www.wikidata.org/wiki/Q1639978"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007824",
+      "url": "https://doi.org/10.13039/501100007824"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h3fdc41",
+      "name": "Collaborative Innovation Center of Suzhou Nano Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027bneg52",
+      "name": "Nantong Textile & Silk Industrial Technology Research Institute"
+    }
+  ]
+}

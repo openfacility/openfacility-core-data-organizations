@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/010842375",
+  "name": "Tata Memorial Hospital",
+  "alternateName": [
+    "TMC",
+    "Tata Memorial Centre",
+    "टाटा मेमोरियल सेंटर",
+    "டாட்டா நினைவு மையம்"
+  ],
+  "url": "https://tmc.gov.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275339/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1275339/"
+      }
+    }
+  ],
+  "foundingDate": "1941",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410871.b",
+      "url": "https://identifiers.org/grid:grid.410871.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417695793",
+      "url": "https://isni.org/isni/0000000417695793"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7687818",
+      "url": "https://www.wikidata.org/wiki/Q7687818"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010476",
+      "url": "https://doi.org/10.13039/501100010476"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TMC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05b9pgt88",
+      "name": "Advanced Centre for Treatment, Research and Education in Cancer"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0473r3056",
+      "name": "Mahamana Pandit Madan Mohan Malaviya Cancer Centre"
+    }
+  ]
+}

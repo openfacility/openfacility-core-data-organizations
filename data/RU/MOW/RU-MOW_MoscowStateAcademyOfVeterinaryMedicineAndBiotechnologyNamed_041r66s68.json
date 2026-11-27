@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041r66s68",
+  "name": "Moscow State Academy of Veterinary Medicine and Biotechnology named after Skryabin",
+  "alternateName": [
+    "Московская государственная академия ветеринарной медицины и биотехнологии имени К. И. Скрябина"
+  ],
+  "url": "https://mgavm.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1919",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.446146.5",
+      "url": "https://identifiers.org/grid:grid.446146.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4303888",
+      "url": "https://www.wikidata.org/wiki/Q4303888"
+    }
+  ]
+}

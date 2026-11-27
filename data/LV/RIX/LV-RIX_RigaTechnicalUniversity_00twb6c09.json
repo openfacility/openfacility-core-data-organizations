@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00twb6c09",
+  "name": "Riga Technical University",
+  "alternateName": [
+    "RTU",
+    "Rygos technikos universitetas",
+    "Rīgas Tehniskā universitāte",
+    "Рижский технический университет"
+  ],
+  "url": "https://www.rtu.lv",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/456172/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/456172/"
+      }
+    }
+  ],
+  "foundingDate": "1862",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6973.b",
+      "url": "https://identifiers.org/grid:grid.6973.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405679729",
+      "url": "https://isni.org/isni/0000000405679729"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q411895",
+      "url": "https://www.wikidata.org/wiki/Q411895"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007060",
+      "url": "https://doi.org/10.13039/501100007060"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RTU"
+    }
+  ]
+}

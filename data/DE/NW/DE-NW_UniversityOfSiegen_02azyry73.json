@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02azyry73",
+  "name": "University of Siegen",
+  "alternateName": [
+    "Universität Siegen"
+  ],
+  "url": "https://www.uni-siegen.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2832495/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2832495/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5836.8",
+      "url": "https://identifiers.org/grid:grid.5836.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122428751",
+      "url": "https://isni.org/isni/0000000122428751"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q504723",
+      "url": "https://www.wikidata.org/wiki/Q504723"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100018222",
+      "url": "https://doi.org/10.13039/100018222"
+    }
+  ]
+}

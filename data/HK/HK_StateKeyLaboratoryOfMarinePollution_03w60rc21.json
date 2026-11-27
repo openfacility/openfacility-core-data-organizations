@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03w60rc21",
+  "name": "State Key Laboratory of Marine Pollution",
+  "alternateName": [
+    "State Key Lab of Marine Pollution",
+    "海洋污染国家重点实验室"
+  ],
+  "url": "https://www.cityu.edu.hk/sklmp/zh-hans/home",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1819729/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1819729/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100013263",
+      "url": "https://doi.org/10.13039/100013263"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03q8dnn23",
+      "name": "City University of Hong Kong"
+    }
+  ]
+}

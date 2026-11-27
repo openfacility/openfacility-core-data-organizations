@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ey0ed83",
+  "name": "Odense University Hospital",
+  "alternateName": [
+    "OUH",
+    "Odense Universitets Hospital"
+  ],
+  "url": "https://ouh.dk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2615876/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2615876/"
+      }
+    }
+  ],
+  "foundingDate": "1912",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7143.1",
+      "url": "https://identifiers.org/grid:grid.7143.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405125013",
+      "url": "https://isni.org/isni/0000000405125013"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2496415",
+      "url": "https://www.wikidata.org/wiki/Q2496415"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004196",
+      "url": "https://doi.org/10.13039/501100004196"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OUH"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vypmx38",
+      "name": "Psykiatrien i Region Syddanmark"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04ka38w49",
+      "name": "Svendborg Sygehus"
+    }
+  ]
+}

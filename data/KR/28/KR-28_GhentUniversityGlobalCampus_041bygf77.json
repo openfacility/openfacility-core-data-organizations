@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041bygf77",
+  "name": "Ghent University Global Campus",
+  "alternateName": [
+    "GUGC",
+    "겐트대학교"
+  ],
+  "url": "https://www.ugent.be/globalcampus/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1843564/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1843564/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510328.d",
+      "url": "https://identifiers.org/grid:grid.510328.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GUGC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cv9y106",
+      "name": "Ghent University"
+    }
+  ]
+}

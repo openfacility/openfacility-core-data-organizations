@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/020ws7586",
+  "name": "Institut National des Sciences Appliquées Rouen Normandie",
+  "alternateName": [
+    "INSA",
+    "INSA Rouen",
+    "INSA Rouen Normandie",
+    "INSA de Rouen",
+    "National Institute of Applied Sciences of Rouen"
+  ],
+  "url": "https://www.insa-rouen.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2980236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2980236/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435013.0",
+      "url": "https://identifiers.org/grid:grid.435013.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1665112",
+      "url": "https://www.wikidata.org/wiki/Q1665112"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007850",
+      "url": "https://doi.org/10.13039/501100007850"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INSA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01k40cz91",
+      "name": "Normandie Université"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01k1ngp50",
+      "name": "Complexe de Recherche Interprofessionnel en Aérothermochimie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03c2k2909",
+      "name": "Groupe de Physique des Matériaux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04e8pda19",
+      "name": "Laboratoire COBRA"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04hd6wf14",
+      "name": "Polymères, Biopolymères, Surfaces"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wdpp052",
+      "name": "Laboratoire de Sécurité des Procédés Chimiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01f1vfy95",
+      "name": "Laboratoire d'Informatique, du Traitement de l'Information et des Systèmes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/009rwsd77",
+      "name": "Laboratoire de Mathématiques de l'INSA de Rouen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04s945776",
+      "name": "Laboratoire de Mécanique de Normandie"
+    }
+  ]
+}

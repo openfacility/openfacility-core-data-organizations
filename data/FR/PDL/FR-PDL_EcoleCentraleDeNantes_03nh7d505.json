@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03nh7d505",
+  "name": "École Centrale de Nantes",
+  "alternateName": [
+    "ECN",
+    "Centrale Nantes"
+  ],
+  "url": "https://www.ec-nantes.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990969/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2990969/"
+      }
+    }
+  ],
+  "foundingDate": "1919",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.16068.39",
+      "url": "https://identifiers.org/grid:grid.16068.39"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122039289",
+      "url": "https://isni.org/isni/0000000122039289"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q273458",
+      "url": "https://www.wikidata.org/wiki/Q273458"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ECN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03gnr7b55",
+      "name": "Nantes Université"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03x30hb31",
+      "name": "Institut de Recherche en Génie Civil et Mécanique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003n95695",
+      "name": "LabexMER"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057axh226",
+      "name": "Laboratoire de Recherche Hydrodynamique, Energétique et Environnement Atmosphérique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02snf8m58",
+      "name": "Laboratoire des Sciences du Numérique de Nantes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01w1erp60",
+      "name": "Couplage Multi-physiques et Multi-échelles en mécanique géo-environnemental"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fgntk96",
+      "name": "Tara Oceans Systems Ecology & Evolution"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02mhxg157",
+      "name": "Groupement Ligérien pour le Calcul Intensif Distribué"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hz99a17",
+      "name": "AAU - Ambiances, Architectures, Urbanités"
+    }
+  ]
+}

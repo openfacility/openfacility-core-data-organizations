@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02k40bc56",
+  "name": "Indiana University Bloomington",
+  "alternateName": [
+    "IU",
+    "Universidad de Indiana Bloomington",
+    "Université de l'Indiana à Bloomington"
+  ],
+  "url": "https://bloomington.iu.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4254679/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4254679/"
+      }
+    }
+  ],
+  "foundingDate": "1820",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411377.7",
+      "url": "https://identifiers.org/grid:grid.411377.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010790959X",
+      "url": "https://isni.org/isni/000000010790959X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1079140",
+      "url": "https://www.wikidata.org/wiki/Q1079140"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010178",
+      "url": "https://doi.org/10.13039/100010178"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01kg8sb98",
+      "name": "Indiana University"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pnhtk88",
+      "name": "Indiana Geological and Water Survey"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04qva2324",
+  "name": "Ho Chi Minh City University of Technology",
+  "alternateName": [
+    "HCMUT",
+    "VNU HCMUT",
+    "University of Technology, Vietnam National University Ho Chi Minh City",
+    "Vietnam National University Ho Chi Minh City University of Technology",
+    "Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh",
+    "Université polytechnique d'hô-chi-minh-ville"
+  ],
+  "url": "https://www.hcmut.edu.vn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1566083/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1566083/"
+      }
+    }
+  ],
+  "foundingDate": "1957",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.444828.6",
+      "url": "https://identifiers.org/grid:grid.444828.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101112723",
+      "url": "https://isni.org/isni/0000000101112723"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3101701",
+      "url": "https://www.wikidata.org/wiki/Q3101701"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HCMUT"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VNU HCMUT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00waaqh38",
+      "name": "Vietnam National University Ho Chi Minh City"
+    }
+  ]
+}

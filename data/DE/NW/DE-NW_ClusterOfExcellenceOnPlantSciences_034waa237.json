@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/034waa237",
+  "name": "Cluster of Excellence on Plant Sciences",
+  "alternateName": [
+    "CEPLAS",
+    "Exzellenzcluster für Pflanzenwissenschaften"
+  ],
+  "url": "https://www.ceplas.eu/en/home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2934246/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2934246/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503026.2",
+      "url": "https://identifiers.org/grid:grid.503026.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q56612632",
+      "url": "https://www.wikidata.org/wiki/Q56612632"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100022709",
+      "url": "https://doi.org/10.13039/100022709"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEPLAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02nv7yv05",
+      "name": "Forschungszentrum Jülich"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/024z2rq82",
+      "name": "Heinrich Heine University Düsseldorf"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/044g3zk14",
+      "name": "Max Planck Institute for Plant Breeding Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rcxh774",
+      "name": "University of Cologne"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0046mja08",
+  "name": "An-Najah National University",
+  "alternateName": [
+    "جامعة النجاح الوطنية"
+  ],
+  "url": "https://www.najah.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/282615/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/282615/"
+      }
+    }
+  ],
+  "foundingDate": "1918",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11942.3f",
+      "url": "https://identifiers.org/grid:grid.11942.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406315695",
+      "url": "https://isni.org/isni/0000000406315695"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2096138",
+      "url": "https://www.wikidata.org/wiki/Q2096138"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010725",
+      "url": "https://doi.org/10.13039/100010725"
+    }
+  ]
+}

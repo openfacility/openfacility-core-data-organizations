@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04bgzse17",
+  "name": "Chimie Biologie Innovation",
+  "alternateName": [
+    "CBI",
+    "UMR 8231",
+    "UMR8231"
+  ],
+  "url": "https://www.lbc.espci.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CBI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013cjyk83",
+      "name": "Université Paris Sciences et Lettres"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03zx86w41",
+      "name": "ESPCI Paris"
+    }
+  ]
+}

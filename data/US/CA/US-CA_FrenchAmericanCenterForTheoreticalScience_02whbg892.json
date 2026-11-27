@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02whbg892",
+  "name": "French-American Center for Theoretical Science",
+  "alternateName": [
+    "FACTS",
+    "IRL FACTS",
+    "IRL 8023",
+    "IRL French-American Center for Theoretical Science",
+    "IRL8023",
+    "International Research Laboratory French-American Center for Theoretical Science"
+  ],
+  "url": "https://facts.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5392952/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5392952/"
+      }
+    }
+  ],
+  "foundingDate": "2023",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FACTS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IRL FACTS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02t274463",
+      "name": "University of California, Santa Barbara"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/028rq5v79",
+  "name": "National Institute for Research and Development in Informatics - ICI Bucharest",
+  "alternateName": [
+    "ICI",
+    "ICI Bucharest",
+    "ICI București",
+    "Institutul Național de Cercetare - Dezvoltare în Informatică",
+    "National Institute for Research & Development in Informatics",
+    "Institutul Național de Cercetare - Dezvoltare în Informatică ICI București"
+  ],
+  "url": "https://ici.ro",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/683506/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/683506/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425271.7",
+      "url": "https://identifiers.org/grid:grid.425271.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123005603",
+      "url": "https://isni.org/isni/0000000123005603"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICI"
+    }
+  ]
+}

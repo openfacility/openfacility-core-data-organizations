@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mdtvp93",
+  "name": "Sinopec Research Institute of Petroleum Processing",
+  "alternateName": [
+    "RIPP",
+    "Sinopec Research Institute of Petroleum Processing Co., Ltd.",
+    "中石化石油化工科学研究院有限公司"
+  ],
+  "url": "http://ripp.sinopec.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405006305",
+      "url": "https://isni.org/isni/0000000405006305"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10440298",
+      "url": "https://www.wikidata.org/wiki/Q10440298"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RIPP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0161q6d74",
+      "name": "Sinopec (China)"
+    }
+  ]
+}

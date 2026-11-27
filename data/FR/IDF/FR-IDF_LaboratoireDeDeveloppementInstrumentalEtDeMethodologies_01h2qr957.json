@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01h2qr957",
+  "name": "Laboratoire de développement instrumental et de méthodologies innovantes pour les Biens Culturels",
+  "alternateName": [
+    "Lab-BC",
+    "Laboratory for Instrumental Development and Innovative Methodologies for Cultural Heritage",
+    "UAR 3506",
+    "UAR3506"
+  ],
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2024",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02egw5x81",
+      "name": "Centre de recherche et de restauration des musées de France"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

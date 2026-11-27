@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05dbzj528",
+  "name": "Turku University Hospital",
+  "alternateName": [
+    "TYKS",
+    "ÅUCS",
+    "Åbo universitetscentralsjukhus",
+    "Turun yliopistollinen keskussairaala"
+  ],
+  "url": "http://www.vsshp.fi/fi/toimipaikat/tyks/Sivut/default.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/633679/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/633679/"
+      }
+    }
+  ],
+  "foundingDate": "1756",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410552.7",
+      "url": "https://identifiers.org/grid:grid.410552.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040628215X",
+      "url": "https://isni.org/isni/000000040628215X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3736764",
+      "url": "https://www.wikidata.org/wiki/Q3736764"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011797",
+      "url": "https://doi.org/10.13039/501100011797"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TYKS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ÅUCS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036bxpj43",
+      "name": "Varsinais-Suomen Sairaanhoitopiiri"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01761e930",
+      "name": "Turku PET Centre"
+    }
+  ]
+}

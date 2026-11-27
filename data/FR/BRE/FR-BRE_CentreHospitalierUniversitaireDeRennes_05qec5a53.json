@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05qec5a53",
+  "name": "Centre Hospitalier Universitaire de Rennes",
+  "alternateName": [
+    "CHU Rennes",
+    "CHU de Rennes",
+    "Rennes University Hospital"
+  ],
+  "url": "https://www.chu-rennes.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2983990/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2983990/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411154.4",
+      "url": "https://identifiers.org/grid:grid.411154.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121750984",
+      "url": "https://isni.org/isni/0000000121750984"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2945770",
+      "url": "https://www.wikidata.org/wiki/Q2945770"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018950",
+      "url": "https://doi.org/10.13039/501100018950"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02baj6743",
+      "name": "CIC Rennes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02r25sw81",
+      "name": "Hôpital Pontchaillou"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05twhbr06",
+      "name": "Neurinfo"
+    }
+  ]
+}

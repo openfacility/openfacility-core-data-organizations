@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02vbab064",
+  "name": "Institute for Stem Cell Biology and Regenerative Medicine",
+  "alternateName": [
+    "Stanford Institute for Stem Cell Biology and Regenerative Medicine"
+  ],
+  "url": "https://med.stanford.edu/stemcell",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5380748/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5380748/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404433997",
+      "url": "https://isni.org/isni/0000000404433997"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q85720131",
+      "url": "https://www.wikidata.org/wiki/Q85720131"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03mtd9a03",
+      "name": "Stanford Medicine"
+    }
+  ]
+}

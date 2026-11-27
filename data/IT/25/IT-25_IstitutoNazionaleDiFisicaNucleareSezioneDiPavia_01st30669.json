@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01st30669",
+  "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Pavia",
+  "alternateName": [
+    "INFN-PV",
+    "INFN Pavia",
+    "INFN Pavia Section",
+    "INFN Section in Pavia",
+    "INFN Section of Pavia",
+    "INFN Sezione di Pavia",
+    "National Institute for Nuclear Physics, Pavia Section"
+  ],
+  "url": "https://www.pv.infn.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171366/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3171366/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470213.3",
+      "url": "https://identifiers.org/grid:grid.470213.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30265294",
+      "url": "https://www.wikidata.org/wiki/Q30265294"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INFN-PV"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005ta0471",
+      "name": "Istituto Nazionale di Fisica Nucleare"
+    }
+  ]
+}

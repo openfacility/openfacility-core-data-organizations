@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03f6n9m15",
+  "name": "University Hospital Frankfurt",
+  "alternateName": [
+    "KGU",
+    "Goethe University Frankfurt Hospital",
+    "Universitätsklinikum Frankfurt am Main",
+    "Universitätsklinikum Frankfurt"
+  ],
+  "url": "https://www.unimedizin-ffm.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2925533/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2925533/"
+      }
+    }
+  ],
+  "foundingDate": "1914",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411088.4",
+      "url": "https://identifiers.org/grid:grid.411088.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405788220",
+      "url": "https://isni.org/isni/0000000405788220"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2496384",
+      "url": "https://www.wikidata.org/wiki/Q2496384"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KGU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02xss3674",
+      "name": "Institute of Clinical Cancer Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00syyqa87",
+      "name": "Orthopaedic University Hospital Friedrichsheim"
+    }
+  ]
+}

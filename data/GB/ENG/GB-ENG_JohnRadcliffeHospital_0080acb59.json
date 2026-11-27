@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0080acb59",
+  "name": "John Radcliffe Hospital",
+  "alternateName": [
+    "JR"
+  ],
+  "url": "http://www.ouh.nhs.uk/hospitals/jr/default.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2640729/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2640729/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8348.7",
+      "url": "https://identifiers.org/grid:grid.8348.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123067492",
+      "url": "https://isni.org/isni/0000000123067492"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6254080",
+      "url": "https://www.wikidata.org/wiki/Q6254080"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0358tcd02",
+      "name": "Northamptonshire Healthcare NHS Foundation Trust"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h2bh287",
+      "name": "Oxford University Hospitals NHS Trust"
+    }
+  ]
+}

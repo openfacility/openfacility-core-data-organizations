@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02rxc7m23",
+  "name": "Universidad de Navarra",
+  "alternateName": [
+    "UNAV",
+    "Nafarroako Unibertsitatea",
+    "University of Navarra"
+  ],
+  "url": "https://www.unav.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3114472/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3114472/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5924.a",
+      "url": "https://identifiers.org/grid:grid.5924.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370271",
+      "url": "https://isni.org/isni/0000000419370271"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q926068",
+      "url": "https://www.wikidata.org/wiki/Q926068"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004435",
+      "url": "https://doi.org/10.13039/501100004435"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNAV"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qy6se24",
+      "name": "Asociación de Amigos de la Universidad de Navarra"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0226mqz95",
+      "name": "Fundación Universitaria de Navarra"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00v9d4z37",
+      "name": "IESE Business School"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qew8q20",
+      "name": "Centro de Investigación Médica Aplicada"
+    }
+  ]
+}

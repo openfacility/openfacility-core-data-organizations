@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043jqrs76",
+  "name": "Sunchon National University",
+  "alternateName": [
+    "SNU",
+    "Suncheon Daehakgyo",
+    "순천대학교"
+  ],
+  "url": "https://www.scnu.ac.kr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835648/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835648/"
+      }
+    }
+  ],
+  "foundingDate": "1935",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412871.9",
+      "url": "https://identifiers.org/grid:grid.412871.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000085435345",
+      "url": "https://isni.org/isni/0000000085435345"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q482952",
+      "url": "https://www.wikidata.org/wiki/Q482952"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002562",
+      "url": "https://doi.org/10.13039/501100002562"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SNU"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/000h6jb29",
+  "name": "Helmholtz Centre for Environmental Research",
+  "alternateName": [
+    "UFZ",
+    "Helmholtz Centre for Environmental Research - UFZ",
+    "Helmholtz-Zentrum für Umweltforschung - UFZ",
+    "Helmholtz-Zentrum für Umweltforschung GmbH",
+    "Helmholtz-Zentrum für Umweltforschung GmbH -UFZ",
+    "Helmholtz-Zentrum für Umweltforschung"
+  ],
+  "url": "https://www.ufz.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2879139/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2879139/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7492.8",
+      "url": "https://identifiers.org/grid:grid.7492.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404923830",
+      "url": "https://isni.org/isni/0000000404923830"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q880999",
+      "url": "https://www.wikidata.org/wiki/Q880999"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004813",
+      "url": "https://doi.org/10.13039/501100004813"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFZ"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0281dp749",
+      "name": "Helmholtz Association of German Research Centres"
+    }
+  ]
+}

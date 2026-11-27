@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01qcq9d74",
+  "name": "Korea Institute of Machinery & Materials",
+  "alternateName": [
+    "KIMM",
+    "Korea Institute of Machinery and Materials",
+    "한국기계연구원"
+  ],
+  "url": "https://www.kimm.re.kr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835235/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835235/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410901.d",
+      "url": "https://identifiers.org/grid:grid.410901.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123253578",
+      "url": "https://isni.org/isni/0000000123253578"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16192328",
+      "url": "https://www.wikidata.org/wiki/Q16192328"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003701",
+      "url": "https://doi.org/10.13039/501100003701"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KIMM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01wpjm123",
+      "name": "Ministry of Science and ICT"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058rymf81",
+      "name": "National Research Council of Science and Technology"
+    }
+  ]
+}

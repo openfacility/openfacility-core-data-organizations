@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02kxjxy06",
+  "name": "Centre Hospitalier Sainte-Anne",
+  "alternateName": [
+    "CH Sainte-Anne",
+    "CH Ste-Anne",
+    "Centre hospitalier Ste-Anne"
+  ],
+  "url": "http://www.ch-sainte-anne.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1651",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414435.3",
+      "url": "https://identifiers.org/grid:grid.414435.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122009055",
+      "url": "https://isni.org/isni/0000000122009055"
+    }
+  ]
+}

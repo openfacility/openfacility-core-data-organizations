@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003hsr719",
+  "name": "Sefako Makgatho Health Sciences University",
+  "alternateName": [
+    "MEDUNSA",
+    "SMU",
+    "Medical University of South Africa"
+  ],
+  "url": "https://www.smu.ac.za",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/964137/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/964137/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.459957.3",
+      "url": "https://identifiers.org/grid:grid.459957.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000086373780",
+      "url": "https://isni.org/isni/0000000086373780"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100023732",
+      "url": "https://doi.org/10.13039/501100023732"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MEDUNSA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SMU"
+    }
+  ]
+}

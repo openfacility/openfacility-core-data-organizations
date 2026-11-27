@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05fjs7w98",
+  "name": "National Institute for Medical Research",
+  "alternateName": [
+    "NIMR"
+  ],
+  "url": "https://nimr.or.tz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/160263/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/160263/"
+      }
+    }
+  ],
+  "foundingDate": "1979",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416716.3",
+      "url": "https://identifiers.org/grid:grid.416716.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403675636",
+      "url": "https://isni.org/isni/0000000403675636"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019273",
+      "url": "https://doi.org/10.13039/501100019273"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIMR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03e04g978",
+      "name": "Tanzania Commission for Science and Technology"
+    }
+  ]
+}

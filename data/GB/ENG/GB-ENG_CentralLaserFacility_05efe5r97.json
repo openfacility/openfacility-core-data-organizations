@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05efe5r97",
+  "name": "Central Laser Facility",
+  "alternateName": [
+    "CLF",
+    "Central Laser Facility, STFC",
+    "Central Laser Facility, STFC Rutherford Appleton Laboratory",
+    "Central Laser Facility, STFC, Rutherford Appleton Laboratory"
+  ],
+  "url": "https://www.clf.stfc.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2651269/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2651269/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122966998",
+      "url": "https://isni.org/isni/0000000122966998"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16256859",
+      "url": "https://www.wikidata.org/wiki/Q16256859"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100013266",
+      "url": "https://doi.org/10.13039/100013266"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CLF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057g20z61",
+      "name": "Science and Technology Facilities Council"
+    }
+  ]
+}

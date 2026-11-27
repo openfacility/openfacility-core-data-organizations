@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00fp3ce15",
+  "name": "The Gurdon Institute",
+  "alternateName": [
+    "Gurdon Institute",
+    "Wellcome/Cancer Research UK Gurdon Institute"
+  ],
+  "url": "https://www.gurdon.cam.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2653941/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2653941/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450000.1",
+      "url": "https://identifiers.org/grid:grid.450000.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406065024",
+      "url": "https://isni.org/isni/0000000406065024"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5013781",
+      "url": "https://www.wikidata.org/wiki/Q5013781"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019684",
+      "url": "https://doi.org/10.13039/501100019684"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054225q67",
+      "name": "Cancer Research UK"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013meh722",
+      "name": "University of Cambridge"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029chgv08",
+      "name": "Wellcome Trust"
+    }
+  ]
+}

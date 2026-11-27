@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0105p2j56",
+  "name": "National Museum of Natural Science",
+  "alternateName": [
+    "Guólì Zìrán Kēxué Bówùguǎn",
+    "國立自然科學博物館"
+  ],
+  "url": "http://www.nmns.edu.tw/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1668399/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1668399/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452662.1",
+      "url": "https://identifiers.org/grid:grid.452662.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405964458",
+      "url": "https://isni.org/isni/0000000405964458"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3847114",
+      "url": "https://www.wikidata.org/wiki/Q3847114"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03m01yf64",
+      "name": "Ministry of Education"
+    }
+  ]
+}

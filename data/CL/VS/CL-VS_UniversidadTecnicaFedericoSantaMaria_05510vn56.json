@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05510vn56",
+  "name": "Universidad Técnica Federico Santa María",
+  "alternateName": [
+    "UTFSM",
+    "Santa Maria University",
+    "Federico Santa María Technical University"
+  ],
+  "url": "https://usm.cl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3868626/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3868626/"
+      }
+    }
+  ],
+  "foundingDate": "1929",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12148.3e",
+      "url": "https://identifiers.org/grid:grid.12148.3e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011958645X",
+      "url": "https://isni.org/isni/000000011958645X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q457793",
+      "url": "https://www.wikidata.org/wiki/Q457793"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009051",
+      "url": "https://doi.org/10.13039/100009051"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UTFSM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00m0k5p91",
+      "name": "Centro Científico Tecnológico de Valparaíso"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rbe2516",
+      "name": "Millennium Institute for Subatomic Physics at High-Energy Frontier, Saphir"
+    }
+  ]
+}

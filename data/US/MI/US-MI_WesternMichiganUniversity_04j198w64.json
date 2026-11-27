@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04j198w64",
+  "name": "Western Michigan University",
+  "alternateName": [
+    "WMU",
+    "Western Michigan College",
+    "Western Michigan College of Education",
+    "Western State Normal School",
+    "Western State Teachers College",
+    "Université de western michigan"
+  ],
+  "url": "https://wmich.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4997787/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4997787/"
+      }
+    }
+  ],
+  "foundingDate": "1903",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.268187.2",
+      "url": "https://identifiers.org/grid:grid.268187.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106721122",
+      "url": "https://isni.org/isni/0000000106721122"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1546191",
+      "url": "https://www.wikidata.org/wiki/Q1546191"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007159",
+      "url": "https://doi.org/10.13039/100007159"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WMU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03a1q3q78",
+      "name": "The Evaluation Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01eewth24",
+      "name": "Michigan Geological Survey"
+    }
+  ]
+}

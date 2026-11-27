@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05hs6h993",
+  "name": "Michigan State University",
+  "alternateName": [
+    "MSU",
+    "Université d'État du michigan"
+  ],
+  "url": "https://msu.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4991640/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4991640/"
+      }
+    }
+  ],
+  "foundingDate": "1855",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.17088.36",
+      "url": "https://identifiers.org/grid:grid.17088.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121956501",
+      "url": "https://isni.org/isni/0000000121956501"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q270222",
+      "url": "https://www.wikidata.org/wiki/Q270222"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007709",
+      "url": "https://doi.org/10.13039/100007709"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MSU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cpcy908",
+      "name": "McLaren Regional Medical Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015tnsz82",
+      "name": "Michigan Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qerpb33",
+      "name": "National Superconducting Cyclotron Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vkce854",
+      "name": "Kellogg Biological Station Long Term Ecological Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03r4g9w46",
+      "name": "Facility for Rare Isotope Beams"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0599cab37",
+      "name": "Henry Ford Health + Michigan State University Health Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cf0dh84",
+      "name": "International Research Laboratory for Nuclear Physics and Nuclear Astrophysics"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03cv38k47",
+  "name": "University Medical Center Groningen",
+  "alternateName": [
+    "UMCG",
+    "Groningen University Hospital",
+    "Universitair Medisch Centrum Groningen"
+  ],
+  "url": "https://www.umcg.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2755251/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2755251/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4494.d",
+      "url": "https://identifiers.org/grid:grid.4494.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095584598",
+      "url": "https://isni.org/isni/0000000095584598"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2057113",
+      "url": "https://www.wikidata.org/wiki/Q2057113"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005075",
+      "url": "https://doi.org/10.13039/501100005075"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMCG"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02zyr1680",
+      "name": "Beatrix Kinderziekenhuis"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ja6ps71",
+      "name": "Lifelines"
+    }
+  ]
+}

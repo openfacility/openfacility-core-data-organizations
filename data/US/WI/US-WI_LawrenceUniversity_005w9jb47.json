@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/005w9jb47",
+  "name": "Lawrence University",
+  "alternateName": [
+    "Lawrence College",
+    "Lawrence Institute",
+    "Lawrence Institute of Wisconsin",
+    "Universidad Lawrence"
+  ],
+  "url": "http://www.lawrence.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5244080/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5244080/"
+      }
+    }
+  ],
+  "foundingDate": "1847",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.258980.e",
+      "url": "https://identifiers.org/grid:grid.258980.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121097081",
+      "url": "https://isni.org/isni/0000000121097081"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1809286",
+      "url": "https://www.wikidata.org/wiki/Q1809286"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04nfjn472",
+  "name": "Czech Academy of Sciences, Institute of Organic Chemistry and Biochemistry",
+  "alternateName": [
+    "ÚOCHB AV ČR",
+    "Czech Acad Sci, Inst Org Chem & Biochem",
+    "Institute of Organic Chemistry and Biochemistry CAS",
+    "Institute of Organic Chemistry and Biochemistry of the Czech Academy of Sciences",
+    "Ústav organické chemie a biochemie AV ČR",
+    "Ústav organické chemie a biochemie AV ČR, v. v. i.",
+    "Ústav organické chemie a biochemie AV ČR, veřejná výzkumná instituce"
+  ],
+  "url": "https://www.uochb.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3067696/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3067696/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418892.e",
+      "url": "https://identifiers.org/grid:grid.418892.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121884245",
+      "url": "https://isni.org/isni/0000000121884245"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11087613",
+      "url": "https://www.wikidata.org/wiki/Q11087613"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010099",
+      "url": "https://doi.org/10.13039/501100010099"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ÚOCHB AV ČR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053avzc18",
+      "name": "Czech Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0286qer95",
+      "name": "Czech National Infrastructure for Biological Data"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xsmz457",
+      "name": "Czech National Node to the European Infrastructure for Translational Medicine"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02b6qw903",
+  "name": "University of South Carolina",
+  "alternateName": [
+    "USC",
+    "Universidad de Carolina del Sur",
+    "Université de caroline du sud"
+  ],
+  "url": "https://sc.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4575352/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4575352/"
+      }
+    }
+  ],
+  "foundingDate": "1801",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.254567.7",
+      "url": "https://identifiers.org/grid:grid.254567.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000009075106X",
+      "url": "https://isni.org/isni/000000009075106X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1024426",
+      "url": "https://www.wikidata.org/wiki/Q1024426"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008899",
+      "url": "https://doi.org/10.13039/100008899"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rtgjq94",
+      "name": "University of South Carolina System"
+    }
+  ]
+}

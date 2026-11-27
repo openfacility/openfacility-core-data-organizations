@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01p178v10",
+  "name": "Institut de Recherche en Santé, Environnement et Travail",
+  "alternateName": [
+    "IRSET",
+    "U 1085",
+    "U1085",
+    "UMRS 1085",
+    "UMRS1085",
+    "UMR_S 1085",
+    "Research Institute for Environmental and Occupation Health"
+  ],
+  "url": "https://www.irset.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2983990/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2983990/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462341.6",
+      "url": "https://identifiers.org/grid:grid.462341.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30261433",
+      "url": "https://www.wikidata.org/wiki/Q30261433"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IRSET"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vjkv261",
+      "name": "Inserm"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015m7wh34",
+      "name": "Université de Rennes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04yrqp957",
+      "name": "Université d'Angers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01sc83v92",
+      "name": "École des Hautes Études en Santé Publique"
+    }
+  ]
+}

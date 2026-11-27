@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00qp5gr06",
+  "name": "Sandvik (Sweden)",
+  "url": "https://www.home.sandvik/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673730/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673730/"
+      }
+    }
+  ],
+  "foundingDate": "1862",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423513.2",
+      "url": "https://identifiers.org/grid:grid.423513.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403948964",
+      "url": "https://isni.org/isni/0000000403948964"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1753718",
+      "url": "https://www.wikidata.org/wiki/Q1753718"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011951",
+      "url": "https://doi.org/10.13039/100011951"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00386qk52",
+      "name": "Sandvik (Austria)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048htbx03",
+      "name": "Sandvik (Finland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03gsjv132",
+      "name": "Sandvik (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03tw2c072",
+      "name": "Sandvik (Norway)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bg5zd67",
+      "name": "Sandvik (South Africa)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00z290809",
+      "name": "Sandvik (Switzerland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02tts0b67",
+      "name": "Sandvik (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gnfkx95",
+      "name": "Sandvik (United States)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02p9mk956",
+  "name": "Malaysian Nuclear Agency",
+  "alternateName": [
+    "MINT",
+    "Malaysian Institute for Nuclear Technology Research",
+    "Agensi Nuklear Malaysia"
+  ],
+  "url": "http://www.nuclearmalaysia.gov.my/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1735161/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1735161/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466891.4",
+      "url": "https://identifiers.org/grid:grid.466891.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122074025",
+      "url": "https://isni.org/isni/0000000122074025"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6741978",
+      "url": "https://www.wikidata.org/wiki/Q6741978"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020016",
+      "url": "https://doi.org/10.13039/501100020016"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MINT"
+    }
+  ]
+}

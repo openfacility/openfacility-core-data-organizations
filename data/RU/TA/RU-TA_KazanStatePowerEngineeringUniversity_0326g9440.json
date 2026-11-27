@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0326g9440",
+  "name": "Kazan State Power Engineering University",
+  "alternateName": [
+    "KPEI",
+    "КГЭУ",
+    "Kazan Power Engineering Institute",
+    "Kazan State Energy University",
+    "Казанский энергетический институт",
+    "Казанский государственный энергетический университет"
+  ],
+  "url": "https://en.kgeu.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/551487/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/551487/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.445257.5",
+      "url": "https://identifiers.org/grid:grid.445257.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100759402",
+      "url": "https://isni.org/isni/0000000100759402"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4207793",
+      "url": "https://www.wikidata.org/wiki/Q4207793"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KPEI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "КГЭУ"
+    }
+  ]
+}

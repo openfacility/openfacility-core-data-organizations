@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03c62dg59",
+  "name": "Ottawa Hospital",
+  "alternateName": [
+    "L'Hôpital d'Ottawa"
+  ],
+  "url": "http://www.ottawahospital.on.ca/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6094817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6094817/"
+      }
+    }
+  ],
+  "foundingDate": "1845",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412687.e",
+      "url": "https://identifiers.org/grid:grid.412687.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000096065108",
+      "url": "https://isni.org/isni/0000000096065108"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3145270",
+      "url": "https://www.wikidata.org/wiki/Q3145270"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004390",
+      "url": "https://doi.org/10.13039/501100004390"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058rwr454",
+      "name": "University of Ottawa Skills and Simulation Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jtef216",
+      "name": "Ottawa Hospital Research Institute"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01bp81r18",
+  "name": "National Centre for Cell Science",
+  "alternateName": [
+    "NCCS",
+    "National Facility for Animal Tissue and Cell Culture",
+    "राष्ट्रीय कोशिका विज्ञान केन्द्र, पुणे"
+  ],
+  "url": "http://www.nccs.res.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1259229/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1259229/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419235.8",
+      "url": "https://identifiers.org/grid:grid.419235.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6971399",
+      "url": "https://www.wikidata.org/wiki/Q6971399"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020052",
+      "url": "https://doi.org/10.13039/501100020052"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NCCS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03emtbt60",
+      "name": "Ministry of Science and Technology"
+    }
+  ]
+}

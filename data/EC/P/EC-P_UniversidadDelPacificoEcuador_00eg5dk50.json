@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00eg5dk50",
+  "name": "Universidad Del Pacífico Ecuador",
+  "alternateName": [
+    "UPACIFICO"
+  ],
+  "url": "http://upacifico.edu.ec/web/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3652462/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3652462/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.442194.e",
+      "url": "https://identifiers.org/grid:grid.442194.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404854222",
+      "url": "https://isni.org/isni/0000000404854222"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7894259",
+      "url": "https://www.wikidata.org/wiki/Q7894259"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPACIFICO"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00mng9617",
+  "name": "National Dong Hwa University",
+  "alternateName": [
+    "NDHU",
+    "National Hualien University of Education",
+    "國立東華大學"
+  ],
+  "url": "https://www.ndhu.edu.tw",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1674504/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1674504/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.260567.0",
+      "url": "https://identifiers.org/grid:grid.260567.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089643950",
+      "url": "https://isni.org/isni/0000000089643950"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11194540",
+      "url": "https://www.wikidata.org/wiki/Q11194540"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015576",
+      "url": "https://doi.org/10.13039/100015576"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NDHU"
+    }
+  ]
+}

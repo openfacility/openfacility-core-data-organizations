@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05vjdsn22",
+  "name": "Institut Pprime",
+  "alternateName": [
+    "PPRIME",
+    "Institut P'",
+    "UPR 3346",
+    "UPR3346",
+    "Institut P': Recherche et Ingénierie en Matériaux, Mécanique et Énergétique",
+    "P' Institute: Physics and Engineering in Materials, Mechanics, and Energy"
+  ],
+  "url": "https://pprime.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2986495/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2986495/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462224.4",
+      "url": "https://identifiers.org/grid:grid.462224.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121643230",
+      "url": "https://isni.org/isni/0000000121643230"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3151798",
+      "url": "https://www.wikidata.org/wiki/Q3151798"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PPRIME"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s19x989",
+      "name": "CNRS Ingénierie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xhy8q59",
+      "name": "Université de Poitiers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04jx68594",
+      "name": "École Nationale Supérieure de Mécanique et d'Aérotechnique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

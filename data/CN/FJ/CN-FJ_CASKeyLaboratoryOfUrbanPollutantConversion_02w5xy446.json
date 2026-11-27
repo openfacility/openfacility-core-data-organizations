@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02w5xy446",
+  "name": "CAS Key Laboratory of Urban Pollutant Conversion",
+  "alternateName": [
+    "中国科学院城市污染物转化重点实验室"
+  ],
+  "url": "http://www.iue.ac.cn/jgsz/kyjg/wrzhzd/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790645/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790645/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509505.c",
+      "url": "https://identifiers.org/grid:grid.509505.c"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/025gq5q04",
+      "name": "Institute of Urban Environment"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04c4dkn09",
+      "name": "University of Science and Technology of China"
+    }
+  ]
+}

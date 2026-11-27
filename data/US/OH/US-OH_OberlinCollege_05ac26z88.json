@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ac26z88",
+  "name": "Oberlin College",
+  "alternateName": [
+    "Oberlin Collegiate Institute"
+  ],
+  "url": "https://www.oberlin.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5165445/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5165445/"
+      }
+    }
+  ],
+  "foundingDate": "1833",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.261284.b",
+      "url": "https://identifiers.org/grid:grid.261284.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121935532",
+      "url": "https://isni.org/isni/0000000121935532"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q616591",
+      "url": "https://www.wikidata.org/wiki/Q616591"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019859",
+      "url": "https://doi.org/10.13039/100019859"
+    }
+  ]
+}

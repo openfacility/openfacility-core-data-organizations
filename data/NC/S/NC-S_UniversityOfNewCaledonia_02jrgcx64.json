@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jrgcx64",
+  "name": "University of New Caledonia",
+  "alternateName": [
+    "UNC",
+    "Université de la Nouvelle-Calédonie"
+  ],
+  "url": "http://www.univ-nc.nc/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2139521/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2139521/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449988.0",
+      "url": "https://identifiers.org/grid:grid.449988.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406471452",
+      "url": "https://isni.org/isni/0000000406471452"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q734332",
+      "url": "https://www.wikidata.org/wiki/Q734332"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01z485314",
+      "name": "UMR Espace-Dev"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vdhyk55",
+      "name": "Institut de sciences exactes et appliquées"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018m9h666",
+      "name": "Laboratoire de Recherches Juridique & Économique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kxt4539",
+      "name": "Écologie Marine Tropicale des Océans Pacifique et Indien"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01pv6r606",
+      "name": "Institut national supérieur du professorat et de l'éducation de la Nouvelle-Calédonie"
+    }
+  ]
+}

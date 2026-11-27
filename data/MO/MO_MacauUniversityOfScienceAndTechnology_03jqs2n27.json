@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jqs2n27",
+  "name": "Macau University of Science and Technology",
+  "alternateName": [
+    "MUST",
+    "Universidade de Ciência e Tecnologia de Macau"
+  ],
+  "url": "https://www.must.edu.mo",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1821274/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1821274/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.259384.1",
+      "url": "https://identifiers.org/grid:grid.259384.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089454455",
+      "url": "https://isni.org/isni/0000000089454455"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q847993",
+      "url": "https://www.wikidata.org/wiki/Q847993"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015260",
+      "url": "https://doi.org/10.13039/501100015260"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MUST"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02avx9m34",
+      "name": "Macau University of Science and Technology Foundation"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gwsx029",
+      "name": "Guangdong-Hongkong-Macau Joint Laboratory of Collaborative Innovation for Environmental Quality"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036b3b709",
+      "name": "National Observation and Research Station of Coastal Ecological Environments in Macao"
+    }
+  ]
+}

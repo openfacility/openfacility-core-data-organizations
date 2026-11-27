@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ph39d13",
+  "name": "Laboratoire National de Métrologie et d'Essais",
+  "alternateName": [
+    "LNE",
+    "Laboratoire National d'Essais",
+    "National Laboratory of Metrology and Testing"
+  ],
+  "url": "https://www.lne.fr/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1901",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.22040.34",
+      "url": "https://identifiers.org/grid:grid.22040.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121768498",
+      "url": "https://isni.org/isni/0000000121768498"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3214502",
+      "url": "https://www.wikidata.org/wiki/Q3214502"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LNE"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0557mft23",
+      "name": "Formation, Innovation, Recherche, Services et Transfert en Temps-Fréquence"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hgsyv65",
+      "name": "Laboratoire Temps Espace"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01atqpz53",
+      "name": "Laboratoire commun de métrologie"
+    }
+  ]
+}

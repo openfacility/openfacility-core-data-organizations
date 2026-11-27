@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/019gydp64",
+  "name": "Institute of Mineralogy and Crystallography \"Acad. Ivan Kostov\" Bulgarian Academy of Sciences",
+  "alternateName": [
+    "CLMC-BAS",
+    "IMC-BAS",
+    "Institute of Mineralogy and Crystallography \"Acad. Ivan Kostov",
+    "Институт По Минералогия И Кристалография “Акад. Иван Костов”",
+    "Институт По Минералогия И Кристалография “Акад. Иван Костов” Българска Академия На Науките"
+  ],
+  "url": "https://imc.bas.bg",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/727011/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/727011/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CLMC-BAS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMC-BAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x8hew03",
+      "name": "Bulgarian Academy of Sciences"
+    }
+  ]
+}

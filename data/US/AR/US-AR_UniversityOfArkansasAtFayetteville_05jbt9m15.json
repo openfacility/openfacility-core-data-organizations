@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05jbt9m15",
+  "name": "University of Arkansas at Fayetteville",
+  "alternateName": [
+    "Universidad de Arkansas",
+    "Université de l'arkansas"
+  ],
+  "url": "https://www.uark.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4110486/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4110486/"
+      }
+    }
+  ],
+  "foundingDate": "1871",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411017.2",
+      "url": "https://identifiers.org/grid:grid.411017.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121510999",
+      "url": "https://isni.org/isni/0000000121510999"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1070333",
+      "url": "https://www.wikidata.org/wiki/Q1070333"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007756",
+      "url": "https://doi.org/10.13039/100007756"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vvhh982",
+      "name": "University of Arkansas System"
+    }
+  ]
+}

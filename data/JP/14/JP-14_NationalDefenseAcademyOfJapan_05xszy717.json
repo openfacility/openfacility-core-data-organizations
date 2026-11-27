@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xszy717",
+  "name": "National Defense Academy of Japan",
+  "alternateName": [
+    "NDA",
+    "Bōei Daigakkō",
+    "防衛大学校"
+  ],
+  "url": "http://www.mod.go.jp/nda/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1848313/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1848313/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.260563.4",
+      "url": "https://identifiers.org/grid:grid.260563.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403760080",
+      "url": "https://isni.org/isni/0000000403760080"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4115810",
+      "url": "https://www.wikidata.org/wiki/Q4115810"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NDA"
+    }
+  ]
+}

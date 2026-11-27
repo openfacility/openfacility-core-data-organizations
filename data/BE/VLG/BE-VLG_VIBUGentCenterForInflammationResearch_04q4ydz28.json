@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04q4ydz28",
+  "name": "VIB-UGent Center for Inflammation Research",
+  "alternateName": [
+    "IRC"
+  ],
+  "url": "https://www.irc.ugent.be/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2797656/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2797656/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510970.a",
+      "url": "https://identifiers.org/grid:grid.510970.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IRC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cv9y106",
+      "name": "Ghent University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xrhmk39",
+      "name": "Vlaams Instituut voor Biotechnologie"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02mp31p96",
+  "name": "Carl Zeiss (Germany)",
+  "url": "http://www.zeiss.de/vision-care/de_de/home.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2860049/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2860049/"
+      }
+    }
+  ],
+  "foundingDate": "1846",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424549.a",
+      "url": "https://identifiers.org/grid:grid.424549.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403797801",
+      "url": "https://isni.org/isni/0000000403797801"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q282186",
+      "url": "https://www.wikidata.org/wiki/Q282186"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002806",
+      "url": "https://doi.org/10.13039/501100002806"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cc1db63",
+      "name": "Carl Zeiss (Australia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03q4q6w91",
+      "name": "Carl Zeiss (China)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02bwhc913",
+      "name": "Carl Zeiss (Israel)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xha5352",
+      "name": "Carl Zeiss (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xk5xs43",
+      "name": "Carl Zeiss (United States)"
+    }
+  ]
+}

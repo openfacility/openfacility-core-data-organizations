@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02kcpr174",
+  "name": "MRC Human Immunology Unit",
+  "alternateName": [
+    "HIU"
+  ],
+  "url": "http://www.imm.ox.ac.uk/mrc-human-immunology-unit",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2640729/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2640729/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.173746.0",
+      "url": "https://identifiers.org/grid:grid.173746.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406063678",
+      "url": "https://isni.org/isni/0000000406063678"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30279629",
+      "url": "https://www.wikidata.org/wiki/Q30279629"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HIU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q496a73",
+      "name": "MRC Weatherall Institute of Molecular Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03x94j517",
+      "name": "Medical Research Council"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052gg0110",
+      "name": "University of Oxford"
+    }
+  ]
+}

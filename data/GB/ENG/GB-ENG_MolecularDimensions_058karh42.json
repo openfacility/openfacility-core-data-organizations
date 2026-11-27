@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/058karh42",
+  "name": "Molecular Dimensions",
+  "url": "https://www.moleculardimensions.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2638077/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2638077/"
+      }
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cjzj124",
+      "name": "Anatrace"
+    }
+  ]
+}

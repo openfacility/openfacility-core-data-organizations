@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05a87zb20",
+  "name": "Azienda Usl Toscana Centro",
+  "url": "https://www.uslcentro.toscana.it/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3170621/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3170621/"
+      }
+    }
+  ],
+  "foundingDate": "2016",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511672.6",
+      "url": "https://identifiers.org/grid:grid.511672.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459954917",
+      "url": "https://isni.org/isni/0000000459954917"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q98852445",
+      "url": "https://www.wikidata.org/wiki/Q98852445"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05v48bz32",
+      "name": "Ospedale di Prato Santo Stefano"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gw8sz55",
+      "name": "Ospedale Piero Palagi"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053vhdz56",
+      "name": "Santa Maria Nuova Hospital"
+    }
+  ]
+}

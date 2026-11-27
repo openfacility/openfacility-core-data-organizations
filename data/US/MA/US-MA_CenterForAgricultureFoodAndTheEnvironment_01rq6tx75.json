@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01rq6tx75",
+  "name": "Center for Agriculture, Food, and the Environment",
+  "alternateName": [
+    "CAFE",
+    "Center for Agriculture, Food and the Environment",
+    "Center for Agriculture, Food and the Environment at the University of Massachusetts Amherst",
+    "UMass Amherst Center for Agriculture, Food and the Environment"
+  ],
+  "url": "https://www.umass.edu/agriculture-food-environment/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4929022/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4929022/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100013648",
+      "url": "https://doi.org/10.13039/100013648"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CAFE"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jract75",
+  "name": "Institute on Laser and Information Technologies",
+  "alternateName": [
+    "ILIT RAS",
+    "Federal State Institution of Science Institute of Laser and Information Technologies, Russian Academy of Sciences",
+    "Институт проблем лазерных и информационных технологий"
+  ],
+  "url": "http://www.laser.ru/index1.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/495518/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/495518/"
+      }
+    }
+  ],
+  "foundingDate": "1979",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465283.e",
+      "url": "https://identifiers.org/grid:grid.465283.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403971240",
+      "url": "https://isni.org/isni/0000000403971240"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ILIT RAS"
+    }
+  ]
+}

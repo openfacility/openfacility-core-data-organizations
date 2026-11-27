@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00n51jg89",
+  "name": "Sirius University of Science and Technology",
+  "alternateName": [
+    "Sirius University",
+    "Научно-технологический университет «Сириус»"
+  ],
+  "url": "https://siriusuniversity.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/491422/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/491422/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510477.0",
+      "url": "https://identifiers.org/grid:grid.510477.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q90902449",
+      "url": "https://www.wikidata.org/wiki/Q90902449"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100032756",
+      "url": "https://doi.org/10.13039/100032756"
+    }
+  ]
+}

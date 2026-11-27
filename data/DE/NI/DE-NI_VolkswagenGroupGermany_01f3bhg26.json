@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01f3bhg26",
+  "name": "Volkswagen Group (Germany)",
+  "alternateName": [
+    "Volkswagen Aktiengesellschaft"
+  ],
+  "url": "https://www.volkswagenag.com/en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2806654/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2806654/"
+      }
+    }
+  ],
+  "foundingDate": "1937",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6569.c",
+      "url": "https://identifiers.org/grid:grid.6569.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122596931",
+      "url": "https://isni.org/isni/0000000122596931"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q156578",
+      "url": "https://www.wikidata.org/wiki/Q156578"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018687",
+      "url": "https://doi.org/10.13039/501100018687"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/025aa9m53",
+      "name": "Volkswagen Group (Czechia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rb06393",
+      "name": "Volkswagen Group (India)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04sj6pm22",
+      "name": "Volkswagen Group (Italy)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034vn4e02",
+      "name": "Volkswagen Group (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034e5n787",
+      "name": "Volkswagen Group (United States)"
+    }
+  ]
+}

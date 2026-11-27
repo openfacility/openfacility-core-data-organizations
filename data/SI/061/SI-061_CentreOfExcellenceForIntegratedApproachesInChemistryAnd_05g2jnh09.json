@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05g2jnh09",
+  "name": "Centre of Excellence for Integrated Approaches in Chemistry and Biology of Proteins",
+  "alternateName": [
+    "CIPKeBiP",
+    "Center Odličnosti za Integrirane Pristope v Kemiji in Biologiji Proteinov"
+  ],
+  "url": "http://cipkebip.org/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3196359/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3196359/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457168.9",
+      "url": "https://identifiers.org/grid:grid.457168.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIPKeBiP"
+    }
+  ]
+}

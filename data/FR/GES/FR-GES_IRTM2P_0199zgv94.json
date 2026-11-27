@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0199zgv94",
+  "name": "IRT M2P",
+  "alternateName": [
+    "Institut de Recherche Technologique Matériaux Métallurgie et Procédés",
+    "Instituts de Recherche Technologique"
+  ],
+  "url": "http://www.irt-m2p.eu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2994160/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2994160/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510551.5",
+      "url": "https://identifiers.org/grid:grid.510551.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000483427324",
+      "url": "https://isni.org/isni/0000000483427324"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q103527385",
+      "url": "https://www.wikidata.org/wiki/Q103527385"
+    }
+  ]
+}

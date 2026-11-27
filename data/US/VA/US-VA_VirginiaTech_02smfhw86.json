@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02smfhw86",
+  "name": "Virginia Tech",
+  "alternateName": [
+    "Virginia Polytechnic Institute and State University",
+    "Institut polytechnique et université d'État de virginie",
+    "Instituto Politécnico y Universidad Estatal de Virginia"
+  ],
+  "url": "https://www.vt.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4747845/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4747845/"
+      }
+    }
+  ],
+  "foundingDate": "1872",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.438526.e",
+      "url": "https://identifiers.org/grid:grid.438526.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106944940",
+      "url": "https://isni.org/isni/0000000106944940"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q65379",
+      "url": "https://www.wikidata.org/wiki/Q65379"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007263",
+      "url": "https://doi.org/10.13039/100007263"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q1y4t48",
+      "name": "Virginia Tech - Wake Forest University School of Biomedical Engineering & Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010prmy50",
+      "name": "Virginia–Maryland College of Veterinary Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05953j253",
+      "name": "Virginia Tech Transportation Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0073tn017",
+      "name": "Virginia Agricultural Experiment Station"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rsjh069",
+      "name": "Carilion Clinic"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/045zgf584",
+  "name": "Oklahoma State University at Tulsa",
+  "alternateName": [
+    "OSU-Tulsa",
+    "University Center at Tulsa"
+  ],
+  "url": "https://www.osu-tulsa.okstate.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4553433/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4553433/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469184.6",
+      "url": "https://identifiers.org/grid:grid.469184.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040542868X",
+      "url": "https://isni.org/isni/000000040542868X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7082390",
+      "url": "https://www.wikidata.org/wiki/Q7082390"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OSU-Tulsa"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045ntgf29",
+      "name": "Oklahoma State University System"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01g9vbr38",
+      "name": "Oklahoma State University"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04vgbd477",
+  "name": "Chongqing University of Technology",
+  "alternateName": [
+    "CQUT",
+    "Chongqing Institute of Technology",
+    "重庆理工大学"
+  ],
+  "url": "https://cqut.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1814906/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1814906/"
+      }
+    }
+  ],
+  "foundingDate": "1940",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411594.c",
+      "url": "https://identifiers.org/grid:grid.411594.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417779452",
+      "url": "https://isni.org/isni/0000000417779452"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15913567",
+      "url": "https://www.wikidata.org/wiki/Q15913567"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004867",
+      "url": "https://doi.org/10.13039/501100004867"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CQUT"
+    }
+  ]
+}

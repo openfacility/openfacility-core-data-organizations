@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01xz39a70",
+  "name": "Comisión Nacional de Energía Atómica",
+  "alternateName": [
+    "CNEA",
+    "National Atomic Energy Commission"
+  ],
+  "url": "https://www.argentina.gob.ar/cnea",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3435910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3435910/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418851.1",
+      "url": "https://identifiers.org/grid:grid.418851.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417842677",
+      "url": "https://isni.org/isni/0000000417842677"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3657876",
+      "url": "https://www.wikidata.org/wiki/Q3657876"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002909",
+      "url": "https://doi.org/10.13039/501100002909"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNEA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00sx0cd23",
+      "name": "Balseiro Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05m802881",
+      "name": "Bariloche Atomic Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/048f36m54",
+      "name": "Instituto de Tecnologías en Detección y Astropartículas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04nrcyx09",
+      "name": "Centro Atómico Constituyentes"
+    }
+  ]
+}

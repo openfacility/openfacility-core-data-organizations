@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03dk6td20",
+  "name": "Tennessee Department of Environment and Conservation",
+  "alternateName": [
+    "TDEC"
+  ],
+  "url": "https://www.tn.gov/environment.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4644585/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4644585/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093148354",
+      "url": "https://isni.org/isni/0000000093148354"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7700063",
+      "url": "https://www.wikidata.org/wiki/Q7700063"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TDEC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05m3b2090",
+      "name": "Tennessee Geological Survey"
+    }
+  ]
+}

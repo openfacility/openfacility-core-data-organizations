@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03cqd2v24",
+  "name": "Ministry of Higher Education, Science, Research and Innovation",
+  "alternateName": [
+    "MHESI",
+    "กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม"
+  ],
+  "url": "http://www.mhesi.go.th",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7026885/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7026885/"
+      }
+    }
+  ],
+  "foundingDate": "2019",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q63555964",
+      "url": "https://www.wikidata.org/wiki/Q63555964"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016204",
+      "url": "https://doi.org/10.13039/501100016204"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MHESI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05fp08r12",
+      "name": "Government of Thailand"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018wfhg78",
+      "name": "National Research Council of Thailand"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05m5t2b63",
+      "name": "Office of the Higher Education Commission"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00te3t702",
+  "name": "University of Georgia",
+  "alternateName": [
+    "UGA",
+    "Franklin College",
+    "Universidad de Georgia",
+    "Université de géorgie"
+  ],
+  "url": "https://www.uga.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4180386/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4180386/"
+      }
+    }
+  ],
+  "foundingDate": "1785",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.213876.9",
+      "url": "https://identifiers.org/grid:grid.213876.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041936738X",
+      "url": "https://isni.org/isni/000000041936738X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q761534",
+      "url": "https://www.wikidata.org/wiki/Q761534"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007699",
+      "url": "https://doi.org/10.13039/100007699"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UGA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017wcm924",
+      "name": "University System of Georgia"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0014w1417",
+      "name": "Georgia Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04sqkw483",
+      "name": "University of Georgia Research Foundation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hjqxp26",
+      "name": "Skidaway Institute of Oceanography"
+    }
+  ]
+}

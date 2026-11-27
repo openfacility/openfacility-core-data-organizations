@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03qepc107",
+  "name": "Federal Almazov North-West Medical Research Centre",
+  "alternateName": [
+    "Almazov National Medical Research Centre",
+    "Polenov Research Institute of Neurosurgery",
+    "федеральное государственное бюджетное учреждение Северо-Западный федеральный медицинский исследовательский центр имени В.А. Алмазова Министерства здравоохранения Российской Федерации"
+  ],
+  "url": "https://www.almazovcentre.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452417.1",
+      "url": "https://identifiers.org/grid:grid.452417.1"
+    }
+  ]
+}

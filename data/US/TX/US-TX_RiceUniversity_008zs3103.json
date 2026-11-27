@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/008zs3103",
+  "name": "Rice University",
+  "alternateName": [
+    "William Marsh Rice University",
+    "Universidad Rice"
+  ],
+  "url": "https://www.rice.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4699066/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4699066/"
+      }
+    }
+  ],
+  "foundingDate": "1912",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21940.3e",
+      "url": "https://identifiers.org/grid:grid.21940.3e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368278",
+      "url": "https://isni.org/isni/0000000419368278"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q842909",
+      "url": "https://www.wikidata.org/wiki/Q842909"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007863",
+      "url": "https://doi.org/10.13039/100007863"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04hfg7v94",
+      "name": "Center for Theoretical Biological Physics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01reat095",
+      "name": "Kinder Institute for Urban Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010sw1x33",
+      "name": "Center for Research Computing"
+    }
+  ]
+}

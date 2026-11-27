@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00tr9az64",
+  "name": "Contemporary Amperex Technology Co., Limited.",
+  "alternateName": [
+    "CATL",
+    "Contemporary Amperex Technology"
+  ],
+  "url": "https://www.catl.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1811017/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1806097/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1806097/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000508268877",
+      "url": "https://isni.org/isni/0000000508268877"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q18653563",
+      "url": "https://www.wikidata.org/wiki/Q18653563"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020746",
+      "url": "https://doi.org/10.13039/100020746"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CATL"
+    }
+  ]
+}

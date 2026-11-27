@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/051nvp675",
+  "name": "Universidad Católica de Temuco",
+  "alternateName": [
+    "UCT",
+    "Temuco Catholic University"
+  ],
+  "url": "https://www.uct.cl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3870011/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3870011/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.264732.6",
+      "url": "https://identifiers.org/grid:grid.264732.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121681907",
+      "url": "https://isni.org/isni/0000000121681907"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2744138",
+      "url": "https://www.wikidata.org/wiki/Q2744138"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020508",
+      "url": "https://doi.org/10.13039/100020508"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCT"
+    }
+  ]
+}

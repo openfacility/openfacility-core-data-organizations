@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00nwp9g54",
+  "name": "Institute of Particle and Nuclear Studies",
+  "alternateName": [
+    "IPNS",
+    "KEK IPNS",
+    "KEK Institute of Particle and Nuclear Studies",
+    "Soryushigen Shikaku Kenkyusho",
+    "Soryuushigen Shikaku Kenkyuusho",
+    "Soryūshigen Shikaku Kenkyūsho",
+    "そりゅうしげんしかくけんきゅうしょ",
+    "ソリュウシゲンシカクケンキュウショ",
+    "大学共同利用機関法人高エネルギー加速器研究機構素粒子原子核研究所",
+    "素粒子原子核研究所"
+  ],
+  "url": "https://www2.kek.jp/ipns/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110683/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2110683/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122370748",
+      "url": "https://isni.org/isni/0000000122370748"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11605654",
+      "url": "https://www.wikidata.org/wiki/Q11605654"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPNS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KEK IPNS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01g5y5k24",
+      "name": "High Energy Accelerator Research Organization"
+    }
+  ]
+}

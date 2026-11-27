@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03e5bsk66",
+  "name": "FORTH Institute of Chemical Engineering Sciences",
+  "alternateName": [
+    "ICES FORTH",
+    "Ινστιτούτο Επιστημών Χημικών Μηχανικών"
+  ],
+  "url": "http://www.iceht.forth.gr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/255683/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/255683/"
+      }
+    }
+  ],
+  "foundingDate": "1984",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511963.9",
+      "url": "https://identifiers.org/grid:grid.511963.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICES FORTH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052rphn09",
+      "name": "Foundation for Research and Technology Hellas"
+    }
+  ]
+}

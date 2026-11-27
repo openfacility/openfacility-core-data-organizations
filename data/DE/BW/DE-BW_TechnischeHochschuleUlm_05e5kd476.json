@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05e5kd476",
+  "name": "Technische Hochschule Ulm",
+  "alternateName": [
+    "Hochschule Ulm"
+  ],
+  "url": "https://www.thu.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2820256/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2820256/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434100.2",
+      "url": "https://identifiers.org/grid:grid.434100.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000102123272",
+      "url": "https://isni.org/isni/0000000102123272"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100023323",
+      "url": "https://doi.org/10.13039/501100023323"
+    }
+  ]
+}

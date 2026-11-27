@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01a92vw29",
+  "name": "Latvijas Organiskās Sintēzes Institūts",
+  "alternateName": [
+    "OSI",
+    "Latvian Institute of Organic Synthesis"
+  ],
+  "url": "http://www.osi.lv/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/456172/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/456172/"
+      }
+    }
+  ],
+  "foundingDate": "1957",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419212.d",
+      "url": "https://identifiers.org/grid:grid.419212.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403956526",
+      "url": "https://isni.org/isni/0000000403956526"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4201643",
+      "url": "https://www.wikidata.org/wiki/Q4201643"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100032005",
+      "url": "https://doi.org/10.13039/100032005"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OSI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vxngq63",
+      "name": "Latvian Academy of Sciences"
+    }
+  ]
+}

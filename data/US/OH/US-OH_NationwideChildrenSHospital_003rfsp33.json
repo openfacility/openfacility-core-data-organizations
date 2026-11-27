@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003rfsp33",
+  "name": "Nationwide Children's Hospital",
+  "url": "https://www.nationwidechildrens.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4509177/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4509177/"
+      }
+    }
+  ],
+  "foundingDate": "1892",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.240344.5",
+      "url": "https://identifiers.org/grid:grid.240344.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403923476",
+      "url": "https://isni.org/isni/0000000403923476"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6979874",
+      "url": "https://www.wikidata.org/wiki/Q6979874"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007520",
+      "url": "https://doi.org/10.13039/100007520"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00n9sps80",
+      "name": "Center for Muscle Health and Neuromuscular Disorders"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010dtsm51",
+      "name": "Abigail Wexner Research Institute"
+    }
+  ]
+}

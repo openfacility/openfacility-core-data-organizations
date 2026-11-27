@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04hhrpp03",
+  "name": "Institut für Neuropathologie",
+  "alternateName": [
+    "Center for Neuropathology and Prion Research",
+    "Zentrum für Neuropathologie und Prionforschung",
+    "Institute of Neuropathology"
+  ],
+  "url": "https://www.neuropathologie.med.uni-muenchen.de/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05591te55",
+      "name": "Ludwig-Maximilians-Universität München"
+    }
+  ]
+}

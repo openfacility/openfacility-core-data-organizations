@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05nvd9v97",
+  "name": "PRISM",
+  "alternateName": [
+    "PRISM (Plateforme de Recherche en Imagerie et Spectroscopie Multimodales)",
+    "Plate-forme de Recherche d’Imagerie et Spectroscopie Multimodales",
+    "Plateforme PRISM"
+  ],
+  "url": "https://www.pf-prism.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2983990/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2983990/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015m7wh34",
+      "name": "Université de Rennes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04yrqp957",
+      "name": "Université d'Angers"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03jxkz251",
+  "name": "Istituto Tumori Bari",
+  "alternateName": [
+    "Istituto Tumori Bari Giovanni Paolo II"
+  ],
+  "url": "https://www.oncologico.bari.it/web/irccs",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3182351/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3182351/"
+      }
+    }
+  ],
+  "foundingDate": "1933",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.489132.5",
+      "url": "https://identifiers.org/grid:grid.489132.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417596541",
+      "url": "https://isni.org/isni/0000000417596541"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50035567",
+      "url": "https://www.wikidata.org/wiki/Q50035567"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tfzc498",
+      "name": "Istituti di Ricovero e Cura a Carattere Scientifico"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jrmky87",
+      "name": "Puglia Salute"
+    }
+  ]
+}

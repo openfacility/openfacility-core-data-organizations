@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040t43x18",
+  "name": "University of West Bohemia in Pilsen",
+  "alternateName": [
+    "ZČU",
+    "University of West Bohemia",
+    "Západočeská univerzita v Plzni"
+  ],
+  "url": "https://www.zcu.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3068160/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3068160/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.22557.37",
+      "url": "https://identifiers.org/grid:grid.22557.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101767631",
+      "url": "https://isni.org/isni/0000000101767631"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1973888",
+      "url": "https://www.wikidata.org/wiki/Q1973888"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009056",
+      "url": "https://doi.org/10.13039/100009056"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ZČU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00dd4fz34",
+      "name": "Digital Research Infrastructure for Language Technologies, Arts and Humanities"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0286qer95",
+      "name": "Czech National Infrastructure for Biological Data"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01t0a1151",
+      "name": "Research Infrastructure for Experiments at CERN"
+    }
+  ]
+}

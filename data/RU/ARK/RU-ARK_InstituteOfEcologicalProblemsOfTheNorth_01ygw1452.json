@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ygw1452",
+  "name": "Institute of Ecological Problems of the North",
+  "alternateName": [
+    "Federal State Institution of Science Institute of Ecological Problems of the North, Ural Branch of the Russian Academy of Sciences",
+    "Institute of Ecological Problems of the North, Ural Branch of the Russian Academy of Sciences",
+    "УрО РАН. Институт экологических проблем Севера УрО РАН в соответствии с приказом ФАНО"
+  ],
+  "url": "http://www.iepn.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/581049/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/581049/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.467114.1",
+      "url": "https://identifiers.org/grid:grid.467114.1"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0554h7e84",
+      "name": "Department of Earth Sciences"
+    }
+  ]
+}

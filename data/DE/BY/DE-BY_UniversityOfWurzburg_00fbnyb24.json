@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00fbnyb24",
+  "name": "University of Würzburg",
+  "alternateName": [
+    "Julius Maximilian University of Würzburg",
+    "Wurzburg University",
+    "Julius-Maximilians-Universität Würzburg"
+  ],
+  "url": "https://www.uni-wuerzburg.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2805615/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2805615/"
+      }
+    }
+  ],
+  "foundingDate": "1402",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8379.5",
+      "url": "https://identifiers.org/grid:grid.8379.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119588658",
+      "url": "https://isni.org/isni/0000000119588658"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q161976",
+      "url": "https://www.wikidata.org/wiki/Q161976"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008769",
+      "url": "https://doi.org/10.13039/501100008769"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054zwas39",
+      "name": "Bavarian Polymer Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00kkpv737",
+      "name": "Complexity, Topology and Dynamics in Quantum Matter"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013tmk464",
+      "name": "Comprehensive Cancer Center Mainfranken"
+    }
+  ]
+}

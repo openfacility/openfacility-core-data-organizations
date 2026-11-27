@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04hrjej96",
+  "name": "Leeds General Infirmary",
+  "alternateName": [
+    "LGI",
+    "General Infirmary at Leeds"
+  ],
+  "url": "http://www.leedsth.nhs.uk/home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2644688/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2644688/"
+      }
+    }
+  ],
+  "foundingDate": "1771",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418161.b",
+      "url": "https://identifiers.org/grid:grid.418161.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100972705",
+      "url": "https://isni.org/isni/0000000100972705"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1245797",
+      "url": "https://www.wikidata.org/wiki/Q1245797"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LGI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00v4dac24",
+      "name": "Leeds Teaching Hospitals NHS Trust"
+    }
+  ]
+}

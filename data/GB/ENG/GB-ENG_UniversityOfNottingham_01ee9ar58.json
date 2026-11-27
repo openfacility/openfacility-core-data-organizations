@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ee9ar58",
+  "name": "University of Nottingham",
+  "alternateName": [
+    "Prifysgol Nottingham"
+  ],
+  "url": "https://www.nottingham.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2641170/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2641170/"
+      }
+    }
+  ],
+  "foundingDate": "1881",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4563.4",
+      "url": "https://identifiers.org/grid:grid.4563.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368868",
+      "url": "https://isni.org/isni/0000000419368868"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q472316",
+      "url": "https://www.wikidata.org/wiki/Q472316"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000837",
+      "url": "https://doi.org/10.13039/501100000837"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045g6w049",
+      "name": "Eminate (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04mz9mt17",
+      "name": "University of Nottingham Malaysia Campus"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03y4dt428",
+      "name": "University of Nottingham Ningbo China"
+    }
+  ]
+}

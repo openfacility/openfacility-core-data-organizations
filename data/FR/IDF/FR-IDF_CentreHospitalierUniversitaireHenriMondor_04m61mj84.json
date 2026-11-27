@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04m61mj84",
+  "name": "Centre Hospitalier Universitaire Henri-Mondor",
+  "alternateName": [
+    "CHU Henri-Mondor"
+  ],
+  "url": "https://hopitaluniversitaire-henrimondor.aphp.fr/hopital-henri-mondor",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3022530/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3022530/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411388.7",
+      "url": "https://identifiers.org/grid:grid.411388.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417993934",
+      "url": "https://isni.org/isni/0000000417993934"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2945751",
+      "url": "https://www.wikidata.org/wiki/Q2945751"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033yb0967",
+      "name": "Hôpitaux Universitaires Henri-Mondor"
+    }
+  ]
+}

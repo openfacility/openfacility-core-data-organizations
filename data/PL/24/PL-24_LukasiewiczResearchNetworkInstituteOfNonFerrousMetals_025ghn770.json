@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/025ghn770",
+  "name": "Łukasiewicz Research Network - Institute of Non-Ferrous Metals",
+  "alternateName": [
+    "IMN",
+    "Sieć Badawcza Łukasiewicz – Instytut Metali Nieżelaznych"
+  ],
+  "url": "http://www.imn.gliwice.pl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3099230/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3099230/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425049.e",
+      "url": "https://identifiers.org/grid:grid.425049.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000084973838",
+      "url": "https://isni.org/isni/0000000084973838"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11713121",
+      "url": "https://www.wikidata.org/wiki/Q11713121"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMN"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ct9cz38",
+  "name": "Eastern Institute of Technology",
+  "alternateName": [
+    "EIT"
+  ],
+  "url": "http://www.eit.ac.nz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2186313/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2186313/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462131.3",
+      "url": "https://identifiers.org/grid:grid.462131.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099771227",
+      "url": "https://isni.org/isni/0000000099771227"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5330219",
+      "url": "https://www.wikidata.org/wiki/Q5330219"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EIT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00tsqex91",
+      "name": "Te Pūkenga"
+    }
+  ]
+}

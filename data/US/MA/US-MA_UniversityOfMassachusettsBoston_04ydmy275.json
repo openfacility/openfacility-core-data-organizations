@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ydmy275",
+  "name": "University of Massachusetts Boston",
+  "alternateName": [
+    "UMass Boston",
+    "Universidad de Massachusetts Boston",
+    "Université du Massachusetts"
+  ],
+  "url": "https://www.umb.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4930956/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4934964/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4934964/"
+      }
+    }
+  ],
+  "foundingDate": "1852",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266685.9",
+      "url": "https://identifiers.org/grid:grid.266685.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403863207",
+      "url": "https://isni.org/isni/0000000403863207"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15144",
+      "url": "https://www.wikidata.org/wiki/Q15144"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012005",
+      "url": "https://doi.org/10.13039/100012005"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0260j1g46",
+      "name": "University of Massachusetts System"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00w1qvp54",
+  "name": "Laboratoire des Matériaux Avancés",
+  "alternateName": [
+    "LMA",
+    "UAR 2034",
+    "UAR2034"
+  ],
+  "url": "http://lma.in2p3.fr/Lmagb.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2996944/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2996944/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450334.5",
+      "url": "https://identifiers.org/grid:grid.450334.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LMA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fd77x13",
+      "name": "Institut National de Physique Nucléaire et de Physique des Particules"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02avf8f85",
+      "name": "Institut de Physique des 2 Infinis de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

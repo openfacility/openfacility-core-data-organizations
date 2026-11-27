@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/015xey021",
+  "name": "Communications Technology Laboratory",
+  "alternateName": [
+    "CTL"
+  ],
+  "url": "https://www.nist.gov/ctl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4355843/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4355843/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507872.f",
+      "url": "https://identifiers.org/grid:grid.507872.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459050280",
+      "url": "https://isni.org/isni/0000000459050280"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q97040322",
+      "url": "https://www.wikidata.org/wiki/Q97040322"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007762",
+      "url": "https://doi.org/10.13039/100007762"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CTL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05xpvk416",
+      "name": "National Institute of Standards and Technology"
+    }
+  ]
+}

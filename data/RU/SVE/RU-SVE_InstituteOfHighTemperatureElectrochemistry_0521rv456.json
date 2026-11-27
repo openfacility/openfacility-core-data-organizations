@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0521rv456",
+  "name": "Institute of High Temperature Electrochemistry",
+  "alternateName": [
+    "IHTE UB RAS",
+    "Federal State Institution of Science Institute of High-Temperature Electrochemistry, Ural Branch of the Russian Academy of Sciences",
+    "Институт высокотемпературной электрохимии Уральского отделения РАН"
+  ],
+  "url": "https://ihte.ru/?page_id=3106",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1486209/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1486209/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465324.2",
+      "url": "https://identifiers.org/grid:grid.465324.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406378899",
+      "url": "https://isni.org/isni/0000000406378899"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IHTE UB RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059tqvg48",
+      "name": "Department of Chemistry and Material Sciences"
+    }
+  ]
+}

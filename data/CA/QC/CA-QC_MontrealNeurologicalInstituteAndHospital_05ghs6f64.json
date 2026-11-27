@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ghs6f64",
+  "name": "Montreal Neurological Institute and Hospital",
+  "alternateName": [
+    "MNI",
+    "The Neuro",
+    "Institut et hôpital neurologiques de montréal"
+  ],
+  "url": "http://www.mcgill.ca/neuro/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6077243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6077243/"
+      }
+    }
+  ],
+  "foundingDate": "1934",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416102.0",
+      "url": "https://identifiers.org/grid:grid.416102.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406463639",
+      "url": "https://isni.org/isni/0000000406463639"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3152227",
+      "url": "https://www.wikidata.org/wiki/Q3152227"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015318",
+      "url": "https://doi.org/10.13039/100015318"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MNI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cpxjv19",
+      "name": "McGill University Health Centre"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0413bc824",
+      "name": "Centre Azrieli de recherche sur l'autisme"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035xp3j14",
+      "name": "McConnell Brain Imaging Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02yrjxe71",
+      "name": "Tanenbaum Open Science Institute"
+    }
+  ]
+}

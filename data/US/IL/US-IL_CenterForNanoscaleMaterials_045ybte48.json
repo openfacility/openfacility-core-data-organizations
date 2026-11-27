@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/045ybte48",
+  "name": "Center for Nanoscale Materials",
+  "alternateName": [
+    "ANL CNM",
+    "CNM",
+    "Argonne National Laboratory Center for Nanoscale Materials",
+    "U.S. Department of Energy Office of Science Argonne National Laboratory Center for Nanoscale Materials",
+    "United States Department of Energy Office of Science Argonne National Laboratory Center for Nanoscale Materials"
+  ],
+  "url": "https://www.anl.gov/cnm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4899581/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4899581/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5059786",
+      "url": "https://www.wikidata.org/wiki/Q5059786"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ANL CNM"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05gvnxz63",
+      "name": "Argonne National Laboratory"
+    }
+  ]
+}

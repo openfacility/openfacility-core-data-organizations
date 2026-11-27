@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01aj84f44",
+  "name": "Aarhus University",
+  "alternateName": [
+    "AU",
+    "Aarhus Universitet"
+  ],
+  "url": "https://www.au.dk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2624652/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2624652/"
+      }
+    }
+  ],
+  "foundingDate": "1928",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7048.b",
+      "url": "https://identifiers.org/grid:grid.7048.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119562722",
+      "url": "https://isni.org/isni/0000000119562722"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q924265",
+      "url": "https://www.wikidata.org/wiki/Q924265"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007605",
+      "url": "https://doi.org/10.13039/100007605"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cz2sw33",
+      "name": "Geocenter Denmark"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020hmha06",
+      "name": "Nordic Laboratory for Luminescence Dating"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038mpcy29",
+      "name": "Science Museums"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0166x0j30",
+      "name": "Natural History Museum Aarhus"
+    }
+  ]
+}

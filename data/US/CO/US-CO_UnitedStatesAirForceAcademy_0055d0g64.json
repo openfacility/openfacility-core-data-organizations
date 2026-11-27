@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0055d0g64",
+  "name": "United States Air Force Academy",
+  "alternateName": [
+    "USAFA",
+    "Air Force Academy",
+    "Academia de la Fuerza Aérea de los Estados Unidos"
+  ],
+  "url": "http://www.usafa.af.mil/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5417598/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7260752/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7260752/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.265457.7",
+      "url": "https://identifiers.org/grid:grid.265457.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093689708",
+      "url": "https://isni.org/isni/0000000093689708"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1331280",
+      "url": "https://www.wikidata.org/wiki/Q1331280"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009925",
+      "url": "https://doi.org/10.13039/100009925"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USAFA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006gmme17",
+      "name": "United States Air Force"
+    }
+  ]
+}

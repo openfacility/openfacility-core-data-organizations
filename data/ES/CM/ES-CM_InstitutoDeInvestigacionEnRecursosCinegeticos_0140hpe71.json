@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0140hpe71",
+  "name": "Instituto de Investigación en Recursos Cinegéticos",
+  "alternateName": [
+    "IREC",
+    "Institute for Game and Wildlife Research"
+  ],
+  "url": "https://www.irec.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2519402/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2519402/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452528.c",
+      "url": "https://identifiers.org/grid:grid.452528.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30296255",
+      "url": "https://www.wikidata.org/wiki/Q30296255"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IREC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05r78ng12",
+      "name": "University of Castilla-La Mancha"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jv91m18",
+      "name": "Regional Government of Castile-La Mancha"
+    }
+  ]
+}

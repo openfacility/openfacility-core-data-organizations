@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ers2y35",
+  "name": "University of Bremen",
+  "alternateName": [
+    "Universitaet Bremen",
+    "Universität Bremen"
+  ],
+  "url": "https://www.uni-bremen.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2944388/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2944388/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7704.4",
+      "url": "https://identifiers.org/grid:grid.7704.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122974381",
+      "url": "https://isni.org/isni/0000000122974381"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q500692",
+      "url": "https://www.wikidata.org/wiki/Q500692"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007837",
+      "url": "https://doi.org/10.13039/501100007837"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cwb1p56",
+      "name": "Staats- und Universitätsbibliothek Bremen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02g130845",
+      "name": "Faserinstitut Bremen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027wh3z10",
+      "name": "Zentrum für Medien-, Kommunikations- und Informationsforschung"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gn1ar53",
+      "name": "Marum - Center for Marine Environmental Sciences"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038cy8j79",
+  "name": "Imam Abdulrahman Bin Faisal University",
+  "alternateName": [
+    "IAU",
+    "UoD",
+    "University of Dammam",
+    "جامعة الإمام عبدالرحمن بن فيصل"
+  ],
+  "url": "https://www.iau.edu.sa/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/110336/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/110336/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411975.f",
+      "url": "https://identifiers.org/grid:grid.411975.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040607035X",
+      "url": "https://isni.org/isni/000000040607035X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7895319",
+      "url": "https://www.wikidata.org/wiki/Q7895319"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015090",
+      "url": "https://doi.org/10.13039/501100015090"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IAU"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UoD"
+    }
+  ]
+}

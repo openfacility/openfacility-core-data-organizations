@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00kjr3917",
+  "name": "Ideon Science Park",
+  "url": "http://www.ideon.se/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2693678/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2693678/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420248.8",
+      "url": "https://identifiers.org/grid:grid.420248.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405656922",
+      "url": "https://isni.org/isni/0000000405656922"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3147850",
+      "url": "https://www.wikidata.org/wiki/Q3147850"
+    }
+  ]
+}

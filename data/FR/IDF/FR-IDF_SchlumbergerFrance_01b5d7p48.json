@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01b5d7p48",
+  "name": "Schlumberger (France)",
+  "url": "http://www.slb.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1926",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410410.0",
+      "url": "https://identifiers.org/grid:grid.410410.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000114830353",
+      "url": "https://isni.org/isni/0000000114830353"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29002337",
+      "url": "https://www.wikidata.org/wiki/Q29002337"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ydfc370",
+      "name": "Schlumberger (British Virgin Islands)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0572j2882",
+      "name": "Schlumberger (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01mcc7007",
+      "name": "Schlumberger (Ireland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03daw3m97",
+      "name": "Schlumberger (Netherlands)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03m9gpr25",
+      "name": "Schlumberger (Norway)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03q6ms497",
+      "name": "Schlumberger (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/009m79n22",
+      "name": "Schlumberger (United States)"
+    }
+  ]
+}

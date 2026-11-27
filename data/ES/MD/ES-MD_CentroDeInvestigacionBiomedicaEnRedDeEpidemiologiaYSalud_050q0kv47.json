@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/050q0kv47",
+  "name": "Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública",
+  "alternateName": [
+    "CIBERESP",
+    "CIBER Epidemiología y Salud Pública",
+    "CIBER of Epidemiology and Public Health"
+  ],
+  "url": "https://www.ciberesp.es/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3117735/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3117735/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466571.7",
+      "url": "https://identifiers.org/grid:grid.466571.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417566246",
+      "url": "https://isni.org/isni/0000000417566246"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30263746",
+      "url": "https://www.wikidata.org/wiki/Q30263746"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031692",
+      "url": "https://doi.org/10.13039/100031692"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIBERESP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02g87qh62",
+      "name": "Centro de Investigación Biomédica en Red"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05h0wd634",
+  "name": "CROSS Neutron Science and Technology Center",
+  "alternateName": [
+    "CROSS NSTC",
+    "Comprehensive Research Organization for Science and Society Neutron Science and Technology Center",
+    "CROSS中性子科学センター"
+  ],
+  "url": "https://neutron.cross.or.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110767/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2110767/"
+      }
+    }
+  ],
+  "foundingDate": "2016",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q54914055",
+      "url": "https://www.wikidata.org/wiki/Q54914055"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CROSS NSTC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03gb41d27",
+      "name": "Comprehensive Research Organization for Science and Society"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04wckhb82",
+  "name": "University Hospital Hradec Králové",
+  "alternateName": [
+    "Fakultní Nemocnice Hradec Králové"
+  ],
+  "url": "https://www.fnhk.cz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3074967/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3074967/"
+      }
+    }
+  ],
+  "foundingDate": "1887",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412539.8",
+      "url": "https://identifiers.org/grid:grid.412539.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406092284",
+      "url": "https://isni.org/isni/0000000406092284"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019624",
+      "url": "https://doi.org/10.13039/100019624"
+    }
+  ]
+}

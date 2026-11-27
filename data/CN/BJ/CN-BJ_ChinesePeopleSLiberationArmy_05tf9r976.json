@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05tf9r976",
+  "name": "Chinese People's Liberation Army",
+  "alternateName": [
+    "PLA",
+    "中国人民解放军"
+  ],
+  "url": "http://eng.chinamil.com.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1927",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.488137.1",
+      "url": "https://identifiers.org/grid:grid.488137.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122672324",
+      "url": "https://isni.org/isni/0000000122672324"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q200106",
+      "url": "https://www.wikidata.org/wiki/Q200106"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100017675",
+      "url": "https://doi.org/10.13039/501100017675"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PLA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0585bz443",
+      "name": "PLA Navy Submarine Academy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fxmcy40",
+      "name": "Army Command College"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051exe838",
+      "name": "Army Infantry College of PLA"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04f13ze88",
+      "name": "People's Liberation Army Air Force"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03nk9pp38",
+  "name": "ARC Centre of Excellence for Core to Crust Fluid Systems",
+  "alternateName": [
+    "CCFS"
+  ],
+  "url": "http://ccfs.mq.edu.au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7281782/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7281782/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.483994.b",
+      "url": "https://identifiers.org/grid:grid.483994.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012537",
+      "url": "https://doi.org/10.13039/100012537"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CCFS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05mmh0f86",
+      "name": "Australian Research Council"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01sf06y89",
+      "name": "Macquarie University"
+    }
+  ]
+}

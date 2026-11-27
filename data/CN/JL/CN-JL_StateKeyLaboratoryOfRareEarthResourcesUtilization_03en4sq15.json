@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03en4sq15",
+  "name": "State Key Laboratory of Rare Earth Resources Utilization",
+  "alternateName": [
+    "State Key Lab of Rare Earth Resources Utilization",
+    "稀土资源利用国家重点实验室"
+  ],
+  "url": "http://supramol.jlu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2038180/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2038180/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000478859173",
+      "url": "https://isni.org/isni/0000000478859173"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011138",
+      "url": "https://doi.org/10.13039/501100011138"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00h52n341",
+      "name": "Changchun Institute of Applied Chemistry"
+    }
+  ]
+}

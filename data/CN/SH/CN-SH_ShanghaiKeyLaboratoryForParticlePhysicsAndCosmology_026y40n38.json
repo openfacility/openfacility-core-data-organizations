@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/026y40n38",
+  "name": "Shanghai Key Laboratory for Particle Physics and Cosmology",
+  "alternateName": [
+    "SKLPPC",
+    "上海市粒子物理和宇宙学重点实验室"
+  ],
+  "url": "https://old.physics.sjtu.edu.cn/en/research/keylabs",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1796236/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100017131",
+      "url": "https://doi.org/10.13039/501100017131"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SKLPPC"
+    }
+  ]
+}

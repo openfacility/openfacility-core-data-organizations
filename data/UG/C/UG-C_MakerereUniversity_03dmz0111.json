@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03dmz0111",
+  "name": "Makerere University",
+  "alternateName": [
+    "Chuo Kikuu cha Makerere",
+    "جامعة ماكيريري"
+  ],
+  "url": "https://mak.ac.ug",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/232422/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/232422/"
+      }
+    }
+  ],
+  "foundingDate": "1922",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11194.3c",
+      "url": "https://identifiers.org/grid:grid.11194.3c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406200548",
+      "url": "https://isni.org/isni/0000000406200548"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q261506",
+      "url": "https://www.wikidata.org/wiki/Q261506"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009914",
+      "url": "https://doi.org/10.13039/501100009914"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02e6sh902",
+      "name": "Uganda Cancer Institute"
+    }
+  ]
+}

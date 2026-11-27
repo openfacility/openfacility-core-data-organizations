@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00tvate34",
+  "name": "Universidad San Pablo CEU",
+  "alternateName": [
+    "CEU",
+    "CEU San Pablo University",
+    "CEU Universidad San Pablo",
+    "San Pablo CEU University",
+    "Universidad CEU San Pablo",
+    "Universidade San Pablo CEU"
+  ],
+  "url": "https://www.uspceu.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3117735/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3117735/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8461.b",
+      "url": "https://identifiers.org/grid:grid.8461.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121590415",
+      "url": "https://isni.org/isni/0000000121590415"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q32821",
+      "url": "https://www.wikidata.org/wiki/Q32821"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014750",
+      "url": "https://doi.org/10.13039/501100014750"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04a0dbe36",
+      "name": "Fundación Universitaria San Pablo CEU"
+    }
+  ]
+}

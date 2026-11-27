@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0171mae58",
+  "name": "Softmat - Chimie des colloïdes, polymères & assemblages complexes",
+  "alternateName": [
+    "IMRCP",
+    "Laboratoire des Interactions Moléculaires et Réactivité Chimique et Photochimique",
+    "Softmat",
+    "Softmat - Chimie des colloïdes, polymères et assemblages complexes",
+    "UMR 5623",
+    "UMR5623",
+    "Chemistry of colloids, polymers & complex assemblies",
+    "Laboratoire de chimie des colloïdes polymères & assemblages complexes"
+  ],
+  "url": "https://softmat.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2972315/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2972315/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503102.5",
+      "url": "https://identifiers.org/grid:grid.503102.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403846917",
+      "url": "https://isni.org/isni/0000000403846917"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51781045",
+      "url": "https://www.wikidata.org/wiki/Q51781045"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMRCP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cte4b68",
+      "name": "Institut de Chimie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ahyrz84",
+      "name": "Université de Toulouse"
+    }
+  ]
+}

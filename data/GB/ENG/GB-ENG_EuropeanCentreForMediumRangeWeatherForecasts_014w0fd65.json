@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/014w0fd65",
+  "name": "European Centre for Medium-Range Weather Forecasts",
+  "alternateName": [
+    "ECMWF"
+  ],
+  "url": "http://www.ecmwf.int/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2639577/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2639577/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.42781.38",
+      "url": "https://identifiers.org/grid:grid.42781.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404578766",
+      "url": "https://isni.org/isni/0000000404578766"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1274195",
+      "url": "https://www.wikidata.org/wiki/Q1274195"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022666",
+      "url": "https://doi.org/10.13039/501100022666"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ECMWF"
+    }
+  ]
+}

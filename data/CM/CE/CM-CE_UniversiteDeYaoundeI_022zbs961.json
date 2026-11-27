@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022zbs961",
+  "name": "Université de Yaoundé I",
+  "alternateName": [
+    "University of Yaoundé 1",
+    "Université de Yaoundé 1",
+    "University of Yaoundé I"
+  ],
+  "url": "https://uy1.uninet.cm/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2220957/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2220957/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412661.6",
+      "url": "https://identifiers.org/grid:grid.412661.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121738504",
+      "url": "https://isni.org/isni/0000000121738504"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551692",
+      "url": "https://www.wikidata.org/wiki/Q3551692"
+    }
+  ]
+}

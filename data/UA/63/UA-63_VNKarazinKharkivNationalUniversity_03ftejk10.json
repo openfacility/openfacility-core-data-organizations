@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ftejk10",
+  "name": "V. N. Karazin Kharkiv National University",
+  "alternateName": [
+    "Karazin University",
+    "Vasily Karazin Kharkov National University",
+    "Каразінський університет",
+    "Харківський національний університет імені В. Н. Каразіна",
+    "Харьковский национальный университет имени В. Н. Каразина"
+  ],
+  "url": "https://karazin.ua",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/706483/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/706483/"
+      }
+    }
+  ],
+  "foundingDate": "1804",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.18999.30",
+      "url": "https://identifiers.org/grid:grid.18999.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405176080",
+      "url": "https://isni.org/isni/0000000405176080"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1458695",
+      "url": "https://www.wikidata.org/wiki/Q1458695"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ce69366",
+      "name": "Museum of Nature of the V. N. Karazin Kharkiv National University"
+    }
+  ]
+}

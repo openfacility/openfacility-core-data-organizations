@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0418a3v02",
+  "name": "Setsunan University",
+  "alternateName": [
+    "Setsunan daigaku",
+    "摂南大学"
+  ],
+  "url": "http://www.setsunan.ac.jp/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1853909/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1853909/"
+      }
+    }
+  ],
+  "foundingDate": "1922",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412493.9",
+      "url": "https://identifiers.org/grid:grid.412493.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104547765",
+      "url": "https://isni.org/isni/0000000104547765"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q8189311",
+      "url": "https://www.wikidata.org/wiki/Q8189311"
+    }
+  ]
+}

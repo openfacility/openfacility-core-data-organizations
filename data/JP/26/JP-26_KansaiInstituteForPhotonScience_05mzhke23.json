@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05mzhke23",
+  "name": "Kansai Institute for Photon Science",
+  "alternateName": [
+    "KPSI",
+    "Kansai Photon Science Institute",
+    "関西光科学研究所",
+    "関西光量子科学研究所"
+  ],
+  "url": "https://www.qst.go.jp/site/kansai",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859202/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1859202/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474361394",
+      "url": "https://isni.org/isni/0000000474361394"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q39022389",
+      "url": "https://www.wikidata.org/wiki/Q39022389"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KPSI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020rbyg91",
+      "name": "National Institutes for Quantum Science and Technology"
+    }
+  ]
+}

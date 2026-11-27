@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04a0bad71",
+  "name": "Institute of Solid State Physics, UL",
+  "alternateName": [
+    "ISSP UL",
+    "LU CFI",
+    "Cietvielu fizikas institūts",
+    "Institute of Solid State Physics",
+    "Institute of Solid State Physics, University of Latvia",
+    "Latvijas Universitātes Cietvielu fizikas institūts",
+    "LU Cietvielu fizikas institūts"
+  ],
+  "url": "http://www.cfi.lu.lv",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/456172/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/456172/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010683299X",
+      "url": "https://isni.org/isni/000000010683299X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50378923",
+      "url": "https://www.wikidata.org/wiki/Q50378923"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISSP UL"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LU CFI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05g3mes96",
+      "name": "University of Latvia"
+    }
+  ]
+}

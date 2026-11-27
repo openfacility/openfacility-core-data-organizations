@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0471kz689",
+  "name": "Agence Nationale de Sécurité Sanitaire de l’Alimentation, de l’Environnement et du Travail",
+  "alternateName": [
+    "ANSES",
+    "French Agency for Food, Environmental and Occupational Health & Safety"
+  ],
+  "url": "https://www.anses.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2996568/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2996568/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15540.35",
+      "url": "https://identifiers.org/grid:grid.15540.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105847022",
+      "url": "https://isni.org/isni/0000000105847022"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007546",
+      "url": "https://doi.org/10.13039/501100007546"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ANSES"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03bz5pb92",
+      "name": "OQEI - Observatoires de la qualité des environnements intérieurs"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027364b18",
+      "name": "Bipar"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/016vxbe23",
+      "name": "Zone Atelier Moselle"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dthb180",
+      "name": "Epidémiosurveillance et circulation des parasites dans les environnements"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04ssf8c19",
+      "name": "Unité sous contrat Caractérisation et suivi des phénomènes d'évolution des résistances"
+    }
+  ]
+}

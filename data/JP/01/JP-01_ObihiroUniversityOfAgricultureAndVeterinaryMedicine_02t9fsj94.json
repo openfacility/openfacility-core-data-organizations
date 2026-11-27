@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02t9fsj94",
+  "name": "Obihiro University of Agriculture and Veterinary Medicine",
+  "alternateName": [
+    "Obihiro Chikusan Daigaku",
+    "帯広畜産大学"
+  ],
+  "url": "https://www.obihiro.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2128815/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2128815/"
+      }
+    }
+  ],
+  "foundingDate": "1941",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412310.5",
+      "url": "https://identifiers.org/grid:grid.412310.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106889267",
+      "url": "https://isni.org/isni/0000000106889267"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1135937",
+      "url": "https://www.wikidata.org/wiki/Q1135937"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016979",
+      "url": "https://doi.org/10.13039/100016979"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04q38an73",
+      "name": "Hokkaido Higher Education and Research System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bn52a08",
+      "name": "National Research Center for Protozoan Diseases, Obihiro University of Agriculture and Veterinary Medicine"
+    }
+  ]
+}

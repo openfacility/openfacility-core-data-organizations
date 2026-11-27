@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040wg7k59",
+  "name": "Chalmers University of Technology",
+  "alternateName": [
+    "Chalmers",
+    "Chalmers Tekniska Högskola",
+    "Chalmers tekniska högskola",
+    "Chalmersin teknillinen korkeakoulu"
+  ],
+  "url": "https://www.chalmers.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2711537/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2711537/"
+      }
+    }
+  ],
+  "foundingDate": "1829",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5371.0",
+      "url": "https://identifiers.org/grid:grid.5371.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107756028",
+      "url": "https://isni.org/isni/0000000107756028"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q836805",
+      "url": "https://www.wikidata.org/wiki/Q836805"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002835",
+      "url": "https://doi.org/10.13039/501100002835"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039qvmf95",
+      "name": "Wallenberg Wood Science Center"
+    }
+  ]
+}

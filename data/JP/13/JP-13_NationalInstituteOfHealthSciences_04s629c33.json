@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04s629c33",
+  "name": "National Institute of Health Sciences",
+  "alternateName": [
+    "NIHS",
+    "Tokyo Drug Control Laboratory",
+    "Tokyo Institute of Hygienic Sciences",
+    "厚生労働省国立医薬品食品衛生研究所"
+  ],
+  "url": "http://www.nihs.go.jp/english/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1874",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410797.c",
+      "url": "https://identifiers.org/grid:grid.410797.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122278773",
+      "url": "https://isni.org/isni/0000000122278773"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIHS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03mwa7s65",
+      "name": "Ministry of Health Labour and Welfare"
+    }
+  ]
+}

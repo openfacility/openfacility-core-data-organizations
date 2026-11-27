@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02m9cs548",
+  "name": "Laboratoire de Réactivité et Chimie des Solides",
+  "alternateName": [
+    "LRCS",
+    "UMR 7314",
+    "UMR7314"
+  ],
+  "url": "https://www.u-picardie.fr/labo/lrcs/Index_en.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3037854/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3037854/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463728.c",
+      "url": "https://identifiers.org/grid:grid.463728.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403848832",
+      "url": "https://isni.org/isni/0000000403848832"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LRCS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cte4b68",
+      "name": "Institut de Chimie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gyxrk03",
+      "name": "Université de Picardie Jules Verne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01wy0hc37",
+      "name": "Alistore"
+    }
+  ]
+}

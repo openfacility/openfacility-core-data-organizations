@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02he16z20",
+  "name": "NGK Insulators (Japan)",
+  "alternateName": [
+    "nippon gaishi kabushikigaisha",
+    "日本碍子株式会社"
+  ],
+  "url": "https://www.ngk.co.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1856057/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1856057/"
+      }
+    }
+  ],
+  "foundingDate": "1919",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.471216.7",
+      "url": "https://identifiers.org/grid:grid.471216.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012111243X",
+      "url": "https://isni.org/isni/000000012111243X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1254304",
+      "url": "https://www.wikidata.org/wiki/Q1254304"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04he9e777",
+      "name": "NGK Insulators (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03nag2598",
+      "name": "NGK Insulators (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/000etak87",
+      "name": "NGK Chemitech (Japan)"
+    }
+  ]
+}

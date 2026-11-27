@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03gyzpb04",
+  "name": "ALK-Abelló (Denmark)",
+  "alternateName": [
+    "ALK"
+  ],
+  "url": "https://www.alk.net/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2619856/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2619856/"
+      }
+    }
+  ],
+  "foundingDate": "1923",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417866.a",
+      "url": "https://identifiers.org/grid:grid.417866.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4652383",
+      "url": "https://www.wikidata.org/wiki/Q4652383"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031570",
+      "url": "https://doi.org/10.13039/100031570"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ALK"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02yxsn987",
+      "name": "ALK-Abelló (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bharj65",
+      "name": "ALK-Abelló (Italy)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022w0b336",
+      "name": "ALK-Abelló (Netherlands)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ay0gt39",
+      "name": "ALK-Abelló (Spain)"
+    }
+  ]
+}

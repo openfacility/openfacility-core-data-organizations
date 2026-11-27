@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04rq5mt64",
+  "name": "University of Maryland, Baltimore",
+  "alternateName": [
+    "UMAB",
+    "UMB"
+  ],
+  "url": "https://www.umaryland.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4347778/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4347778/"
+      }
+    }
+  ],
+  "foundingDate": "1807",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411024.2",
+      "url": "https://identifiers.org/grid:grid.411024.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121754264",
+      "url": "https://isni.org/isni/0000000121754264"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4119470",
+      "url": "https://www.wikidata.org/wiki/Q4119470"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019823",
+      "url": "https://doi.org/10.13039/100019823"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMAB"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01r0c1p88",
+      "name": "University System of Maryland"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02zs3hb12",
+      "name": "Institute for Bioscience and Biotechnology Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hsmr369",
+      "name": "National Center for School Mental Health"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02fb00x56",
+  "name": "Eiffage (France)",
+  "url": "https://www.eiffage.com/en/home",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2970203/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3036572/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3036572/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503187.8",
+      "url": "https://identifiers.org/grid:grid.503187.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405480744",
+      "url": "https://isni.org/isni/0000000405480744"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1302944",
+      "url": "https://www.wikidata.org/wiki/Q1302944"
+    }
+  ]
+}

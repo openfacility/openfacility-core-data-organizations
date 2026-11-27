@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03yrrjy16",
+  "name": "University of Southern Denmark",
+  "alternateName": [
+    "SDU",
+    "South Danish University",
+    "Syddansk Universitet"
+  ],
+  "url": "https://www.sdu.dk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2615876/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2615876/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10825.3e",
+      "url": "https://identifiers.org/grid:grid.10825.3e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107280170",
+      "url": "https://isni.org/isni/0000000107280170"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2166335",
+      "url": "https://www.wikidata.org/wiki/Q2166335"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006356",
+      "url": "https://doi.org/10.13039/501100006356"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SDU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04y51qn38",
+      "name": "Centre for Cosmology and Particle Physics Phenomenology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/012bzsw43",
+      "name": "Danish National Institute of Public Health"
+    }
+  ]
+}

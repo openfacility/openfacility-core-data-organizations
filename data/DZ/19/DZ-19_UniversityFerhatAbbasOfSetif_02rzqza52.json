@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02rzqza52",
+  "name": "University Ferhat Abbas of Setif",
+  "alternateName": [
+    "UFAS",
+    "Université de Sétif",
+    "Université Ferhat Abbas de Sétif",
+    "جامعة فرحات عباس"
+  ],
+  "url": "https://www.univ-setif.dz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2481700/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2481700/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411305.2",
+      "url": "https://identifiers.org/grid:grid.411305.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417621954",
+      "url": "https://isni.org/isni/0000000417621954"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551403",
+      "url": "https://www.wikidata.org/wiki/Q3551403"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFAS"
+    }
+  ]
+}

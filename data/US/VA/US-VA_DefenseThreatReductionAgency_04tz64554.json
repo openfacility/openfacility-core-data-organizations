@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04tz64554",
+  "name": "Defense Threat Reduction Agency",
+  "alternateName": [
+    "DTRA"
+  ],
+  "url": "http://www.dtra.mil/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7257902/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7257902/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452918.3",
+      "url": "https://identifiers.org/grid:grid.452918.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106942857",
+      "url": "https://isni.org/isni/0000000106942857"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q749381",
+      "url": "https://www.wikidata.org/wiki/Q749381"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100000774",
+      "url": "https://doi.org/10.13039/100000774"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DTRA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00q4sx826",
+      "name": "Office of the Secretary of Defense"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0447fe631",
+      "name": "United States Department of Defense"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04n07f274",
+      "name": "Materials Science in Extreme Environments University Research Alliance"
+    }
+  ]
+}

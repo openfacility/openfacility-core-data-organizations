@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04zx93s85",
+  "name": "Gendarmerie Nationale",
+  "alternateName": [
+    "National Gendarmerie"
+  ],
+  "url": "http://www.gendarmerie.interieur.gouv.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1791",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419774.8",
+      "url": "https://identifiers.org/grid:grid.419774.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122425825",
+      "url": "https://isni.org/isni/0000000122425825"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1422336",
+      "url": "https://www.wikidata.org/wiki/Q1422336"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/025er3q23",
+      "name": "Ministère des Armées"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015jj1011",
+      "name": "Ministère de l'Intérieur"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kqgwz20",
+      "name": "École des Officiers de la Gendarmerie Nationale"
+    }
+  ]
+}

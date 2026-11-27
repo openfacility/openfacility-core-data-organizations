@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04wz9m339",
+  "name": "Archéologies et Sciences de l’Antiquité",
+  "alternateName": [
+    "ArScAn",
+    "UMR 7041",
+    "UMR7041"
+  ],
+  "url": "http://www.arscan.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990970/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2990970/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463799.6",
+      "url": "https://identifiers.org/grid:grid.463799.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123261930",
+      "url": "https://isni.org/isni/0000000123261930"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ArScAn"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04b0z7q78",
+      "name": "Institut des Sciences Humaines et Sociales"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017rnyz40",
+      "name": "Ministère de la Culture"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/002t25c44",
+      "name": "Université Paris 1 Panthéon-Sorbonne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013bkhk48",
+      "name": "Université Paris Nanterre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

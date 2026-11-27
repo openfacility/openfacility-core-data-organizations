@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02hpadn98",
+  "name": "Bielefeld University",
+  "alternateName": [
+    "Universität Bielefeld"
+  ],
+  "url": "https://www.uni-bielefeld.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2949186/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2949186/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7491.b",
+      "url": "https://identifiers.org/grid:grid.7491.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000109449128",
+      "url": "https://isni.org/isni/0000000109449128"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q24382",
+      "url": "https://www.wikidata.org/wiki/Q24382"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005721",
+      "url": "https://doi.org/10.13039/501100005721"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00e8qq940",
+      "name": "Bielefeld University Library"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/047qy5748",
+  "name": "Worldwide Protein Data Bank",
+  "alternateName": [
+    "PDB",
+    "wwPDB",
+    "Protein Data Bank"
+  ],
+  "url": "https://www.wwpdb.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5102713/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5102713/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q766195",
+      "url": "https://www.wikidata.org/wiki/Q766195"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PDB"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "wwPDB"
+    }
+  ]
+}

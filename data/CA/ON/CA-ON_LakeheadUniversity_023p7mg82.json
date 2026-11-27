@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/023p7mg82",
+  "name": "Lakehead University",
+  "alternateName": [
+    "Université de lakehead"
+  ],
+  "url": "https://www.lakeheadu.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6166142/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6166142/"
+      }
+    }
+  ],
+  "foundingDate": "1965",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.258900.6",
+      "url": "https://identifiers.org/grid:grid.258900.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106877127",
+      "url": "https://isni.org/isni/0000000106877127"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1165215",
+      "url": "https://www.wikidata.org/wiki/Q1165215"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012379",
+      "url": "https://doi.org/10.13039/100012379"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s2fk655",
+      "name": "Centre for Education and Research on Aging & Health"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027z3nj72",
+      "name": "Centre for Rural and Northern Health Research"
+    }
+  ]
+}

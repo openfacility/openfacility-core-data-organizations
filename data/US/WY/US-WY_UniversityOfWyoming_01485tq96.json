@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01485tq96",
+  "name": "University of Wyoming",
+  "alternateName": [
+    "UW",
+    "Universidad de Wyoming",
+    "Université du wyoming"
+  ],
+  "url": "https://www.uwyo.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5830062/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5830062/"
+      }
+    }
+  ],
+  "foundingDate": "1886",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.135963.b",
+      "url": "https://identifiers.org/grid:grid.135963.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121090381",
+      "url": "https://isni.org/isni/0000000121090381"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1326975",
+      "url": "https://www.wikidata.org/wiki/Q1326975"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008106",
+      "url": "https://doi.org/10.13039/100008106"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UW"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04jaeeg73",
+      "name": "Wyoming Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ndj8636",
+      "name": "Wyoming Agricultural Experiment Station"
+    }
+  ]
+}

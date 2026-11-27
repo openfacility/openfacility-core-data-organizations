@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02vzbm991",
+  "name": "Stanford Synchrotron Radiation Lightsource",
+  "alternateName": [
+    "SSRL",
+    "SLAC National Accelerator Laboratory Stanford Synchotron Radiation Lightsource",
+    "Stanford Synchrotron Radiation Laboratory",
+    "U.S. Department of Energy Office of Science SLAC National Accelerator Laboratory Stanford Synchotron Radiation Lightsource",
+    "U.S. Department of Energy Stanford Synchotron Radiation Lightsource",
+    "United States Department of Energy Office of Science SLAC National Accelerator Laboratory Stanford Synchotron Radiation Lightsource",
+    "United States Department of Energy Stanford Synchotron Radiation Lightsource"
+  ],
+  "url": "https://www-ssrl.slac.stanford.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5372223/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5372223/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511397.8",
+      "url": "https://identifiers.org/grid:grid.511397.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404528128",
+      "url": "https://isni.org/isni/0000000404528128"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7598799",
+      "url": "https://www.wikidata.org/wiki/Q7598799"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SSRL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05gzmn429",
+      "name": "SLAC National Accelerator Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00f54p054",
+      "name": "Stanford University"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05yab6874",
+  "name": "Varian Medical Systems (United States)",
+  "alternateName": [
+    "VAR",
+    "Varian Associates"
+  ],
+  "url": "https://www.varian.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5380748/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5380748/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423288.7",
+      "url": "https://identifiers.org/grid:grid.423288.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404131286",
+      "url": "https://isni.org/isni/0000000404131286"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4993917",
+      "url": "https://www.wikidata.org/wiki/Q4993917"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007210",
+      "url": "https://doi.org/10.13039/100007210"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VAR"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0153e3n79",
+      "name": "Varian Medical Systems (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02anmpm17",
+      "name": "Varian Medical Systems (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049tb1q96",
+      "name": "Varian Medical Systems (Switzerland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00g8m1t29",
+      "name": "Varian Medical Systems (United Kingdom)"
+    }
+  ]
+}

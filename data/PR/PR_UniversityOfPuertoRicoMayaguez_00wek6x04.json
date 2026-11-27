@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wek6x04",
+  "name": "University of Puerto Rico-Mayaguez",
+  "alternateName": [
+    "UPRM",
+    "Recinto Universitario de Mayagüez"
+  ],
+  "url": "https://www.uprm.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4566385/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4566385/"
+      }
+    }
+  ],
+  "foundingDate": "1911",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267044.3",
+      "url": "https://identifiers.org/grid:grid.267044.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403989176",
+      "url": "https://isni.org/isni/0000000403989176"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7896177",
+      "url": "https://www.wikidata.org/wiki/Q7896177"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPRM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02yg0nm07",
+      "name": "University of Puerto Rico System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05t7fg049",
+      "name": "Puerto Rico Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00bgr8r13",
+      "name": "Puerto Rico Space Grant Consortium"
+    }
+  ]
+}

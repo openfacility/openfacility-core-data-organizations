@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03hamhx47",
+  "name": "University of Massachusetts Lowell",
+  "alternateName": [
+    "UMass Lowell",
+    "Universidad de Massachusetts Lowell"
+  ],
+  "url": "https://www.uml.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4942618/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4942618/"
+      }
+    }
+  ],
+  "foundingDate": "1894",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.225262.3",
+      "url": "https://identifiers.org/grid:grid.225262.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000096201122",
+      "url": "https://isni.org/isni/0000000096201122"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15143",
+      "url": "https://www.wikidata.org/wiki/Q15143"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020855",
+      "url": "https://doi.org/10.13039/100020855"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0260j1g46",
+      "name": "University of Massachusetts System"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02mqtne57",
+  "name": "Hôpital Lariboisière",
+  "alternateName": [
+    "CHU Lariboisière",
+    "Lariboisière Hospital"
+  ],
+  "url": "http://hopital-lariboisiere.aphp.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1832",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411296.9",
+      "url": "https://identifiers.org/grid:grid.411296.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000009725279X",
+      "url": "https://isni.org/isni/000000009725279X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1130784",
+      "url": "https://www.wikidata.org/wiki/Q1130784"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pg5jh14",
+      "name": "Assistance Publique – Hôpitaux de Paris"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04afshy24",
+  "name": "Thuyloi University",
+  "alternateName": [
+    "TLU",
+    "Water Resources University",
+    "Đại học Thủy lợi"
+  ],
+  "url": "http://www.tlu.edu.vn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1581130/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1581130/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440808.0",
+      "url": "https://identifiers.org/grid:grid.440808.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403850086",
+      "url": "https://isni.org/isni/0000000403850086"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7973360",
+      "url": "https://www.wikidata.org/wiki/Q7973360"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020651",
+      "url": "https://doi.org/10.13039/501100020651"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TLU"
+    }
+  ]
+}

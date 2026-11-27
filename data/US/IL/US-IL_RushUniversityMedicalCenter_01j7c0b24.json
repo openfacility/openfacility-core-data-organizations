@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01j7c0b24",
+  "name": "Rush University Medical Center",
+  "alternateName": [
+    "Rush-Presbyterian-St. Luke's Medical Center"
+  ],
+  "url": "https://www.rush.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4887398/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4887398/"
+      }
+    }
+  ],
+  "foundingDate": "1837",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.240684.c",
+      "url": "https://identifiers.org/grid:grid.240684.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107053621",
+      "url": "https://isni.org/isni/0000000107053621"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1535116",
+      "url": "https://www.wikidata.org/wiki/Q1535116"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0219djn76",
+      "name": "Rush Children's Hospital"
+    }
+  ]
+}

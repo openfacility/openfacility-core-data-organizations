@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03y1aw075",
+  "name": "State Key Laboratory of Coal Combustion",
+  "alternateName": [
+    "State Key Lab of Coal Combustion",
+    "煤燃烧国家重点实验室"
+  ],
+  "url": "http://sklcc.hust.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1791247/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1791247/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012133",
+      "url": "https://doi.org/10.13039/501100012133"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00p991c53",
+      "name": "Huazhong University of Science and Technology"
+    }
+  ]
+}

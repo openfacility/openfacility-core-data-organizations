@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02hhwwz98",
+  "name": "Tsinghua–Berkeley Shenzhen Institute",
+  "alternateName": [
+    "TBSI",
+    "清华大学伯克利分校深圳研究院"
+  ],
+  "url": "http://www.tbsi.edu.cn/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1795565/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1795565/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.499361.0",
+      "url": "https://identifiers.org/grid:grid.499361.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q18208082",
+      "url": "https://www.wikidata.org/wiki/Q18208082"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015243",
+      "url": "https://doi.org/10.13039/501100015243"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TBSI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cve4549",
+      "name": "Tsinghua University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01an7q238",
+      "name": "University of California, Berkeley"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01hy2c330",
+  "name": "NS Kurnakova Institute of General and Inorganic Chemistry",
+  "alternateName": [
+    "IGIC",
+    "IGIC RAS",
+    "Federal State Institution of Science Institute of General and Inorganic Chemistry. Kurnakov Russian Academy of Sciences",
+    "Federal State Institution of Science Institute of General and Inorganic Chemistry. NS Kurnakova Russian Academy of Sciences",
+    "Institut Obshchey i Neorganicheskoy Khimii Rossiyskoy Akademiii Nauk",
+    "Федеральное государственное бюджетное учреждение науки Институт общей и неорганической химии им. Н.С. Курнакова Российской академии наук"
+  ],
+  "url": "https://www.igic.ras.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1934",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435216.7",
+      "url": "https://identifiers.org/grid:grid.435216.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405533797",
+      "url": "https://isni.org/isni/0000000405533797"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IGIC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IGIC RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059tqvg48",
+      "name": "Department of Chemistry and Material Sciences"
+    }
+  ]
+}

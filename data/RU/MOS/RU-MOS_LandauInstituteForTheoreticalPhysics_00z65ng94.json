@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00z65ng94",
+  "name": "Landau Institute for Theoretical Physics",
+  "alternateName": [
+    "Federal State Institution of Science Institute for Theoretical Physics. LD Landau of the Russian Academy of Sciences",
+    "L.D. Landau Institute for Theoretical Physics",
+    "Landau Institute",
+    "Teoreticheskoy Fiziki Institut im. L.D. Landau RAN",
+    "Институт теоретической физики им. Л. Д. Ландау"
+  ],
+  "url": "http://www.itp.ac.ru/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/568808/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/568808/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.436090.8",
+      "url": "https://identifiers.org/grid:grid.436090.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122997671",
+      "url": "https://isni.org/isni/0000000122997671"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q688932",
+      "url": "https://www.wikidata.org/wiki/Q688932"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ns9pc83",
+      "name": "Physical Sciences Division"
+    }
+  ]
+}

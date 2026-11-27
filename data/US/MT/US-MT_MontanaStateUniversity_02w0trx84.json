@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02w0trx84",
+  "name": "Montana State University",
+  "alternateName": [
+    "MSU",
+    "Agricultural College of the State of Montana"
+  ],
+  "url": "https://www.montana.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5641727/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5641727/"
+      }
+    }
+  ],
+  "foundingDate": "1893",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.41891.35",
+      "url": "https://identifiers.org/grid:grid.41891.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121566108",
+      "url": "https://isni.org/isni/0000000121566108"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1861687",
+      "url": "https://www.wikidata.org/wiki/Q1861687"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009501",
+      "url": "https://doi.org/10.13039/100009501"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MSU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0343myz07",
+      "name": "Montana State University System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ve2ed25",
+      "name": "Museum of the Rockies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bj4g149",
+      "name": "Montana State University Foundation"
+    }
+  ]
+}

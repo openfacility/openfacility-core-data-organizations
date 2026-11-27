@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03gcbhc33",
+  "name": "IFP Énergies nouvelles",
+  "alternateName": [
+    "IFPEN",
+    "French Institute of Petroleum",
+    "Institut du Pétrole, des Carburants et des Lubrifiants",
+    "Institute of Oil, Fuels and Lubricants",
+    "Institut Français du Pétrole"
+  ],
+  "url": "https://www.ifpenergiesnouvelles.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2982235/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2982235/"
+      }
+    }
+  ],
+  "foundingDate": "1944",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.13464.34",
+      "url": "https://identifiers.org/grid:grid.13464.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121597561",
+      "url": "https://isni.org/isni/0000000121597561"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q84026",
+      "url": "https://www.wikidata.org/wiki/Q84026"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003853",
+      "url": "https://doi.org/10.13039/501100003853"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFPEN"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/011xg5j78",
+      "name": "IFP School"
+    }
+  ]
+}

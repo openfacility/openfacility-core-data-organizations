@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00f2txz25",
+  "name": "Kitasato University",
+  "alternateName": [
+    "Kitasato Daigaku",
+    "北里大学"
+  ],
+  "url": "https://www.kitasato-u.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410786.c",
+      "url": "https://identifiers.org/grid:grid.410786.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092062938",
+      "url": "https://isni.org/isni/0000000092062938"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4389652",
+      "url": "https://www.wikidata.org/wiki/Q4389652"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007830",
+      "url": "https://doi.org/10.13039/501100007830"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jvd1s34",
+      "name": "Center of Education and Research for Infection Control Sciences, Kitasato University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bvkps76",
+      "name": "Kitasato University Center for Nursing Career Development and Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pwv7630",
+      "name": "Ōmura Satoshi Memorial Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ajyy649",
+      "name": "Center of Education and Research for Agromedicine, Kitasato University"
+    }
+  ]
+}

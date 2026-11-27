@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02y3ad647",
+  "name": "University of Florida",
+  "alternateName": [
+    "UF",
+    "University of the State of Florida",
+    "Universidad de la Florida",
+    "Université de floride"
+  ],
+  "url": "https://www.ufl.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4156404/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4156404/"
+      }
+    }
+  ],
+  "foundingDate": "1853",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15276.37",
+      "url": "https://identifiers.org/grid:grid.15276.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368091",
+      "url": "https://isni.org/isni/0000000419368091"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q501758",
+      "url": "https://www.wikidata.org/wiki/Q501758"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007698",
+      "url": "https://doi.org/10.13039/100007698"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05sqd3t97",
+      "name": "State University System of Florida"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02x2kaq51",
+      "name": "Florida Medical Entomology Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01j5kpq29",
+      "name": "Florida Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03s53g630",
+      "name": "National High Magnetic Field Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/056pdzs28",
+      "name": "The Herbert Wertheim UF Scripps Institute for Biomedical Innovation & Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02pjdv450",
+      "name": "Florida Museum of Natural History"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04mm87038",
+      "name": "Institute of Food and Agricultural Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tk2gy88",
+      "name": "University of Florida Health"
+    }
+  ]
+}

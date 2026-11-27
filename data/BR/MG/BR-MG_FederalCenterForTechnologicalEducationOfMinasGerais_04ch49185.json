@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ch49185",
+  "name": "Federal Center for Technological Education of Minas Gerais",
+  "alternateName": [
+    "CEFET-MG",
+    "Centre fédéral d'éducation technologique du minas gerais",
+    "Centro Federal de Educação Tecnológica de Minas Gerais"
+  ],
+  "url": "https://www.cefetmg.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3470127/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3470127/"
+      }
+    }
+  ],
+  "foundingDate": "1910",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454271.1",
+      "url": "https://identifiers.org/grid:grid.454271.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120022854",
+      "url": "https://isni.org/isni/0000000120022854"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q159106",
+      "url": "https://www.wikidata.org/wiki/Q159106"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007699",
+      "url": "https://doi.org/10.13039/501100007699"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEFET-MG"
+    }
+  ]
+}

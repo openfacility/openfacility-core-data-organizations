@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/023gzwx10",
+  "name": "Fayoum University",
+  "alternateName": [
+    "FU",
+    "Jame'at al-fayoum",
+    "جامعة الفيوم"
+  ],
+  "url": "https://www.fayoum.edu.eg",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/361320/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/361320/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411170.2",
+      "url": "https://identifiers.org/grid:grid.411170.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404124537",
+      "url": "https://isni.org/isni/0000000404124537"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4119550",
+      "url": "https://www.wikidata.org/wiki/Q4119550"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FU"
+    }
+  ]
+}

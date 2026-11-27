@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04n1n3n22",
+  "name": "QB3",
+  "alternateName": [
+    "California Institute for Quantitative Biosciences"
+  ],
+  "url": "https://qb3.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5391959/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5391959/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.497582.5",
+      "url": "https://identifiers.org/grid:grid.497582.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403934319",
+      "url": "https://isni.org/isni/0000000403934319"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5020625",
+      "url": "https://www.wikidata.org/wiki/Q5020625"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011746",
+      "url": "https://doi.org/10.13039/100011746"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01an7q238",
+      "name": "University of California, Berkeley"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043mz5j54",
+      "name": "University of California, San Francisco"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03s65by71",
+      "name": "University of California, Santa Cruz"
+    }
+  ]
+}

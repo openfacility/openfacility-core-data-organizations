@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00mcjh785",
+  "name": "Xiamen University",
+  "alternateName": [
+    "XMU",
+    "Xiàmén Dàxué",
+    "厦门大学"
+  ],
+  "url": "https://www.xmu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790645/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790645/"
+      }
+    }
+  ],
+  "foundingDate": "1921",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12955.3a",
+      "url": "https://identifiers.org/grid:grid.12955.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122647233",
+      "url": "https://isni.org/isni/0000000122647233"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1153539",
+      "url": "https://www.wikidata.org/wiki/Q1153539"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008865",
+      "url": "https://doi.org/10.13039/501100008865"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "XMU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0331wa828",
+      "name": "Xiamen University Malaysia"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02x1xke62",
+      "name": "State Key Laboratory of Cell Stress Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04em2sh18",
+      "name": "State Key Laboratory of Marine Environmental Science"
+    }
+  ]
+}

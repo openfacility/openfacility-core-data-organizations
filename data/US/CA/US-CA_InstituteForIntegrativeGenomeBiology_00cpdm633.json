@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00cpdm633",
+  "name": "Institute for Integrative Genome Biology",
+  "alternateName": [
+    "IIGB",
+    "Institute of Integrative Genome Biology",
+    "UC Riverside Institute for Integrative Genome Biology",
+    "UCR Institute for Integrative Genome Biology"
+  ],
+  "url": "https://iigb.ucr.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5387877/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5387877/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IIGB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03nawhv43",
+      "name": "University of California, Riverside"
+    }
+  ]
+}

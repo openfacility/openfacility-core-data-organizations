@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0043h8f16",
+  "name": "University of South Dakota",
+  "alternateName": [
+    "USD",
+    "Universidad de Dakota del Sur",
+    "Université du Dakota du Sud"
+  ],
+  "url": "https://www.usd.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5232592/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5232592/"
+      }
+    }
+  ],
+  "foundingDate": "1862",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267169.d",
+      "url": "https://identifiers.org/grid:grid.267169.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122931795",
+      "url": "https://isni.org/isni/0000000122931795"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1305521",
+      "url": "https://www.wikidata.org/wiki/Q1305521"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011411",
+      "url": "https://doi.org/10.13039/100011411"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USD"
+    }
+  ]
+}

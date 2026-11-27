@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040em2e23",
+  "name": "Academy of Sciences of the Republic of Tajikistan",
+  "alternateName": [
+    "ASRT",
+    "АМИТ",
+    "National Academy of Sciences of Tajikistan",
+    "Tajik Academy of Sciences",
+    "Академияи миллии илмҳои Тоҷикистон"
+  ],
+  "url": "https://amit.tj",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1221874/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1221874/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469891.b",
+      "url": "https://identifiers.org/grid:grid.469891.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011702746X",
+      "url": "https://isni.org/isni/000000011702746X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2036624",
+      "url": "https://www.wikidata.org/wiki/Q2036624"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ASRT"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "АМИТ"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02f443s15",
+      "name": "Institute of Chemistry named after V.I. Nikitin"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02004hr86",
+      "name": "S. U. Umarov Physical-Technical Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04wkkwk59",
+      "name": "Institute of Mathematics National Academy of Science of Tajikistan"
+    }
+  ]
+}

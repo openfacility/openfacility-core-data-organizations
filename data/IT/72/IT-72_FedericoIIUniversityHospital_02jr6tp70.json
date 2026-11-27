@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jr6tp70",
+  "name": "Federico II University Hospital",
+  "alternateName": [
+    "Policlinico di Napoli",
+    "Azienda Ospedaliera Universitaria Federico II"
+  ],
+  "url": "http://www.policlinico.unina.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/1",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172394/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3172394/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411293.c",
+      "url": "https://identifiers.org/grid:grid.411293.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417549702",
+      "url": "https://isni.org/isni/0000000417549702"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05290cv24",
+      "name": "University of Naples Federico II"
+    }
+  ]
+}

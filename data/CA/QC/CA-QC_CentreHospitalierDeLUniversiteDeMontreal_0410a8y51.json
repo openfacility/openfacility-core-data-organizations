@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0410a8y51",
+  "name": "Centre Hospitalier de l’Université de Montréal",
+  "alternateName": [
+    "CHUM",
+    "Centre hospitalier de l'université de montréal"
+  ],
+  "url": "http://www.chumontreal.qc.ca/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6077243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6077243/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410559.c",
+      "url": "https://identifiers.org/grid:grid.410559.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107432111",
+      "url": "https://isni.org/isni/0000000107432111"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1054216",
+      "url": "https://www.wikidata.org/wiki/Q1054216"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CHUM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028t2bs12",
+      "name": "Santé Québec"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01w7qz648",
+      "name": "Hôpital Notre-Dame"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xk8j027",
+      "name": "Hôpital Saint-Luc"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0468gx405",
+      "name": "Hôtel-Dieu de Montréal"
+    }
+  ]
+}

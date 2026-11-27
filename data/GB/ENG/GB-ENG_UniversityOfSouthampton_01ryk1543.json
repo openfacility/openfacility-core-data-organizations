@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ryk1543",
+  "name": "University of Southampton",
+  "alternateName": [
+    "Prifysgol Southampton"
+  ],
+  "url": "https://www.southampton.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2637487/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2637487/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5491.9",
+      "url": "https://identifiers.org/grid:grid.5491.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369297",
+      "url": "https://isni.org/isni/0000000419369297"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q76473",
+      "url": "https://www.wikidata.org/wiki/Q76473"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000739",
+      "url": "https://doi.org/10.13039/501100000739"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04j4a6x59",
+      "name": "MRC Lifecourse Epidemiology Unit"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bfg0961",
+      "name": "NIHR CRUK Experimental Cancer Medicine Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qqpzg67",
+      "name": "NIHR Southampton Biomedical Research Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vxw9c34",
+      "name": "University of Southampton Malaysia"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02v8pmx14",
+      "name": "University of Southampton Delhi"
+    }
+  ]
+}

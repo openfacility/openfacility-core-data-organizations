@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01eccwj82",
+  "name": "Siemens Energy",
+  "alternateName": [
+    "Siemens Energy AG",
+    "Siemens Energy Global GmbH & Co. KG"
+  ],
+  "url": "https://www.siemens-energy.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "foundingDate": "2020",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000502840190",
+      "url": "https://isni.org/isni/0000000502840190"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q89189545",
+      "url": "https://www.wikidata.org/wiki/Q89189545"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jfvys57",
+      "name": "Siemens Gamesa Renewable Energy (Spain)"
+    }
+  ]
+}

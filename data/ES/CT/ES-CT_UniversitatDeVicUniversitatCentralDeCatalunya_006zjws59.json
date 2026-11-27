@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006zjws59",
+  "name": "Universitat de Vic - Universitat Central de Catalunya",
+  "alternateName": [
+    "UVic-UCC",
+    "Universidad de Vic",
+    "Universitat de Vic",
+    "University of Vic",
+    "Universidad de Vic - Universidad Central de Catalunya",
+    "University of Vic - Central University of Catalonia"
+  ],
+  "url": "https://uvic-ucc.cat/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3106050/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3106050/"
+      }
+    }
+  ],
+  "foundingDate": "1599",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440820.a",
+      "url": "https://identifiers.org/grid:grid.440820.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q935460",
+      "url": "https://www.wikidata.org/wiki/Q935460"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UVic-UCC"
+    }
+  ]
+}

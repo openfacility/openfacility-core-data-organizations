@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/039vqpp67",
+  "name": "China Academy of Engineering Physics",
+  "alternateName": [
+    "CAEP",
+    "Ninth Institute of Ministry of Nuclear Industry",
+    "Ninth Institute of Second Ministry of Mechanical Industry",
+    "中国工程物理研究院"
+  ],
+  "url": "https://www.caep.ac.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1800627/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1800627/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.249079.1",
+      "url": "https://identifiers.org/grid:grid.249079.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403694132",
+      "url": "https://isni.org/isni/0000000403694132"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5099555",
+      "url": "https://www.wikidata.org/wiki/Q5099555"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002851",
+      "url": "https://doi.org/10.13039/501100002851"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CAEP"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00fzxtk71",
+      "name": "Joint Laboratory for Extreme Conditions Matter Properties"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rgwws51",
+      "name": "Institute of Fluid Physics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ggaqt78",
+      "name": "Laser Fusion Research Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03m9a6y90",
+      "name": "CAEP Software Center for High Performance Numerical Simulation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047g7qs62",
+      "name": "China Academy of Engineering Physics Workers College"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xw0ep96",
+  "name": "Czech Academy of Sciences, Institute of Physiology",
+  "alternateName": [
+    "FGÚ AV ČR",
+    "Czech Acad Sci, Inst Physiol",
+    "Institute of Physiology CAS",
+    "Institute of Physiology of the Czech Academy of Sciences",
+    "Fyziologický ústav AV ČR",
+    "Fyziologický ústav AV ČR, v. v. i.",
+    "Fyziologický ústav AV ČR, veřejná výzkumná instituce"
+  ],
+  "url": "https://fgu.cas.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3067696/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3067696/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418925.3",
+      "url": "https://identifiers.org/grid:grid.418925.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406339419",
+      "url": "https://isni.org/isni/0000000406339419"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q12017944",
+      "url": "https://www.wikidata.org/wiki/Q12017944"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FGÚ AV ČR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053avzc18",
+      "name": "Czech Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00defv642",
+      "name": "National Research Infrastructure for Biological and Medical Imaging"
+    }
+  ]
+}

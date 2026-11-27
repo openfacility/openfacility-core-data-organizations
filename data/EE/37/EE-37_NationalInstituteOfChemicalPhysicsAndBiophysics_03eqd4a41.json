@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03eqd4a41",
+  "name": "National Institute of Chemical Physics and Biophysics",
+  "alternateName": [
+    "KBFI",
+    "NICPB",
+    "Keemilise ja Bioloogilise Füüsika Instituut"
+  ],
+  "url": "https://kbfi.ee",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/588409/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/588409/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.177284.f",
+      "url": "https://identifiers.org/grid:grid.177284.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404106208",
+      "url": "https://isni.org/isni/0000000404106208"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6973622",
+      "url": "https://www.wikidata.org/wiki/Q6973622"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010797",
+      "url": "https://doi.org/10.13039/100010797"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KBFI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NICPB"
+    }
+  ]
+}

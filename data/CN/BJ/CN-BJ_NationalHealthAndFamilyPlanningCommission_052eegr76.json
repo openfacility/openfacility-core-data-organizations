@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/052eegr76",
+  "name": "National Health and Family Planning Commission",
+  "alternateName": [
+    "NHFPC",
+    "Ministry of Health of the People's Republic of China",
+    "中华人民共和国国家卫生和计划生育委员会"
+  ],
+  "url": "http://www.nhfpc.gov.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.453135.5",
+      "url": "https://identifiers.org/grid:grid.453135.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417693691",
+      "url": "https://isni.org/isni/0000000417693691"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7477846",
+      "url": "https://www.wikidata.org/wiki/Q7477846"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004572",
+      "url": "https://doi.org/10.13039/501100004572"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NHFPC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02fzqav45",
+      "name": "State Council of the People's Republic of China"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018zra666",
+      "name": "Health and Family Planning Commission of Hubei Province"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003cpqh10",
+      "name": "State Administration of Traditional Chinese Medicine of the People's Republic of China"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00njsck89",
+      "name": "China Health Promotion Foundation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054659c28",
+      "name": "State Key Laboratory of Reproductive Biology for Family Planning"
+    }
+  ]
+}

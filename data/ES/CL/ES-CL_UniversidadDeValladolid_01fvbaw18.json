@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01fvbaw18",
+  "name": "Universidad de Valladolid",
+  "alternateName": [
+    "Universidade de Valladolid",
+    "University of Valladolid",
+    "Valladolideko Unibertsitatea"
+  ],
+  "url": "https://www.uva.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3106672/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3106672/"
+      }
+    }
+  ],
+  "foundingDate": "1241",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5239.d",
+      "url": "https://identifiers.org/grid:grid.5239.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122865329",
+      "url": "https://isni.org/isni/0000000122865329"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q768224",
+      "url": "https://www.wikidata.org/wiki/Q768224"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007515",
+      "url": "https://doi.org/10.13039/501100007515"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03kjyy960",
+      "name": "Instituto de Biomedicina y Genética Molecular de Valladolid"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fwfk305",
+      "name": "Instituto de Neurociencias de Castilla y León"
+    }
+  ]
+}

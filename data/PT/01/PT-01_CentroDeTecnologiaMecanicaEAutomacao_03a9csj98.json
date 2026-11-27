@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03a9csj98",
+  "name": "Centro de Tecnologia Mecânica e Automação",
+  "alternateName": [
+    "TEMA",
+    "Universidade de Aveiro Centro de Tecnologia Mecânica e Automação"
+  ],
+  "url": "https://www.ua.pt/pt/tema",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2742611/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2742611/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000458966094",
+      "url": "https://isni.org/isni/0000000458966094"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TEMA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00nt41z93",
+      "name": "University of Aveiro"
+    }
+  ]
+}

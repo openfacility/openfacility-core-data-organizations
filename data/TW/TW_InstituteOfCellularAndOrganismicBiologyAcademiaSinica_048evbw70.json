@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048evbw70",
+  "name": "Institute of Cellular and Organismic Biology, Academia Sinica",
+  "alternateName": [
+    "細胞與個體生物研究所"
+  ],
+  "url": "http://icob.sinica.edu.tw/index_en.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1668341/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1668341/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.506933.a",
+      "url": "https://identifiers.org/grid:grid.506933.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406337835",
+      "url": "https://isni.org/isni/0000000406337835"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bxb3784",
+      "name": "Academia Sinica"
+    }
+  ]
+}

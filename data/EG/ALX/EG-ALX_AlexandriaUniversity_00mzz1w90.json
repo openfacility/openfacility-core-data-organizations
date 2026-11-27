@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00mzz1w90",
+  "name": "Alexandria University",
+  "alternateName": [
+    "AU",
+    "Université d'Alexandrie",
+    "جامعة الإسكندرية"
+  ],
+  "url": "http://www.alexu.edu.eg/index.php/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/361058/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/361058/"
+      }
+    }
+  ],
+  "foundingDate": "1938",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7155.6",
+      "url": "https://identifiers.org/grid:grid.7155.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122606941",
+      "url": "https://isni.org/isni/0000000122606941"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1424632",
+      "url": "https://www.wikidata.org/wiki/Q1424632"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009827",
+      "url": "https://doi.org/10.13039/501100009827"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02fcvz316",
+      "name": "Alexandria National University"
+    }
+  ]
+}

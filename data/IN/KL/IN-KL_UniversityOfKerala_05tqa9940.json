@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05tqa9940",
+  "name": "University of Kerala",
+  "alternateName": [
+    "Université du kerala",
+    "কেরল বিশ্ববিদ্যালয়",
+    "கேரளா பல்கலைக்கழகம்",
+    "കേരള സർ വകലാശാല"
+  ],
+  "url": "https://keralauniversity.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1254163/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1254163/"
+      }
+    }
+  ],
+  "foundingDate": "1937",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413002.4",
+      "url": "https://identifiers.org/grid:grid.413002.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121795111",
+      "url": "https://isni.org/isni/0000000121795111"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1552247",
+      "url": "https://www.wikidata.org/wiki/Q1552247"
+    }
+  ]
+}

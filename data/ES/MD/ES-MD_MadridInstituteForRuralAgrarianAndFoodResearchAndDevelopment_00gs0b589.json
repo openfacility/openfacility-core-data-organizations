@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00gs0b589",
+  "name": "Madrid Institute for Rural, Agrarian and Food Research and Development",
+  "alternateName": [
+    "iMiDRA",
+    "Instituto Madrileño de Investigación y Desarrollo Rural, Agrario y Alimentario"
+  ],
+  "url": "https://www.comunidad.madrid/servicios/medio-rural/investigacion-agraria",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3130616/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3130616/"
+      }
+    }
+  ],
+  "foundingDate": "1997",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093786196",
+      "url": "https://isni.org/isni/0000000093786196"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q73279014",
+      "url": "https://www.wikidata.org/wiki/Q73279014"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019577",
+      "url": "https://doi.org/10.13039/501100019577"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "iMiDRA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040scgh75",
+      "name": "Comunidad de Madrid"
+    }
+  ]
+}

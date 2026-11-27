@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/031zwx660",
+  "name": "Instituto de Biomedicina de Sevilla",
+  "alternateName": [
+    "IBIS",
+    "IBiS",
+    "Institute of Biomedicine of Seville"
+  ],
+  "url": "https://www.ibis-sevilla.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2510911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2510911/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414816.e",
+      "url": "https://identifiers.org/grid:grid.414816.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417737922",
+      "url": "https://isni.org/isni/0000000417737922"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30280199",
+      "url": "https://www.wikidata.org/wiki/Q30280199"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBIS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBiS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03q4c3e69",
+      "name": "Andalusian Health Service"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jem9c82",
+      "name": "Junta de Andalucía"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03yxnpp24",
+      "name": "Universidad de Sevilla"
+    }
+  ]
+}

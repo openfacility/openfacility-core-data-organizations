@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05j7fep28",
+  "name": "Australian Nuclear Science and Technology Organisation",
+  "alternateName": [
+    "ANSTO"
+  ],
+  "url": "https://www.ansto.gov.au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2147714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2147714/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1089.0",
+      "url": "https://identifiers.org/grid:grid.1089.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404328812",
+      "url": "https://isni.org/isni/0000000404328812"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q781606",
+      "url": "https://www.wikidata.org/wiki/Q781606"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008206",
+      "url": "https://doi.org/10.13039/100008206"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ANSTO"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021z9m619",
+      "name": "Department of Industry, Science and Resources"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vk18a84",
+      "name": "Australian Synchrotron"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bea0b03",
+      "name": "Centre for Accelerator Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02f34aa13",
+      "name": "National Deuteration Facility"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02c5qvj97",
+      "name": "Australian Centre for Neutron Scattering"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02b90d314",
+  "name": "Malawi Government",
+  "url": "http://www.malawi.gov.mw/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/927967/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/927967/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463341.7",
+      "url": "https://identifiers.org/grid:grid.463341.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404335123",
+      "url": "https://isni.org/isni/0000000404335123"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0270k0c71",
+      "name": "Ministry of Education Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05pdvse20",
+      "name": "Malawi Bureau of Standards"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ts7z477",
+  "name": "Institute of Radiation Physics",
+  "alternateName": [
+    "IRA",
+    "CHUV Institut de radiophysique",
+    "Institut de radiophysique"
+  ],
+  "url": "https://www.chuv.ch/fr/ira/ira-home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659994/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659994/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IRA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05a353079",
+      "name": "Centre Hospitalier Universitaire Vaudois"
+    }
+  ]
+}

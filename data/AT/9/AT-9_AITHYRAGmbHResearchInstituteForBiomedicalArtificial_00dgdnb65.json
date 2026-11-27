@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00dgdnb65",
+  "name": "AITHYRA GmbH- Research Institute for Biomedical Artificial Intelligence (Austria)",
+  "alternateName": [
+    "AITHYRA",
+    "Research Institute for Biomedical Artificial Intelligence",
+    "Research Institute for Biomedical Artificial Intelligence of the Austrian Academy of Sciences",
+    "AITHYRA GmbH"
+  ],
+  "url": "https://www.oeaw.ac.at/aithyra",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761369/"
+      }
+    }
+  ],
+  "foundingDate": "2024",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q130611615",
+      "url": "https://www.wikidata.org/wiki/Q130611615"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AITHYRA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03anc3s24",
+      "name": "Austrian Academy of Sciences"
+    }
+  ]
+}

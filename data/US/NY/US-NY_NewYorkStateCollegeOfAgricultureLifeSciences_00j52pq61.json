@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00j52pq61",
+  "name": "New York State College of Agriculture & Life Sciences",
+  "alternateName": [
+    "CALS",
+    "Cornell University College of Agriculture and Life Sciences"
+  ],
+  "url": "https://cals.cornell.edu/#",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5122432/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5122432/"
+      }
+    }
+  ],
+  "foundingDate": "1874",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507860.c",
+      "url": "https://identifiers.org/grid:grid.507860.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406140717",
+      "url": "https://isni.org/isni/0000000406140717"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5171560",
+      "url": "https://www.wikidata.org/wiki/Q5171560"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CALS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bnh6r87",
+      "name": "Cornell University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q1z8k08",
+      "name": "State University of New York"
+    }
+  ]
+}

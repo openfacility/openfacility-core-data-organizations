@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048nfjm95",
+  "name": "National University of Ireland, Maynooth",
+  "alternateName": [
+    "NUIM",
+    "Maynooth University",
+    "Ollscoil na hÉireann Má Nuad"
+  ],
+  "url": "https://www.maynoothuniversity.ie/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2962668/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2962668/"
+      }
+    }
+  ],
+  "foundingDate": "1795",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.95004.38",
+      "url": "https://identifiers.org/grid:grid.95004.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093319029",
+      "url": "https://isni.org/isni/0000000093319029"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2601879",
+      "url": "https://www.wikidata.org/wiki/Q2601879"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001633",
+      "url": "https://doi.org/10.13039/501100001633"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NUIM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00shsf120",
+      "name": "National University of Ireland"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05c347015",
+      "name": "Irish Research eLibrary"
+    }
+  ]
+}

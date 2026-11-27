@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01f5ytq51",
+  "name": "Texas A&M University",
+  "alternateName": [
+    "TAMU",
+    "Texas A. & M. University"
+  ],
+  "url": "https://www.tamu.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4682464/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4682464/"
+      }
+    }
+  ],
+  "foundingDate": "1876",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.264756.4",
+      "url": "https://identifiers.org/grid:grid.264756.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446872082",
+      "url": "https://isni.org/isni/0000000446872082"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q49212",
+      "url": "https://www.wikidata.org/wiki/Q49212"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007904",
+      "url": "https://doi.org/10.13039/100007904"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TAMU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0034eay46",
+      "name": "Texas A&M University System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tx6pn92",
+      "name": "Texas A&M Health Science Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cv6f983",
+      "name": "Texas A&M University School of Law"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vb4dm14",
+      "name": "Texas A&M University at Qatar"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03p8qrw52",
+      "name": "Texas A&M Engineering Experiment Station"
+    }
+  ]
+}

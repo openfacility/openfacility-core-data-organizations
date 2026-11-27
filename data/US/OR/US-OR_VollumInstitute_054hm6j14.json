@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/054hm6j14",
+  "name": "Vollum Institute",
+  "url": "http://www.ohsu.edu/xd/research/centers-institutes/vollum/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5746545/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5746545/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.433851.8",
+      "url": "https://identifiers.org/grid:grid.433851.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406083919",
+      "url": "https://isni.org/isni/0000000406083919"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q18636216",
+      "url": "https://www.wikidata.org/wiki/Q18636216"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02rzw6h69",
+  "name": "Helmholtz Institute Jena",
+  "alternateName": [
+    "HI Jena",
+    "Helmholtz-Institut Jena"
+  ],
+  "url": "https://www.hi-jena.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2895044/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2895044/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450266.3",
+      "url": "https://identifiers.org/grid:grid.450266.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1603236",
+      "url": "https://www.wikidata.org/wiki/Q1603236"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02k8cbn47",
+      "name": "GSI Helmholtz Centre for Heavy Ion Research"
+    }
+  ]
+}

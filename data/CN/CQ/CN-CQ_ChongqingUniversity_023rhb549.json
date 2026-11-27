@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/023rhb549",
+  "name": "Chongqing University",
+  "alternateName": [
+    "CQU",
+    "Chóngqìng Dàxué",
+    "重庆大学"
+  ],
+  "url": "https://www.cqu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1814906/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1814906/"
+      }
+    }
+  ],
+  "foundingDate": "1929",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.190737.b",
+      "url": "https://identifiers.org/grid:grid.190737.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101540904",
+      "url": "https://isni.org/isni/0000000101540904"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q834857",
+      "url": "https://www.wikidata.org/wiki/Q834857"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002369",
+      "url": "https://doi.org/10.13039/501100002369"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CQU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05qwajj55",
+      "name": "State Key Laboratory of Power Transmission and Distribution Equipment and System Safety and New Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00725gb29",
+      "name": "State Key Laboratory of Coal Mine Disaster Dynamics and Control"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054scg060",
+      "name": "State Key Laboratory of Mechanical Transmission"
+    }
+  ]
+}

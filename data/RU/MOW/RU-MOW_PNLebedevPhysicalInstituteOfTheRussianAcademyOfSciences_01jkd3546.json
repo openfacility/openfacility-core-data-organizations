@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01jkd3546",
+  "name": "P.N. Lebedev Physical Institute of the Russian Academy of Sciences",
+  "alternateName": [
+    "FIAN ",
+    "LPI",
+    "LPI RAS",
+    "Federal State Institution of Science Institute of Physics. PN Lebedev, the Russian Academy of Sciences",
+    "Lebedev Institute",
+    "Lebedev Institute of Physics",
+    "Физический институт им. П. Н. Лебедева"
+  ],
+  "url": "https://www.lebedev.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1934",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425806.d",
+      "url": "https://identifiers.org/grid:grid.425806.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106566476",
+      "url": "https://isni.org/isni/0000000106566476"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1810862",
+      "url": "https://www.wikidata.org/wiki/Q1810862"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014575",
+      "url": "https://doi.org/10.13039/501100014575"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FIAN "
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LPI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LPI RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00bg9m975",
+      "name": "Astro Space Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ns9pc83",
+      "name": "Physical Sciences Division"
+    }
+  ]
+}

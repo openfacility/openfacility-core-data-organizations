@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049bdss47",
+  "name": "Joanneum Research",
+  "alternateName": [
+    "Joanneum Research Forschungsgesellschaft mbH"
+  ],
+  "url": "https://www.joanneum.at/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2778067/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2778067/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8684.2",
+      "url": "https://identifiers.org/grid:grid.8684.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406449589",
+      "url": "https://isni.org/isni/0000000406449589"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1690845",
+      "url": "https://www.wikidata.org/wiki/Q1690845"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03dafx737",
+      "name": "Research Center Pharmaceutical Engineering (Austria)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03dm7dd93",
+      "name": "Austrian Centre of Industrial Biotechnology (Austria)"
+    }
+  ]
+}

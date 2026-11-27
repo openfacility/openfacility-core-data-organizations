@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00znex860",
+  "name": "United States Naval Academy",
+  "alternateName": [
+    "USNA",
+    "Academia Naval de los Estados Unidos",
+    "Académie Navale d'Annapolis"
+  ],
+  "url": "http://www.usna.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4347242/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7258330/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7258330/"
+      }
+    }
+  ],
+  "foundingDate": "1845",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.265465.6",
+      "url": "https://identifiers.org/grid:grid.265465.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122963025",
+      "url": "https://isni.org/isni/0000000122963025"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q559549",
+      "url": "https://www.wikidata.org/wiki/Q559549"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009911",
+      "url": "https://doi.org/10.13039/100009911"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USNA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ar0mv07",
+      "name": "United States Department of the Navy"
+    }
+  ]
+}

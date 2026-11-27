@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00zwdnt53",
+  "name": "Umicore (Belgium)",
+  "alternateName": [
+    "Union Minière"
+  ],
+  "url": "http://www.umicore.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2800866/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426468.a",
+      "url": "https://identifiers.org/grid:grid.426468.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010375157X",
+      "url": "https://isni.org/isni/000000010375157X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q902769",
+      "url": "https://www.wikidata.org/wiki/Q902769"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019931",
+      "url": "https://doi.org/10.13039/501100019931"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0151s7v18",
+      "name": "Umicore (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wqjhh20",
+      "name": "Umicore (United States)"
+    }
+  ]
+}

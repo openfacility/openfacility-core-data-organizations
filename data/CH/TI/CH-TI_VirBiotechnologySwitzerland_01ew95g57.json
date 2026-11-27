@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ew95g57",
+  "name": "Vir Biotechnology (Switzerland)",
+  "url": "https://www.vir.bio/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661567/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661567/"
+      }
+    }
+  ],
+  "foundingDate": "2016",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.498378.9",
+      "url": "https://identifiers.org/grid:grid.498378.9"
+    }
+  ]
+}

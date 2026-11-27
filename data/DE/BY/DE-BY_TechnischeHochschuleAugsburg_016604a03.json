@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016604a03",
+  "name": "Technische Hochschule Augsburg",
+  "alternateName": [
+    "THA",
+    "TUA",
+    "Augsburg University of Applied Sciences",
+    "Fachhochschule Augsburg",
+    "Hochschule Augsburg",
+    "Hochschule für angewandte Wissenschaften Augsburg",
+    "TH Augsburg",
+    "Technical University of Applied Sciences Augsburg",
+    "Hochschule Augsburg University of Applied Sciences"
+  ],
+  "url": "https://www.tha.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2954172/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2954172/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440970.e",
+      "url": "https://identifiers.org/grid:grid.440970.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099226093",
+      "url": "https://isni.org/isni/0000000099226093"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q896468",
+      "url": "https://www.wikidata.org/wiki/Q896468"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "THA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TUA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0294rft93",
+      "name": "FIM Forschungsinstitut für Informationsmanagement"
+    }
+  ]
+}

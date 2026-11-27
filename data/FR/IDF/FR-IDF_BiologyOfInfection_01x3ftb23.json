@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01x3ftb23",
+  "name": "Biology of Infection",
+  "alternateName": [
+    "Département Biologie Cellulaire et Infection"
+  ],
+  "url": "https://research.pasteur.fr/en/team/biology-of-infection/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503418.b",
+      "url": "https://identifiers.org/grid:grid.503418.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51784361",
+      "url": "https://www.wikidata.org/wiki/Q51784361"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00sbttv49",
+      "name": "Délégation Paris 12"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0495fxg12",
+      "name": "Institut Pasteur"
+    }
+  ]
+}

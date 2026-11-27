@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0491f5305",
+  "name": "University of Moratuwa",
+  "alternateName": [
+    "Moratuwa University",
+    "மொறட்டுவைப் பல்கலைக்கழகம்",
+    "මොරටුව විශ්වවිද්‍යාලය"
+  ],
+  "url": "https://uom.lk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1234633/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1234633/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.443387.f",
+      "url": "https://identifiers.org/grid:grid.443387.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406442184",
+      "url": "https://isni.org/isni/0000000406442184"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3523254",
+      "url": "https://www.wikidata.org/wiki/Q3523254"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009689",
+      "url": "https://doi.org/10.13039/501100009689"
+    }
+  ]
+}

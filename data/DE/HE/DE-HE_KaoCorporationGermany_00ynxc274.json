@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ynxc274",
+  "name": "Kao Corporation (Germany)",
+  "alternateName": [
+    "Kao Kabushiki-gaisha"
+  ],
+  "url": "http://www.kao.com/group/ja/group/europe_02.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2938913/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2938913/"
+      }
+    }
+  ],
+  "foundingDate": "1887",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473184.d",
+      "url": "https://identifiers.org/grid:grid.473184.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404702210",
+      "url": "https://isni.org/isni/0000000404702210"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29123923",
+      "url": "https://www.wikidata.org/wiki/Q29123923"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/016t1kc57",
+      "name": "Kao Corporation (Japan)"
+    }
+  ]
+}

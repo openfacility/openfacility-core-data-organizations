@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03vaer060",
+  "name": "MRC University of Glasgow Centre for Virus Research",
+  "alternateName": [
+    "CVR"
+  ],
+  "url": "http://www.gla.ac.uk/researchinstitutes/iii/cvr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2648579/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2648579/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.301713.7",
+      "url": "https://identifiers.org/grid:grid.301713.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403933981",
+      "url": "https://isni.org/isni/0000000403933981"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30253625",
+      "url": "https://www.wikidata.org/wiki/Q30253625"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CVR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03x94j517",
+      "name": "Medical Research Council"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vtgdb53",
+      "name": "University of Glasgow"
+    }
+  ]
+}

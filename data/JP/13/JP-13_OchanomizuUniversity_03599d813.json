@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03599d813",
+  "name": "Ochanomizu University",
+  "alternateName": [
+    "Ochanomizu Joshi daigaku",
+    "お茶の水女子大学"
+  ],
+  "url": "https://www.ocha.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1875",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412314.1",
+      "url": "https://identifiers.org/grid:grid.412314.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012192178X",
+      "url": "https://isni.org/isni/000000012192178X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1152391",
+      "url": "https://www.wikidata.org/wiki/Q1152391"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034zc1b33",
+      "name": "Institute of Environmental Science for Human Life, Ochanomizu University"
+    }
+  ]
+}

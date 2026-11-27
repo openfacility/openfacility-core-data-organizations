@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/029nmgq20",
+  "name": "Dublin Institute of Technology",
+  "alternateName": [
+    "DIT",
+    "Institiúid Teicneolaíochta Bhaile Atha Cliath",
+    "Institiúid Teicneolaíochta Bhaile Átha Cliath"
+  ],
+  "url": "http://www.dit.ie/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2964574/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2964574/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.33695.3a",
+      "url": "https://identifiers.org/grid:grid.33695.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107203335",
+      "url": "https://isni.org/isni/0000000107203335"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3098071",
+      "url": "https://www.wikidata.org/wiki/Q3098071"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DIT"
+    }
+  ]
+}

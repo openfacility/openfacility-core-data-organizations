@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006x48140",
+  "name": "IRCCS San Raffaele Roma",
+  "alternateName": [
+    "IRCCS San Raffaele",
+    "IRCCS San Raffaele Pisana",
+    "Istituto di Ricovero e Cura a Carattere Scientifico San Raffaele",
+    "San Raffaele Roma"
+  ],
+  "url": "https://sanraffaele.it/strutture/irccs-san-raffaele/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169070/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3169070/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417848390",
+      "url": "https://isni.org/isni/0000000417848390"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tfzc498",
+      "name": "Istituti di Ricovero e Cura a Carattere Scientifico"
+    }
+  ]
+}

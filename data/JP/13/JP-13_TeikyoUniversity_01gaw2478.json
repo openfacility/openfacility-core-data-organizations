@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01gaw2478",
+  "name": "Teikyo University",
+  "alternateName": [
+    "Teikyō Daigaku",
+    "帝京大学"
+  ],
+  "url": "https://www.teikyo-u.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1931",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.264706.1",
+      "url": "https://identifiers.org/grid:grid.264706.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092399995",
+      "url": "https://isni.org/isni/0000000092399995"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1287141",
+      "url": "https://www.wikidata.org/wiki/Q1287141"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016243",
+      "url": "https://doi.org/10.13039/100016243"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02p6v5z38",
+      "name": "Teikyo University Hospital, Mizonokuchi"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01y27my20",
+      "name": "Teikyo University Junior College"
+    }
+  ]
+}

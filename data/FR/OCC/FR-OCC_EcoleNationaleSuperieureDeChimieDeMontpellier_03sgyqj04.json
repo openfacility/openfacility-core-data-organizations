@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03sgyqj04",
+  "name": "École Nationale Supérieure de Chimie de Montpellier",
+  "alternateName": [
+    "ENSCM"
+  ],
+  "url": "https://www.enscm.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992166/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992166/"
+      }
+    }
+  ],
+  "foundingDate": "1676",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418671.d",
+      "url": "https://identifiers.org/grid:grid.418671.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121753544",
+      "url": "https://isni.org/isni/0000000121753544"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q948420",
+      "url": "https://www.wikidata.org/wiki/Q948420"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ENSCM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051escj72",
+      "name": "Université de Montpellier"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028wq3277",
+      "name": "Institut Charles Gerhardt Montpellier"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04nmj9827",
+      "name": "Institut Européen des Membranes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05d1e6v30",
+      "name": "Institut des Biomolécules Max Mousseron"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fr7pd94",
+      "name": "Institut de Chimie Séparative de Marcoule"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02fpe6x37",
+      "name": "Plateforme d'Analyses et de Caractérisations Chimie Balard"
+    }
+  ]
+}

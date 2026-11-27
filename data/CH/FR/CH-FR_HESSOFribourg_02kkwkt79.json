@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02kkwkt79",
+  "name": "HES-SO Fribourg",
+  "alternateName": [
+    "Fachhochschule Westschweiz Freiburg",
+    "Haute École Spécialisée de Suisse Occidentale de Fribourg",
+    "University of Applied Sciences and Arts Western Switzerland Fribourg"
+  ],
+  "url": "https://www.hefr.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660718/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2660718/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.483302.e",
+      "url": "https://identifiers.org/grid:grid.483302.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404452688",
+      "url": "https://isni.org/isni/0000000404452688"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q33121300",
+      "url": "https://www.wikidata.org/wiki/Q33121300"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xkakk17",
+      "name": "HES-SO University of Applied Sciences and Arts Western Switzerland"
+    }
+  ]
+}

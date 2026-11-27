@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04cnscd67",
+  "name": "Université Moulay Ismail de Meknes",
+  "alternateName": [
+    "UMI"
+  ],
+  "url": "https://www.umi.ac.ma/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2542715/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2542715/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10412.36",
+      "url": "https://identifiers.org/grid:grid.10412.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012303077X",
+      "url": "https://isni.org/isni/000000012303077X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016044",
+      "url": "https://doi.org/10.13039/100016044"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMI"
+    }
+  ]
+}

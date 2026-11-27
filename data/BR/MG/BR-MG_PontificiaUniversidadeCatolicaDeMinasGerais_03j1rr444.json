@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03j1rr444",
+  "name": "Pontifícia Universidade Católica de Minas Gerais",
+  "alternateName": [
+    "PUC-MG",
+    "Pontifical Catholic University of Minas Gerais",
+    "Université Pontificale Catholique du Minas Gerais"
+  ],
+  "url": "http://www.pucminas.br/destaques/destaques.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3470127/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3470127/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412520.0",
+      "url": "https://identifiers.org/grid:grid.412520.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121556671",
+      "url": "https://isni.org/isni/0000000121556671"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q923610",
+      "url": "https://www.wikidata.org/wiki/Q923610"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015772",
+      "url": "https://doi.org/10.13039/100015772"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PUC-MG"
+    }
+  ]
+}

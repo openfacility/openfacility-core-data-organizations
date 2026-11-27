@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/000bbyx17",
+  "name": "Centre d'Investigation Clinique Plurithématique de Bordeaux",
+  "alternateName": [
+    "CIC",
+    "CIC-P",
+    "CIC1401",
+    "CIC de Bordeaux",
+    "Bordeaux Plurithematic Clinical Research Center"
+  ],
+  "url": "https://cic-p.u-bordeaux.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3031582/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3031582/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000483402899",
+      "url": "https://isni.org/isni/0000000483402899"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIC-P"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIC1401"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057qpr032",
+      "name": "Université de Bordeaux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02yw1f353",
+      "name": "Institut Bergonié"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hq89f96",
+      "name": "Centre Hospitalier Universitaire de Bordeaux"
+    }
+  ]
+}

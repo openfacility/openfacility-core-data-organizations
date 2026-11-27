@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02cz3nh82",
+  "name": "Saint-Hyacinthe Research and Development Centre",
+  "alternateName": [
+    "Food Research and Development Centre",
+    "Saint-Hyacinthe RDC",
+    "Centre de recherche et de développement de Saint-Hyacinthe"
+  ],
+  "url": "https://profils-profiles.science.gc.ca/en/research-centre/saint-hyacinthe-research-and-development-centre",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6138374/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6138374/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051dzs374",
+      "name": "Agriculture and Agri-Food Canada"
+    }
+  ]
+}

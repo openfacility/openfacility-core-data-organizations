@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05vf86811",
+  "name": "CABI Switzerland",
+  "alternateName": [
+    "CABI Swiss Centre",
+    "Centre for Agriculture and Biosciences International",
+    "Centre for Biosciences and Agriculture International Switzerland"
+  ],
+  "url": "https://www.cabi.org/what-we-do/cabi-centre/switzerland/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661035/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661035/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.433011.4",
+      "url": "https://identifiers.org/grid:grid.433011.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50497516",
+      "url": "https://www.wikidata.org/wiki/Q50497516"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02y5sbr94",
+      "name": "CAB International"
+    }
+  ]
+}

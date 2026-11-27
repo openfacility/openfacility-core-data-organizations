@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/034sqmv32",
+  "name": "Agrophysical Research Institute",
+  "alternateName": [
+    "AFI",
+    "Agrofizicheskiy Nauchno-ISsledovatelskiy Institut Rosselkhozakademii",
+    "Агрофизический научно-исследовательский институт"
+  ],
+  "url": "http://www.agrophys.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "1932",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.483191.6",
+      "url": "https://identifiers.org/grid:grid.483191.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449117648",
+      "url": "https://isni.org/isni/0000000449117648"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q24897059",
+      "url": "https://www.wikidata.org/wiki/Q24897059"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AFI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05wtp9w08",
+      "name": "Department of Agricultural Sciences"
+    }
+  ]
+}

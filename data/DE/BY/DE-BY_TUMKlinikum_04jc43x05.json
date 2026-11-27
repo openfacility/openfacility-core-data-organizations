@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04jc43x05",
+  "name": "TUM Klinikum",
+  "alternateName": [
+    "Klinikum rechts der Isar",
+    "TUM Klinikum Rechts der Isar",
+    "Klinikum der Technischen Universität München (TUM Klinikum)"
+  ],
+  "url": "https://www.mri.tum.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "foundingDate": "1834",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15474.33",
+      "url": "https://identifiers.org/grid:grid.15474.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404772438",
+      "url": "https://isni.org/isni/0000000404772438"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q883813",
+      "url": "https://www.wikidata.org/wiki/Q883813"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kkvpp62",
+      "name": "Technical University of Munich"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04hbwba26",
+      "name": "Deutsches Herzzentrum München"
+    }
+  ]
+}

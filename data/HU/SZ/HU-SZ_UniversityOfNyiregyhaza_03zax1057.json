@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03zax1057",
+  "name": "University of Nyíregyháza",
+  "alternateName": [
+    "NYE",
+    "NYF",
+    "Nyíregyházi Főiskola",
+    "Nyíregyházi Egyetem"
+  ],
+  "url": "https://www.nye.hu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/716935/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/716935/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426029.b",
+      "url": "https://identifiers.org/grid:grid.426029.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106592295",
+      "url": "https://isni.org/isni/0000000106592295"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1219886",
+      "url": "https://www.wikidata.org/wiki/Q1219886"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NYE"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NYF"
+    }
+  ]
+}

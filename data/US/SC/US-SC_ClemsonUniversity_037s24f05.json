@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/037s24f05",
+  "name": "Clemson University",
+  "alternateName": [
+    "Clemson Agricultural College of South Carolina",
+    "Université de clemson"
+  ],
+  "url": "https://www.clemson.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4574989/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4574989/"
+      }
+    }
+  ],
+  "foundingDate": "1889",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.26090.3d",
+      "url": "https://identifiers.org/grid:grid.26090.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106650280",
+      "url": "https://isni.org/isni/0000000106650280"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q631066",
+      "url": "https://www.wikidata.org/wiki/Q631066"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006498",
+      "url": "https://doi.org/10.13039/100006498"
+    }
+  ]
+}

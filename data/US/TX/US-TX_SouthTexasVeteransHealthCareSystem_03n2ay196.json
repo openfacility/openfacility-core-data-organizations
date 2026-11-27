@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03n2ay196",
+  "name": "South Texas Veterans Health Care System",
+  "alternateName": [
+    "STVHCS"
+  ],
+  "url": "http://www.southtexas.va.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4726206/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4726206/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.280682.6",
+      "url": "https://identifiers.org/grid:grid.280682.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404205695",
+      "url": "https://isni.org/isni/0000000404205695"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30253374",
+      "url": "https://www.wikidata.org/wiki/Q30253374"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "STVHCS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0527v1v90",
+      "name": "VA Heart of Texas Health Care Network"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035xhk118",
+      "name": "Audie L. Murphy Memorial VA Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03c46dy37",
+      "name": "Kerrville VA Medical Center"
+    }
+  ]
+}

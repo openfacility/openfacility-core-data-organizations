@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/020vtf184",
+  "name": "Songshan Lake Materials Laboratory",
+  "alternateName": [
+    "SLAB",
+    "松山湖材料实验室"
+  ],
+  "url": "https://www.sslab.org.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1812545/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1812545/"
+      }
+    }
+  ],
+  "foundingDate": "2017",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511002.7",
+      "url": "https://identifiers.org/grid:grid.511002.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100022814",
+      "url": "https://doi.org/10.13039/100022814"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SLAB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v8tnc06",
+      "name": "Institute of High Energy Physics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05cvf7v30",
+      "name": "Institute of Physics"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01276vm23",
+      "name": "South Bay Interdisciplinary Science Center"
+    }
+  ]
+}

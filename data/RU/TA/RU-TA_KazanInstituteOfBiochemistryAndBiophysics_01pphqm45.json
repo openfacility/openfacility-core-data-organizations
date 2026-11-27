@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01pphqm45",
+  "name": "Kazan Institute of Biochemistry and Biophysics",
+  "alternateName": [
+    "Federal State Institution of Science Kazan Institute of Biochemistry and Biophysics, Kazan Scientific Center of the Russian Academy of Sciences ( KSC RAS )",
+    "Kazan Institute of Biology",
+    "Федеральное государственное бюджетное учреждение науки Казанский институт биохимии и биофизики Казанского научного центра Российской академии наук"
+  ],
+  "url": "http://www.kibb.knc.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/551487/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/551487/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419733.b",
+      "url": "https://identifiers.org/grid:grid.419733.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404873538",
+      "url": "https://isni.org/isni/0000000404873538"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038rjvd86",
+      "name": "Department of Biological Sciences"
+    }
+  ]
+}

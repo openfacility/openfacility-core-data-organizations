@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03sbzv212",
+  "name": "Institute for Scientific and Technological Research",
+  "alternateName": [
+    "IPICYT",
+    "Instituto Potosino de Investigación Científica y Tecnológica"
+  ],
+  "url": "https://www.ipicyt.edu.mx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3985606/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3985606/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419262.a",
+      "url": "https://identifiers.org/grid:grid.419262.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417840583",
+      "url": "https://isni.org/isni/0000000417840583"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q581296",
+      "url": "https://www.wikidata.org/wiki/Q581296"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100020702",
+      "url": "https://doi.org/10.13039/501100020702"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPICYT"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01trzbr20",
+  "name": "Mark Wainwright Analytical Centre",
+  "alternateName": [
+    "MWAC"
+  ],
+  "url": "https://www.unsw.edu.au/research/facilities-and-infrastructure/mwac",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2147714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2147714/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q101006455",
+      "url": "https://www.wikidata.org/wiki/Q101006455"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MWAC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03r8z3t63",
+      "name": "UNSW Sydney"
+    }
+  ]
+}

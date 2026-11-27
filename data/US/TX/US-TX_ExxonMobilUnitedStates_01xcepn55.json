@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01xcepn55",
+  "name": "ExxonMobil (United States)",
+  "url": "https://corporate.exxonmobil.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4700168/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4733624/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4733624/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421234.2",
+      "url": "https://identifiers.org/grid:grid.421234.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000411121641",
+      "url": "https://isni.org/isni/0000000411121641"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q156238",
+      "url": "https://www.wikidata.org/wiki/Q156238"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100004371",
+      "url": "https://doi.org/10.13039/100004371"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gpy1v41",
+      "name": "ExxonMobil (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04jppe152",
+      "name": "ExxonMobil (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017qypp02",
+      "name": "ExxonMobil (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01grxsm65",
+      "name": "ExxonMobil (Norway)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pfnk039",
+      "name": "ExxonMobil (Qatar)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023g45t05",
+      "name": "ExxonMobil (United Kingdom)"
+    }
+  ]
+}

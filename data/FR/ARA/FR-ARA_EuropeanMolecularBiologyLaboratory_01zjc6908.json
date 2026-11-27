@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01zjc6908",
+  "name": "European Molecular Biology Laboratory",
+  "alternateName": [
+    "EMBL",
+    "EMBL France",
+    "EMBL Grenoble",
+    "Laboratoire Européen de Biologie Moléculaire"
+  ],
+  "url": "https://www.embl.org/sites/grenoble/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3014728/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3014728/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418923.5",
+      "url": "https://identifiers.org/grid:grid.418923.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040638528X",
+      "url": "https://isni.org/isni/000000040638528X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q33534126",
+      "url": "https://www.wikidata.org/wiki/Q33534126"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EMBL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03mstc592",
+      "name": "European Molecular Biology Laboratory"
+    }
+  ]
+}

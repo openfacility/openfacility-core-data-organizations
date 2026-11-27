@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04cvd2327",
+  "name": "Associação Científica Proteomass",
+  "alternateName": [
+    "Proteomass Scientific Society"
+  ],
+  "url": "https://www.bioscopegroup.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2271961/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2271961/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000477732672",
+      "url": "https://isni.org/isni/0000000477732672"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q108266121",
+      "url": "https://www.wikidata.org/wiki/Q108266121"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012268",
+      "url": "https://doi.org/10.13039/501100012268"
+    }
+  ]
+}

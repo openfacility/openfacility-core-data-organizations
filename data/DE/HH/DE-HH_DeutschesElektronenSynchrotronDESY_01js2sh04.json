@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01js2sh04",
+  "name": "Deutsches Elektronen-Synchrotron DESY",
+  "alternateName": [
+    "DESY"
+  ],
+  "url": "https://desy.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2911298/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2911298/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7683.a",
+      "url": "https://identifiers.org/grid:grid.7683.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404920453",
+      "url": "https://isni.org/isni/0000000404920453"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q311801",
+      "url": "https://www.wikidata.org/wiki/Q311801"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001647",
+      "url": "https://doi.org/10.13039/501100001647"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0281dp749",
+      "name": "Helmholtz Association of German Research Centres"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fme8709",
+      "name": "Center for Free-Electron Laser Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02zmk8084",
+      "name": "John von Neumann Institute for Computing"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04fhwda97",
+      "name": "Centre for Structural Systems Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01wp2jz98",
+      "name": "European X-Ray Free-Electron Laser"
+    }
+  ]
+}

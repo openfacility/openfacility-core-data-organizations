@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04s1pd637",
+  "name": "Element Six (South Africa)",
+  "url": "http://www.e6.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/952865/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/952865/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473073.4",
+      "url": "https://identifiers.org/grid:grid.473073.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405176857",
+      "url": "https://isni.org/isni/0000000405176857"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29123486",
+      "url": "https://www.wikidata.org/wiki/Q29123486"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02dw7ch21",
+      "name": "Element Six (United Kingdom)"
+    }
+  ]
+}

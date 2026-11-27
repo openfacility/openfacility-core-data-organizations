@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/019w82839",
+  "name": "Service Cellules Souches et Radiation",
+  "alternateName": [
+    "SCSR",
+    "UMR SCSR",
+    "UMR Stabilité Génétique, Cellules Souches et Radiations",
+    "Unité Mixte de Recherche « Stabilité Génétique, Cellules Souches et Radiations"
+  ],
+  "url": "https://jacob.cea.fr/drf/ifrancoisjacob/Pages/Departements/IRCM/UMR-SGCSR.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3017924/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3017924/"
+      }
+    }
+  ],
+  "foundingDate": "2020",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SCSR"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMR SCSR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04ef91678",
+      "name": "Institut de Radiobiologie Cellulaire et Moléculaire"
+    }
+  ]
+}

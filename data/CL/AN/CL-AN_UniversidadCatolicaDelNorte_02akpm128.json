@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02akpm128",
+  "name": "Universidad Católica del Norte",
+  "alternateName": [
+    "UCN",
+    "Catholic University of the North"
+  ],
+  "url": "http://www.ucn.cl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3899539/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3899539/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8049.5",
+      "url": "https://identifiers.org/grid:grid.8049.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012291598X",
+      "url": "https://isni.org/isni/000000012291598X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3244385",
+      "url": "https://www.wikidata.org/wiki/Q3244385"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019344",
+      "url": "https://doi.org/10.13039/100019344"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCN"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03n6z5186",
+      "name": "CEDUC UCN"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02q7f3j18",
+  "name": "Microbe, Intestine, Inflammation and Host Susceptibility",
+  "alternateName": [
+    "M2iSH"
+  ],
+  "url": "https://m2ish.uca.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3024635/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3024635/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503381.c",
+      "url": "https://identifiers.org/grid:grid.503381.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51779868",
+      "url": "https://www.wikidata.org/wiki/Q51779868"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rzyjb72",
+      "name": "Centre de Recherche en Nutrition Humaine d'Auvergne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0530j9m17",
+      "name": "Délégation Régionale Auvergne-Rhône-Alpes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01a8ajp46",
+      "name": "Université Clermont Auvergne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    }
+  ]
+}

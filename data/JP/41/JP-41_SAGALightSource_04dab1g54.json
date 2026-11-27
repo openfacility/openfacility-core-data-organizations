@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04dab1g54",
+  "name": "SAGA Light Source",
+  "alternateName": [
+    "SAGA-LS",
+    "Kyushu Synchrotron Light Research Center",
+    "SAGA Kyushu Synchrotron Light Research Center",
+    "Saga Kenritsu Kyushu Shinkurotoronko Kenkyu Senta",
+    "サガ ケンリツ キュウシュウ シンクロトロンコウ ケンキュウ センター",
+    "九州シンクロトロン光研究センター",
+    "佐賀県立九州シンクロトロン光研究センター",
+    "公益財団法人佐賀県産業振興機構 九州シンクロトロン光研究センター"
+  ],
+  "url": "https://www.saga-ls.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1849904/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1849904/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511363.3",
+      "url": "https://identifiers.org/grid:grid.511363.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417602622",
+      "url": "https://isni.org/isni/0000000417602622"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q39023006",
+      "url": "https://www.wikidata.org/wiki/Q39023006"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SAGA-LS"
+    }
+  ]
+}

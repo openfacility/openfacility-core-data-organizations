@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00cs28a13",
+  "name": "KISTI National Supercomputing Center",
+  "alternateName": [
+    "KSC",
+    "KISTI Supercomputing Center",
+    "Korea Institute of Science and Technology Information National Supercomputing Center",
+    "Korea Institute of Science and Technology Information Supercomputing Center",
+    "국가슈퍼컴퓨팅센터는"
+  ],
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835235/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835235/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021520",
+      "url": "https://doi.org/10.13039/501100021520"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KSC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01k4yrm29",
+      "name": "Korea Institute of Science & Technology Information"
+    }
+  ]
+}

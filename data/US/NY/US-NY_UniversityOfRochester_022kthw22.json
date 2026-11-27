@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022kthw22",
+  "name": "University of Rochester",
+  "alternateName": [
+    "URochester",
+    "Universidad de Rochester",
+    "Université de Rochester"
+  ],
+  "url": "https://www.rochester.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5134086/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5134086/"
+      }
+    }
+  ],
+  "foundingDate": "1850",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.16416.34",
+      "url": "https://identifiers.org/grid:grid.16416.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369174",
+      "url": "https://isni.org/isni/0000000419369174"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q149990",
+      "url": "https://www.wikidata.org/wiki/Q149990"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008091",
+      "url": "https://doi.org/10.13039/100008091"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00trqv719",
+      "name": "University of Rochester Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006rjbv46",
+      "name": "Laboratory for Laser Energetics"
+    }
+  ]
+}

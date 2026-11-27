@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02k8cbn47",
+  "name": "GSI Helmholtz Centre for Heavy Ion Research",
+  "alternateName": [
+    "GSI",
+    "GSI Helmholtzzentrum für Schwerionenforschung"
+  ],
+  "url": "https://www.gsi.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2938913/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2938913/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.159791.2",
+      "url": "https://identifiers.org/grid:grid.159791.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091274365",
+      "url": "https://isni.org/isni/0000000091274365"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q703993",
+      "url": "https://www.wikidata.org/wiki/Q703993"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010958",
+      "url": "https://doi.org/10.13039/501100010958"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GSI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0281dp749",
+      "name": "Helmholtz Association of German Research Centres"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01syejz95",
+      "name": "Helmholtz Graduate School for Hadron and Ion Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rzw6h69",
+      "name": "Helmholtz Institute Jena"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/024thra40",
+      "name": "Helmholtz Institute Mainz"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04a31e344",
+      "name": "Helmholtz International Center for FAIR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02zmk8084",
+      "name": "John von Neumann Institute for Computing"
+    }
+  ]
+}

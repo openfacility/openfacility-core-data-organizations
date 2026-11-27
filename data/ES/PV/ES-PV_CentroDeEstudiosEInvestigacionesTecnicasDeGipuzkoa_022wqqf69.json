@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022wqqf69",
+  "name": "Centro de Estudios e Investigaciones Técnicas de Gipuzkoa",
+  "alternateName": [
+    "CEIT",
+    "CEIT-Basque Research and Technology Alliance",
+    "Centre for Technical Research and Studies"
+  ],
+  "url": "http://ceit.es/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3110044/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3110044/"
+      }
+    }
+  ],
+  "foundingDate": "1982",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.13822.3a",
+      "url": "https://identifiers.org/grid:grid.13822.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106601972",
+      "url": "https://isni.org/isni/0000000106601972"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5062911",
+      "url": "https://www.wikidata.org/wiki/Q5062911"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CEIT"
+    }
+  ]
+}

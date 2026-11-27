@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00m7w8s72",
+  "name": "Wellcome Centre for Molecular Parasitology",
+  "alternateName": [
+    "WCMP"
+  ],
+  "url": "http://www.gla.ac.uk/researchinstitutes/iii/wtcmp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2648579/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2648579/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449999.0",
+      "url": "https://identifiers.org/grid:grid.449999.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WCMP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vtgdb53",
+      "name": "University of Glasgow"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029chgv08",
+      "name": "Wellcome Trust"
+    }
+  ]
+}

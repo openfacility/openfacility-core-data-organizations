@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022hvg611",
+  "name": "RIKEN Center for Interdisciplinary Theoretical and Mathematical Sciences",
+  "alternateName": [
+    "iTHEMS",
+    "RIKEN Interdisciplinary Theoretical and Mathematical Sciences",
+    "RIKEN Interdisciplinary Theoretical and Mathematical Sciences Program",
+    "理化学研究所 数理創造研究センター"
+  ],
+  "url": "https://ithems.riken.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1907300/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1907300/"
+      }
+    }
+  ],
+  "foundingDate": "2025",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q54958558",
+      "url": "https://www.wikidata.org/wiki/Q54958558"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "iTHEMS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01sjwvz98",
+      "name": "RIKEN"
+    }
+  ]
+}

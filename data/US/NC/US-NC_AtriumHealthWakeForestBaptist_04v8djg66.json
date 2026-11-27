@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04v8djg66",
+  "name": "Atrium Health Wake Forest Baptist",
+  "alternateName": [
+    "Bowman Gray School of Medicine",
+    "North Carolina Baptist Hospital",
+    "Wake Forest Baptist Medical Center",
+    "Wake Forest University Baptist Medical Center"
+  ],
+  "url": "https://www.wakehealth.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4499612/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4499612/"
+      }
+    }
+  ],
+  "foundingDate": "1902",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412860.9",
+      "url": "https://identifiers.org/grid:grid.412860.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404591231",
+      "url": "https://isni.org/isni/0000000404591231"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7960909",
+      "url": "https://www.wikidata.org/wiki/Q7960909"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008479",
+      "url": "https://doi.org/10.13039/100008479"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0207ad724",
+      "name": "Wake Forest University"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05j2xx287",
+      "name": "Brenner Children's Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0512csj88",
+      "name": "Wake Forest Baptist Comprehensive Cancer Center"
+    }
+  ]
+}

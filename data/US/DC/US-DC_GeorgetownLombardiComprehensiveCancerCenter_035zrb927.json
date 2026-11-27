@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035zrb927",
+  "name": "Georgetown Lombardi Comprehensive Cancer Center",
+  "alternateName": [
+    "Comprehensive Cancer Center at Georgetown University",
+    "Georgetown University Cancer Center",
+    "Georgetown University Lombardi Comprehensive Cancer Center",
+    "Lombardi Cancer Center",
+    "Lombardi Comprehensive Cancer Center Georgetown"
+  ],
+  "url": "https://lombardi.georgetown.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406063221",
+      "url": "https://isni.org/isni/0000000406063221"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q42377081",
+      "url": "https://www.wikidata.org/wiki/Q42377081"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019862",
+      "url": "https://doi.org/10.13039/100019862"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vzafd60",
+      "name": "Georgetown University"
+    }
+  ]
+}

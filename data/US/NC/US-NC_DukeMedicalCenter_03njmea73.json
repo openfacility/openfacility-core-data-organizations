@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03njmea73",
+  "name": "Duke Medical Center",
+  "alternateName": [
+    "Duke University Medical Center"
+  ],
+  "url": "https://www.dukehealth.org/locations/duke-university-medical-center",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4464368/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4464368/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414179.e",
+      "url": "https://identifiers.org/grid:grid.414179.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122320951",
+      "url": "https://isni.org/isni/0000000122320951"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wfqwh68",
+      "name": "Duke University Health System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bct7p84",
+      "name": "Duke University Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vt65461",
+      "name": "Duke Cancer Institute"
+    }
+  ]
+}

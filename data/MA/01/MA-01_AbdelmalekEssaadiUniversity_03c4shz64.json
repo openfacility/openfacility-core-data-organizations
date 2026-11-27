@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03c4shz64",
+  "name": "Abdelmalek Essaâdi University",
+  "alternateName": [
+    "Université Abdelmalek Essaâdi",
+    "جامعة عبد المالك السعدي"
+  ],
+  "url": "https://www.uae.ac.ma/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2528910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2528910/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.251700.1",
+      "url": "https://identifiers.org/grid:grid.251700.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106757133",
+      "url": "https://isni.org/isni/0000000106757133"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551367",
+      "url": "https://www.wikidata.org/wiki/Q3551367"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016565",
+      "url": "https://doi.org/10.13039/100016565"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03yj8bt58",
+      "name": "École Nationale de Commerce et de Gestion de Tanger"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04d4sd432",
+  "name": "University of Sfax",
+  "alternateName": [
+    "Université de Sfax",
+    "جامعة صفاقس"
+  ],
+  "url": "https://univ-sfax.tn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2467454/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2467454/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412124.0",
+      "url": "https://identifiers.org/grid:grid.412124.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123235644",
+      "url": "https://isni.org/isni/0000000123235644"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q540341",
+      "url": "https://www.wikidata.org/wiki/Q540341"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016206",
+      "url": "https://doi.org/10.13039/501100016206"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00n6tay20",
+      "name": "École nationale d'Ingénieurs de Sfax"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0053fb273",
+      "name": "Faculty of Medicine of Sfax"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049d1x723",
+      "name": "Faculté des Lettres et des Sciences Humaines de Sfax"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03jd7xe26",
+      "name": "Faculty of Economics and Management of Sfax"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01thp0k37",
+      "name": "Faculty of Sciences of Sfax"
+    }
+  ]
+}

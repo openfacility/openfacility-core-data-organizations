@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/053nrfb18",
+  "name": "Southern Scientific Center",
+  "alternateName": [
+    "SSC",
+    "Южный научный центр"
+  ],
+  "url": "https://www.ssc-ras.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/501175/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/501175/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465325.3",
+      "url": "https://identifiers.org/grid:grid.465325.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000100422674",
+      "url": "https://isni.org/isni/0000000100422674"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4534163",
+      "url": "https://www.wikidata.org/wiki/Q4534163"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SSC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rbd6k73",
+      "name": "Regional Research Centres"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05qrfxd25",
+      "name": "Russian Academy of Sciences"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05dm3m993",
+  "name": "Protéomique, Réponse Inflammatoire et Spectrométrie de Masse",
+  "alternateName": [
+    "PRISM",
+    "Laboratoire PRISM",
+    "U1192"
+  ],
+  "url": "https://www.laboratoire-prism.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6543862/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6543862/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464195.b",
+      "url": "https://identifiers.org/grid:grid.464195.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PRISM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ppyfa04",
+      "name": "Centre Hospitalier Universitaire de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jmxvy70",
+      "name": "Délégation Régionale Nord Ouest"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vhgtv41",
+      "name": "UniCancer Group"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kzqn938",
+      "name": "Université de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xfq7a50",
+      "name": "Centre Oscar Lambret"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/020azc393",
+  "name": "Laboratoire Lorrain de Chimie Moléculaire",
+  "alternateName": [
+    "L2CM",
+    "UMR 7053",
+    "UMR7053"
+  ],
+  "url": "https://www.l2cm.univ-lorraine.fr/l2cm/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2970797/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2970797/"
+      }
+    }
+  ],
+  "foundingDate": "2018",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q111415006",
+      "url": "https://www.wikidata.org/wiki/Q111415006"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "L2CM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vfs2w97",
+      "name": "Université de Lorraine"
+    }
+  ]
+}

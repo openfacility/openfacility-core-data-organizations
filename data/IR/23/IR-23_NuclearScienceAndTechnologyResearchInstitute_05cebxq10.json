@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05cebxq10",
+  "name": "Nuclear Science and Technology Research Institute",
+  "alternateName": [
+    "NSTRI",
+    "Nuclear Science and Technology Research Institute of Iran"
+  ],
+  "url": "https://aeoi.org.ir/en/portal/home/?47916/%D8%B5%D9%81%D8%AD%D9%87-nuclear-science-and-technology-research",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/112931/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/112931/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474339111",
+      "url": "https://isni.org/isni/0000000474339111"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q112085401",
+      "url": "https://www.wikidata.org/wiki/Q112085401"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010606",
+      "url": "https://doi.org/10.13039/501100010606"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NSTRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04feqxb79",
+      "name": "Atomic Energy Organization of Iran"
+    }
+  ]
+}

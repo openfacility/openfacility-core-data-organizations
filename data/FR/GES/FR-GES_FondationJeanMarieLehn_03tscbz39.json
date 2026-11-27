@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03tscbz39",
+  "name": "Fondation Jean-Marie Lehn",
+  "alternateName": [
+    "ICRFC",
+    "Centre international de recherche aux frontières de la chimie",
+    "International Center for Frontier Research in Chemistry",
+    "Jean-Marie Lehn Foundation",
+    "Strasbourg Center for Frontier Research in Chemistry",
+    "Le Centre International de Recherche aux Frontières de la Chimie"
+  ],
+  "url": "https://fondation-lehn.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2973783/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2973783/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423766.2",
+      "url": "https://identifiers.org/grid:grid.423766.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30284524",
+      "url": "https://www.wikidata.org/wiki/Q30284524"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009120",
+      "url": "https://doi.org/10.13039/100009120"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICRFC"
+    }
+  ]
+}

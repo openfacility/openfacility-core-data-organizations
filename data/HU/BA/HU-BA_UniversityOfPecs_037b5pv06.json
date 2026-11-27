@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/037b5pv06",
+  "name": "University of Pecs",
+  "alternateName": [
+    "PTE",
+    "Pécsi Tudományegyetem"
+  ],
+  "url": "https://pte.hu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3046526/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3046526/"
+      }
+    }
+  ],
+  "foundingDate": "1912",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9679.1",
+      "url": "https://identifiers.org/grid:grid.9679.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106639479",
+      "url": "https://isni.org/isni/0000000106639479"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1187444",
+      "url": "https://www.wikidata.org/wiki/Q1187444"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009594",
+      "url": "https://doi.org/10.13039/501100009594"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PTE"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03n8qgc13",
+      "name": "Bács-Kiskun Megyei Csillagvizsgáló Intézet"
+    }
+  ]
+}

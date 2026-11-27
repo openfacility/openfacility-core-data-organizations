@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/017b91861",
+  "name": "Fondazione Golgi Cenci",
+  "url": "https://www.golgicenci.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3183573/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3183573/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428690.1",
+      "url": "https://identifiers.org/grid:grid.428690.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474738040",
+      "url": "https://isni.org/isni/0000000474738040"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30287320",
+      "url": "https://www.wikidata.org/wiki/Q30287320"
+    }
+  ]
+}

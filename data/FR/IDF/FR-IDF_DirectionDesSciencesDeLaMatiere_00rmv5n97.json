@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00rmv5n97",
+  "name": "Direction des Sciences de la Matière",
+  "alternateName": [
+    "DSM"
+  ],
+  "url": "http://www-dsm.cea.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3016078/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3016078/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457276.5",
+      "url": "https://identifiers.org/grid:grid.457276.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DSM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02w3v0826",
+      "name": "Institut Nanosciences et Cryogénie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hffat62",
+      "name": "Institut de Recherche sur la Fusion par confinement Magnétique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05k705z76",
+      "name": "Institut de Recherche sur les Lois Fondamentales de l'Univers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cch2r34",
+      "name": "Institut Rayonnement-Matière de Saclay"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058rvd314",
+      "name": "Institut de Physique Théorique"
+    }
+  ]
+}

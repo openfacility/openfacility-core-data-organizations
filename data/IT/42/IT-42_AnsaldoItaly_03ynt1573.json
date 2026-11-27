@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ynt1573",
+  "name": "Ansaldo (Italy)",
+  "url": "https://www.ansaldoenergia.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176219/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3176219/"
+      }
+    }
+  ],
+  "foundingDate": "1853",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12513.34",
+      "url": "https://identifiers.org/grid:grid.12513.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417779444",
+      "url": "https://isni.org/isni/0000000417779444"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2852429",
+      "url": "https://www.wikidata.org/wiki/Q2852429"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003325",
+      "url": "https://doi.org/10.13039/501100003325"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/002kje223",
+  "name": "iThemba Laboratory",
+  "alternateName": [
+    "NAC",
+    "National Accelerator Centre"
+  ],
+  "url": "http://tlabs.ac.za/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3361025/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3361025/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462638.d",
+      "url": "https://identifiers.org/grid:grid.462638.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010696719X",
+      "url": "https://isni.org/isni/000000010696719X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q25613931",
+      "url": "https://www.wikidata.org/wiki/Q25613931"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NAC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05s0g1g46",
+      "name": "National Research Foundation"
+    }
+  ]
+}

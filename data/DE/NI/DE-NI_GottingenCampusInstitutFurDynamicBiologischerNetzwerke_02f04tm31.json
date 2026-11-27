@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02f04tm31",
+  "name": "Göttingen Campus Institut für Dynamic biologischer Netzwerke",
+  "alternateName": [
+    "CIDBN",
+    "Göttingen Campus Institute for Dynamics of Biological Networks"
+  ],
+  "url": "https://www.uni-goettingen.de/cidbn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2918632/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2918632/"
+      }
+    }
+  ],
+  "foundingDate": "2021",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIDBN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01y9bpm73",
+      "name": "University of Göttingen"
+    }
+  ]
+}

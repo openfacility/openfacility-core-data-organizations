@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035dsb084",
+  "name": "HUN-REN Wigner Research Centre for Physics",
+  "alternateName": [
+    "MTA Wigner RC",
+    "HUN-REN Wigner FK",
+    "HUN-REN Wigner RCP",
+    "MTA Wigner FK",
+    "MTA Wigner Fizikai Kutatóközpont",
+    "Wigner Fizikai Kutatóközpont",
+    "Wigner RCP",
+    "Wigner Research Centre for Physics",
+    "HUN-REN Wigner Fizikai Kutatóközpont"
+  ],
+  "url": "https://wigner.hu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3054643/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3054643/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419766.b",
+      "url": "https://identifiers.org/grid:grid.419766.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417598344",
+      "url": "https://isni.org/isni/0000000417598344"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1161072",
+      "url": "https://www.wikidata.org/wiki/Q1161072"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014549",
+      "url": "https://doi.org/10.13039/501100014549"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MTA Wigner RC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04w6pnc49",
+      "name": "Hungarian Research Network"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/008mx9f83",
+      "name": "Institute for Particle and Nuclear Physics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01pdam362",
+      "name": "Institute for Solid State Physics and Optics"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/005qv5373",
+  "name": "Wakayama Medical University",
+  "alternateName": [
+    "Wakayama kenritsu ika daigaku",
+    "和歌山県立医科大学"
+  ],
+  "url": "https://www.wakayama-med.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1926004/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1926004/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412857.d",
+      "url": "https://identifiers.org/grid:grid.412857.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417631087",
+      "url": "https://isni.org/isni/0000000417631087"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4707175",
+      "url": "https://www.wikidata.org/wiki/Q4707175"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004420",
+      "url": "https://doi.org/10.13039/501100004420"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02dcewr55",
+      "name": "Wakayama Medical University Mirai Medical Promotion Center"
+    }
+  ]
+}

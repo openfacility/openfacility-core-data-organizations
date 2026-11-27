@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01226dv09",
+  "name": "University Hospital Regensburg",
+  "alternateName": [
+    "UKR",
+    "Universitätsklinikum Regensburg"
+  ],
+  "url": "http://www.uniklinikum-regensburg.de/e/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2849483/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2849483/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411941.8",
+      "url": "https://identifiers.org/grid:grid.411941.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091947179",
+      "url": "https://isni.org/isni/0000000091947179"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005296",
+      "url": "https://doi.org/10.13039/501100005296"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UKR"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05w0gx844",
+      "name": "Kinderklinik Regensburg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02zmrd443",
+      "name": "Klinik und Poliklinik für Augenheilkunde Universitätsklinikum Regensburg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01pndgw26",
+      "name": "Klinik und Poliklinik für Hals-Nasen-Ohren-Heilkunde"
+    }
+  ]
+}

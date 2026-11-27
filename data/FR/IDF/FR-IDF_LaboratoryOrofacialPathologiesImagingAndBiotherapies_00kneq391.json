@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00kneq391",
+  "name": "Laboratory Orofacial Pathologies, Imaging and Biotherapies",
+  "alternateName": [
+    "EA 2496",
+    "EA2496",
+    "Pathologie, Imagerie et Biothérapies orofaciales"
+  ],
+  "url": "http://recherche.parisdescartes.fr/ea2496_eng",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992017/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992017/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503377.5",
+      "url": "https://identifiers.org/grid:grid.503377.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51784387",
+      "url": "https://www.wikidata.org/wiki/Q51784387"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05f82e368",
+      "name": "Université Paris Cité"
+    }
+  ]
+}

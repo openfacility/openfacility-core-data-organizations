@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05j3snm48",
+  "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Trieste",
+  "alternateName": [
+    "INFN-TS",
+    "INFN Division in Trieste",
+    "INFN Sezione di Trieste",
+    "INFN Trieste",
+    "National Institute for Nuclear Physics, Division in Trieste"
+  ],
+  "url": "https://www.ts.infn.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165185/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3165185/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470223.0",
+      "url": "https://identifiers.org/grid:grid.470223.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417607175",
+      "url": "https://isni.org/isni/0000000417607175"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30265303",
+      "url": "https://www.wikidata.org/wiki/Q30265303"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INFN-TS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005ta0471",
+      "name": "Istituto Nazionale di Fisica Nucleare"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04m8t3f14",
+      "name": "Istituto Nazionale di Fisica Nucleare, Gruppo Collegato di Udine"
+    }
+  ]
+}

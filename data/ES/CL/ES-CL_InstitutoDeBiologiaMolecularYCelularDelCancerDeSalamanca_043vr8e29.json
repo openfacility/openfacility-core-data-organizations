@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043vr8e29",
+  "name": "Instituto de Biología Molecular y Celular del Cáncer de Salamanca",
+  "alternateName": [
+    "IBMCC",
+    "Institute of Cancer Molecular and Cellular Biology of Salamanca"
+  ],
+  "url": "https://www.cicancer.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3111108/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3111108/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBMCC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02f40zc51",
+      "name": "Universidad de Salamanca"
+    }
+  ]
+}

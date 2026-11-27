@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/004vy8c88",
+  "name": "Wenzhou Institute, University of Chinese Academy of Sciences",
+  "alternateName": [
+    "WIBE",
+    "Wenzhou Institute, UCAS",
+    "中国科学院温州生物材料与工程研究所",
+    "Wenzhou Institute of Biomaterials and Engineering",
+    "国科温州研究院"
+  ],
+  "url": "https://wiucas.ac.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1791388/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1791388/"
+      }
+    }
+  ],
+  "foundingDate": "2019",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013910",
+      "url": "https://doi.org/10.13039/501100013910"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WIBE"
+    }
+  ]
+}

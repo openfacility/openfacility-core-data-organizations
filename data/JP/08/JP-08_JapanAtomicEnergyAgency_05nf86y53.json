@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05nf86y53",
+  "name": "Japan Atomic Energy Agency",
+  "alternateName": [
+    "JAEA",
+    "日本原子力研究開発機構"
+  ],
+  "url": "https://www.jaea.go.jp/english/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110767/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2110767/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.20256.33",
+      "url": "https://identifiers.org/grid:grid.20256.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000103721485",
+      "url": "https://isni.org/isni/0000000103721485"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1300624",
+      "url": "https://www.wikidata.org/wiki/Q1300624"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005118",
+      "url": "https://doi.org/10.13039/501100005118"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JAEA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05xrbcc66",
+      "name": "Advanced Science Research Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vck8g64",
+      "name": "Japan Proton Accelerator Research Complex"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00e50mf91",
+      "name": "International Network of Nuclear Reaction Data Centres"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02594w565",
+      "name": "Collaborative Laboratories for Advanced Decommissioning Science"
+    }
+  ]
+}

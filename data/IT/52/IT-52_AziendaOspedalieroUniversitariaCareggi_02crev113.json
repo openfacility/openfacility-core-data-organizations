@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02crev113",
+  "name": "Azienda Ospedaliero-Universitaria Careggi",
+  "alternateName": [
+    "AOUC"
+  ],
+  "url": "https://www.aou-careggi.toscana.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176959/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3176959/"
+      }
+    }
+  ],
+  "foundingDate": "1912",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.24704.35",
+      "url": "https://identifiers.org/grid:grid.24704.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417599494",
+      "url": "https://isni.org/isni/0000000417599494"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AOUC"
+    }
+  ]
+}

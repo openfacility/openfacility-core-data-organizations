@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00sb7hc59",
+  "name": "Max Planck Institute for Polymer Research",
+  "alternateName": [
+    "Max-Planck-Institut für Polymerforschung"
+  ],
+  "url": "http://www.mpip-mainz.mpg.de/home/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2874225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2874225/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419547.a",
+      "url": "https://identifiers.org/grid:grid.419547.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110101663",
+      "url": "https://isni.org/isni/0000000110101663"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q876629",
+      "url": "https://www.wikidata.org/wiki/Q876629"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013297",
+      "url": "https://doi.org/10.13039/501100013297"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ]
+}

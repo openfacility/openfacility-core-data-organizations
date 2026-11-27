@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016n0q862",
+  "name": "Israel Ministry of Health",
+  "alternateName": [
+    "מִשְׂרַד הַבְּרִיאוּת"
+  ],
+  "url": "https://www.health.gov.il/English/Pages/HomePage.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/281184/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/281184/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414840.d",
+      "url": "https://identifiers.org/grid:grid.414840.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041937052X",
+      "url": "https://isni.org/isni/000000041937052X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2079801",
+      "url": "https://www.wikidata.org/wiki/Q2079801"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006544",
+      "url": "https://doi.org/10.13039/501100006544"
+    }
+  ]
+}

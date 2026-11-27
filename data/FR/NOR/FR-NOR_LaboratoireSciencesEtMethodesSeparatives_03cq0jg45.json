@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03cq0jg45",
+  "name": "Laboratoire Sciences et Méthodes Séparatives",
+  "alternateName": [
+    "SMS",
+    "Laboratoire SMS"
+  ],
+  "url": "https://labsms.univ-rouen.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2982652/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992003/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992003/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449026842",
+      "url": "https://isni.org/isni/0000000449026842"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q105615808",
+      "url": "https://www.wikidata.org/wiki/Q105615808"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SMS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03nhjew95",
+      "name": "Université de Rouen Normandie"
+    }
+  ]
+}

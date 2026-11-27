@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00a1gne75",
+  "name": "Teledyne Technologies (United States)",
+  "url": "http://www.teledyne.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5402405/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5402405/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421352.3",
+      "url": "https://identifiers.org/grid:grid.421352.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406344795",
+      "url": "https://isni.org/isni/0000000406344795"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7696127",
+      "url": "https://www.wikidata.org/wiki/Q7696127"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ma0s885",
+      "name": "Teledyne Technologies (Australia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0335wvc55",
+      "name": "Teledyne Technologies (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01h5zkn46",
+      "name": "Teledyne Technologies (Denmark)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/049b5zq94",
+      "name": "Teledyne Technologies (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00e1g8a02",
+      "name": "Teledyne e2v (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01j1gwp17",
+      "name": "Teledyne FLIR (United States)"
+    }
+  ]
+}

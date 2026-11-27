@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02hvt5f17",
+  "name": "Tampere University Hospital",
+  "alternateName": [
+    "TAUH "
+  ],
+  "url": "http://www.pshp.fi/default.aspx?contentid=1971",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/634963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/634963/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412330.7",
+      "url": "https://identifiers.org/grid:grid.412330.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406282985",
+      "url": "https://isni.org/isni/0000000406282985"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010600",
+      "url": "https://doi.org/10.13039/501100010600"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TAUH "
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01vf7he45",
+      "name": "Pirkanmaa Hospital District"
+    }
+  ]
+}

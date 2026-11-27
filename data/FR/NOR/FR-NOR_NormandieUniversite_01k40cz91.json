@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01k40cz91",
+  "name": "Normandie Université",
+  "url": "https://www.normandie-univ.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3029241/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3029241/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.460771.3",
+      "url": "https://identifiers.org/grid:grid.460771.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417859671",
+      "url": "https://isni.org/isni/0000000417859671"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3343880",
+      "url": "https://www.wikidata.org/wiki/Q3343880"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014810",
+      "url": "https://doi.org/10.13039/501100014810"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03g19es12",
+      "name": "Labex Synorg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05v509s40",
+      "name": "Université Le Havre Normandie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020ws7586",
+      "name": "Institut National des Sciences Appliquées Rouen Normandie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00a5dxw64",
+      "name": "École Nationale Supérieure d'Architecture de Normandie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051kpcy16",
+      "name": "Université de Caen Normandie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01fpqqe90",
+      "name": "École Nationale Supérieure d'Ingénieurs de Caen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03nhjew95",
+      "name": "Université de Rouen Normandie"
+    }
+  ]
+}

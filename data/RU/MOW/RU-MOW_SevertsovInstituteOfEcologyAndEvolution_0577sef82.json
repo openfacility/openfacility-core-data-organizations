@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0577sef82",
+  "name": "Severtsov Institute of Ecology and Evolution",
+  "alternateName": [
+    "IEE RAS",
+    "Federal State Institution of Science Institute of Ecology and Evolution. AN Severtsova Russian Academy of Sciences",
+    "Institute of ecology and evolution of the Russian Academy of Sciences",
+    "Федеральное государственное бюджетное учреждение науки Институт проблем экологии и эволюции им.А.Н. Северцова Российской академии наук"
+  ],
+  "url": "http://www.sevin.ru/menues1/index_eng.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1934",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.437665.5",
+      "url": "https://identifiers.org/grid:grid.437665.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110887934",
+      "url": "https://isni.org/isni/0000000110887934"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IEE RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038rjvd86",
+      "name": "Department of Biological Sciences"
+    }
+  ]
+}

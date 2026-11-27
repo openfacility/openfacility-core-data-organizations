@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00w3hap50",
+  "name": "Instytut Chemii i Techniki Jądrowej",
+  "alternateName": [
+    "Institute of Nuclear Chemistry and Technology"
+  ],
+  "url": "http://www.ichtj.waw.pl/drupal/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "foundingDate": "1982",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418850.0",
+      "url": "https://identifiers.org/grid:grid.418850.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122890890",
+      "url": "https://isni.org/isni/0000000122890890"
+    }
+  ]
+}

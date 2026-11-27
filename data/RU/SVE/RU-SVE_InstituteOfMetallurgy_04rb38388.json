@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04rb38388",
+  "name": "Institute of Metallurgy",
+  "alternateName": [
+    "IMET",
+    "Federal State Institution of Science Institute of Metallurgy",
+    "Federal State Institution of Science Institute of Metallurgy, Ural Branch of the Russian Academy of Sciences",
+    "Институт металлургии УрО РАН"
+  ],
+  "url": "http://imet-uran.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1486209/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1486209/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465367.5",
+      "url": "https://identifiers.org/grid:grid.465367.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403973182",
+      "url": "https://isni.org/isni/0000000403973182"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q40217660",
+      "url": "https://www.wikidata.org/wiki/Q40217660"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMET"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059tqvg48",
+      "name": "Department of Chemistry and Material Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s4h3z39",
+      "name": "Ural Branch of the Russian Academy of Sciences"
+    }
+  ]
+}

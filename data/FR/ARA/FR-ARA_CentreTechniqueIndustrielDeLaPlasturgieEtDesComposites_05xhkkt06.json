@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xhkkt06",
+  "name": "Centre Technique Industriel de la Plasturgie et des Composites",
+  "alternateName": [
+    "CT-IPC",
+    "IPC",
+    "Centre Technique IPC"
+  ],
+  "url": "https://ct-ipc.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3033619/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3033619/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q54370281",
+      "url": "https://www.wikidata.org/wiki/Q54370281"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CT-IPC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPC"
+    }
+  ]
+}

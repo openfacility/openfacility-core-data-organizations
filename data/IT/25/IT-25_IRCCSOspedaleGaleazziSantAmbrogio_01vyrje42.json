@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01vyrje42",
+  "name": "IRCCS Ospedale Galeazzi - Sant'Ambrogio",
+  "alternateName": [
+    "IRCCS Istituto Ortopedico Galeazzi",
+    "Istituto Ortopedico Galeazzi",
+    "Ospedale Galeazzi - Sant'Ambrogio"
+  ],
+  "url": "https://www.grupposandonato.it/strutture/ospedale-galeazzi-sant-ambrogio",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173435/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3173435/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417776.4",
+      "url": "https://identifiers.org/grid:grid.417776.4"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tfzc498",
+      "name": "Istituti di Ricovero e Cura a Carattere Scientifico"
+    }
+  ]
+}

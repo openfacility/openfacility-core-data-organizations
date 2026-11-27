@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01d5jce07",
+  "name": "University of Maribor",
+  "alternateName": [
+    "Univerza v Mariboru"
+  ],
+  "url": "https://www.um.si",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3195506/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3195506/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8647.d",
+      "url": "https://identifiers.org/grid:grid.8647.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406370731",
+      "url": "https://isni.org/isni/0000000406370731"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1378",
+      "url": "https://www.wikidata.org/wiki/Q1378"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009526",
+      "url": "https://doi.org/10.13039/501100009526"
+    }
+  ]
+}

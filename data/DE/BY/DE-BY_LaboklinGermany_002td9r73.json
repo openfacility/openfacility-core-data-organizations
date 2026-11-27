@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/002td9r73",
+  "name": "Laboklin (Germany)",
+  "url": "https://laboklin.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2953424/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2953424/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507976.a",
+      "url": "https://identifiers.org/grid:grid.507976.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000475902973",
+      "url": "https://isni.org/isni/0000000475902973"
+    }
+  ]
+}

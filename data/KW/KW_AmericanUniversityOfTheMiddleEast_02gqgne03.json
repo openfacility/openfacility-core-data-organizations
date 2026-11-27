@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02gqgne03",
+  "name": "American University of the Middle East",
+  "alternateName": [
+    "AUM",
+    "الجامعة الأمريكية في الشرق الأوسط"
+  ],
+  "url": "https://aum.edu.kw/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/285764/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/285764/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472279.d",
+      "url": "https://identifiers.org/grid:grid.472279.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404181945",
+      "url": "https://isni.org/isni/0000000404181945"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q21190378",
+      "url": "https://www.wikidata.org/wiki/Q21190378"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020169",
+      "url": "https://doi.org/10.13039/100020169"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AUM"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01txwsw02",
+  "name": "National Center for Tumor Diseases",
+  "alternateName": [
+    "NCT",
+    "NCT Heidelberg",
+    "Nationale Centrum für Tumorerkrankungen"
+  ],
+  "url": "https://www.nct-heidelberg.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2907911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2907911/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461742.2",
+      "url": "https://identifiers.org/grid:grid.461742.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088550365",
+      "url": "https://isni.org/isni/0000000088550365"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010449",
+      "url": "https://doi.org/10.13039/501100010449"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NCT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013czdx64",
+      "name": "University Hospital Heidelberg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038t36y30",
+      "name": "Heidelberg University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cdgtt98",
+      "name": "German Cancer Research Center"
+    }
+  ]
+}

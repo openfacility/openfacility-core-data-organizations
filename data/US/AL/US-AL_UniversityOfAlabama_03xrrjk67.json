@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03xrrjk67",
+  "name": "University of Alabama",
+  "alternateName": [
+    "Universidad de Alabama",
+    "Université de l'Alabama"
+  ],
+  "url": "https://www.ua.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4094455/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4094455/"
+      }
+    }
+  ],
+  "foundingDate": "1831",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411015.0",
+      "url": "https://identifiers.org/grid:grid.411015.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107277545",
+      "url": "https://isni.org/isni/0000000107277545"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q492318",
+      "url": "https://www.wikidata.org/wiki/Q492318"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011531",
+      "url": "https://doi.org/10.13039/100011531"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051fvmk98",
+      "name": "University of Alabama System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cjvpq46",
+      "name": "Cooperative Institute for Research to Operations in Hydrology"
+    }
+  ]
+}

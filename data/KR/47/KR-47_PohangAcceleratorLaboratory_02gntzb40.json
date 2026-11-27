@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02gntzb40",
+  "name": "Pohang Accelerator Laboratory",
+  "alternateName": [
+    "PAL, PLS-II, PAL-XFEL",
+    "포항가속기연구소로고"
+  ],
+  "url": "https://pal.postech.ac.kr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1839071/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1839071/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406325770",
+      "url": "https://isni.org/isni/0000000406325770"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q47495146",
+      "url": "https://www.wikidata.org/wiki/Q47495146"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PAL, PLS-II, PAL-XFEL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xysgw12",
+      "name": "Pohang University of Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01wpjm123",
+      "name": "Ministry of Science and ICT"
+    }
+  ]
+}

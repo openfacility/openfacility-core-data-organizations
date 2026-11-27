@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049waqj15",
+  "name": "Chemisches und Veterinäruntersuchungsamt Stuttgart",
+  "alternateName": [
+    "CVUA Stuttgart",
+    "Chemical and Veterinary Investigations Office Stuttgart"
+  ],
+  "url": "https://www.cvua-stuttgart.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2927268/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2927268/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509850.1",
+      "url": "https://identifiers.org/grid:grid.509850.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404267837",
+      "url": "https://isni.org/isni/0000000404267837"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q104481400",
+      "url": "https://www.wikidata.org/wiki/Q104481400"
+    }
+  ]
+}

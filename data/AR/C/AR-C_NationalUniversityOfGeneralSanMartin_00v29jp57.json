@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00v29jp57",
+  "name": "National University of General San Martín",
+  "alternateName": [
+    "UNSAM",
+    "Universidad Nacional de San Martín",
+    "Universidad Nacional de General San Martín",
+    "Université Nationale de San Martín"
+  ],
+  "url": "http://www.unsam.edu.ar/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3435910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3435910/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.108365.9",
+      "url": "https://identifiers.org/grid:grid.108365.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121050048",
+      "url": "https://isni.org/isni/0000000121050048"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5733950",
+      "url": "https://www.wikidata.org/wiki/Q5733950"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010695",
+      "url": "https://doi.org/10.13039/501100010695"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNSAM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qzr9r50",
+      "name": "Instituto Tecnológico de Chascomús"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05e6n8h53",
+      "name": "International Center for Advanced Studies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01etg5g76",
+      "name": "Escuela Interdisciplinaria de Altos Estudios Sociales"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05aw6p704",
+  "name": "West German Heart and Vascular Center Essen",
+  "alternateName": [
+    "WHGZ",
+    "Westdeutsche Herz- und Gefäßzentrum Essen"
+  ],
+  "url": "http://www.whgz.de/de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2928810/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2928810/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.478151.e",
+      "url": "https://identifiers.org/grid:grid.478151.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040374462X",
+      "url": "https://isni.org/isni/000000040374462X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30270670",
+      "url": "https://www.wikidata.org/wiki/Q30270670"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WHGZ"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02na8dn90",
+      "name": "Essen University Hospital"
+    }
+  ]
+}

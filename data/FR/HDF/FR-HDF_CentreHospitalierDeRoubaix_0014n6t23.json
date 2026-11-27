@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0014n6t23",
+  "name": "Centre Hospitalier de Roubaix",
+  "alternateName": [
+    "CH Roubaix",
+    "Hospital Center De Roubaix"
+  ],
+  "url": "http://www.ch-roubaix.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2982681/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2982681/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.477297.8",
+      "url": "https://identifiers.org/grid:grid.477297.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406087784",
+      "url": "https://isni.org/isni/0000000406087784"
+    }
+  ]
+}

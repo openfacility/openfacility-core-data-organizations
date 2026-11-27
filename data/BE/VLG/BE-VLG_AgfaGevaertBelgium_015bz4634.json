@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/015bz4634",
+  "name": "Agfa-Gevaert (Belgium)",
+  "alternateName": [
+    "Agfa"
+  ],
+  "url": "http://www.agfa.com/global/en/main/index.jsp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2790676/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2790676/"
+      }
+    }
+  ],
+  "foundingDate": "1867",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423787.d",
+      "url": "https://identifiers.org/grid:grid.423787.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406135168",
+      "url": "https://isni.org/isni/0000000406135168"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28971345",
+      "url": "https://www.wikidata.org/wiki/Q28971345"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/044ddr125",
+      "name": "Agfa-Gevaert (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01vaekj86",
+      "name": "Agfa-Gevaert (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ceqgg02",
+      "name": "Agfa-Gevaert (United States)"
+    }
+  ]
+}

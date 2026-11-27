@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022r5hc56",
+  "name": "CRAN",
+  "alternateName": [
+    "Centre de Recherche en Automatique de Nancy",
+    "Research Center for Automatic Control of Nancy",
+    "UMR 7039",
+    "UMR7039"
+  ],
+  "url": "https://www.cran.univ-lorraine.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990999/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2970797/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2970797/"
+      }
+    }
+  ],
+  "foundingDate": "1980",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462787.8",
+      "url": "https://identifiers.org/grid:grid.462787.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121518763",
+      "url": "https://isni.org/isni/0000000121518763"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2945401",
+      "url": "https://www.wikidata.org/wiki/Q2945401"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/016ncsr12",
+      "name": "Centre Hospitalier Régional et Universitaire de Nancy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00yphhr71",
+      "name": "Institut de Cancérologie de Lorraine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04z22qz54",
+      "name": "Institut des Sciences de l'Information et de leurs Interactions"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vfs2w97",
+      "name": "Université de Lorraine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

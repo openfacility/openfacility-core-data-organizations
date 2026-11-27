@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00trqv719",
+  "name": "University of Rochester Medicine",
+  "alternateName": [
+    "URMC",
+    "UR Medicine",
+    "URochester Medicine",
+    "University of Rochester Medical Center"
+  ],
+  "url": "https://www.urmc.rochester.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5134086/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5134086/"
+      }
+    }
+  ],
+  "foundingDate": "1921",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412750.5",
+      "url": "https://identifiers.org/grid:grid.412750.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369166",
+      "url": "https://isni.org/isni/0000000419369166"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7896217",
+      "url": "https://www.wikidata.org/wiki/Q7896217"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009750",
+      "url": "https://doi.org/10.13039/100009750"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "URMC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022kthw22",
+      "name": "University of Rochester"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02rcfyf15",
+      "name": "Golisano Children's Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00z9qkg54",
+      "name": "Highland Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0583j8v67",
+      "name": "Strong Memorial Hospital"
+    }
+  ]
+}

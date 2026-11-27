@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01xtthb56",
+  "name": "University of Oslo",
+  "alternateName": [
+    "UiO",
+    "Royal Frederick University",
+    "Oslon Yliopisto",
+    "Universitetet i Oslo"
+  ],
+  "url": "https://www.uio.no/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3143244/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3143244/"
+      }
+    }
+  ],
+  "foundingDate": "1811",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5510.1",
+      "url": "https://identifiers.org/grid:grid.5510.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368921",
+      "url": "https://isni.org/isni/0000000419368921"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q486156",
+      "url": "https://www.wikidata.org/wiki/Q486156"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005366",
+      "url": "https://doi.org/10.13039/501100005366"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UiO"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ya78342",
+      "name": "Ragnar Frisch Centre for Economic Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01p618c36",
+      "name": "Norwegian Centre for Violence and Traumatic Stress Studies"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01tm6cn81",
+  "name": "University of Gothenburg",
+  "alternateName": [
+    "Goeteborgs Universitet",
+    "Göteborgin yliopisto",
+    "Göteborgs universitet"
+  ],
+  "url": "https://www.gu.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2711537/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2711537/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8761.8",
+      "url": "https://identifiers.org/grid:grid.8761.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099199582",
+      "url": "https://isni.org/isni/0000000099199582"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q371522",
+      "url": "https://www.wikidata.org/wiki/Q371522"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005760",
+      "url": "https://doi.org/10.13039/501100005760"
+    }
+  ]
+}

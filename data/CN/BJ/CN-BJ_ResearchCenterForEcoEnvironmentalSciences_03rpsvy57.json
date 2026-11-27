@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03rpsvy57",
+  "name": "Research Center for Eco-Environmental Sciences",
+  "alternateName": [
+    "RCEES",
+    "Institute of Environmental Chemistry",
+    "中国科学院生态环境研究中心"
+  ],
+  "url": "http://english.rcees.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419052.b",
+      "url": "https://identifiers.org/grid:grid.419052.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404672189",
+      "url": "https://isni.org/isni/0000000404672189"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30281957",
+      "url": "https://www.wikidata.org/wiki/Q30281957"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010555",
+      "url": "https://doi.org/10.13039/501100010555"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RCEES"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gqqed17",
+      "name": "State Key Laboratory of Urban and Regional Ecology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003v6nj12",
+      "name": "State Key Laboratory of Environmental Chemistry and Ecotoxicology"
+    }
+  ]
+}

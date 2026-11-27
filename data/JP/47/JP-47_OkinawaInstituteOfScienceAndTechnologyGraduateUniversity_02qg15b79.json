@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02qg15b79",
+  "name": "Okinawa Institute of Science and Technology Graduate University",
+  "alternateName": [
+    "OIST",
+    "Okinawa Institute of Science and Technology",
+    "Okinawa Kagaku Gijutsu Daigakuin Daigaku",
+    "沖縄科学技術大学院大学"
+  ],
+  "url": "https://www.oist.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1854034/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1854034/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.250464.1",
+      "url": "https://identifiers.org/grid:grid.250464.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098052626",
+      "url": "https://isni.org/isni/0000000098052626"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7082022",
+      "url": "https://www.wikidata.org/wiki/Q7082022"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004199",
+      "url": "https://doi.org/10.13039/501100004199"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OIST"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05nbvxz77",
+      "name": "Eco-Evo-Devo of Coral Reef Fishes Life Cycle"
+    }
+  ]
+}

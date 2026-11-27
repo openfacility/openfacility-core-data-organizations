@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01yx62742",
+  "name": "Adolphe Merkle Institute",
+  "alternateName": [
+    "AMI"
+  ],
+  "url": "http://ami.swiss/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660718/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2660718/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.478319.0",
+      "url": "https://identifiers.org/grid:grid.478319.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405934718",
+      "url": "https://isni.org/isni/0000000405934718"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003071",
+      "url": "https://doi.org/10.13039/501100003071"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AMI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022fs9h90",
+      "name": "University of Fribourg"
+    }
+  ]
+}

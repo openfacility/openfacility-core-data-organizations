@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02t7c5797",
+  "name": "Connecticut Agricultural Experiment Station",
+  "alternateName": [
+    "CAES"
+  ],
+  "url": "http://www.ct.gov/caes/site/default.asp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4839366/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4839366/"
+      }
+    }
+  ],
+  "foundingDate": "1875",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421470.4",
+      "url": "https://identifiers.org/grid:grid.421470.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000087883977",
+      "url": "https://isni.org/isni/0000000087883977"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5161472",
+      "url": "https://www.wikidata.org/wiki/Q5161472"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CAES"
+    }
+  ]
+}

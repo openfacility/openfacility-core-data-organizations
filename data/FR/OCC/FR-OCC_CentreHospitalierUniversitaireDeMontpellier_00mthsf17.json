@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00mthsf17",
+  "name": "Centre Hospitalier Universitaire de Montpellier",
+  "alternateName": [
+    "CHRU MTP",
+    "University Hospital of Montpellier"
+  ],
+  "url": "https://www.chu-montpellier.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992166/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992166/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.157868.5",
+      "url": "https://identifiers.org/grid:grid.157868.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000009961060X",
+      "url": "https://isni.org/isni/000000009961060X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q55596074",
+      "url": "https://www.wikidata.org/wiki/Q55596074"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005261",
+      "url": "https://doi.org/10.13039/501100005261"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CHRU MTP"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04m6sq715",
+      "name": "Hôpital Arnaud de Villeneuve"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xzagw65",
+      "name": "Hôpital Lapeyronie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04pwyfk22",
+      "name": "Hôpital Saint Eloi"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02w35z347",
+      "name": "Hôpital Gui de Chauliac"
+    }
+  ]
+}

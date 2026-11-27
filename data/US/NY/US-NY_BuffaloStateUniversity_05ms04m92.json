@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ms04m92",
+  "name": "Buffalo State University",
+  "alternateName": [
+    "Buffalo State",
+    "Buffalo State College",
+    "Buffalo State University, The State University of New York",
+    "SUNY Buffalo State University",
+    "State University College at Buffalo"
+  ],
+  "url": "https://suny.buffalostate.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5110629/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5110629/"
+      }
+    }
+  ],
+  "foundingDate": "1871",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.468712.e",
+      "url": "https://identifiers.org/grid:grid.468712.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000108525651",
+      "url": "https://isni.org/isni/0000000108525651"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4570064",
+      "url": "https://www.wikidata.org/wiki/Q4570064"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100022523",
+      "url": "https://doi.org/10.13039/100022523"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q1z8k08",
+      "name": "State University of New York"
+    }
+  ]
+}

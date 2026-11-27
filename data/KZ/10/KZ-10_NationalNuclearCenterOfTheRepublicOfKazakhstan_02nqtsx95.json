@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02nqtsx95",
+  "name": "National Nuclear Center of the Republic of Kazakhstan",
+  "alternateName": [
+    "NNC",
+    "Национальный ядерный центр Республики Казахстан"
+  ],
+  "url": "https://www.nnc.kz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1520885/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1520885/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.443884.7",
+      "url": "https://identifiers.org/grid:grid.443884.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406013582",
+      "url": "https://isni.org/isni/0000000406013582"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NNC"
+    }
+  ]
+}

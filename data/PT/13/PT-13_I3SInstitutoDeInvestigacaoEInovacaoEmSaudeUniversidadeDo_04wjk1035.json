@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04wjk1035",
+  "name": "i3S - Instituto de Investigação e Inovação em Saúde, Universidade do Porto",
+  "alternateName": [
+    "i3S - Institute for Research and Innovation in Health, University of Porto"
+  ],
+  "url": "https://www.i3s.up.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2735943/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2735943/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511671.5",
+      "url": "https://identifiers.org/grid:grid.511671.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000458971141",
+      "url": "https://isni.org/isni/0000000458971141"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q107519189",
+      "url": "https://www.wikidata.org/wiki/Q107519189"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043pwc612",
+      "name": "Universidade do Porto"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/057915t59",
+  "name": "Instituto de Agrobiotecnología del Litoral",
+  "alternateName": [
+    "IAL-CONICET"
+  ],
+  "url": "http://www.ial.santafe-conicet.gov.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3836277/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3836277/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.501536.4",
+      "url": "https://identifiers.org/grid:grid.501536.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50899983",
+      "url": "https://www.wikidata.org/wiki/Q50899983"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IAL-CONICET"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vet424",
+      "name": "Centro Científico Tecnológico - Santa Fe"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pt8r998",
+      "name": "Universidad Nacional del Litoral"
+    }
+  ]
+}

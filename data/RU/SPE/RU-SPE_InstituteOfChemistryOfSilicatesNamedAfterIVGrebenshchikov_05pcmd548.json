@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05pcmd548",
+  "name": "Institute of Chemistry of Silicates named after I.V. Grebenshchikov",
+  "alternateName": [
+    "Federal State Institution of Science of the Order of the Red Banner Institute of Chemistry of Silicates named after IV Grebenshchikov of the Russian Academy of Sciences",
+    "Institute of Chemistry of Silicates named after IV Grebenshchikov of the Russian Academy of Sciences (RAS)",
+    "Institute of Silicate Chemistry, Russian Academy of Sciences",
+    "Институт химии силикатов имени И. В. Гребенщикова РАН"
+  ],
+  "url": "https://www.iscras.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482766.9",
+      "url": "https://identifiers.org/grid:grid.482766.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040487301X",
+      "url": "https://isni.org/isni/000000040487301X"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059tqvg48",
+      "name": "Department of Chemistry and Material Sciences"
+    }
+  ]
+}

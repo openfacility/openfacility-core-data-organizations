@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03a3qwm26",
+  "name": "Augustana University",
+  "alternateName": [
+    "Augustana College"
+  ],
+  "url": "http://www.augie.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5231851/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5231851/"
+      }
+    }
+  ],
+  "foundingDate": "1860",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.252555.0",
+      "url": "https://identifiers.org/grid:grid.252555.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369270",
+      "url": "https://isni.org/isni/0000000419369270"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3298397",
+      "url": "https://www.wikidata.org/wiki/Q3298397"
+    }
+  ]
+}

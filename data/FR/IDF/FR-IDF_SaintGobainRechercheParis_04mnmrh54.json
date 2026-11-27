@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mnmrh54",
+  "name": "Saint-Gobain Recherche Paris",
+  "alternateName": [
+    "Saint-Gobain Recherche",
+    "Saint-Gobain Research",
+    "Saint-Gobain Research Paris"
+  ],
+  "url": "https://www.sgr-paris.saint-gobain.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098070242",
+      "url": "https://isni.org/isni/0000000098070242"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q55775451",
+      "url": "https://www.wikidata.org/wiki/Q55775451"
+    }
+  ]
+}

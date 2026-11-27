@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02m8qhj08",
+  "name": "Anton de Kom University of Suriname",
+  "alternateName": [
+    "AdeKUS",
+    "Anton de Kom Universiteit van Suriname"
+  ],
+  "url": "http://www.uvs.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3383330/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3383330/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440841.d",
+      "url": "https://identifiers.org/grid:grid.440841.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107001506",
+      "url": "https://isni.org/isni/0000000107001506"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1975617",
+      "url": "https://www.wikidata.org/wiki/Q1975617"
+    }
+  ]
+}

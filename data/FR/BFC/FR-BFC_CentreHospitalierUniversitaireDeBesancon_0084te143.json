@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0084te143",
+  "name": "Centre Hospitalier Universitaire de Besançon",
+  "alternateName": [
+    "CHU Jean Minjoz",
+    "CHU de Besançon",
+    "Hôpital Jean Minjoz",
+    "Jean Minjoz Hospital"
+  ],
+  "url": "http://www.chu-besancon.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3033123/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3033123/"
+      }
+    }
+  ],
+  "foundingDate": "1686",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411158.8",
+      "url": "https://identifiers.org/grid:grid.411158.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406389213",
+      "url": "https://isni.org/isni/0000000406389213"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3145168",
+      "url": "https://www.wikidata.org/wiki/Q3145168"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03n6qxm88",
+      "name": "Hôpital Saint-Jacques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00n1qg914",
+      "name": "Methodology and Quality of Life Unit in Oncology"
+    }
+  ]
+}

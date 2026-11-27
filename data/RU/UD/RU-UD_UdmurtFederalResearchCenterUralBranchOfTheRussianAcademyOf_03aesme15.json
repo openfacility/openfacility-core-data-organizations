@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03aesme15",
+  "name": "Udmurt Federal Research Center, Ural Branch of the Russian Academy of Sciences",
+  "alternateName": [
+    "Удмуртский Федеральный Исследовательский Центр"
+  ],
+  "url": "http://www.udman.ru/ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/554840/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/554840/"
+      }
+    }
+  ],
+  "foundingDate": "2017",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510899.c",
+      "url": "https://identifiers.org/grid:grid.510899.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q106485258",
+      "url": "https://www.wikidata.org/wiki/Q106485258"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s4h3z39",
+      "name": "Ural Branch of the Russian Academy of Sciences"
+    }
+  ]
+}

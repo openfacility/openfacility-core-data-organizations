@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04jr01610",
+  "name": "Carnegie Institution for Science",
+  "alternateName": [
+    "CIS",
+    "Carnegie Institute for Science",
+    "Carnegie Institution of Washington",
+    "Carnegie Science"
+  ],
+  "url": "https://carnegiescience.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "1902",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418276.e",
+      "url": "https://identifiers.org/grid:grid.418276.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123237340",
+      "url": "https://isni.org/isni/0000000123237340"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1043963",
+      "url": "https://www.wikidata.org/wiki/Q1043963"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016662",
+      "url": "https://doi.org/10.13039/100016662"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIS"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h4zjr91",
+      "name": "Carnegie Observatories"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03bvtqh46",
+      "name": "Department of Embryology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02h41sr05",
+      "name": "Earth and Planets Laboratory"
+    }
+  ]
+}

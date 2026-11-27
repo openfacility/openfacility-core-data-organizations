@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/057mn3690",
+  "name": "National Chemical Laboratory",
+  "alternateName": [
+    "NCL",
+    "राष्ट्रीय रासायनिक प्रयोगशाळा",
+    "राष्ट्रीय रासायनिकी प्रयोगशाला",
+    "നാഷണൽ കെമിക്കൽ ലാബറട്ടറി"
+  ],
+  "url": "http://www.ncl-india.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1259229/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1259229/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417643.3",
+      "url": "https://identifiers.org/grid:grid.417643.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449057788",
+      "url": "https://isni.org/isni/0000000449057788"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3101007",
+      "url": "https://www.wikidata.org/wiki/Q3101007"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019108",
+      "url": "https://doi.org/10.13039/501100019108"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NCL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021wm7p51",
+      "name": "Council of Scientific and Industrial Research"
+    }
+  ]
+}

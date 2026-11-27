@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05dxps055",
+  "name": "California Institute of Technology",
+  "alternateName": [
+    "CIT",
+    "Caltech",
+    "Instituto de Tecnología de California"
+  ],
+  "url": "https://www.caltech.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5381396/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5381396/"
+      }
+    }
+  ],
+  "foundingDate": "1891",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.20861.3d",
+      "url": "https://identifiers.org/grid:grid.20861.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107068890",
+      "url": "https://isni.org/isni/0000000107068890"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q161562",
+      "url": "https://www.wikidata.org/wiki/Q161562"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006961",
+      "url": "https://doi.org/10.13039/100006961"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01e6j9276",
+      "name": "Caltech Submillimeter Observatory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05q79g396",
+      "name": "Infrared Processing and Analysis Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jtgpc57",
+      "name": "Joint Center for Artificial Photosynthesis"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05xkke381",
+      "name": "Keck Institute for Space Studies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027k65916",
+      "name": "Jet Propulsion Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kz4p343",
+      "name": "Institute for Collaborative Biotechnologies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04bxjes65",
+      "name": "Resnick Sustainability Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04knm0293",
+      "name": "Caltech Alumni Association"
+    }
+  ]
+}

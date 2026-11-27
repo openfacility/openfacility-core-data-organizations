@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ey0g045",
+  "name": "Hôpital du Sacré-Cœur de Montréal",
+  "alternateName": [
+    "HSCM",
+    "Sacred Heart Hospital of Montreal"
+  ],
+  "url": "https://www.ciusssnordmtl.ca/installations/hopitaux/hopital-du-sacre-coeur-de-montreal/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6077243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6077243/"
+      }
+    }
+  ],
+  "foundingDate": "1898",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414056.2",
+      "url": "https://identifiers.org/grid:grid.414056.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121607387",
+      "url": "https://isni.org/isni/0000000121607387"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3145326",
+      "url": "https://www.wikidata.org/wiki/Q3145326"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HSCM"
+    }
+  ]
+}

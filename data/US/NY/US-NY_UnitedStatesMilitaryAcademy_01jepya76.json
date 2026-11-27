@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01jepya76",
+  "name": "United States Military Academy",
+  "alternateName": [
+    "USMA",
+    "West Point Army",
+    "Academia Militar de los Estados Unidos",
+    "Académie Militaire de West Point"
+  ],
+  "url": "http://www.westpoint.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5143966/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5143966/"
+      }
+    }
+  ],
+  "foundingDate": "1802",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419884.8",
+      "url": "https://identifiers.org/grid:grid.419884.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122872270",
+      "url": "https://isni.org/isni/0000000122872270"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q9219",
+      "url": "https://www.wikidata.org/wiki/Q9219"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009923",
+      "url": "https://doi.org/10.13039/100009923"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USMA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00afsp483",
+      "name": "United States Army"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01b61x679",
+      "name": "Army Cyber Institute at West Point"
+    }
+  ]
+}

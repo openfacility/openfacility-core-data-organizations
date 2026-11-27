@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/058t7w767",
+  "name": "State Key Laboratory of Drug Research",
+  "alternateName": [
+    "State Key Lab of Drug Research",
+    "新药研究国家重点实验室"
+  ],
+  "url": "http://www.simm.cas.cn/jgsz/yjjg/gjjyjzx/gz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1796236/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011198",
+      "url": "https://doi.org/10.13039/501100011198"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022syn853",
+      "name": "Shanghai Institute of Materia Medica"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02fhfw393",
+  "name": "Montanuniversität Leoben",
+  "alternateName": [
+    "University of Leoben",
+    "Univerza v Leobnu"
+  ],
+  "url": "https://www.unileoben.ac.at",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2772649/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2772649/"
+      }
+    }
+  ],
+  "foundingDate": "1840",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.181790.6",
+      "url": "https://identifiers.org/grid:grid.181790.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110339225",
+      "url": "https://isni.org/isni/0000000110339225"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q674568",
+      "url": "https://www.wikidata.org/wiki/Q674568"
+    }
+  ]
+}

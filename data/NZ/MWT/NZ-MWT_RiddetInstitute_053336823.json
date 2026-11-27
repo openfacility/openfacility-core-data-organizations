@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/053336823",
+  "name": "Riddet Institute",
+  "url": "http://www.riddet.ac.nz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2185018/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2185018/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.484608.6",
+      "url": "https://identifiers.org/grid:grid.484608.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021196",
+      "url": "https://doi.org/10.13039/501100021196"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0124gwh94",
+      "name": "AgResearch"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052czxv31",
+      "name": "Massey University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02bchch95",
+      "name": "Plant & Food Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03b94tp07",
+      "name": "University of Auckland"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jmxt844",
+      "name": "University of Otago"
+    }
+  ]
+}

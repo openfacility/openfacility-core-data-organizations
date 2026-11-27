@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05n3x4p02",
+  "name": "Medical University of Vienna",
+  "alternateName": [
+    "MedUni Vienna",
+    "MedUni Wien",
+    "Medizinische Universität Wien"
+  ],
+  "url": "https://www.meduniwien.ac.at",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761369/"
+      }
+    }
+  ],
+  "foundingDate": "1365",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.22937.3d",
+      "url": "https://identifiers.org/grid:grid.22937.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092598492",
+      "url": "https://isni.org/isni/0000000092598492"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q700731",
+      "url": "https://www.wikidata.org/wiki/Q700731"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005788",
+      "url": "https://doi.org/10.13039/501100005788"
+    }
+  ]
+}

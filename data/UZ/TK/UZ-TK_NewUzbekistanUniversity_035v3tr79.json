@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035v3tr79",
+  "name": "New Uzbekistan University",
+  "alternateName": [
+    "NUU",
+    "Yangi O'zbekiston Universiteti"
+  ],
+  "url": "https://newuu.uz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1512569/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1512569/"
+      }
+    }
+  ],
+  "foundingDate": "2021",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000509853584",
+      "url": "https://isni.org/isni/0000000509853584"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NUU"
+    }
+  ]
+}

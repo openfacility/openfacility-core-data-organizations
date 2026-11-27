@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01g6qcm52",
+  "name": "Institute of Earth Sciences",
+  "alternateName": [
+    "Institute of Earth Sciences, University of Iceland",
+    "University of Iceland Institute of Earth Sciences",
+    "Jarðvísindastofnun Háskólans"
+  ],
+  "url": "https://earthice.hi.is",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3413829/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3413829/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016295",
+      "url": "https://doi.org/10.13039/501100016295"
+    }
+  ]
+}

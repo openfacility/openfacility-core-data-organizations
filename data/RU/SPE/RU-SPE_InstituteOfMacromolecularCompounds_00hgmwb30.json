@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00hgmwb30",
+  "name": "Institute of Macromolecular Compounds",
+  "alternateName": [
+    "Federal State Institution of Science Institute of Macromolecular Compounds, Russian Academy of Sciences ( SPbNTs RAS )",
+    "Федеральное государственное бюджетное учреждение науки Институт высокомолекулярных соединений Российской академии наук"
+  ],
+  "url": "http://www.macro.ru/en/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465344.4",
+      "url": "https://identifiers.org/grid:grid.465344.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403810789",
+      "url": "https://isni.org/isni/0000000403810789"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059tqvg48",
+      "name": "Department of Chemistry and Material Sciences"
+    }
+  ]
+}

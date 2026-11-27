@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/010826a91",
+  "name": "Shanghai Ninth People's Hospital",
+  "alternateName": [
+    "Bethel Hospital",
+    "上海第九人民医院"
+  ],
+  "url": "http://www.9hospital.net/djy_web/html/djy/portal/index/index.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1796236/"
+      }
+    }
+  ],
+  "foundingDate": "1920",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412523.3",
+      "url": "https://identifiers.org/grid:grid.412523.3"
+    }
+  ]
+}

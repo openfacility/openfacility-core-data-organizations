@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00t5e2y66",
+  "name": "Université Joseph Ki-Zerbo",
+  "alternateName": [
+    "UO",
+    "University Joseph Ki-Zerbo",
+    "University of Ouagadougo",
+    "Université de Ouagadougou"
+  ],
+  "url": "https://www.ujkz.bf",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2357048/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2357048/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.218069.4",
+      "url": "https://identifiers.org/grid:grid.218069.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000008737921X",
+      "url": "https://isni.org/isni/000000008737921X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1076606",
+      "url": "https://www.wikidata.org/wiki/Q1076606"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UO"
+    }
+  ]
+}

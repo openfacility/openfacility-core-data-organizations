@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04haebc03",
+  "name": "Memorial University of Newfoundland",
+  "alternateName": [
+    "MUN",
+    "Memorial University"
+  ],
+  "url": "https://mun.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6324733/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6324733/"
+      }
+    }
+  ],
+  "foundingDate": "1925",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.25055.37",
+      "url": "https://identifiers.org/grid:grid.25055.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091306822",
+      "url": "https://isni.org/isni/0000000091306822"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1895354",
+      "url": "https://www.wikidata.org/wiki/Q1895354"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005616",
+      "url": "https://doi.org/10.13039/501100005616"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MUN"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03356tk08",
+      "name": "Newfoundland and Labrador Centre for Applied Health Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qwc0222",
+      "name": "Memorial University - Labrador Campus"
+    }
+  ]
+}

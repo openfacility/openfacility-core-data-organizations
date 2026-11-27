@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04x0n3178",
+  "name": "Instituto de Biología Molecular y Celular de Rosario",
+  "alternateName": [
+    "IBR"
+  ],
+  "url": "https://www.rosario-conicet.gov.ar/investigacion/ibr-menu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3838583/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3838583/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.501777.3",
+      "url": "https://identifiers.org/grid:grid.501777.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406381836",
+      "url": "https://isni.org/isni/0000000406381836"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q61931542",
+      "url": "https://www.wikidata.org/wiki/Q61931542"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01qkxb782",
+      "name": "Centro Científico Tecnólogico - Rosario"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02tphfq59",
+      "name": "National University of Rosario"
+    }
+  ]
+}

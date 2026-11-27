@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04a19s309",
+  "name": "Academician Pilyugin Center",
+  "alternateName": [
+    "FSUE NPCAP",
+    "Federal State Unitary Enterprise Scientific and Production Center for Automation and Instrumentation named after Academician N. A. Pilyugin",
+    "Федеральное государственное унитарное предприятие «Научно-производственный центр автоматики и приборостроения имени академика Н. А. Пилюгина"
+  ],
+  "url": "http://www.npcap.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.495207.d",
+      "url": "https://identifiers.org/grid:grid.495207.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4314557",
+      "url": "https://www.wikidata.org/wiki/Q4314557"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FSUE NPCAP"
+    }
+  ]
+}

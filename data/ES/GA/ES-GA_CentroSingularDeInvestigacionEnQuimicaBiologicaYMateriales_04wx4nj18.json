@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04wx4nj18",
+  "name": "Centro Singular de Investigación en Química Biológica y Materiales Moleculares",
+  "alternateName": [
+    "CiQUS",
+    "CiQUS-USC",
+    "Center for Research in Biological Chemistry and Molecular Materials"
+  ],
+  "url": "https://www.usc.es/ciqus/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3109642/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3109642/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449066449",
+      "url": "https://isni.org/isni/0000000449066449"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q72941743",
+      "url": "https://www.wikidata.org/wiki/Q72941743"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018942",
+      "url": "https://doi.org/10.13039/501100018942"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CiQUS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CiQUS-USC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030eybx10",
+      "name": "Universidade de Santiago de Compostela"
+    }
+  ]
+}

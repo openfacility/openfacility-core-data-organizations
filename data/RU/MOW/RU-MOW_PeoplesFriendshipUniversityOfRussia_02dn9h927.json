@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02dn9h927",
+  "name": "Peoples' Friendship University of Russia",
+  "alternateName": [
+    "PFUR",
+    "РУДН",
+    "Patrice Lumumba University",
+    "Peoples' Friendship University of Russia named after Patrice Lumumba",
+    "RUDN University",
+    "Университет дружбы народов им. Патриса Лумумбы",
+    "Российский университет дружбы народов"
+  ],
+  "url": "https://www.rudn.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.77642.30",
+      "url": "https://identifiers.org/grid:grid.77642.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040645517X",
+      "url": "https://isni.org/isni/000000040645517X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q839669",
+      "url": "https://www.wikidata.org/wiki/Q839669"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018647",
+      "url": "https://doi.org/10.13039/501100018647"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PFUR"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "РУДН"
+    }
+  ]
+}

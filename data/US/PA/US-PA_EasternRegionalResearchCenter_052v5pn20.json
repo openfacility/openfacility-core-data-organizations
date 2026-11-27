@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/052v5pn20",
+  "name": "Eastern Regional Research Center",
+  "alternateName": [
+    "ERRC"
+  ],
+  "url": "https://www.ars.usda.gov/northeast-area/wyndmoor-pa/eastern-regional-research-center/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5220221/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5220221/"
+      }
+    }
+  ],
+  "foundingDate": "1938",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507316.6",
+      "url": "https://identifiers.org/grid:grid.507316.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5330414",
+      "url": "https://www.wikidata.org/wiki/Q5330414"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ERRC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qr9ne10",
+      "name": "Agricultural Research Service - Northeast Area"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01xdxns91",
+  "name": "Universitat de Girona",
+  "alternateName": [
+    "UdG",
+    "Universidad de Gerona",
+    "Universidade de Xirona",
+    "University of Girona"
+  ],
+  "url": "https://www.udg.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3121456/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3121456/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5319.e",
+      "url": "https://identifiers.org/grid:grid.5319.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121797512",
+      "url": "https://isni.org/isni/0000000121797512"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1814503",
+      "url": "https://www.wikidata.org/wiki/Q1814503"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008722",
+      "url": "https://doi.org/10.13039/100008722"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UdG"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zjsmv14",
+      "name": "Fundació Privada Joan Bosch-Escola Universitària de les Arts ERAM"
+    }
+  ]
+}

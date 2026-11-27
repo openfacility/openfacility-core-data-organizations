@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04crh2b66",
+  "name": "Institut des Matériaux",
+  "alternateName": [
+    "I-MAT",
+    "Fédération I-Mat",
+    "Fédération Institut des Matériaux",
+    "Materials Institute"
+  ],
+  "url": "https://cyimat.cyu.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8555643/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/8555643/"
+      }
+    }
+  ],
+  "foundingDate": "2018",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51780709",
+      "url": "https://www.wikidata.org/wiki/Q51780709"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "I-MAT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043htjv09",
+      "name": "CY Cergy Paris Université"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hq93e28",
+      "name": "Laboratoire de Physicochimie des Polymères et des Interfaces"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q1m8392",
+      "name": "Laboratoire de Mécanique et Matériaux du Génie Civil"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004yvak38",
+      "name": "Équipe de Recherche sur les Relations Matrice Extracellulaire-Cellules"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00acxb050",
+      "name": "Laboratoire Géosciences et Environnement Cergy"
+    }
+  ]
+}

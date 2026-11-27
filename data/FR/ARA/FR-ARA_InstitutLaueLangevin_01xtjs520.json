@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01xtjs520",
+  "name": "Institut Laue-Langevin",
+  "alternateName": [
+    "ILL"
+  ],
+  "url": "https://www.ill.eu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3014728/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3014728/"
+      }
+    },
+    {
+      "@type": "Place",
+      "latitude": 45.20624,
+      "longitude": 5.69278,
+      "address": "71 avenue des Martyrs, 38000 Grenoble, France",
+      "containedInPlace": {
+        "@id": "https://sws.geonames.org/3014728/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.156520.5",
+      "url": "https://identifiers.org/grid:grid.156520.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406472236",
+      "url": "https://isni.org/isni/0000000406472236"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1536754",
+      "url": "https://www.wikidata.org/wiki/Q1536754"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020909",
+      "url": "https://doi.org/10.13039/100020909"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ILL"
+    }
+  ]
+}

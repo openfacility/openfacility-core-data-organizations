@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00js3aw79",
+  "name": "Jilin University",
+  "alternateName": [
+    "Jílín Dàxué",
+    "吉林大学"
+  ],
+  "url": "https://www.jlu.edu.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2038180/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2038180/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.64924.3d",
+      "url": "https://identifiers.org/grid:grid.64924.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417605735",
+      "url": "https://isni.org/isni/0000000417605735"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1432030",
+      "url": "https://www.wikidata.org/wiki/Q1432030"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004032",
+      "url": "https://doi.org/10.13039/501100004032"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00g102351",
+      "name": "State Key Laboratory on Integrated Optoelectronics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bskzg04",
+      "name": "State Key Laboratory of Theoretical Chemical Computing"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03sjvjt84",
+      "name": "State Key Laboratory of High Pressure and Superhard Materials"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ed91q10",
+      "name": "State Key Laboratory of Inorganic Synthesis and Preparative Chemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02xf8rf51",
+      "name": "State Key Laboratory of Supramolecular Structure and Materials"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00b67z867",
+      "name": "State Key Laboratory of Automotive Simulation and Control"
+    }
+  ]
+}

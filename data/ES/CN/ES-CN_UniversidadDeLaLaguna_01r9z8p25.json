@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01r9z8p25",
+  "name": "Universidad de La Laguna",
+  "alternateName": [
+    "ULL",
+    "University of San Fernando de La Laguna",
+    "Universidade de La Laguna",
+    "University of La Laguna"
+  ],
+  "url": "https://www.ull.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2511401/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2511401/"
+      }
+    }
+  ],
+  "foundingDate": "1927",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10041.34",
+      "url": "https://identifiers.org/grid:grid.10041.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121060879",
+      "url": "https://isni.org/isni/0000000121060879"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q539881",
+      "url": "https://www.wikidata.org/wiki/Q539881"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015528",
+      "url": "https://doi.org/10.13039/100015528"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ULL"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cmntr54",
+      "name": "Instituto de Astrofísica de Canarias"
+    }
+  ]
+}

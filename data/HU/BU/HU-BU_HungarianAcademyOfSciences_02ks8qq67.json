@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ks8qq67",
+  "name": "Hungarian Academy of Sciences",
+  "alternateName": [
+    "MTA",
+    "Magyar Tudományos Akadémia"
+  ],
+  "url": "http://mta.hu/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3054643/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3054643/"
+      }
+    }
+  ],
+  "foundingDate": "1825",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5018.c",
+      "url": "https://identifiers.org/grid:grid.5018.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121494407",
+      "url": "https://isni.org/isni/0000000121494407"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q265058",
+      "url": "https://www.wikidata.org/wiki/Q265058"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003825",
+      "url": "https://doi.org/10.13039/501100003825"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MTA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vw74f64",
+      "name": "HUN-REN Alfréd Rényi Institute of Mathematics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/016gb1631",
+      "name": "HUN-REN Szegedi Biológiai Kutatóközpont"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0492k9x16",
+      "name": "Centre for Social Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04ws47v52",
+      "name": "Library and Information Centre of the Hungarian Academy of Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0507fk326",
+      "name": "MTA-SZTE Research Group on Artificial Intelligence"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wxxbs05",
+      "name": "ELTE Research Centre for the Humanities"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003mz1d41",
+      "name": "Hungarian Young Academy"
+    }
+  ]
+}

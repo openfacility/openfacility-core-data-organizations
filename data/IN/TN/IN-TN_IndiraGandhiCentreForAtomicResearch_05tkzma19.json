@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05tkzma19",
+  "name": "Indira Gandhi Centre for Atomic Research",
+  "alternateName": [
+    "IGCAR",
+    "इंदिरा गांधी अणुसंशोधन केंद्र",
+    "इंदिरा गांधी परमाणु अनुसंधान केन्द्र",
+    "இந்திரா காந்தி அணு ஆராய்ச்சி மையம்"
+  ],
+  "url": "https://www.igcar.gov.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1268328/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1268328/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.459621.d",
+      "url": "https://identifiers.org/grid:grid.459621.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121878574",
+      "url": "https://isni.org/isni/0000000121878574"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3522162",
+      "url": "https://www.wikidata.org/wiki/Q3522162"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014359",
+      "url": "https://doi.org/10.13039/501100014359"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IGCAR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02m388s04",
+      "name": "Department of Atomic Energy"
+    }
+  ]
+}

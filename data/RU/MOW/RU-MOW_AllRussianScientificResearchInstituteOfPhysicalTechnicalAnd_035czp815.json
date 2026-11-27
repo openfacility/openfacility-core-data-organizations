@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035czp815",
+  "name": "All-Russian Scientific Research Institute of Physical-Technical and Radiotechnical Measurements",
+  "alternateName": [
+    "VNIIFTRI",
+    "Всероссийский научно-исследовательский институт физико-технических и радиотехнических измерений"
+  ],
+  "url": "https://www.vniiftri.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469903.1",
+      "url": "https://identifiers.org/grid:grid.469903.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000464786401",
+      "url": "https://isni.org/isni/0000000464786401"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4127522",
+      "url": "https://www.wikidata.org/wiki/Q4127522"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VNIIFTRI"
+    }
+  ]
+}

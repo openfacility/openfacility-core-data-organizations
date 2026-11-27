@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0037djy87",
+  "name": "University of Maragheh",
+  "alternateName": [
+    "دانشگاه مراغه"
+  ],
+  "url": "https://www.maragheh.ac.ir",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/124877/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/124877/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449862.5",
+      "url": "https://identifiers.org/grid:grid.449862.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405184224",
+      "url": "https://isni.org/isni/0000000405184224"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5945074",
+      "url": "https://www.wikidata.org/wiki/Q5945074"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007832",
+      "url": "https://doi.org/10.13039/501100007832"
+    }
+  ]
+}

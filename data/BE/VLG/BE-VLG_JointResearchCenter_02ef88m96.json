@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ef88m96",
+  "name": "Joint Research Center",
+  "alternateName": [
+    "JRC",
+    "Centre commun de recherche",
+    "Gemeinsame Forschungsstelle"
+  ],
+  "url": "https://ec.europa.eu/jrc/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2797779/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2797779/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.489363.3",
+      "url": "https://identifiers.org/grid:grid.489363.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000103415365",
+      "url": "https://isni.org/isni/0000000103415365"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50035848",
+      "url": "https://www.wikidata.org/wiki/Q50035848"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JRC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04j5wtv36",
+      "name": "Directorate-General Joint Research Centre"
+    }
+  ]
+}

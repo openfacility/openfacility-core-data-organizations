@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00v4yb702",
+  "name": "Rochester Institute of Technology",
+  "alternateName": [
+    "RIT",
+    "Rochester Athenaeum and Mechanics Institute"
+  ],
+  "url": "https://www.rit.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5134086/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5134086/"
+      }
+    }
+  ],
+  "foundingDate": "1829",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.262613.2",
+      "url": "https://identifiers.org/grid:grid.262613.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123233518",
+      "url": "https://isni.org/isni/0000000123233518"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2140778",
+      "url": "https://www.wikidata.org/wiki/Q2140778"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015853",
+      "url": "https://doi.org/10.13039/100015853"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RIT"
+    }
+  ]
+}

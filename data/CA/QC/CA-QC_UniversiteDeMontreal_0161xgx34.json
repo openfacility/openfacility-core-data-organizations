@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0161xgx34",
+  "name": "Université de Montréal",
+  "alternateName": [
+    "UdeM",
+    "University of Montreal"
+  ],
+  "url": "https://www.umontreal.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6077243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6077243/"
+      }
+    }
+  ],
+  "foundingDate": "1878",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.14848.31",
+      "url": "https://identifiers.org/grid:grid.14848.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121042136",
+      "url": "https://isni.org/isni/0000000121042136"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q392189",
+      "url": "https://www.wikidata.org/wiki/Q392189"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005242",
+      "url": "https://doi.org/10.13039/501100005242"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UdeM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003sgap07",
+      "name": "Canadian Institute for International Peace and Security"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05yfz9t60",
+      "name": "International Laboratory for Brain, Music and Sound Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05m8pzq90",
+      "name": "Montreal Clinical Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02w5vxx03",
+      "name": "Centre de recherche en santé publique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ty8cs18",
+      "name": "Millénium Québecor"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02w6r0892",
+      "name": "Institut national de psychiatrie légale Philippe-Pinel"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03czdsq06",
+      "name": "Centre de recherches mathématiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ry1sa52",
+      "name": "Centre de recherche en droit public"
+    }
+  ]
+}

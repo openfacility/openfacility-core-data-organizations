@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03fvq2a72",
+  "name": "Czech Academy of Sciences, Institute of Thermomechanics",
+  "alternateName": [
+    "ÚT AV ČR",
+    "Czech Acad Sci, Inst Thermomech",
+    "Institute of Thermomechanics CAS",
+    "Institute of Thermomechanics of the Czech Academy of Sciences",
+    "Ústav termomechaniky AV ČR",
+    "Ústav termomechaniky AV ČR, v. v. i.",
+    "Ústav termomechaniky AV ČR, veřejná výzkumná instituce"
+  ],
+  "url": "http://www.it.cas.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3067696/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3067696/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.448112.a",
+      "url": "https://identifiers.org/grid:grid.448112.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403851281",
+      "url": "https://isni.org/isni/0000000403851281"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30258726",
+      "url": "https://www.wikidata.org/wiki/Q30258726"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021674",
+      "url": "https://doi.org/10.13039/501100021674"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ÚT AV ČR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053avzc18",
+      "name": "Czech Academy of Sciences"
+    }
+  ]
+}

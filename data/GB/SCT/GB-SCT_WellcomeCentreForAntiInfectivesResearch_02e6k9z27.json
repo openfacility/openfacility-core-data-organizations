@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02e6k9z27",
+  "name": "Wellcome Centre for Anti-Infectives Research",
+  "alternateName": [
+    "CAIR",
+    "WCAIR"
+  ],
+  "url": "http://www.lifesci.dundee.ac.uk/research/wcair",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2650752/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2650752/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.497856.1",
+      "url": "https://identifiers.org/grid:grid.497856.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CAIR"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WCAIR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h2bxq36",
+      "name": "University of Dundee"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029chgv08",
+      "name": "Wellcome Trust"
+    }
+  ]
+}

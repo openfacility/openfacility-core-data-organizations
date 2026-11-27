@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/005t9n460",
+  "name": "Saxion",
+  "alternateName": [
+    "Hogeschool Enschede",
+    "Hogeschool IJselland",
+    "Saxion Hogescholen",
+    "Saxion University of Applied Sciences"
+  ],
+  "url": "https://www.saxion.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2756071/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2756071/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.29742.3a",
+      "url": "https://identifiers.org/grid:grid.29742.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000458981171",
+      "url": "https://isni.org/isni/0000000458981171"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2104082",
+      "url": "https://www.wikidata.org/wiki/Q2104082"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03sbcey83",
+      "name": "TechForFuture"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xe0se54",
+  "name": "Furukawa Electric (Japan)",
+  "alternateName": [
+    "古河電気工業"
+  ],
+  "url": "http://www.furukawa.co.jp/english/index.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1884",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.459529.6",
+      "url": "https://identifiers.org/grid:grid.459529.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106751794",
+      "url": "https://isni.org/isni/0000000106751794"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5509800",
+      "url": "https://www.wikidata.org/wiki/Q5509800"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wqmmj05",
+      "name": "Furukawa Electric (Denmark)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018mj7168",
+      "name": "Furukawa Electric (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022xahy44",
+      "name": "Furukawa Electric (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00bg52247",
+      "name": "Furukawa Electric (United States)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/012gxsv58",
+      "name": "Riken Electric Wire (Japan)"
+    }
+  ]
+}

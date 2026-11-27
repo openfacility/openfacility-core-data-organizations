@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ntfca46",
+  "name": "Malaria Research and Training Center",
+  "alternateName": [
+    "MRTC",
+    "PMRTC",
+    "Centre de Recherche et de Formation sur le Paludisme",
+    "Malaria Research and Training Centre",
+    "Parasites and Microbes Research and Training Center"
+  ],
+  "url": "https://www.mrtc-parasito.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2460596/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2460596/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MRTC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PMRTC"
+    }
+  ]
+}

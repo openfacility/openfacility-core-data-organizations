@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01nyrrx14",
+  "name": "Laboratoire d'Étude des Microstructures et de Mécanique des Matériaux",
+  "alternateName": [
+    "LEM3",
+    "UMR 7239",
+    "UMR CNRS 7239",
+    "UMR7239",
+    "Laboratory of Microstructure Studies and Mechanics of Materials"
+  ],
+  "url": "http://www.lem3.univ-lorraine.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2994160/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2994160/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503331.7",
+      "url": "https://identifiers.org/grid:grid.503331.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417588568",
+      "url": "https://isni.org/isni/0000000417588568"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15960763",
+      "url": "https://www.wikidata.org/wiki/Q15960763"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LEM3"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018pp1107",
+      "name": "Arts et Métiers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s19x989",
+      "name": "CNRS Ingénierie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vfs2w97",
+      "name": "Université de Lorraine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bhtvt77",
+      "name": "École Nationale d'Ingénieurs de Metz"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

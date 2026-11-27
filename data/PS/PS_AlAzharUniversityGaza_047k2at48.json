@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/047k2at48",
+  "name": "Al-Azhar University – Gaza",
+  "alternateName": [
+    "جامعة الأزهر في غزة"
+  ],
+  "url": "https://www.alazhar.edu.ps/arabic/index.asp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/281133/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/281133/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.133800.9",
+      "url": "https://identifiers.org/grid:grid.133800.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104366817",
+      "url": "https://isni.org/isni/0000000104366817"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q292489",
+      "url": "https://www.wikidata.org/wiki/Q292489"
+    }
+  ]
+}

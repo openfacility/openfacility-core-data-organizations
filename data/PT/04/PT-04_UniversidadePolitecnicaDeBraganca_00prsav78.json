@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00prsav78",
+  "name": "Universidade Politécnica de Bragança",
+  "alternateName": [
+    "IPB",
+    "UPB",
+    "Instituto Politécnico de Bragança",
+    "Polytechnic Institute of Bragança",
+    "Polytechnic University of Bragança"
+  ],
+  "url": "https://unipb.pt/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2742027/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2742027/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.34822.3f",
+      "url": "https://identifiers.org/grid:grid.34822.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000009851275X",
+      "url": "https://isni.org/isni/000000009851275X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10302635",
+      "url": "https://www.wikidata.org/wiki/Q10302635"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015322",
+      "url": "https://doi.org/10.13039/501100015322"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPB"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPB"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/056mff334",
+      "name": "Centro de Investigação em Educação Básica"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0553mez82",
+      "name": "Laboratório Associado para a Sustentabilidade e Tecnologia em Regiões do Interior"
+    }
+  ]
+}

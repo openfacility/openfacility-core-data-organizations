@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03c4atk17",
+  "name": "Università della Svizzera italiana",
+  "alternateName": [
+    "USI",
+    "University of Italian Switzerland",
+    "University of Lugano",
+    "University of Southern Switzerland",
+    "Université de la Suisse italienne"
+  ],
+  "url": "https://www.usi.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659836/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659836/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.29078.34",
+      "url": "https://identifiers.org/grid:grid.29078.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122032861",
+      "url": "https://isni.org/isni/0000000122032861"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q689617",
+      "url": "https://www.wikidata.org/wiki/Q689617"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100030993",
+      "url": "https://doi.org/10.13039/100030993"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dpyn972",
+      "name": "Institute of Oncology Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05gfswd81",
+      "name": "Institute for Research in Biomedicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013355g38",
+      "name": "Dalle Molle Institute for Artificial Intelligence Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02k3baz05",
+      "name": "Facoltà di Teologia di Lugano"
+    }
+  ]
+}

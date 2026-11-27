@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/032dnw027",
+  "name": "HiETA Technologies (United Kingdom)",
+  "url": "https://www.hieta.biz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2654675/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2654675/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434849.6",
+      "url": "https://identifiers.org/grid:grid.434849.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30256971",
+      "url": "https://www.wikidata.org/wiki/Q30256971"
+    }
+  ]
+}

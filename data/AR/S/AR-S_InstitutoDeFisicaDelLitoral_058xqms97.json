@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/058xqms97",
+  "name": "Instituto de Física del Litoral",
+  "alternateName": [
+    "IFIS",
+    "IFIS Litoral"
+  ],
+  "url": "http://www.ifis.santafe-conicet.gov.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3836277/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3836277/"
+      }
+    }
+  ],
+  "foundingDate": "1975",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.483650.c",
+      "url": "https://identifiers.org/grid:grid.483650.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474717741",
+      "url": "https://isni.org/isni/0000000474717741"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q33121555",
+      "url": "https://www.wikidata.org/wiki/Q33121555"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IFIS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vet424",
+      "name": "Centro Científico Tecnológico - Santa Fe"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pt8r998",
+      "name": "Universidad Nacional del Litoral"
+    }
+  ]
+}

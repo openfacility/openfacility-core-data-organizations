@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0202bj006",
+  "name": "Sheng Jing Hospital",
+  "alternateName": [
+    "中国医科大学附属盛京医院"
+  ],
+  "url": "https://www.sj-hospital.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2034937/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2034937/"
+      }
+    }
+  ],
+  "foundingDate": "1883",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412467.2",
+      "url": "https://identifiers.org/grid:grid.412467.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000418063501",
+      "url": "https://isni.org/isni/0000000418063501"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7494241",
+      "url": "https://www.wikidata.org/wiki/Q7494241"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015226",
+      "url": "https://doi.org/10.13039/501100015226"
+    }
+  ]
+}

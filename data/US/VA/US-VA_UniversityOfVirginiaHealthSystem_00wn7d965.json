@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wn7d965",
+  "name": "University of Virginia Health System",
+  "url": "http://www.uvahealth.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4752031/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4752031/"
+      }
+    }
+  ],
+  "foundingDate": "1819",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412587.d",
+      "url": "https://identifiers.org/grid:grid.412587.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369932",
+      "url": "https://isni.org/isni/0000000419369932"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7896537",
+      "url": "https://www.wikidata.org/wiki/Q7896537"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01krywm46",
+      "name": "University of Virginia Children's Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02f588d44",
+      "name": "University of Virginia Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/046kb4y45",
+      "name": "University of Virginia Medical Center"
+    }
+  ]
+}

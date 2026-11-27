@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05j00sr48",
+  "name": "Council for Scientific and Industrial Research",
+  "alternateName": [
+    "CSIR",
+    "Wetenskaplike en Nywerheidnavorsingsraad"
+  ],
+  "url": "https://csir.co.za",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/964137/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/964137/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7327.1",
+      "url": "https://identifiers.org/grid:grid.7327.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406071766",
+      "url": "https://isni.org/isni/0000000406071766"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q849145",
+      "url": "https://www.wikidata.org/wiki/Q849145"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001332",
+      "url": "https://doi.org/10.13039/501100001332"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CSIR"
+    }
+  ]
+}

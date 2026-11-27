@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048cwvf49",
+  "name": "University of South Africa",
+  "alternateName": [
+    "UNISA",
+    "University of the Cape of Good Hope",
+    "Universiteit van Suid-Afrika"
+  ],
+  "url": "https://www.unisa.ac.za/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/964137/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/964137/"
+      }
+    }
+  ],
+  "foundingDate": "1873",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412801.e",
+      "url": "https://identifiers.org/grid:grid.412801.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406103238",
+      "url": "https://isni.org/isni/0000000406103238"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q677993",
+      "url": "https://www.wikidata.org/wiki/Q677993"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008227",
+      "url": "https://doi.org/10.13039/501100008227"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNISA"
+    }
+  ]
+}

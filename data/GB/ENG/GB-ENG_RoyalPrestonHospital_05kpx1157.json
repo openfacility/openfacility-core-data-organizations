@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05kpx1157",
+  "name": "Royal Preston Hospital",
+  "url": "https://www.lancsteachinghospitals.nhs.uk/royal-preston-profile/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2639912/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2639912/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416204.5",
+      "url": "https://identifiers.org/grid:grid.416204.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403919602",
+      "url": "https://isni.org/isni/0000000403919602"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30280792",
+      "url": "https://www.wikidata.org/wiki/Q30280792"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02j7n9748",
+      "name": "Lancashire Teaching Hospitals NHS Foundation Trust"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00xefvv79",
+  "name": "National Institute of Technology, Kurume College",
+  "alternateName": [
+    "NIT, Kurume College",
+    "久留米工業高等専門学校"
+  ],
+  "url": "http://www.kurume-nct.ac.jp/e",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1858088/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1858088/"
+      }
+    }
+  ],
+  "foundingDate": "1964",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.471743.2",
+      "url": "https://identifiers.org/grid:grid.471743.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11369521",
+      "url": "https://www.wikidata.org/wiki/Q11369521"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02xqkcw08",
+      "name": "National Institute of Technology"
+    }
+  ]
+}

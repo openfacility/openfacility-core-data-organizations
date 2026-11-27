@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01qq57711",
+  "name": "Universidad Andrés Bello",
+  "alternateName": [
+    "UNAB",
+    "Andrés Bello University"
+  ],
+  "url": "https://www.unab.cl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3871336/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3871336/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412848.3",
+      "url": "https://identifiers.org/grid:grid.412848.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012156804X",
+      "url": "https://isni.org/isni/000000012156804X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3348434",
+      "url": "https://www.wikidata.org/wiki/Q3348434"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013908",
+      "url": "https://doi.org/10.13039/501100013908"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNAB"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gpq1s11",
+      "name": "Center of New Drugs for Hypertension"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rbe2516",
+      "name": "Millennium Institute for Subatomic Physics at High-Energy Frontier, Saphir"
+    }
+  ]
+}

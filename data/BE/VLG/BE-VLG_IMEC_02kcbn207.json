@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02kcbn207",
+  "name": "IMEC",
+  "alternateName": [
+    "Institut de Micro-Électronique et Composants",
+    "Interuniversitair Micro-Electronica Centrum",
+    "Interuniversity Microelectronics Centre"
+  ],
+  "url": "https://www.imec-int.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2792482/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2792482/"
+      }
+    }
+  ],
+  "foundingDate": "1984",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15762.37",
+      "url": "https://identifiers.org/grid:grid.15762.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122150390",
+      "url": "https://isni.org/isni/0000000122150390"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1667937",
+      "url": "https://www.wikidata.org/wiki/Q1667937"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020844",
+      "url": "https://doi.org/10.13039/100020844"
+    }
+  ]
+}

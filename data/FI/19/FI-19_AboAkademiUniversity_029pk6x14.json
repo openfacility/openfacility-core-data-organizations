@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/029pk6x14",
+  "name": "Åbo Akademi University",
+  "alternateName": [
+    "Åbo Akademi"
+  ],
+  "url": "https://www.abo.fi",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/633679/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/633679/"
+      }
+    }
+  ],
+  "foundingDate": "1918",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.13797.3b",
+      "url": "https://identifiers.org/grid:grid.13797.3b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122358415",
+      "url": "https://isni.org/isni/0000000122358415"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q917874",
+      "url": "https://www.wikidata.org/wiki/Q917874"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008019",
+      "url": "https://doi.org/10.13039/501100008019"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vy7ed73",
+      "name": "Turku Centre for Computer Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01761e930",
+      "name": "Turku PET Centre"
+    }
+  ]
+}

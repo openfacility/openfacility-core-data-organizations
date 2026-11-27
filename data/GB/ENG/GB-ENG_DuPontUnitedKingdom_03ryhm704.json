@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ryhm704",
+  "name": "DuPont (United Kingdom)",
+  "alternateName": [
+    "E. I. du Pont de Nemours and Company"
+  ],
+  "url": "http://www.dupont.co.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2636940/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2636940/"
+      }
+    }
+  ],
+  "foundingDate": "1802",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420704.5",
+      "url": "https://identifiers.org/grid:grid.420704.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406007983",
+      "url": "https://isni.org/isni/0000000406007983"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30338331",
+      "url": "https://www.wikidata.org/wiki/Q30338331"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03g3m1w62",
+      "name": "DuPont (United States)"
+    }
+  ]
+}

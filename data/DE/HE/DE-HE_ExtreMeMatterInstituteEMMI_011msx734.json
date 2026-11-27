@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/011msx734",
+  "name": "ExtreMe Matter Institute EMMI",
+  "alternateName": [
+    "EMMI",
+    "ExtreMe Matter Institute",
+    "ExtreMe Matter Institute, GSI Helmholtzzentrum für Schwerionenforschung",
+    "ExtreMe Matter Institute, GSI Helmholtzzentrum für Schwerionenforschung GmbH"
+  ],
+  "url": "https://www.gsi.de/work/wissenschaftliche_netzwerke/helmholtz_allianz_emmi",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2938913/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2938913/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019911",
+      "url": "https://doi.org/10.13039/501100019911"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EMMI"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003mzyg61",
+  "name": "Construction Engineering Research Laboratory",
+  "alternateName": [
+    "CERLen"
+  ],
+  "url": "https://www.erdc.usace.army.mil/Locations/CERL/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4449620/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4887158/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4887158/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q105169380",
+      "url": "https://www.wikidata.org/wiki/Q105169380"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100014050",
+      "url": "https://doi.org/10.13039/100014050"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CERLen"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027mhn368",
+      "name": "U.S. Army Engineer Research and Development Center"
+    }
+  ]
+}

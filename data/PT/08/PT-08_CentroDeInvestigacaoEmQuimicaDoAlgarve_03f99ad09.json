@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03f99ad09",
+  "name": "Centro de Investigacao em Quimica do Algarve",
+  "alternateName": [
+    "CIQA",
+    "Universidade do Algarve Centro de Investigacao em Quimica do Algarve",
+    "Algarve Chemistry Research Centre"
+  ],
+  "url": "https://ciqaualg.wordpress.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2268337/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2268337/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000480336267",
+      "url": "https://isni.org/isni/0000000480336267"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CIQA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014g34x36",
+      "name": "University of Algarve"
+    }
+  ]
+}

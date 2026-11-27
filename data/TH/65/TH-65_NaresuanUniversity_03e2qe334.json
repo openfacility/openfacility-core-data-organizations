@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03e2qe334",
+  "name": "Naresuan University",
+  "alternateName": [
+    "มหาวิทยาลัยนเรศวร"
+  ],
+  "url": "https://www.nu.ac.th/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1607708/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1607708/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412029.c",
+      "url": "https://identifiers.org/grid:grid.412029.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092112704",
+      "url": "https://isni.org/isni/0000000092112704"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1311551",
+      "url": "https://www.wikidata.org/wiki/Q1311551"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004944",
+      "url": "https://doi.org/10.13039/501100004944"
+    }
+  ]
+}

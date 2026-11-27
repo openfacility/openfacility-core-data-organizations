@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00mkad321",
+  "name": "Agroécologie",
+  "alternateName": [
+    "Agroecology"
+  ],
+  "url": "https://umr-agroecologie.dijon.hub.inrae.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3021372/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3021372/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462299.2",
+      "url": "https://identifiers.org/grid:grid.462299.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404457139",
+      "url": "https://isni.org/isni/0000000404457139"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30261421",
+      "url": "https://www.wikidata.org/wiki/Q30261421"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03zek0r74",
+      "name": "Institut Agro Dijon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0377z4z10",
+      "name": "CHU Dijon Bourgogne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003vg9w96",
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00g700j37",
+      "name": "Université Bourgogne Europe"
+    }
+  ]
+}

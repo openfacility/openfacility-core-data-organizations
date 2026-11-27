@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01s3bfe44",
+  "name": "Centre de Recherche Scientifique et Technique en Analyses Physico-Chimiques",
+  "alternateName": [
+    "CRAPC",
+    "Scientific and Technical Research Center in Physico-Chemical Analysis",
+    "Scientific and Technical Research Centre in Physico-Chemical Analyses",
+    "مركز البحث العلمي والتقني في التحليل الفيزيائي والكيميائي"
+  ],
+  "url": "https://www.crapc.dz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/12952509/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/12952509/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405835998",
+      "url": "https://isni.org/isni/0000000405835998"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CRAPC"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/029ycp228",
+  "name": "Austral University of Chile",
+  "alternateName": [
+    "UACh",
+    "Universidad Austral de Chile"
+  ],
+  "url": "https://www.uach.cl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3868707/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3868707/"
+      }
+    }
+  ],
+  "foundingDate": "1954",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7119.e",
+      "url": "https://identifiers.org/grid:grid.7119.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040487459X",
+      "url": "https://isni.org/isni/000000040487459X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q961982",
+      "url": "https://www.wikidata.org/wiki/Q961982"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009833",
+      "url": "https://doi.org/10.13039/501100009833"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UACh"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ddcfv11",
+      "name": "Center for Dynamic Research on High Latitude Marine Ecosystems"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02db2t754",
+      "name": "Instituto de Biodiversidad de Ecosistemas Antárticos y Subantárticos"
+    }
+  ]
+}

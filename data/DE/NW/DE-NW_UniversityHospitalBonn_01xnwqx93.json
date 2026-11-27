@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01xnwqx93",
+  "name": "University Hospital Bonn",
+  "alternateName": [
+    "Universitätsklinikum Bonn"
+  ],
+  "url": "https://www.ukbonn.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2946447/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2946447/"
+      }
+    }
+  ],
+  "foundingDate": "1783",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15090.3d",
+      "url": "https://identifiers.org/grid:grid.15090.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000008786803X",
+      "url": "https://isni.org/isni/000000008786803X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2496385",
+      "url": "https://www.wikidata.org/wiki/Q2496385"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04f2wf871",
+      "name": "Centrum für Integrierte Onkologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03941w909",
+      "name": "Zentrum für Kinderheilkunde"
+    }
+  ]
+}

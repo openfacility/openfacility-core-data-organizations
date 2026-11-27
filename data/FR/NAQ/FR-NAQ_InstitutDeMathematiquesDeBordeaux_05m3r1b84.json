@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05m3r1b84",
+  "name": "Institut de Mathématiques de Bordeaux",
+  "alternateName": [
+    "IMB",
+    "UMR 5251",
+    "UMR5251"
+  ],
+  "url": "http://www.math.u-bordeaux1.fr/imb/spip.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2973495/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2973495/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462496.b",
+      "url": "https://identifiers.org/grid:grid.462496.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123024783",
+      "url": "https://isni.org/isni/0000000123024783"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kvxyf05",
+      "name": "Institut national de recherche en sciences et technologies du numérique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050jcm728",
+      "name": "Institut National des Sciences Mathématiques et de leurs Interactions"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054qv7y42",
+      "name": "Institut Polytechnique de Bordeaux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057qpr032",
+      "name": "Université de Bordeaux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/026v1ze26",
+  "name": "National Institute for Materials Science",
+  "alternateName": [
+    "NIMS",
+    "Busshitsu-Zairyō Kenkyū Kikō",
+    "国立研究開発法人物質・材料研究機構"
+  ],
+  "url": "http://www.nims.go.jp/eng/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110681/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2110681/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21941.3f",
+      "url": "https://identifiers.org/grid:grid.21941.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107896880",
+      "url": "https://isni.org/isni/0000000107896880"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4853179",
+      "url": "https://www.wikidata.org/wiki/Q4853179"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004496",
+      "url": "https://doi.org/10.13039/501100004496"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIMS"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/056cwrs58",
+      "name": "Japan Link Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qt6f440",
+      "name": "LINK - Laboratory for Innovative Key Materials and Structures"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03614j208",
+      "name": "Research Center for Materials Nanoarchitectonics"
+    }
+  ]
+}

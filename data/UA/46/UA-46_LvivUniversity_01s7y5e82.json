@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01s7y5e82",
+  "name": "Lviv University",
+  "alternateName": [
+    "Ivan Franko National University of Lviv",
+    "Ivan Franko Nemzeti Egyetem Lviv",
+    "Uniwersytet Lwowski",
+    "Львовский национальный университет имени Ивана Франко",
+    "Львівський національний університет імені Івана Франка"
+  ],
+  "url": "https://lnu.edu.ua/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/702550/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/702550/"
+      }
+    }
+  ],
+  "foundingDate": "1661",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.77054.31",
+      "url": "https://identifiers.org/grid:grid.77054.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000112454606",
+      "url": "https://isni.org/isni/0000000112454606"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q80207",
+      "url": "https://www.wikidata.org/wiki/Q80207"
+    }
+  ]
+}

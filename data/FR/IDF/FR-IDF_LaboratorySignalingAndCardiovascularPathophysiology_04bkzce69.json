@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04bkzce69",
+  "name": "Laboratory Signaling and Cardiovascular Pathophysiology",
+  "alternateName": [
+    "SCP",
+    "Singnalisation et physiopathologie cardiaque"
+  ],
+  "url": "http://inserm-u769.cep.u-psud.fr/index.php?lang=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3026108/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3026108/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.464070.1",
+      "url": "https://identifiers.org/grid:grid.464070.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SCP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0589k3111",
+      "name": "Délégation Paris 11"
+    }
+  ]
+}

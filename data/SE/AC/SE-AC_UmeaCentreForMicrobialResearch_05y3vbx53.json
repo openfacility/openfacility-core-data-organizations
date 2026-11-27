@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05y3vbx53",
+  "name": "Umeå Centre for Microbial Research",
+  "alternateName": [
+    "UCMR",
+    "Umeå centrum för mikrobiell forskning"
+  ],
+  "url": "https://www.umu.se/en/ucmr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/602150/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/602150/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007676",
+      "url": "https://doi.org/10.13039/501100007676"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCMR"
+    }
+  ]
+}

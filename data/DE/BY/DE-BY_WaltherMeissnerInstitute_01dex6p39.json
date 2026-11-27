@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01dex6p39",
+  "name": "Walther Meissner Institute",
+  "alternateName": [
+    "WMI",
+    "Kommission für Tieftemperaturforschung",
+    "Walther-Meißner-Institut für Tieftemperaturforschung",
+    "Walther-Meißner-Institute for Low Temperature Research",
+    "Walther-Meißner-Institut"
+  ],
+  "url": "https://www.wmi.badw.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2922582/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2922582/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1492273",
+      "url": "https://www.wikidata.org/wiki/Q1492273"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021827",
+      "url": "https://doi.org/10.13039/501100021827"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WMI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001rdaz60",
+      "name": "Bavarian Academy of Sciences and Humanities"
+    }
+  ]
+}

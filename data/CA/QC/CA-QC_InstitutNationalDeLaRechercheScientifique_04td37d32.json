@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04td37d32",
+  "name": "Institut National de la Recherche Scientifique",
+  "alternateName": [
+    "INRS",
+    "National Institute of Scientific Research"
+  ],
+  "url": "https://inrs.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6325494/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6325494/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418084.1",
+      "url": "https://identifiers.org/grid:grid.418084.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095822314",
+      "url": "https://isni.org/isni/0000000095822314"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3152403",
+      "url": "https://www.wikidata.org/wiki/Q3152403"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012943",
+      "url": "https://doi.org/10.13039/100012943"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INRS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010gxg263",
+      "name": "Université du Québec"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05nfs2y11",
+      "name": "Fondation de l'INRS"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0562xaa66",
+      "name": "Centre Armand-Frappier Santé Biotechnologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03j02gp97",
+      "name": "Centre Eau Terre Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03c87cd44",
+      "name": "Centre Urbanisation Culture Société"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xkryh94",
+      "name": "Centre Énergie Matériaux Télécommunications"
+    }
+  ]
+}

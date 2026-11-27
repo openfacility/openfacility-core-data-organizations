@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02xrayj16",
+  "name": "Institut Pluridisciplinaire de Recherche Appliquée",
+  "alternateName": [
+    "IPRA",
+    "FR 2952",
+    "Multidisciplinary Institute for Applied Research"
+  ],
+  "url": "https://ipra.univ-pau.fr/fr/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988358/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988358/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000476953000",
+      "url": "https://isni.org/isni/0000000476953000"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q106179678",
+      "url": "https://www.wikidata.org/wiki/Q106179678"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPRA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01frn9647",
+      "name": "Université de Pau et des Pays de l'Adour"
+    }
+  ]
+}

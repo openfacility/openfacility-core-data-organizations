@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/023apm738",
+  "name": "Centre d'Exploration et de Recherche Médicale par Emission de Positons",
+  "alternateName": [
+    "CERMEP",
+    "UAR 2053",
+    "UAR2053"
+  ],
+  "url": "http://www.cermep.fr/cermep_en.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3029931/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3029931/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420133.7",
+      "url": "https://identifiers.org/grid:grid.420133.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040639301X",
+      "url": "https://isni.org/isni/000000040639301X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CERMEP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

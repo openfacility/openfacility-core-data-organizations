@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05rmjys46",
+  "name": "Salzburg Research Forschungsgesellschaft mbH (Austria)",
+  "alternateName": [
+    "Salzburg Research",
+    "Salzburg Research Forschungsgesellschaft",
+    "Salzburg Research Forschungsgesellschaft mbH"
+  ],
+  "url": "https://www.salzburgresearch.at",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2766824/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2766824/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106754637",
+      "url": "https://isni.org/isni/0000000106754637"
+    }
+  ]
+}

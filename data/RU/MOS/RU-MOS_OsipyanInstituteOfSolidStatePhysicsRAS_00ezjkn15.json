@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ezjkn15",
+  "name": "Osipyan Institute of Solid State Physics RAS",
+  "alternateName": [
+    "ISSP RAS",
+    "ИФТТ РАН",
+    "Federal State Institution of Science Institute of Solid State Physics, Russian Academy of Sciences",
+    "Institute of Solid State Physics",
+    "Institute of Solid State Physics, Russian Academy of Sciences"
+  ],
+  "url": "http://www.issp.ac.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/568808/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/568808/"
+      }
+    }
+  ],
+  "foundingDate": "1963",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418975.6",
+      "url": "https://identifiers.org/grid:grid.418975.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406383102",
+      "url": "https://isni.org/isni/0000000406383102"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4201789",
+      "url": "https://www.wikidata.org/wiki/Q4201789"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISSP RAS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ИФТТ РАН"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ns9pc83",
+      "name": "Physical Sciences Division"
+    }
+  ]
+}

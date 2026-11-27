@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01zkghx44",
+  "name": "Georgia Institute of Technology",
+  "alternateName": [
+    "GT",
+    "Georgia Tech",
+    "Instituto de Tecnología de Georgia"
+  ],
+  "url": "https://www.gatech.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4180439/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4180439/"
+      }
+    }
+  ],
+  "foundingDate": "1885",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.213917.f",
+      "url": "https://identifiers.org/grid:grid.213917.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120974943",
+      "url": "https://isni.org/isni/0000000120974943"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q864855",
+      "url": "https://www.wikidata.org/wiki/Q864855"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006778",
+      "url": "https://doi.org/10.13039/100006778"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017wcm924",
+      "name": "University System of Georgia"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qx6zf82",
+      "name": "Center for Translational Research in Neuroimaging and Data Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013b2jw60",
+      "name": "Georgia Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00avmbz91",
+      "name": "Georgia Tech-CNRS Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02j15s898",
+      "name": "The Wallace H. Coulter Department of Biomedical Engineering"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qfrh333",
+      "name": "Georgia Tech Research Institute"
+    }
+  ]
+}

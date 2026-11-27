@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05vghhr25",
+  "name": "University of Turku",
+  "alternateName": [
+    "Turun yliopisto",
+    "Åbo universitet"
+  ],
+  "url": "https://www.utu.fi",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/633679/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/633679/"
+      }
+    }
+  ],
+  "foundingDate": "1920",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1374.1",
+      "url": "https://identifiers.org/grid:grid.1374.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120971371",
+      "url": "https://isni.org/isni/0000000120971371"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q501841",
+      "url": "https://www.wikidata.org/wiki/Q501841"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005609",
+      "url": "https://doi.org/10.13039/501100005609"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vy7ed73",
+      "name": "Turku Centre for Computer Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01761e930",
+      "name": "Turku PET Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kjggt26",
+      "name": "Turun Yliopistosäätiö"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/002smyt64",
+  "name": "Instituto de Síntesis Química y Catálisis Homogénea",
+  "alternateName": [
+    "ISQCH",
+    "Institute of Chemical Synthesis and Homogeneous Catalysis"
+  ],
+  "url": "http://www.isqch.unizar-csic.es/ISQCHportal/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3104324/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3104324/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466831.e",
+      "url": "https://identifiers.org/grid:grid.466831.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000464787543",
+      "url": "https://isni.org/isni/0000000464787543"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30263842",
+      "url": "https://www.wikidata.org/wiki/Q30263842"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISQCH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/012a91z28",
+      "name": "Universidad de Zaragoza"
+    }
+  ]
+}

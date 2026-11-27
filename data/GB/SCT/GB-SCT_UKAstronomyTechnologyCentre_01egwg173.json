@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01egwg173",
+  "name": "UK Astronomy Technology Centre",
+  "alternateName": [
+    "UK ATC"
+  ],
+  "url": "https://stfc.ukri.org/about-us/where-we-work/royal-observatory-edinburgh/uk-astronomy-technology-centre/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2650225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2650225/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.508293.5",
+      "url": "https://identifiers.org/grid:grid.508293.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406479868",
+      "url": "https://isni.org/isni/0000000406479868"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7864813",
+      "url": "https://www.wikidata.org/wiki/Q7864813"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UK ATC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/016kj2436",
+      "name": "Royal Observatory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057g20z61",
+      "name": "Science and Technology Facilities Council"
+    }
+  ]
+}

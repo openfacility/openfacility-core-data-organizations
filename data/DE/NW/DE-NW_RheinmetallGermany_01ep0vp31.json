@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01ep0vp31",
+  "name": "Rheinmetall (Germany)",
+  "url": "https://www.rheinmetall.com/en/rheinmetall_ag/home.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2934246/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2934246/"
+      }
+    }
+  ],
+  "foundingDate": "1889",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.437259.e",
+      "url": "https://identifiers.org/grid:grid.437259.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405528170",
+      "url": "https://isni.org/isni/0000000405528170"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q161544",
+      "url": "https://www.wikidata.org/wiki/Q161544"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04f5yeh75",
+      "name": "Rheinmetall (Czechia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ceayq64",
+      "name": "Rheinmetall (Switzerland)"
+    }
+  ]
+}

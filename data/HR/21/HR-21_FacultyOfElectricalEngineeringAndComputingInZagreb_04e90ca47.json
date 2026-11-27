@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04e90ca47",
+  "name": "Faculty of Electrical Engineering and Computing in Zagreb",
+  "alternateName": [
+    "FER",
+    "FER Zagreb",
+    "Fakultet elektrotehnike i računarstva"
+  ],
+  "url": "https://www.fer.unizg.hr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3186886/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3186886/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3514081",
+      "url": "https://www.wikidata.org/wiki/Q3514081"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FER"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mv6sv71",
+      "name": "University of Zagreb"
+    }
+  ]
+}

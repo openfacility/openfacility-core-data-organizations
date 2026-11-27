@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01w64ht88",
+  "name": "Vienna BioCenter Core Facilities",
+  "alternateName": [
+    "VBCF"
+  ],
+  "url": "https://www.viennabiocenter.org/vbcf",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761369/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000503753232",
+      "url": "https://isni.org/isni/0000000503753232"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VBCF"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04khwmr87",
+      "name": "Vienna Biocenter"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05twjp994",
+      "name": "Gregor Mendel Institute of Molecular Plant Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zqrxf85",
+      "name": "Institute of Molecular Biotechnology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03prydq77",
+      "name": "University of Vienna"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028696h48",
+      "name": "Austrian Biolmaging - Verein zur innovativen, korrelativen, multimodalen Bildgebung in Österreich"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01920cw75",
+  "name": "Galaxies, Etoiles, Physique et Instrumentation",
+  "alternateName": [
+    "GEPI",
+    "Laboratoire GEPI"
+  ],
+  "url": "https://gepi.obspm.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2994144/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2994144/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463868.7",
+      "url": "https://identifiers.org/grid:grid.463868.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403708530",
+      "url": "https://isni.org/isni/0000000403708530"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262250",
+      "url": "https://www.wikidata.org/wiki/Q30262250"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GEPI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kdfz702",
+      "name": "Institut National des Sciences de l'Univers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029nkcm90",
+      "name": "Observatoire de Paris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013cjyk83",
+      "name": "Université Paris Sciences et Lettres"
+    }
+  ]
+}

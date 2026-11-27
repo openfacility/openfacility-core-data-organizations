@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05dhkbw86",
+  "name": "Moscow State Institute of Electronics and Mathematics",
+  "alternateName": [
+    "MIEM",
+    "МИЭМ",
+    "Moscow Institute of Electronic Machine Building",
+    "Московский институт электронного машиностроения",
+    "Московский институт электроники и математики"
+  ],
+  "url": "https://miem.hse.ru//",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.446237.0",
+      "url": "https://identifiers.org/grid:grid.446237.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406459760",
+      "url": "https://isni.org/isni/0000000406459760"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4304157",
+      "url": "https://www.wikidata.org/wiki/Q4304157"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MIEM"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "МИЭМ"
+    }
+  ]
+}

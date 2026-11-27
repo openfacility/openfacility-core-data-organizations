@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05sdyjv16",
+  "name": "Cardinal Stefan Wyszynski University in Warsaw",
+  "alternateName": [
+    "UKSW",
+    "Cardinal Stefan Wyszyński University in Warsaw",
+    "Uniwersytet Kardynała Stefana Wyszyńskiego w Warszawie"
+  ],
+  "url": "https://uksw.edu.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440603.5",
+      "url": "https://identifiers.org/grid:grid.440603.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123015211",
+      "url": "https://isni.org/isni/0000000123015211"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1416331",
+      "url": "https://www.wikidata.org/wiki/Q1416331"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014435",
+      "url": "https://doi.org/10.13039/501100014435"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UKSW"
+    }
+  ]
+}

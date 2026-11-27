@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/030mz2444",
+  "name": "Uniwersytet Komisji Edukacji Narodowej w Krakowie",
+  "alternateName": [
+    "UKEN",
+    "Pedagogical University of Kraków",
+    "Uniwersytet Pedagogiczny",
+    "Uniwersytet Pedagogiczny im. Komisji Edukacji Narodowej w Krakowie",
+    "University of the National Education Commission, Krakow"
+  ],
+  "url": "https://www.uken.krakow.pl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3094802/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3094802/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412464.1",
+      "url": "https://identifiers.org/grid:grid.412464.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121133716",
+      "url": "https://isni.org/isni/0000000121133716"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q677662",
+      "url": "https://www.wikidata.org/wiki/Q677662"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014410",
+      "url": "https://doi.org/10.13039/501100014410"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UKEN"
+    }
+  ]
+}

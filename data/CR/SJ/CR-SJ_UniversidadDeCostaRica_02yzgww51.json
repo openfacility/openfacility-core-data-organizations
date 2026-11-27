@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02yzgww51",
+  "name": "Universidad de Costa Rica",
+  "alternateName": [
+    "UCR",
+    "University of Costa Rica"
+  ],
+  "url": "https://www.ucr.ac.cr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3621849/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3621849/"
+      }
+    }
+  ],
+  "foundingDate": "1940",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412889.e",
+      "url": "https://identifiers.org/grid:grid.412889.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370706",
+      "url": "https://isni.org/isni/0000000419370706"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1305486",
+      "url": "https://www.wikidata.org/wiki/Q1305486"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005298",
+      "url": "https://doi.org/10.13039/501100005298"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCR"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n5jbb65",
+      "name": "Laboratorio Nacional de Materiales y Modelos Estructurales"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hykfk44",
+      "name": "Centro de Investigación en Ciencias Atómicas, Nucleares y Moleculares"
+    }
+  ]
+}

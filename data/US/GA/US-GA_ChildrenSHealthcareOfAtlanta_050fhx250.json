@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/050fhx250",
+  "name": "Children's Healthcare of Atlanta",
+  "url": "https://www.choa.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4180439/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4180439/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428158.2",
+      "url": "https://identifiers.org/grid:grid.428158.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403716071",
+      "url": "https://isni.org/isni/0000000403716071"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5933433",
+      "url": "https://www.wikidata.org/wiki/Q5933433"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012423",
+      "url": "https://doi.org/10.13039/100012423"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/002q1t780",
+      "name": "Henrietta Egleston Hospital for Children"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cb32210",
+      "name": "Scottish Rite Hospital"
+    }
+  ]
+}

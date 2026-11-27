@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041818q22",
+  "name": "State Key Laboratory for Geomechanics and Deep Underground Engineering",
+  "alternateName": [
+    "State Key Lab for Geomechanics and Deep Underground Engineering",
+    "深部岩土力学与地下工程国家重点实验室"
+  ],
+  "url": "https://gdue.cumt.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/10630003/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/10630003/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011362",
+      "url": "https://doi.org/10.13039/501100011362"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01xt2dr21",
+      "name": "China University of Mining and Technology"
+    }
+  ]
+}

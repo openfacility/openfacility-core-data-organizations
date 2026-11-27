@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02p9aa336",
+  "name": "Office de la Culture Section d'archéologie et Paléontologie",
+  "url": "http://w3.jura.ch/services/oph/sar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659171/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659171/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.483643.e",
+      "url": "https://identifiers.org/grid:grid.483643.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121858389",
+      "url": "https://isni.org/isni/0000000121858389"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00k302405",
+  "name": "Type One Energy",
+  "alternateName": [
+    "Type One Energy Group",
+    "Type One Energy Group, Inc."
+  ],
+  "url": "https://typeoneenergy.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4634946/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4634946/"
+      }
+    }
+  ],
+  "foundingDate": "2019"
+}

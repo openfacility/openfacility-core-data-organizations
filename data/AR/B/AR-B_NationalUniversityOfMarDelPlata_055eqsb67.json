@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/055eqsb67",
+  "name": "National University of Mar del Plata",
+  "alternateName": [
+    "UNMdP",
+    "Universidad Nacional de Mar del Plata"
+  ],
+  "url": "https://www.mdp.edu.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3430863/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3430863/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412221.6",
+      "url": "https://identifiers.org/grid:grid.412221.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099690902",
+      "url": "https://isni.org/isni/0000000099690902"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6979260",
+      "url": "https://www.wikidata.org/wiki/Q6979260"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007070",
+      "url": "https://doi.org/10.13039/501100007070"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNMdP"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h0e2s88",
+      "name": "Institute of Marine and Coastal Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02h8m2a72",
+      "name": "Instituto de Investigación sobre Sociedades, Territorios y Culturas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gngwf81",
+      "name": "Instituto de Investigaciones en Desarrollo Urbano, Tecnología y Vivienda"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04azj1350",
+      "name": "Instituto de Psicología Básica, Aplicada y Tecnología"
+    }
+  ]
+}

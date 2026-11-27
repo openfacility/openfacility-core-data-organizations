@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01gb99w41",
+  "name": "National Polytechnic School",
+  "alternateName": [
+    "EPN",
+    "Escuela Politécnica Nacional"
+  ],
+  "url": "https://www.epn.edu.ec/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3652462/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3652462/"
+      }
+    }
+  ],
+  "foundingDate": "1869",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440857.a",
+      "url": "https://identifiers.org/grid:grid.440857.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404852489",
+      "url": "https://isni.org/isni/0000000404852489"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q8778175",
+      "url": "https://www.wikidata.org/wiki/Q8778175"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012511",
+      "url": "https://doi.org/10.13039/501100012511"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EPN"
+    }
+  ]
+}

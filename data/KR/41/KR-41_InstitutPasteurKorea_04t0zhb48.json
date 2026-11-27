@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04t0zhb48",
+  "name": "Institut Pasteur Korea",
+  "url": "http://www.ip-korea.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1897000/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1897000/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418549.5",
+      "url": "https://identifiers.org/grid:grid.418549.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404944850",
+      "url": "https://isni.org/isni/0000000404944850"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q17152215",
+      "url": "https://www.wikidata.org/wiki/Q17152215"
+    }
+  ]
+}

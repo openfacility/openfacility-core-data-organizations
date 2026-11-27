@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0171mag52",
+  "name": "Goddard Space Flight Center",
+  "alternateName": [
+    "GSFC",
+    "Centro de Vuelo Espacial Goddard"
+  ],
+  "url": "https://www.nasa.gov/centers/goddard/home/index.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4356847/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4356847/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.133275.1",
+      "url": "https://identifiers.org/grid:grid.133275.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406376666",
+      "url": "https://isni.org/isni/0000000406376666"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q52152",
+      "url": "https://www.wikidata.org/wiki/Q52152"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006198",
+      "url": "https://doi.org/10.13039/100006198"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GSFC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027ka1x80",
+      "name": "National Aeronautics and Space Administration"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ryjtt64",
+      "name": "Space Physics Data Facility"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01dy3j343",
+      "name": "Community Coordinated Modeling Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xr3m042",
+      "name": "Katherine Johnson Independent Verification and Validation Facility"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04rvfc379",
+      "name": "Solar Data Analysis Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03myraf72",
+      "name": "Heliophysics Science Division"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05g4cxq12",
+      "name": "High Energy Astrophysics Science Archive Research Center"
+    }
+  ]
+}

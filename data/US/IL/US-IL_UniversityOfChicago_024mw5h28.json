@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/024mw5h28",
+  "name": "University of Chicago",
+  "alternateName": [
+    "UC",
+    "UChicago",
+    "Universidad de Chicago",
+    "Université de chicago"
+  ],
+  "url": "https://www.uchicago.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4887398/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4887398/"
+      }
+    }
+  ],
+  "foundingDate": "1890",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.170205.1",
+      "url": "https://identifiers.org/grid:grid.170205.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367822",
+      "url": "https://isni.org/isni/0000000419367822"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q131252",
+      "url": "https://www.wikidata.org/wiki/Q131252"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007234",
+      "url": "https://doi.org/10.13039/100007234"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05gvnxz63",
+      "name": "Argonne National Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02nh10f55",
+      "name": "Evanston Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014nxkk19",
+      "name": "Chan Zuckerberg Biohub Chicago"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05b03ta22",
+      "name": "UChicago-CNRS HumanitiesPlus International Research Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006fw3050",
+      "name": "International Research Laboratory in Particle Physics and Cosmology"
+    }
+  ]
+}

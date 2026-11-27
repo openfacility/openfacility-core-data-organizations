@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02388np20",
+  "name": "Organon (Netherlands)",
+  "alternateName": [
+    "N.V. Organon",
+    "Organon",
+    "Organon BioSciences",
+    "Organon BioSciences N.V.",
+    "Organon BioSciences Nederland B.V.",
+    "Organon International"
+  ],
+  "url": "https://www.organon.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2749234/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2749234/"
+      }
+    }
+  ],
+  "foundingDate": "1923",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000115040222",
+      "url": "https://isni.org/isni/0000000115040222"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q903372",
+      "url": "https://www.wikidata.org/wiki/Q903372"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100014369",
+      "url": "https://doi.org/10.13039/100014369"
+    }
+  ]
+}

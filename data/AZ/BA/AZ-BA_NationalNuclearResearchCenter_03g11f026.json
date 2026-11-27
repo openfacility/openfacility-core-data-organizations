@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03g11f026",
+  "name": "National Nuclear Research Center",
+  "alternateName": [
+    "MNTM",
+    "Milli Nüvə Tədqiqatları Mərkəzi",
+    "Национальный центр ядерных исследований"
+  ],
+  "url": "http://www.mntm.az/az/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/587084/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/587084/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.510990.4",
+      "url": "https://identifiers.org/grid:grid.510990.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q19714772",
+      "url": "https://www.wikidata.org/wiki/Q19714772"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MNTM"
+    }
+  ]
+}

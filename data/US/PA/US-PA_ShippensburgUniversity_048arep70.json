@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048arep70",
+  "name": "Shippensburg University",
+  "alternateName": [
+    "SU",
+    "Shippensburg University of Pennsylvania"
+  ],
+  "url": "https://www.ship.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5212038/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5212038/"
+      }
+    }
+  ],
+  "foundingDate": "1871",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.263520.0",
+      "url": "https://identifiers.org/grid:grid.263520.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099181147",
+      "url": "https://isni.org/isni/0000000099181147"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7498066",
+      "url": "https://www.wikidata.org/wiki/Q7498066"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00m2s0z68",
+      "name": "Pennsylvania State System of Higher Education"
+    }
+  ]
+}

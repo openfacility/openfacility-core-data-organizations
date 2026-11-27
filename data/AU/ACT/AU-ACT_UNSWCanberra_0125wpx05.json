@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0125wpx05",
+  "name": "UNSW Canberra",
+  "alternateName": [
+    "University of New South Wales Canberra"
+  ],
+  "url": "https://www.unsw.edu.au/canberra",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2172517/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2172517/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q45133425",
+      "url": "https://www.wikidata.org/wiki/Q45133425"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012481",
+      "url": "https://doi.org/10.13039/100012481"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03r8z3t63",
+      "name": "UNSW Sydney"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02j5s7g39",
+      "name": "Australian Defence Force Academy"
+    }
+  ]
+}

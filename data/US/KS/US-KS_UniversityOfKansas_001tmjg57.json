@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001tmjg57",
+  "name": "University of Kansas",
+  "alternateName": [
+    "KU",
+    "Universidad de Kansas",
+    "Université du kansas"
+  ],
+  "url": "https://ku.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4274277/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4274277/"
+      }
+    }
+  ],
+  "foundingDate": "1865",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266515.3",
+      "url": "https://identifiers.org/grid:grid.266515.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121060692",
+      "url": "https://isni.org/isni/0000000121060692"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q52413",
+      "url": "https://www.wikidata.org/wiki/Q52413"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007859",
+      "url": "https://doi.org/10.13039/100007859"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05g3bg079",
+      "name": "KU Endowment"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04t2m2598",
+      "name": "Center for Remote Sensing and Integrated Systems"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04mxhn923",
+      "name": "Kansas Geological Survey"
+    }
+  ]
+}

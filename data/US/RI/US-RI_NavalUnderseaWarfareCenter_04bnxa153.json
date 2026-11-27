@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04bnxa153",
+  "name": "Naval Undersea Warfare Center",
+  "alternateName": [
+    "NUWC"
+  ],
+  "url": "https://www.navsea.navy.mil/Home/Warfare-Centers/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5223593/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5223593/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419846.6",
+      "url": "https://identifiers.org/grid:grid.419846.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122037603",
+      "url": "https://isni.org/isni/0000000122037603"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6981964",
+      "url": "https://www.wikidata.org/wiki/Q6981964"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010219",
+      "url": "https://doi.org/10.13039/100010219"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NUWC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03dm1p143",
+      "name": "Naval Sea Systems Command"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00zqysk61",
+      "name": "NUWC Newport Division"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029519s87",
+      "name": "NUWC Keyport Division"
+    }
+  ]
+}

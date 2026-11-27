@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/013x5cp73",
+  "name": "Johns Hopkins All Children's Hospital",
+  "alternateName": [
+    "ACH"
+  ],
+  "url": "https://www.allkids.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4171563/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4171563/"
+      }
+    }
+  ],
+  "foundingDate": "1926",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413611.0",
+      "url": "https://identifiers.org/grid:grid.413611.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404672330",
+      "url": "https://isni.org/isni/0000000404672330"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4728657",
+      "url": "https://www.wikidata.org/wiki/Q4728657"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016532",
+      "url": "https://doi.org/10.13039/100016532"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ACH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037zgn354",
+      "name": "Johns Hopkins Medicine"
+    }
+  ]
+}

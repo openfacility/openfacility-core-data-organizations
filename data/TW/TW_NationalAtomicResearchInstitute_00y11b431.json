@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00y11b431",
+  "name": "National Atomic Research Institute",
+  "alternateName": [
+    "NARI",
+    "國原院",
+    "國家原子能科技研究院"
+  ],
+  "url": "https://www.nari.org.tw",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1667900/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6696918/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6696918/"
+      }
+    }
+  ],
+  "foundingDate": "2023",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15909333",
+      "url": "https://www.wikidata.org/wiki/Q15909333"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NARI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "國原院"
+    }
+  ]
+}

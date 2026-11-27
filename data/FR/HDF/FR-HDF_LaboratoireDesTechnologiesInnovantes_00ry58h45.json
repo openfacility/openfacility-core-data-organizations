@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ry58h45",
+  "name": "Laboratoire des technologies innovantes",
+  "alternateName": [
+    "LTI",
+    "UR 3899"
+  ],
+  "url": "https://www.u-picardie.fr/lti/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3037854/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3037854/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51783319",
+      "url": "https://www.wikidata.org/wiki/Q51783319"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LTI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gyxrk03",
+      "name": "Université de Picardie Jules Verne"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006x4sc24",
+  "name": "Gdańsk University of Technology",
+  "alternateName": [
+    "Politechnika Gdańska"
+  ],
+  "url": "https://pg.edu.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3099434/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3099434/"
+      }
+    }
+  ],
+  "foundingDate": "1904",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6868.0",
+      "url": "https://identifiers.org/grid:grid.6868.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012187838X",
+      "url": "https://isni.org/isni/000000012187838X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q465922",
+      "url": "https://www.wikidata.org/wiki/Q465922"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006190",
+      "url": "https://doi.org/10.13039/501100006190"
+    }
+  ]
+}

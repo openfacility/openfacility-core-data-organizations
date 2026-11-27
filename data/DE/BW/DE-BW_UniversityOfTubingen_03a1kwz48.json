@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03a1kwz48",
+  "name": "University of Tübingen",
+  "alternateName": [
+    "Eberhard Karls University, Tübingen",
+    "Eberhard Karls Universität Tübingen"
+  ],
+  "url": "https://uni-tuebingen.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2820860/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2820860/"
+      }
+    }
+  ],
+  "foundingDate": "1477",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10392.39",
+      "url": "https://identifiers.org/grid:grid.10392.39"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121901447",
+      "url": "https://isni.org/isni/0000000121901447"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q153978",
+      "url": "https://www.wikidata.org/wiki/Q153978"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002345",
+      "url": "https://doi.org/10.13039/501100002345"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zzwzx41",
+      "name": "Hertie Institute for Clinical Brain Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005pfhc08",
+      "name": "Senckenberg Centre for Human Evolution and Palaeoenvironment"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00v34f693",
+      "name": "Quantitative Biology Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01kkkw551",
+      "name": "Zentrum für Datenverarbeitung"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0107nyd78",
+      "name": "Tübingen AI Center"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05tr67282",
+  "name": "Hôpital Necker-Enfants Malades",
+  "alternateName": [
+    "CHU Necker",
+    "Necker Hospital – Hospital for Sick Children"
+  ],
+  "url": "http://hopital-necker.aphp.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1778",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412134.1",
+      "url": "https://identifiers.org/grid:grid.412134.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405939113",
+      "url": "https://isni.org/isni/0000000405939113"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3145188",
+      "url": "https://www.wikidata.org/wiki/Q3145188"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01v676463",
+      "name": "Hôpitaux Universitaires Paris-Ouest"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/009p5nb11",
+      "name": "Centre de Référence Déficits Immunitaires Héréditaires"
+    }
+  ]
+}

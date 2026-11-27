@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/029z02k15",
+  "name": "Rutgers Health",
+  "alternateName": [
+    "Rutgers Biomedical and Health Sciences",
+    "Rutgers University Health"
+  ],
+  "url": "https://rutgershealth.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5101798/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5101798/"
+      }
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vt9qd57",
+      "name": "Rutgers, The State University of New Jersey"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0060x3y55",
+      "name": "Rutgers Cancer Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014ye1258",
+      "name": "Rutgers New Jersey Medical School"
+    }
+  ]
+}

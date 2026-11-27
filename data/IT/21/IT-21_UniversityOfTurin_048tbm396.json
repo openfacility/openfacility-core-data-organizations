@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/048tbm396",
+  "name": "University of Turin",
+  "alternateName": [
+    "UNITO",
+    "Universitat de Torí",
+    "Università degli Studi di Torino",
+    "Universität Turin",
+    "Université de Turin"
+  ],
+  "url": "https://www.unito.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165524/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3165524/"
+      }
+    }
+  ],
+  "foundingDate": "1404",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7605.4",
+      "url": "https://identifiers.org/grid:grid.7605.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123366580",
+      "url": "https://isni.org/isni/0000000123366580"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q499911",
+      "url": "https://www.wikidata.org/wiki/Q499911"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006692",
+      "url": "https://doi.org/10.13039/501100006692"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNITO"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0573ty638",
+      "name": "Multi-Modal Molecular Imaging Italian Node"
+    }
+  ]
+}

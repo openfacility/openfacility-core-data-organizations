@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02tne2741",
+  "name": "Adamas University",
+  "alternateName": [
+    "অ্যাডামাস ইউনিভার্সিটি"
+  ],
+  "url": "https://adamasuniversity.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275004/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1277065/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1277065/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.502979.0",
+      "url": "https://identifiers.org/grid:grid.502979.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000460878632",
+      "url": "https://isni.org/isni/0000000460878632"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q19881671",
+      "url": "https://www.wikidata.org/wiki/Q19881671"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020178",
+      "url": "https://doi.org/10.13039/100020178"
+    }
+  ]
+}

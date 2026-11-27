@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03swz6y49",
+  "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+  "alternateName": [
+    "CNPq",
+    "Brazilian National Council for Scientific and Technological Development",
+    "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+    "Conselho Nacional de Desenvolvimento Científico e Tecnológico do Brasil",
+    "Conselho Nacional de Pesquisa",
+    "National Council for Scientific and Technological Development (CNPq)",
+    "National Council for Scientific and Technological Development of Brazil",
+    "National Council for Scientific and Technological Development"
+  ],
+  "url": "https://www.gov.br/cnpq/pt-br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3469058/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3469058/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450640.3",
+      "url": "https://identifiers.org/grid:grid.450640.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121892026",
+      "url": "https://isni.org/isni/0000000121892026"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2994429",
+      "url": "https://www.wikidata.org/wiki/Q2994429"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003593",
+      "url": "https://doi.org/10.13039/501100003593"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CNPq"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050zdnc69",
+      "name": "Ministry of Science, Technology and Innovation"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045ydbe97",
+      "name": "Institutos Nacionais de Ciência e Tecnologia"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037pstq92",
+      "name": "Instituto Nacional de Ciência e Tecnologia da Criosfera"
+    }
+  ]
+}

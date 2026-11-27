@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/011bwkg92",
+  "name": "Industrial Research Limited",
+  "url": "http://www.irl.cri.nz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2188164/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2188164/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404293007",
+      "url": "https://isni.org/isni/0000000404293007"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1661937",
+      "url": "https://www.wikidata.org/wiki/Q1661937"
+    }
+  ]
+}

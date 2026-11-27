@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03zrwm897",
+  "name": "Technical University of Varna",
+  "alternateName": [
+    "TU – Varna",
+    "ТУ – Варна",
+    "Технически университет - Варна"
+  ],
+  "url": "http://new.tu-varna.bg/en/index.php/bg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/726050/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/726050/"
+      }
+    }
+  ],
+  "foundingDate": "1962",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21600.35",
+      "url": "https://identifiers.org/grid:grid.21600.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403873165",
+      "url": "https://isni.org/isni/0000000403873165"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2399361",
+      "url": "https://www.wikidata.org/wiki/Q2399361"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100023435",
+      "url": "https://doi.org/10.13039/501100023435"
+    }
+  ]
+}

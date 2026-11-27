@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01jjraa45",
+  "name": "State Key Laboratory of Crystal Materials",
+  "alternateName": [
+    "State Key Lab of Crystal Materials",
+    "晶体材料国家重点实验室"
+  ],
+  "url": "http://www.sklcm.sdu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1805753/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1805753/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019178",
+      "url": "https://doi.org/10.13039/100019178"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0207yh398",
+      "name": "Shandong University"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00jt3dw39",
+  "name": "Institute of Biological Chemistry, Academia Sinica",
+  "alternateName": [
+    "IBC",
+    "中央研究院生物化學研究所"
+  ],
+  "url": "https://www.ibc.sinica.edu.tw/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1668341/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1668341/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.506934.d",
+      "url": "https://identifiers.org/grid:grid.506934.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406337878",
+      "url": "https://isni.org/isni/0000000406337878"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q56612996",
+      "url": "https://www.wikidata.org/wiki/Q56612996"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IBC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bxb3784",
+      "name": "Academia Sinica"
+    }
+  ]
+}

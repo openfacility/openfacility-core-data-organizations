@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04xrb7c55",
+  "name": "Swiss Light Source",
+  "alternateName": [
+    "PSI-SLS",
+    "SLS"
+  ],
+  "url": "https://www.psi.ch/en/sls",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2658120/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2658120/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4048795",
+      "url": "https://www.wikidata.org/wiki/Q4048795"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PSI-SLS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SLS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03eh3y714",
+      "name": "Paul Scherrer Institute"
+    }
+  ]
+}

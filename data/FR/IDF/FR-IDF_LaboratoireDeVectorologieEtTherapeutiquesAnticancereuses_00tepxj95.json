@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00tepxj95",
+  "name": "Laboratoire de Vectorologie et Thérapeutiques Anticancéreuses",
+  "alternateName": [
+    "Laboratory for Vectorology in Anticancer Therapy"
+  ],
+  "url": "https://www.gustaveroussy.fr/en/content/laboratoire-de-vectorologie-et-th%C3%A9rapeutiques-anticanc%C3%A9reuses-1",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2968705/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2968705/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463974.b",
+      "url": "https://identifiers.org/grid:grid.463974.b"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0321g0743",
+      "name": "Institut Gustave Roussy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rydyx93",
+      "name": "Institut des Sciences Biologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028rypz17",
+      "name": "Université Paris-Sud"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00hjks330",
+  "name": "Royal Observatory of Belgium",
+  "alternateName": [
+    "Koninklijke Sterrenwacht van België",
+    "Königliche Sternwarte von Belgien",
+    "Observatoire royal de belgique"
+  ],
+  "url": "https://www.astro.oma.be/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2800866/"
+      }
+    }
+  ],
+  "foundingDate": "1826",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425636.0",
+      "url": "https://identifiers.org/grid:grid.425636.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122973653",
+      "url": "https://isni.org/isni/0000000122973653"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1421339",
+      "url": "https://www.wikidata.org/wiki/Q1421339"
+    }
+  ]
+}

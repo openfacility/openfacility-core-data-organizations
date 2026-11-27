@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04fm2fn75",
+  "name": "Kalasalingam Academy of Research and Education",
+  "alternateName": [
+    "KARE",
+    "Arulmigu Kalasalingam College of Engineering",
+    "Kalasalingam University",
+    "கலசலிங்கம் பல்கலைக்கழகம்"
+  ],
+  "url": "https://www.kalasalingam.ac.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1255616/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1255616/"
+      }
+    }
+  ],
+  "foundingDate": "1984",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.444541.4",
+      "url": "https://identifiers.org/grid:grid.444541.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041764948X",
+      "url": "https://isni.org/isni/000000041764948X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10996442",
+      "url": "https://www.wikidata.org/wiki/Q10996442"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KARE"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02zk3am42",
+  "name": "Luzerner Kantonsspital",
+  "alternateName": [
+    "LUKS",
+    "Cantonal Hospital Lucerne",
+    "Cantonal Hospital of Lucerne",
+    "Lucerne Cantonal Hospital"
+  ],
+  "url": "https://www.luks.ch/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2659811/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2659811/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413354.4",
+      "url": "https://identifiers.org/grid:grid.413354.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000085878621",
+      "url": "https://isni.org/isni/0000000085878621"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LUKS"
+    }
+  ]
+}

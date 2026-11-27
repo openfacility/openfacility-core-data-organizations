@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03yjb2x39",
+  "name": "University of Calgary",
+  "alternateName": [
+    "UoC",
+    "Université de Calgary"
+  ],
+  "url": "https://www.ucalgary.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5913490/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5913490/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.22072.35",
+      "url": "https://identifiers.org/grid:grid.22072.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367697",
+      "url": "https://isni.org/isni/0000000419367697"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1067471",
+      "url": "https://www.wikidata.org/wiki/Q1067471"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008459",
+      "url": "https://doi.org/10.13039/100008459"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UoC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030ykd126",
+      "name": "Alberta Gambling Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039cthy03",
+      "name": "Bamfield Marine Sciences Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gmyvv50",
+      "name": "Alberta Children's Hospital Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03k51z204",
+      "name": "Hotchkiss Brain Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ddkhp58",
+      "name": "UCalgary Sport Medicine Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04k9pdn47",
+      "name": "Innovate Calgary"
+    }
+  ]
+}

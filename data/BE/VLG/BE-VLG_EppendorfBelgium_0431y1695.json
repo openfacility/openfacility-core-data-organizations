@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0431y1695",
+  "name": "Eppendorf (Belgium)",
+  "url": "https://www.eppendorf.com/BE-en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2803429/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2803429/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.434051.7",
+      "url": "https://identifiers.org/grid:grid.434051.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040526593X",
+      "url": "https://isni.org/isni/000000040526593X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30338451",
+      "url": "https://www.wikidata.org/wiki/Q30338451"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wjwyj98",
+      "name": "Eppendorf (Germany)"
+    }
+  ]
+}

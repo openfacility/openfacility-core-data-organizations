@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04h36ea57",
+  "name": "Alexander Technological Educational Institute of Thessaloniki",
+  "alternateName": [
+    "ATEITH",
+    "TEITHE",
+    "Alexandrio Technologiko Ekpedeftiko Idrima Thessalonikis",
+    "Αλεξάνδρειο Τεχνολογικό Εκπαιδευτικό Ίδρυμα Θεσσαλονίκης"
+  ],
+  "url": "http://www.teithe.gr/index_en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/734077/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/734284/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/734284/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465841.a",
+      "url": "https://identifiers.org/grid:grid.465841.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098251537",
+      "url": "https://isni.org/isni/0000000098251537"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4720202",
+      "url": "https://www.wikidata.org/wiki/Q4720202"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ATEITH"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TEITHE"
+    }
+  ]
+}

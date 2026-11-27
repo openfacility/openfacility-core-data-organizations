@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01q8f6705",
+  "name": "BASF (Germany)",
+  "alternateName": [
+    "Baden Aniline and Soda Factory",
+    "Badische Anilin- und Soda-Fabrik"
+  ],
+  "url": "https://www.basf.com/en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2875376/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2875376/"
+      }
+    }
+  ],
+  "foundingDate": "1865",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.3319.8",
+      "url": "https://identifiers.org/grid:grid.3319.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000115510781",
+      "url": "https://isni.org/isni/0000000115510781"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q9401",
+      "url": "https://www.wikidata.org/wiki/Q9401"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100004349",
+      "url": "https://doi.org/10.13039/100004349"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qwmjc96",
+      "name": "BASF (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jk97k74",
+      "name": "BASF (China)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04t6d6d70",
+      "name": "BASF (Czechia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03an0wj74",
+      "name": "BASF (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00sgajx84",
+      "name": "BASF (Netherlands)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ccpe393",
+      "name": "BASF (Norway)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03g6j6055",
+      "name": "BASF (Switzerland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059zcg682",
+      "name": "BASF (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/002yzpx87",
+      "name": "BASF (United States)"
+    }
+  ]
+}

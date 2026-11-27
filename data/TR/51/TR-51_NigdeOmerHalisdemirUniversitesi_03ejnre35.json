@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ejnre35",
+  "name": "Niğde Ömer Halisdemir Üniversitesi",
+  "alternateName": [
+    "Niğde University",
+    "Niğde Ömer Halisdemir University",
+    "Niğde Üniversitesi"
+  ],
+  "url": "https://www.ohu.edu.tr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/303827/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/303827/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412173.2",
+      "url": "https://identifiers.org/grid:grid.412173.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107008038",
+      "url": "https://isni.org/isni/0000000107008038"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7042323",
+      "url": "https://www.wikidata.org/wiki/Q7042323"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010625",
+      "url": "https://doi.org/10.13039/501100010625"
+    }
+  ]
+}

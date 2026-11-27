@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05mgxqt50",
+  "name": "Institute of Physics of the Slovak Academy of Sciences",
+  "alternateName": [
+    "Fyzikálny ústav",
+    "Fyzikálny ústav SAV",
+    "Fyzikálny ústav SAV, v.v.i.",
+    "Fyzikálny ústav Slovenskej akadémie vied, v.v.i.",
+    "Fyzikálny ústav Slovenskej akadémie vied, verejná výskumná inštitúcia",
+    "Institute of Physics",
+    "Institute of Physics SAS",
+    "Fyzikálny ústav Slovenskej akadémie vied"
+  ],
+  "url": "http://www.fu.sav.sk/index.php?id=ip&L=2",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3060972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3060972/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424884.6",
+      "url": "https://identifiers.org/grid:grid.424884.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121516995",
+      "url": "https://isni.org/isni/0000000121516995"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h7qq074",
+      "name": "Slovak Academy of Sciences"
+    }
+  ]
+}

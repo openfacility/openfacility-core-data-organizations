@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/054zwas39",
+  "name": "Bavarian Polymer Institute",
+  "alternateName": [
+    "BPI",
+    "Bayerisches Polymerinstitut"
+  ],
+  "url": "https://www.bpi-polymers.com/de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2951825/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2951825/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509523.8",
+      "url": "https://identifiers.org/grid:grid.509523.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000480035835",
+      "url": "https://isni.org/isni/0000000480035835"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BPI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0234wmv40",
+      "name": "University of Bayreuth"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00f7hpc57",
+      "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00fbnyb24",
+      "name": "University of Würzburg"
+    }
+  ]
+}

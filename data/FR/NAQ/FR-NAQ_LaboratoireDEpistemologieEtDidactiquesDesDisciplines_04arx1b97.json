@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04arx1b97",
+  "name": "Laboratoire d'épistémologie et didactiques des disciplines",
+  "alternateName": [
+    "LaB-E3D",
+    "UR 7441",
+    "UR7441"
+  ],
+  "url": "https://lab-e3d.u-bordeaux.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3031582/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3031582/"
+      }
+    }
+  ],
+  "foundingDate": "2016",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057qpr032",
+      "name": "Université de Bordeaux"
+    }
+  ]
+}

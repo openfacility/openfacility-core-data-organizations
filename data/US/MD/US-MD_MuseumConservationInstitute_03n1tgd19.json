@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03n1tgd19",
+  "name": "Museum Conservation Institute",
+  "alternateName": [
+    "MCI"
+  ],
+  "url": "http://www.si.edu/mci/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4370616/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4370616/"
+      }
+    }
+  ],
+  "foundingDate": "1963",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.467688.3",
+      "url": "https://identifiers.org/grid:grid.467688.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459026221",
+      "url": "https://isni.org/isni/0000000459026221"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6940643",
+      "url": "https://www.wikidata.org/wiki/Q6940643"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009190",
+      "url": "https://doi.org/10.13039/100009190"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MCI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01pp8nd67",
+      "name": "Smithsonian Institution"
+    }
+  ]
+}

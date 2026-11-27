@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01dbmzx78",
+  "name": "The Kids Research Institute Australia",
+  "alternateName": [
+    "Kids Research Institute",
+    "Telethon Institute for Child Health Research",
+    "Telethon Kids Institute"
+  ],
+  "url": "https://www.thekids.org.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8288537/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/8288537/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414659.b",
+      "url": "https://identifiers.org/grid:grid.414659.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088281230",
+      "url": "https://isni.org/isni/0000000088281230"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7696872",
+      "url": "https://www.wikidata.org/wiki/Q7696872"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100023759",
+      "url": "https://doi.org/10.13039/501100023759"
+    }
+  ]
+}

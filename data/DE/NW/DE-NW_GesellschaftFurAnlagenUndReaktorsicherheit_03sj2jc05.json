@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03sj2jc05",
+  "name": "Gesellschaft für Anlagen und Reaktorsicherheit",
+  "alternateName": [
+    "GRS",
+    "Global Research for Safety"
+  ],
+  "url": "https://www.grs.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2886242/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2886242/"
+      }
+    }
+  ],
+  "foundingDate": "1977",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.72447.32",
+      "url": "https://identifiers.org/grid:grid.72447.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012168282X",
+      "url": "https://isni.org/isni/000000012168282X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GRS"
+    }
+  ]
+}

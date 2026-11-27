@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0153tk833",
+  "name": "University of Virginia",
+  "alternateName": [
+    "UVA",
+    "Universidad de Virginia",
+    "Université de virginie"
+  ],
+  "url": "https://virginia.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4752031/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4752031/"
+      }
+    }
+  ],
+  "foundingDate": "1819",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.27755.32",
+      "url": "https://identifiers.org/grid:grid.27755.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000009136933X",
+      "url": "https://isni.org/isni/000000009136933X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q213439",
+      "url": "https://www.wikidata.org/wiki/Q213439"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008457",
+      "url": "https://doi.org/10.13039/100008457"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UVA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013zder45",
+      "name": "Virginia Coast Reserve Long Term Ecological Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0424mzx13",
+      "name": "NSF-Simons AI Institute for Cosmic Origins"
+    }
+  ]
+}

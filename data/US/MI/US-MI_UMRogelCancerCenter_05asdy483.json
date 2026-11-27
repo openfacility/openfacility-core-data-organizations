@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05asdy483",
+  "name": "U-M Rogel Cancer Center",
+  "alternateName": [
+    "Michigan Comprehensive Cancer Center",
+    "Michigan Rogel Cancer Center",
+    "Rogel Cancer Center",
+    "UM Cancer Center",
+    "UM Comprehensive Cancer Center",
+    "University of Michigan Cancer Center",
+    "University of Michigan Comprehensive Cancer Care Center",
+    "University of Michigan Comprehensive Cancer Center",
+    "University of Michigan Rogel Cancer Center"
+  ],
+  "url": "https://www.rogelcancercenter.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4984247/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4984247/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406110614",
+      "url": "https://isni.org/isni/0000000406110614"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q85812291",
+      "url": "https://www.wikidata.org/wiki/Q85812291"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011354",
+      "url": "https://doi.org/10.13039/100011354"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zcpa714",
+      "name": "Michigan Medicine"
+    }
+  ]
+}

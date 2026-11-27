@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00dr28g20",
+  "name": "University of Crete",
+  "alternateName": [
+    "UOC",
+    "Université de crète",
+    "Πανεπιστήμιο Κρήτης"
+  ],
+  "url": "https://www.uoc.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/254352/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/261745/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/254352/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8127.c",
+      "url": "https://identifiers.org/grid:grid.8127.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405763437",
+      "url": "https://isni.org/isni/0000000405763437"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2302473",
+      "url": "https://www.wikidata.org/wiki/Q2302473"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004429",
+      "url": "https://doi.org/10.13039/501100004429"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UOC"
+    }
+  ]
+}

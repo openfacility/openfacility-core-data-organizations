@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00e1g8a02",
+  "name": "Teledyne e2v (United Kingdom)",
+  "alternateName": [
+    "Teledyne Technologies",
+    "e2v"
+  ],
+  "url": "https://www.teledyne-e2v.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2653266/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2653266/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.474712.3",
+      "url": "https://identifiers.org/grid:grid.474712.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30267669",
+      "url": "https://www.wikidata.org/wiki/Q30267669"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00a1gne75",
+      "name": "Teledyne Technologies (United States)"
+    }
+  ]
+}

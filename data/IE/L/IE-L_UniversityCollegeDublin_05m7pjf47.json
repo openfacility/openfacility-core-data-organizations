@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05m7pjf47",
+  "name": "University College Dublin",
+  "alternateName": [
+    "UCD",
+    "University College Dublin – National University of Ireland, Dublin",
+    "An Coláiste Ollscoile Baile Átha Cliath"
+  ],
+  "url": "https://www.ucd.ie",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2964574/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2964574/"
+      }
+    }
+  ],
+  "foundingDate": "1854",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7886.1",
+      "url": "https://identifiers.org/grid:grid.7886.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107682743",
+      "url": "https://isni.org/isni/0000000107682743"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1068258",
+      "url": "https://www.wikidata.org/wiki/Q1068258"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001631",
+      "url": "https://doi.org/10.13039/501100001631"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCD"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00shsf120",
+      "name": "National University of Ireland"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041vb4f30",
+      "name": "UCD Centre for Veterinary Epidemiology and Risk Analysis"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02010jg37",
+      "name": "Research Ireland Centre for Applied Geosciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02yc19841",
+      "name": "UCD Foundation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ydb9v85",
+      "name": "National College of Art and Design"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04vcwfx41",
+  "name": "Centre For Research & Education in Science & Technology",
+  "alternateName": [
+    "CREST",
+    "Centre For Research & Education in Science & Technology (CREST)",
+    "Centre For Research and Education in Science and Technology",
+    "Centre for Research and Education in Science & Technology"
+  ],
+  "url": "https://www.iiap.res.in/centers/crest",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269936/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1269936/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CREST"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01msc1703",
+      "name": "Indian Institute of Astrophysics"
+    }
+  ]
+}

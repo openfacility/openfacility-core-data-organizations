@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/047272k79",
+  "name": "The University of Western Australia",
+  "alternateName": [
+    "UWA",
+    "University of Western Australia"
+  ],
+  "url": "https://www.uwa.edu.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2063523/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2063523/"
+      }
+    }
+  ],
+  "foundingDate": "1911",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1012.2",
+      "url": "https://identifiers.org/grid:grid.1012.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367910",
+      "url": "https://isni.org/isni/0000000419367910"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1517021",
+      "url": "https://www.wikidata.org/wiki/Q1517021"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001801",
+      "url": "https://doi.org/10.13039/501100001801"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UWA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05sd1pp77",
+      "name": "International Centre for Radio Astronomy Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04yev3f93",
+      "name": "International Space Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028khat13",
+      "name": "Oceans Institute"
+    }
+  ]
+}

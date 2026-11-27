@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01vj6ck58",
+  "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Torino",
+  "alternateName": [
+    "INFN-TO",
+    "INFN Sezione di Torino",
+    "INFN Torino",
+    "INFN Turin",
+    "INFN Turin Section",
+    "National Institute for Nuclear Physics, Turin Section"
+  ],
+  "url": "https://www.to.infn.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165524/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3165524/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470222.1",
+      "url": "https://identifiers.org/grid:grid.470222.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000474719712",
+      "url": "https://isni.org/isni/0000000474719712"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30265302",
+      "url": "https://www.wikidata.org/wiki/Q30265302"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INFN-TO"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/005ta0471",
+      "name": "Istituto Nazionale di Fisica Nucleare"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0479kf329",
+      "name": "Istituto Nazionale di Fisica Nucleare, Gruppo Collegato di Alessandria"
+    }
+  ]
+}

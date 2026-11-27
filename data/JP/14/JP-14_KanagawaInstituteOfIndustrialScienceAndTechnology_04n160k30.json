@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04n160k30",
+  "name": "Kanagawa Institute of Industrial Science and Technology",
+  "alternateName": [
+    "神奈川県立産業技術総合研究所",
+    "地方独立行政法人神奈川県立産業技術総合研究所"
+  ],
+  "url": "https://www.kistec.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6822128/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6822128/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q112769923",
+      "url": "https://www.wikidata.org/wiki/Q112769923"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100018456",
+      "url": "https://doi.org/10.13039/100018456"
+    }
+  ]
+}

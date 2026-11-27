@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01s6q2813",
+  "name": "Laboratoire Quartz",
+  "alternateName": [
+    "QUARTZ",
+    "EA 7393",
+    "EA7393",
+    "Quartz Laboratoire"
+  ],
+  "url": "https://www.quartz-lab.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6455342/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6455342/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51782102",
+      "url": "https://www.wikidata.org/wiki/Q51782102"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "QUARTZ"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qeacd72",
+      "name": "École Nationale Supérieure de l'Électronique et de ses Applications"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04dtfqt68",
+      "name": "Institut Supérieur de Mécanique de Paris"
+    }
+  ]
+}

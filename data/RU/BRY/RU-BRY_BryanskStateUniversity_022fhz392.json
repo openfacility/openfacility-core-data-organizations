@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022fhz392",
+  "name": "Bryansk State University",
+  "alternateName": [
+    "Academician I.G. Petrovskii Bryansk State University",
+    "Bryansk State Academician I.G. Petrovski University",
+    "Bryansk State Pedagogical Institute",
+    "Bryansk State University named after Academician I.G. Petrovsky",
+    "Novozybkov State Pedagogical Institute",
+    "Брянский государственный университет имени академика И. Г. Петровского"
+  ],
+  "url": "http://brgu.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/571476/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/571476/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.446043.1",
+      "url": "https://identifiers.org/grid:grid.446043.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406452083",
+      "url": "https://isni.org/isni/0000000406452083"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4097540",
+      "url": "https://www.wikidata.org/wiki/Q4097540"
+    }
+  ]
+}

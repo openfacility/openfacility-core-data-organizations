@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02qjrjx09",
+  "name": "University of Cyprus",
+  "alternateName": [
+    "UCY",
+    "Πανεπιστήμιο Κύπρου"
+  ],
+  "url": "https://www.ucy.ac.cy",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/146268/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/146268/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6603.3",
+      "url": "https://identifiers.org/grid:grid.6603.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121167908",
+      "url": "https://isni.org/isni/0000000121167908"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1520608",
+      "url": "https://www.wikidata.org/wiki/Q1520608"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012996",
+      "url": "https://doi.org/10.13039/100012996"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCY"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037ez2r19",
+      "name": "KIOS Research and Innovation Center of Excellence"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00a06pm72",
+      "name": "PHAETHON Centre of Excellence"
+    }
+  ]
+}

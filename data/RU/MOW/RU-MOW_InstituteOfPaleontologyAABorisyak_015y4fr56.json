@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/015y4fr56",
+  "name": "Institute of Paleontology A A Borisyak",
+  "alternateName": [
+    "PIN",
+    "Borissiak Paleontological Institute",
+    "Federal State Institution of Science Institute of Paleontology. AA Borisyak Russian Academy of Sciences",
+    "Paleontological Institute, Russian Academy of Sciences",
+    "Палеонтологический институт имени А. А. Борисяка РАН [править | править вики-текст]"
+  ],
+  "url": "http://www.paleo.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482776.8",
+      "url": "https://identifiers.org/grid:grid.482776.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403808427",
+      "url": "https://isni.org/isni/0000000403808427"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1975612",
+      "url": "https://www.wikidata.org/wiki/Q1975612"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PIN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038rjvd86",
+      "name": "Department of Biological Sciences"
+    }
+  ]
+}

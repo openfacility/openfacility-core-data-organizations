@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006f4zn23",
+  "name": "Institute for Physics and Power Engineering",
+  "alternateName": [
+    "IPPE",
+    "I.I. Leypunsky Institute of Physics and Power Engineering",
+    "Государственный научный центр Российской Федерации Физико-энергетический институт, ГНЦ РФ-ФЭИ"
+  ],
+  "url": "https://www.ippe.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/516436/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/516436/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426510.4",
+      "url": "https://identifiers.org/grid:grid.426510.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404993783",
+      "url": "https://isni.org/isni/0000000404993783"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q126824",
+      "url": "https://www.wikidata.org/wiki/Q126824"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPPE"
+    }
+  ]
+}

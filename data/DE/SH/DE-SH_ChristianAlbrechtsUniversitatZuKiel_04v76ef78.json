@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04v76ef78",
+  "name": "Christian-Albrechts-Universität zu Kiel",
+  "alternateName": [
+    "CAU",
+    "Kiel University"
+  ],
+  "url": "https://www.uni-kiel.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2891122/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2891122/"
+      }
+    }
+  ],
+  "foundingDate": "1665",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9764.c",
+      "url": "https://identifiers.org/grid:grid.9764.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121539986",
+      "url": "https://isni.org/isni/0000000121539986"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q156737",
+      "url": "https://www.wikidata.org/wiki/Q156737"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002869",
+      "url": "https://doi.org/10.13039/501100002869"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CAU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00vp8qm49",
+      "name": "Institute for Inclusive Education"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05q4rxb15",
+      "name": "Universitätsbibliothek Kiel"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0105r4370",
+      "name": "Exzellenzcluster Ozean der Zukunft"
+    }
+  ]
+}

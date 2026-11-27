@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01a1mq059",
+  "name": "ARC Centre of Excellence in Plant Energy Biology",
+  "alternateName": [
+    "PEB"
+  ],
+  "url": "http://www.plantenergy.uwa.edu.au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2063523/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2063523/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457375.7",
+      "url": "https://identifiers.org/grid:grid.457375.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406118771",
+      "url": "https://isni.org/isni/0000000406118771"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006067",
+      "url": "https://doi.org/10.13039/501100006067"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PEB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/019wvm592",
+      "name": "Australian National University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05mmh0f86",
+      "name": "Australian Research Council"
+    }
+  ]
+}

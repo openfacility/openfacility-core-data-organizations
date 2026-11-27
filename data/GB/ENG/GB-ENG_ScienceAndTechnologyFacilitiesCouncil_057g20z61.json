@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/057g20z61",
+  "name": "Science and Technology Facilities Council",
+  "alternateName": [
+    "STFC"
+  ],
+  "url": "https://www.ukri.org/councils/stfc/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2636389/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2636389/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.14467.30",
+      "url": "https://identifiers.org/grid:grid.14467.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122375485",
+      "url": "https://isni.org/isni/0000000122375485"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1669366",
+      "url": "https://www.wikidata.org/wiki/Q1669366"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000271",
+      "url": "https://doi.org/10.13039/501100000271"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "STFC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001aqnf71",
+      "name": "UK Research and Innovation"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0089bg420",
+      "name": "Daresbury Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054tmk179",
+      "name": "Isaac Newton Group"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03gq8fr08",
+      "name": "Rutherford Appleton Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01egwg173",
+      "name": "UK Astronomy Technology Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01t8fg661",
+      "name": "ISIS Neutron and Muon Source"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05efe5r97",
+      "name": "Central Laser Facility"
+    }
+  ]
+}

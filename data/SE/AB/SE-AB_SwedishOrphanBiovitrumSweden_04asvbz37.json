@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04asvbz37",
+  "name": "Swedish Orphan Biovitrum (Sweden)",
+  "url": "http://www.sobi.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673730/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673730/"
+      }
+    }
+  ],
+  "foundingDate": "2001",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420059.a",
+      "url": "https://identifiers.org/grid:grid.420059.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406077180",
+      "url": "https://isni.org/isni/0000000406077180"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7654795",
+      "url": "https://www.wikidata.org/wiki/Q7654795"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012112",
+      "url": "https://doi.org/10.13039/501100012112"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kymnn64",
+      "name": "Swedish Orphan Biovitrum (Switzerland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01e5m5282",
+      "name": "Swedish Orphan Biovitrum (United States)"
+    }
+  ]
+}

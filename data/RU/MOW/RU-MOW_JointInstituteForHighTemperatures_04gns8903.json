@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gns8903",
+  "name": "Joint Institute for High Temperatures",
+  "alternateName": [
+    "JIHT",
+    "Federal State Institution of Science Joint Institute for High Temperatures of the Russian Academy of Sciences",
+    "Федеральное государственное бюджетное учреждение науки Институт энергетических исследований Российской академии наук"
+  ],
+  "url": "https://jiht.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435259.c",
+      "url": "https://identifiers.org/grid:grid.435259.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094281536",
+      "url": "https://isni.org/isni/0000000094281536"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4330436",
+      "url": "https://www.wikidata.org/wiki/Q4330436"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JIHT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kknxr83",
+      "name": "Department of Energy, Engineering, Mechanics and Control Processes"
+    }
+  ]
+}

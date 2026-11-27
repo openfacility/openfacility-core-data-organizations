@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04r8tsy16",
+  "name": "National Museum of Nature and Science",
+  "alternateName": [
+    "Kokuritsu Kagaku Hakubutsukan",
+    "National Science Museum of Japan",
+    "Tokyo Museum",
+    "国立科学博物館"
+  ],
+  "url": "https://www.kahaku.go.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1871",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410801.c",
+      "url": "https://identifiers.org/grid:grid.410801.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041764606X",
+      "url": "https://isni.org/isni/000000041764606X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q74940",
+      "url": "https://www.wikidata.org/wiki/Q74940"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016927",
+      "url": "https://doi.org/10.13039/100016927"
+    }
+  ]
+}

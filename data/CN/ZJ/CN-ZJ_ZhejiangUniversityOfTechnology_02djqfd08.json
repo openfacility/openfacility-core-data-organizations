@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02djqfd08",
+  "name": "Zhejiang University of Technology",
+  "alternateName": [
+    "ZJUT",
+    "Zhèjiāng Gōngyè Dàxúe",
+    "浙江工业大学"
+  ],
+  "url": "https://www.zjut.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808926/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1808926/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469325.f",
+      "url": "https://identifiers.org/grid:grid.469325.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041761325X",
+      "url": "https://isni.org/isni/000000041761325X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q986087",
+      "url": "https://www.wikidata.org/wiki/Q986087"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008327",
+      "url": "https://doi.org/10.13039/501100008327"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ZJUT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kvstc88",
+      "name": "Yiwu Science and Technology Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kxw0b63",
+      "name": "Zhijiang College of Zhejiang University of Technology"
+    }
+  ]
+}

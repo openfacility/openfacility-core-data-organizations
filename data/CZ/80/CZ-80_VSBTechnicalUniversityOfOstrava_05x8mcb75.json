@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05x8mcb75",
+  "name": "VSB - Technical University of Ostrava",
+  "alternateName": [
+    "VŠB",
+    "VŠB-TUO",
+    "VŠB - TU Ostrava",
+    "VŠB - Technická univerzita Ostrava",
+    "VSB - Technische Universität Ostrava",
+    "VSB - Universidad Técnica de Ostrava",
+    "VSB - Université Technique d'Ostrava",
+    "Vysoká škola báňská - Technická univerzita Ostrava",
+    "ВШБ - Tехнический университет Острава"
+  ],
+  "url": "https://www.vsb.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3068799/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3068799/"
+      }
+    }
+  ],
+  "foundingDate": "1849",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440850.d",
+      "url": "https://identifiers.org/grid:grid.440850.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000096432828",
+      "url": "https://isni.org/isni/0000000096432828"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1247543",
+      "url": "https://www.wikidata.org/wiki/Q1247543"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006443",
+      "url": "https://doi.org/10.13039/501100006443"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VŠB"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VŠB-TUO"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vxzbp05",
+      "name": "Czech Welding Institute (Czechia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05a721x13",
+      "name": "Energy Waste Recovery and Gas Treatment"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02h8zn861",
+      "name": "e-Infrastructure of the Czech Republic"
+    }
+  ]
+}

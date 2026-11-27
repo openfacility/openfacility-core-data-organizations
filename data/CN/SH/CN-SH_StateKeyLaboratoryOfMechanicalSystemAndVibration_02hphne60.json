@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02hphne60",
+  "name": "State Key Laboratory of Mechanical System and Vibration",
+  "alternateName": [
+    "State Key Lab of Mechanical System and Vibration",
+    "机械系统与振动国家重点实验室"
+  ],
+  "url": "https://msv.sjtu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1796236/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011415",
+      "url": "https://doi.org/10.13039/501100011415"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0220qvk04",
+      "name": "Shanghai Jiao Tong University"
+    }
+  ]
+}

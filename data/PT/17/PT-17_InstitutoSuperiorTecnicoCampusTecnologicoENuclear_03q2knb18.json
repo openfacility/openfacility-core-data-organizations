@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03q2knb18",
+  "name": "Instituto Superior Tecnico Campus Tecnológico e Nuclear",
+  "url": "https://www.itn.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8013554/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/8013554/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446521688",
+      "url": "https://isni.org/isni/0000000446521688"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01c27hj86",
+      "name": "University of Lisbon"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/030sbze61",
+  "name": "Institute for Molecular Medicine Finland",
+  "alternateName": [
+    "FIMM",
+    "Suomen Molekyylilääketieteen Instituutti"
+  ],
+  "url": "https://www.helsinki.fi/en/hilife-fimm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/658225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/658225/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452494.a",
+      "url": "https://identifiers.org/grid:grid.452494.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404095350",
+      "url": "https://isni.org/isni/0000000404095350"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30296228",
+      "url": "https://www.wikidata.org/wiki/Q30296228"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FIMM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040af2s02",
+      "name": "University of Helsinki"
+    }
+  ]
+}

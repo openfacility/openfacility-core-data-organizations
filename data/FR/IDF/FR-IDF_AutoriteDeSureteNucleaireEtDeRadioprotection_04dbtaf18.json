@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04dbtaf18",
+  "name": "Autorité de sûreté nucléaire et de radioprotection",
+  "alternateName": [
+    "ASNR",
+    "French Nuclear Safety and Radiation Protection Authority",
+    "The Nuclear Safety and Radiation Protection Authority",
+    "French Authority for Nuclear Safety and Radiation Protection"
+  ],
+  "url": "https://www.asnr.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6451975/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2992017/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2992017/"
+      }
+    }
+  ],
+  "foundingDate": "2025",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q131620137",
+      "url": "https://www.wikidata.org/wiki/Q131620137"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ASNR"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0004bx792",
+  "name": "SignalChem (Canada)",
+  "url": "http://www.signalchem.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6122085/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6122085/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.422212.5",
+      "url": "https://identifiers.org/grid:grid.422212.5"
+    }
+  ]
+}

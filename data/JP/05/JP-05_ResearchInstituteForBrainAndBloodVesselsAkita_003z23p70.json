@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003z23p70",
+  "name": "Research Institute for Brain and Blood Vessels Akita",
+  "alternateName": [
+    "地方独立行政法人秋田県立病院機構秋田県立脳血管研究センター"
+  ],
+  "url": "http://www.akita-noken.jp/pc",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2113126/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2113126/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419094.1",
+      "url": "https://identifiers.org/grid:grid.419094.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104850828",
+      "url": "https://isni.org/isni/0000000104850828"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02857wb67",
+      "name": "Akita Prefectural Hospital Organization"
+    }
+  ]
+}

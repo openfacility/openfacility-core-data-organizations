@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ymw8z06",
+  "name": "University of Missouri",
+  "alternateName": [
+    "MU",
+    "University of Missouri–Columbia",
+    "Universidad de Misuri",
+    "Université du Missouri"
+  ],
+  "url": "https://missouri.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4381982/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4381982/"
+      }
+    }
+  ],
+  "foundingDate": "1839",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.134936.a",
+      "url": "https://identifiers.org/grid:grid.134936.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121623504",
+      "url": "https://isni.org/isni/0000000121623504"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q579968",
+      "url": "https://www.wikidata.org/wiki/Q579968"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007165",
+      "url": "https://doi.org/10.13039/100007165"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/032va1j59",
+      "name": "University of Missouri System"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02mw21745",
+  "name": "Ruđer Bošković Institute",
+  "alternateName": [
+    "IRB",
+    "RBI",
+    "Rudjer Boskovic Institute",
+    "Institut Ruđer Bošković"
+  ],
+  "url": "https://www.irb.hr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3186886/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3186886/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4905.8",
+      "url": "https://identifiers.org/grid:grid.4905.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406357705",
+      "url": "https://isni.org/isni/0000000406357705"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7383690",
+      "url": "https://www.wikidata.org/wiki/Q7383690"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007259",
+      "url": "https://doi.org/10.13039/501100007259"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IRB"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RBI"
+    }
+  ]
+}

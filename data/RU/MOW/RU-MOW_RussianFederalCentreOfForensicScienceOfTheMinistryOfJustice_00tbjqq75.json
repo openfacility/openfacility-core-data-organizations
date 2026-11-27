@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00tbjqq75",
+  "name": "Russian Federal Centre of Forensic Science of the Ministry of Justice of the Russian Federation",
+  "alternateName": [
+    "RFCFS",
+    "Российский Федеральный центр судебной экспертизы при Министерстве юстиции Российской Федерации"
+  ],
+  "url": "https://sudexpert.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511488.1",
+      "url": "https://identifiers.org/grid:grid.511488.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459974846",
+      "url": "https://isni.org/isni/0000000459974846"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RFCFS"
+    }
+  ]
+}

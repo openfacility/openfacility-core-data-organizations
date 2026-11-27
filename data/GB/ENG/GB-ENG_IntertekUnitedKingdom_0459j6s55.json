@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0459j6s55",
+  "name": "Intertek (United Kingdom)",
+  "url": "https://www.intertek.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "1888",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.448327.e",
+      "url": "https://identifiers.org/grid:grid.448327.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405679614",
+      "url": "https://isni.org/isni/0000000405679614"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1136085",
+      "url": "https://www.wikidata.org/wiki/Q1136085"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00yascf89",
+      "name": "Intertek (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/019xkjn34",
+      "name": "Intertek (Sweden)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/055fsxq56",
+      "name": "Intertek (Switzerland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/007whsh62",
+      "name": "Intertek (United States)"
+    }
+  ]
+}

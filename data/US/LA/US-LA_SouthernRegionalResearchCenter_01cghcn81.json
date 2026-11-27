@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01cghcn81",
+  "name": "Southern Regional Research Center",
+  "alternateName": [
+    "SRRC"
+  ],
+  "url": "https://www.ars.usda.gov/southeast-area/new-orleans-la/southern-regional-research-center/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4335045/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4335045/"
+      }
+    }
+  ],
+  "foundingDate": "1941",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507314.4",
+      "url": "https://identifiers.org/grid:grid.507314.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106688000",
+      "url": "https://isni.org/isni/0000000106688000"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7570394",
+      "url": "https://www.wikidata.org/wiki/Q7570394"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SRRC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02pfwxe49",
+      "name": "Agricultural Research Service - Southeast Area"
+    }
+  ]
+}

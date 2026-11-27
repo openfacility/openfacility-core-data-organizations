@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02der9h97",
+  "name": "University of Connecticut",
+  "alternateName": [
+    "UConn",
+    "Universidad de Connecticut",
+    "Université du connecticut"
+  ],
+  "url": "https://uconn.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4843786/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4843786/"
+      }
+    }
+  ],
+  "foundingDate": "1881",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.63054.34",
+      "url": "https://identifiers.org/grid:grid.63054.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000108604915",
+      "url": "https://isni.org/isni/0000000108604915"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q49206",
+      "url": "https://www.wikidata.org/wiki/Q49206"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007710",
+      "url": "https://doi.org/10.13039/100007710"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ksx6c70",
+      "name": "Connecticut Sea Grant"
+    }
+  ]
+}

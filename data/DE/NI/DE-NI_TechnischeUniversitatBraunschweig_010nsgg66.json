@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/010nsgg66",
+  "name": "Technische Universität Braunschweig",
+  "alternateName": [
+    "Braunschweig University of Technology",
+    "Technical University Braunschweig",
+    "Technical University of Braunschweig",
+    "Technische Universitaet Braunschweig",
+    "TU Braunschweig"
+  ],
+  "url": "https://www.tu-braunschweig.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2945024/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2945024/"
+      }
+    }
+  ],
+  "foundingDate": "1745",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6738.a",
+      "url": "https://identifiers.org/grid:grid.6738.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110900254",
+      "url": "https://isni.org/isni/0000000110900254"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q734324",
+      "url": "https://www.wikidata.org/wiki/Q734324"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004871",
+      "url": "https://doi.org/10.13039/501100004871"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00w53fs94",
+      "name": "Forschungszentrum Küste"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039t4wk02",
+      "name": "L3S Research Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rshf720",
+      "name": "Innovationsgesellschaft Technische Universität Braunschweig"
+    }
+  ]
+}

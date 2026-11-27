@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03gq8fr08",
+  "name": "Rutherford Appleton Laboratory",
+  "alternateName": [
+    "RAL"
+  ],
+  "url": "https://www.ukri.org/who-we-are/stfc/facilities/rutherford-appleton-laboratory/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2651269/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2651269/"
+      }
+    }
+  ],
+  "foundingDate": "1957",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.76978.37",
+      "url": "https://identifiers.org/grid:grid.76978.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122966998",
+      "url": "https://isni.org/isni/0000000122966998"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q45820",
+      "url": "https://www.wikidata.org/wiki/Q45820"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100014570",
+      "url": "https://doi.org/10.13039/100014570"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RAL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057g20z61",
+      "name": "Science and Technology Facilities Council"
+    }
+  ]
+}

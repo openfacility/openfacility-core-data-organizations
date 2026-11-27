@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04qcjsm24",
+  "name": "The Maria Sklodowska-Curie National Research Institute of Oncology",
+  "alternateName": [
+    "Centrum Onkologii–Instytut im. Marii Skłodowskiej-Curie w Warszawie",
+    "Maria Skłodowska-Curie Memorial Cancer Center and Institute of Oncology",
+    "Marii Skłodowskiej-Curie Państwowy Instytut Badawczy",
+    "Radium Institute",
+    "Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie Państwowy Instytut Badawczy"
+  ],
+  "url": "https://nio.gov.pl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "foundingDate": "1932",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418165.f",
+      "url": "https://identifiers.org/grid:grid.418165.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405402543",
+      "url": "https://isni.org/isni/0000000405402543"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1054401",
+      "url": "https://www.wikidata.org/wiki/Q1054401"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01834kg27",
+      "name": "Narodowy Instytut Onkologii im. Marii Skłodowskiej-Curie – Państwowy Instytut Badawczy Oddział w Krakowie"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0325zb480",
+  "name": "Institute of Paleoprimatology Human Paleontology Evolution and Paleoenvironments",
+  "alternateName": [
+    "IPHEP",
+    "UMR 7262"
+  ],
+  "url": "http://iphep.labo.univ-poitiers.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2986495/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2986495/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462498.5",
+      "url": "https://identifiers.org/grid:grid.462498.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403850465",
+      "url": "https://isni.org/isni/0000000403850465"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30261474",
+      "url": "https://www.wikidata.org/wiki/Q30261474"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPHEP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q76b368",
+      "name": "Institut Écologie et Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xhy8q59",
+      "name": "Université de Poitiers"
+    }
+  ]
+}

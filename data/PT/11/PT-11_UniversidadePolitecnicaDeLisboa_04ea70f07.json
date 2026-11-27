@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ea70f07",
+  "name": "Universidade Politécnica de Lisboa",
+  "alternateName": [
+    "IPL",
+    "UPL",
+    "Instituto Politécnico de Lisboa",
+    "Polytechnic Institute of Lisbon",
+    "Polytechnical Institute of Lisbon",
+    "Polytechnic University of Lisbon"
+  ],
+  "url": "https://www.ipl.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2267057/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2267057/"
+      }
+    }
+  ],
+  "foundingDate": "1980",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418858.8",
+      "url": "https://identifiers.org/grid:grid.418858.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090840599",
+      "url": "https://isni.org/isni/0000000090840599"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1363371",
+      "url": "https://www.wikidata.org/wiki/Q1363371"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022402",
+      "url": "https://doi.org/10.13039/501100022402"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPL"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPL"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/019e4ht86",
+      "name": "Centro de Física do Instituto Politécnico de Lisboa"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03twp6y34",
+      "name": "Centro de Investigação em Modelação e Optimização de Sistemas Multifuncionais"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04gzz8859",
+      "name": "Centro de Investigação em Saúde e Tecnologia"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0013hqd91",
+      "name": "Centro Interdisciplinar de Estudos Educacionais"
+    }
+  ]
+}

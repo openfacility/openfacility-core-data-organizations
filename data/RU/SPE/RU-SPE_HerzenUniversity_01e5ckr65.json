@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01e5ckr65",
+  "name": "Herzen University",
+  "alternateName": [
+    "Herzen State Pedagogical University of Russia",
+    "Российский государственный педагогический университет им. А. И. Герцена"
+  ],
+  "url": "https://www.herzen.spb.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/498817/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/498817/"
+      }
+    }
+  ],
+  "foundingDate": "1797",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440630.5",
+      "url": "https://identifiers.org/grid:grid.440630.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406382046",
+      "url": "https://isni.org/isni/0000000406382046"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q323681",
+      "url": "https://www.wikidata.org/wiki/Q323681"
+    }
+  ]
+}

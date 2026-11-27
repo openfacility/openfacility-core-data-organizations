@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01nckkm68",
+  "name": "Sophia University",
+  "alternateName": [
+    "Jōchi Daigaku",
+    "上智大学"
+  ],
+  "url": "https://www.sophia.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1913",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412681.8",
+      "url": "https://identifiers.org/grid:grid.412681.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123247186",
+      "url": "https://isni.org/isni/0000000123247186"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1153094",
+      "url": "https://www.wikidata.org/wiki/Q1153094"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019787",
+      "url": "https://doi.org/10.13039/100019787"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034zb9d03",
+      "name": "Sophia University Junior College Division"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02r4bj943",
+      "name": "Semiconductor Research Institute, Sophia University"
+    }
+  ]
+}

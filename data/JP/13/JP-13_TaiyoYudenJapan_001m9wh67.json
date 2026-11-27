@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001m9wh67",
+  "name": "Taiyo Yuden (Japan)",
+  "alternateName": [
+    "Taiyō Yūden Kabushiki-gaisha",
+    "太陽誘電株式会社"
+  ],
+  "url": "http://www.yuden.co.jp/jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.471332.0",
+      "url": "https://identifiers.org/grid:grid.471332.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403966820",
+      "url": "https://isni.org/isni/0000000403966820"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1141882",
+      "url": "https://www.wikidata.org/wiki/Q1141882"
+    }
+  ]
+}

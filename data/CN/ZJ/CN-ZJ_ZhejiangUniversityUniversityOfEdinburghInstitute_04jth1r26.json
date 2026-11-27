@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04jth1r26",
+  "name": "Zhejiang University-University of Edinburgh Institute",
+  "alternateName": [
+    "ZJU-UoE",
+    "ZJU-UoE Institute",
+    "浙江大学爱丁堡大学联合学院"
+  ],
+  "url": "http://zje.intl.zju.edu.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1789799/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1789799/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.512487.d",
+      "url": "https://identifiers.org/grid:grid.512487.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q54869657",
+      "url": "https://www.wikidata.org/wiki/Q54869657"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ZJU-UoE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01nrxwf90",
+      "name": "University of Edinburgh"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00a2xv884",
+      "name": "Zhejiang University"
+    }
+  ]
+}

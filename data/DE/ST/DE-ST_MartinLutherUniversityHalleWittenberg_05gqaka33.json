@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05gqaka33",
+  "name": "Martin Luther University Halle-Wittenberg",
+  "alternateName": [
+    "MLU",
+    "Martin-Luther-Universität Halle-Wittenberg"
+  ],
+  "url": "https://www.uni-halle.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2911522/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2911522/"
+      }
+    }
+  ],
+  "foundingDate": "1502",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9018.0",
+      "url": "https://identifiers.org/grid:grid.9018.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106792801",
+      "url": "https://isni.org/isni/0000000106792801"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q32120",
+      "url": "https://www.wikidata.org/wiki/Q32120"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100030902",
+      "url": "https://doi.org/10.13039/100030902"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MLU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/007y22n43",
+      "name": "Gesundheitszentrum Bitterfeld"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05gttbr75",
+      "name": "Institut für Hochschulforschung"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03c241w53",
+      "name": "Universitäts- und Landesbibliothek Sachsen-Anhalt"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hnsa578",
+      "name": "WissenschaftsCampus Halle – Pflanzenbasierte Bioökonomie"
+    }
+  ]
+}

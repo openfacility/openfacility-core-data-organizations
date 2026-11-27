@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03rjt0z37",
+  "name": "German University in Cairo",
+  "alternateName": [
+    "GUC",
+    "الجامعة الألمانية بالقاهرة"
+  ],
+  "url": "http://www.guc.edu.eg",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/360630/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/360630/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.187323.c",
+      "url": "https://identifiers.org/grid:grid.187323.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406258088",
+      "url": "https://isni.org/isni/0000000406258088"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q691097",
+      "url": "https://www.wikidata.org/wiki/Q691097"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007637",
+      "url": "https://doi.org/10.13039/501100007637"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GUC"
+    }
+  ]
+}

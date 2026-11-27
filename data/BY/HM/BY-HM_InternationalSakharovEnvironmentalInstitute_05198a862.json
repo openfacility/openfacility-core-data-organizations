@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05198a862",
+  "name": "International Sakharov Environmental Institute",
+  "alternateName": [
+    "ISEU",
+    "International Sakharov Environmental University",
+    "International Sakharov Higher College on Radioecology",
+    "International Sakharov Institute on Radioecology",
+    "Міжнародны Дзяржаўны Інстытут імя А.Д. Сахарава БДУ"
+  ],
+  "url": "http://www.iseu.bsu.by/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/625144/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/625144/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.445259.b",
+      "url": "https://identifiers.org/grid:grid.445259.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098417760",
+      "url": "https://isni.org/isni/0000000098417760"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1503368",
+      "url": "https://www.wikidata.org/wiki/Q1503368"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISEU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021036w13",
+      "name": "Belarusian State University"
+    }
+  ]
+}

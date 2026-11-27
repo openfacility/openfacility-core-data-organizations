@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/018906e22",
+  "name": "Erasmus MC",
+  "alternateName": [
+    "Erasmus MC, University Medical Center Rotterdam",
+    "Erasmus Medical Center Rotterdam",
+    "Erasmus University Medical Center",
+    "University Hospital Rotterdam",
+    "University Medical Center Rotterdam"
+  ],
+  "url": "https://www.erasmusmc.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2747891/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2747891/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5645.2",
+      "url": "https://identifiers.org/grid:grid.5645.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040459992X",
+      "url": "https://isni.org/isni/000000040459992X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3126873",
+      "url": "https://www.wikidata.org/wiki/Q3126873"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003061",
+      "url": "https://doi.org/10.13039/501100003061"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047afsm11",
+      "name": "Erasmus MC - Sophia Children’s Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03r4m3349",
+      "name": "Erasmus MC Cancer Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0585v6057",
+      "name": "Erasmus MC Transplant Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00hjpwn75",
+      "name": "Erasmus Optical Imaging Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004c11w41",
+      "name": "Erasmus MC Hart en Vaat Instituut"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ac58f22",
+      "name": "Rotterdam Study"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02kta5139",
+  "name": "Universidad Autónoma Metropolitana",
+  "alternateName": [
+    "UAM",
+    "Metropolitan Autonomous University"
+  ],
+  "url": "http://www.uam.mx/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3530597/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3530597/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7220.7",
+      "url": "https://identifiers.org/grid:grid.7220.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121570393",
+      "url": "https://isni.org/isni/0000000121570393"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q972553",
+      "url": "https://www.wikidata.org/wiki/Q972553"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004173",
+      "url": "https://doi.org/10.13039/501100004173"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAM"
+    }
+  ]
+}

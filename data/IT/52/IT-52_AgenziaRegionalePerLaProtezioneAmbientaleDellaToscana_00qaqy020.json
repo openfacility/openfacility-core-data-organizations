@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00qaqy020",
+  "name": "Agenzia Regionale per la Protezione Ambientale della Toscana",
+  "alternateName": [
+    "ARPAT"
+  ],
+  "url": "https://www.arpat.toscana.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3176959/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3176959/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.432767.3",
+      "url": "https://identifiers.org/grid:grid.432767.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417569033",
+      "url": "https://isni.org/isni/0000000417569033"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ARPAT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ba1t516",
+      "name": "Sistema Nazionale per la Protezione dell'Ambiente"
+    }
+  ]
+}

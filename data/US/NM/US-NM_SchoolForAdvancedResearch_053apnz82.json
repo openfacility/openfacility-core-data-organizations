@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/053apnz82",
+  "name": "School for Advanced Research",
+  "alternateName": [
+    "SAA",
+    "SAR",
+    "School for American Archaeology",
+    "School of American Research"
+  ],
+  "url": "http://sarweb.org/index.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5490263/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5490263/"
+      }
+    }
+  ],
+  "foundingDate": "1907",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421921.d",
+      "url": "https://identifiers.org/grid:grid.421921.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406036426",
+      "url": "https://isni.org/isni/0000000406036426"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7432342",
+      "url": "https://www.wikidata.org/wiki/Q7432342"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100005228",
+      "url": "https://doi.org/10.13039/100005228"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SAA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SAR"
+    }
+  ]
+}

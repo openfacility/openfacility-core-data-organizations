@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03h0qfp10",
+  "name": "Halmstad University",
+  "alternateName": [
+    "Halmstad University College",
+    "Högskolan i Halmstad"
+  ],
+  "url": "https://www.hh.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2708365/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2708365/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.73638.39",
+      "url": "https://identifiers.org/grid:grid.73638.39"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000098522034",
+      "url": "https://isni.org/isni/0000000098522034"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q502842",
+      "url": "https://www.wikidata.org/wiki/Q502842"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019290",
+      "url": "https://doi.org/10.13039/501100019290"
+    }
+  ]
+}

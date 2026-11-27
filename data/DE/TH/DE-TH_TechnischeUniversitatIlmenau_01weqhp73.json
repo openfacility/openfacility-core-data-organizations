@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01weqhp73",
+  "name": "Technische Universität Ilmenau",
+  "alternateName": [
+    "TU Ilmenau"
+  ],
+  "url": "https://www.tu-ilmenau.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2896514/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2896514/"
+      }
+    }
+  ],
+  "foundingDate": "1894",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6553.5",
+      "url": "https://identifiers.org/grid:grid.6553.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110877453",
+      "url": "https://isni.org/isni/0000000110877453"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q129195",
+      "url": "https://www.wikidata.org/wiki/Q129195"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007826",
+      "url": "https://doi.org/10.13039/501100007826"
+    }
+  ]
+}

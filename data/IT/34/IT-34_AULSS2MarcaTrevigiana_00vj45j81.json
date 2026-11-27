@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00vj45j81",
+  "name": "AULSS 2 Marca Trevigiana",
+  "alternateName": [
+    "Azienda ULSS 9 TREVISO"
+  ],
+  "url": "https://www.aulss2.veneto.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3165201/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3165201/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.476151.0",
+      "url": "https://identifiers.org/grid:grid.476151.0"
+    }
+  ]
+}

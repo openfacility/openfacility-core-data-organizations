@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04e7m9p55",
+  "name": "Galapagos (Netherlands)",
+  "alternateName": [
+    "Galapagos Genomics NV"
+  ],
+  "url": "https://www.glpg.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751773/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2751773/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428920.5",
+      "url": "https://identifiers.org/grid:grid.428920.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29655237",
+      "url": "https://www.wikidata.org/wiki/Q29655237"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04e4j5d46",
+      "name": "Galapagos (Belgium)"
+    }
+  ]
+}

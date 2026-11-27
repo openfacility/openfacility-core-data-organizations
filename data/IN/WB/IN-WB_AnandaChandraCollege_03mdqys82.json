@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03mdqys82",
+  "name": "Ananda Chandra College",
+  "alternateName": [
+    "আনন্দ চন্দ্র কলেজ"
+  ],
+  "url": "https://accollege.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1269388/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1269388/"
+      }
+    }
+  ],
+  "foundingDate": "1942",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000508504008",
+      "url": "https://isni.org/isni/0000000508504008"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4751293",
+      "url": "https://www.wikidata.org/wiki/Q4751293"
+    }
+  ]
+}

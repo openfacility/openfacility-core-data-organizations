@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/035hn3t86",
+  "name": "State Museum of Natural History Karlsruhe",
+  "alternateName": [
+    "SMNK",
+    "Staatliches Museum für Naturkunde Karlsruhe"
+  ],
+  "url": "https://www.smnk.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2892794/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2892794/"
+      }
+    }
+  ],
+  "foundingDate": "1785",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461773.0",
+      "url": "https://identifiers.org/grid:grid.461773.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095852871",
+      "url": "https://isni.org/isni/0000000095852871"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1545745",
+      "url": "https://www.wikidata.org/wiki/Q1545745"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SMNK"
+    }
+  ]
+}

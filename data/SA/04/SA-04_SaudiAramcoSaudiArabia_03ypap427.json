@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ypap427",
+  "name": "Saudi Aramco (Saudi Arabia)",
+  "alternateName": [
+    "Arabian-American Oil Company",
+    "Aramco ",
+    "Saudi Arabian Oil Company"
+  ],
+  "url": "https://www.aramco.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/107797/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/107797/"
+      }
+    }
+  ],
+  "foundingDate": "1933",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454873.9",
+      "url": "https://identifiers.org/grid:grid.454873.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091138494",
+      "url": "https://isni.org/isni/0000000091138494"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q679322",
+      "url": "https://www.wikidata.org/wiki/Q679322"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007809",
+      "url": "https://doi.org/10.13039/501100007809"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035n7q728",
+      "name": "Saudi Aramco (United States)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04k820v98",
+      "name": "Saudi Aramco Medical Services Organization"
+    }
+  ]
+}

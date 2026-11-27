@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03skt0t88",
+  "name": "Laboratoire de Biométrie et Biologie Evolutive",
+  "alternateName": [
+    "LBBE",
+    "UMR 5558",
+    "UMR5558",
+    "Biometry and Evolutionary Biology Laboratory"
+  ],
+  "url": "https://lbbe.univ-lyon1.fr/?lang=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2968254/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2968254/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462854.9",
+      "url": "https://identifiers.org/grid:grid.462854.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403863493",
+      "url": "https://isni.org/isni/0000000403863493"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3214442",
+      "url": "https://www.wikidata.org/wiki/Q3214442"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LBBE"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029brtt94",
+      "name": "Lyon 1 Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kvxyf05",
+      "name": "Institut national de recherche en sciences et technologies du numérique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01502ca60",
+      "name": "Hospices Civils de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q76b368",
+      "name": "CNRS Écologie & Environnement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01c7wz417",
+      "name": "VetAgro Sup"
+    }
+  ]
+}

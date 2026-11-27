@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/034rhsb33",
+  "name": "Helmholtz-Institute Ulm",
+  "alternateName": [
+    "HIU",
+    "Helmholtz Institute Ulm for Electrochemical Energy Storage",
+    "Helmholtz-Institut Ulm"
+  ],
+  "url": "http://www.hiu-batteries.de/battery-research-center-in-germany/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2820256/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2820256/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461900.a",
+      "url": "https://identifiers.org/grid:grid.461900.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000480043173",
+      "url": "https://isni.org/isni/0000000480043173"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HIU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0281dp749",
+      "name": "Helmholtz Association of German Research Centres"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04t3en479",
+      "name": "Karlsruhe Institute of Technology"
+    }
+  ]
+}

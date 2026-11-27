@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/046fm7598",
+  "name": "Gunma University",
+  "alternateName": [
+    "Gunma daigaku",
+    "群馬大学"
+  ],
+  "url": "http://www.gunma-u.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857843/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1857843/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.256642.1",
+      "url": "https://identifiers.org/grid:grid.256642.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092694097",
+      "url": "https://isni.org/isni/0000000092694097"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q178017",
+      "url": "https://www.wikidata.org/wiki/Q178017"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007106",
+      "url": "https://doi.org/10.13039/501100007106"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015vdva42",
+      "name": "Institute for Molecular and Cellular Regulation, Gunma University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qbq6y69",
+      "name": "Organization for Promotion of Heavy Ion Medicine, Gunma University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01s2ch551",
+      "name": "Gunma University Heavy Ion Medical Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05dky5e97",
+      "name": "Gunma University Center for Food Science and Wellness"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h5bm355",
+      "name": "Gunma University Center for Mathematics and Data Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030yzf221",
+      "name": "Centre for Research and Training on Interprofessional Education, Gunma University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004b54105",
+      "name": "Gunma University Initiative for Advanced Research"
+    }
+  ]
+}

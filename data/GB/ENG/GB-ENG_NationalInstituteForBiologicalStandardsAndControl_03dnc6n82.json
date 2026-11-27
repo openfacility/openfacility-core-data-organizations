@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03dnc6n82",
+  "name": "National Institute for Biological Standards and Control",
+  "alternateName": [
+    "NIBSC"
+  ],
+  "url": "https://nibsc.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2639970/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2639970/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.70909.37",
+      "url": "https://identifiers.org/grid:grid.70909.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121996511",
+      "url": "https://isni.org/isni/0000000121996511"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6973562",
+      "url": "https://www.wikidata.org/wiki/Q6973562"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NIBSC"
+    }
+  ]
+}

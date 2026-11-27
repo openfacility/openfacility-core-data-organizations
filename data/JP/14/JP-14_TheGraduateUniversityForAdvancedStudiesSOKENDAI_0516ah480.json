@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0516ah480",
+  "name": "The Graduate University for Advanced Studies, SOKENDAI",
+  "alternateName": [
+    "SOKENDAI",
+    "The Graduate University for Advanced Studies",
+    "総合研究大学院大学"
+  ],
+  "url": "https://www.soken.ac.jp/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1862992/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1862992/"
+      }
+    }
+  ],
+  "foundingDate": "1988",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.275033.0",
+      "url": "https://identifiers.org/grid:grid.275033.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041763208X",
+      "url": "https://isni.org/isni/000000041763208X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2983844",
+      "url": "https://www.wikidata.org/wiki/Q2983844"
+    }
+  ]
+}

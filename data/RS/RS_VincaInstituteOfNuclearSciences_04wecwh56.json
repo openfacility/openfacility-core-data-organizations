@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04wecwh56",
+  "name": "Vinča Institute of Nuclear Sciences",
+  "alternateName": [
+    "VINS",
+    "Institut za nuklearne nauke Vinča"
+  ],
+  "url": "https://www.vin.bg.ac.rs",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/784427/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/784427/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000114573481",
+      "url": "https://isni.org/isni/0000000114573481"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1664939",
+      "url": "https://www.wikidata.org/wiki/Q1664939"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VINS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qsmb048",
+      "name": "University of Belgrade"
+    }
+  ]
+}

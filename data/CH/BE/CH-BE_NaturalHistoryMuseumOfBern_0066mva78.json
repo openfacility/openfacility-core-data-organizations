@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0066mva78",
+  "name": "Natural History Museum of Bern",
+  "alternateName": [
+    "Naturhistorisches Museum Bern"
+  ],
+  "url": "https://www.nmbe.ch/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661552/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661552/"
+      }
+    }
+  ],
+  "foundingDate": "1832",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.508841.0",
+      "url": "https://identifiers.org/grid:grid.508841.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405102508",
+      "url": "https://isni.org/isni/0000000405102508"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1286799",
+      "url": "https://www.wikidata.org/wiki/Q1286799"
+    }
+  ]
+}

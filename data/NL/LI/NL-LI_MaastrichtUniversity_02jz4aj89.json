@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jz4aj89",
+  "name": "Maastricht University",
+  "alternateName": [
+    "UM",
+    "Universiteit Maastricht"
+  ],
+  "url": "https://www.maastrichtuniversity.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751283/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2751283/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5012.6",
+      "url": "https://identifiers.org/grid:grid.5012.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104816099",
+      "url": "https://isni.org/isni/0000000104816099"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1137652",
+      "url": "https://www.wikidata.org/wiki/Q1137652"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001835",
+      "url": "https://doi.org/10.13039/501100001835"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053zwxr79",
+      "name": "United Nations University – Maastricht Economic and Social Research Institute on Innovation and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01930wn69",
+      "name": "Care and Public Health Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zb8fk81",
+      "name": "Maastricht School of Management"
+    }
+  ]
+}

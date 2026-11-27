@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040c17130",
+  "name": "Kyungpook National University",
+  "alternateName": [
+    "KNU",
+    "경북대학교"
+  ],
+  "url": "https://knu.ac.kr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835329/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835329/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.258803.4",
+      "url": "https://identifiers.org/grid:grid.258803.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106611556",
+      "url": "https://isni.org/isni/0000000106611556"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q487841",
+      "url": "https://www.wikidata.org/wiki/Q487841"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002531",
+      "url": "https://doi.org/10.13039/501100002531"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KNU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01acyer19",
+      "name": "Kyungpook National University Dental Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qn0xg47",
+      "name": "Kyungpook National University Hospital"
+    }
+  ]
+}

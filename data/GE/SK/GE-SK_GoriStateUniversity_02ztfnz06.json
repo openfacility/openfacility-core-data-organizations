@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ztfnz06",
+  "name": "Gori State University",
+  "alternateName": [
+    "GU",
+    "Gori State Teaching University",
+    "გორის უნივერსიტეტი",
+    "გორის სახელმწიფო უნივერსიტეტი"
+  ],
+  "url": "https://www.gu.edu.ge",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/614455/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/614455/"
+      }
+    }
+  ],
+  "foundingDate": "1876",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.443718.d",
+      "url": "https://identifiers.org/grid:grid.443718.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403947451",
+      "url": "https://isni.org/isni/0000000403947451"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5586426",
+      "url": "https://www.wikidata.org/wiki/Q5586426"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GU"
+    }
+  ]
+}

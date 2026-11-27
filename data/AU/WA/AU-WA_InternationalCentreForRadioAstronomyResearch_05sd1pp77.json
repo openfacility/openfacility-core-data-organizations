@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05sd1pp77",
+  "name": "International Centre for Radio Astronomy Research",
+  "alternateName": [
+    "ICRAR"
+  ],
+  "url": "https://www.icrar.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/10041014/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/10041014/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.499230.5",
+      "url": "https://identifiers.org/grid:grid.499230.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q18331045",
+      "url": "https://www.wikidata.org/wiki/Q18331045"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICRAR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02n415q13",
+      "name": "Curtin University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047272k79",
+      "name": "The University of Western Australia"
+    }
+  ]
+}

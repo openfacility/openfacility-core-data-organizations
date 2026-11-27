@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05dy5ab02",
+  "name": "ASST Fatebenefratelli Sacco",
+  "url": "https://www.asst-fbf-sacco.it/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173435/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3173435/"
+      }
+    }
+  ],
+  "foundingDate": "2015",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507997.5",
+      "url": "https://identifiers.org/grid:grid.507997.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459846051",
+      "url": "https://isni.org/isni/0000000459846051"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q87648629",
+      "url": "https://www.wikidata.org/wiki/Q87648629"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05v558c44",
+      "name": "Azienda Ospedaliera Fatebenefratelli e Oftalmico"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0025g8755",
+      "name": "Luigi Sacco Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/044ycg712",
+      "name": "Ospedale dei Bambini Vittore Buzzi"
+    }
+  ]
+}

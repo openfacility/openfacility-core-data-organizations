@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01hxy9878",
+  "name": "Royal College of Surgeons in Ireland",
+  "alternateName": [
+    "RCSI",
+    "Coláiste Ríoga na Máinleá in Éirinn",
+    "RCSI University of Medicine and Health Sciences",
+    "Coláiste Ríoga na Máinlianna in Éirinn"
+  ],
+  "url": "https://www.rcsi.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2964574/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2964574/"
+      }
+    }
+  ],
+  "foundingDate": "1784",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4912.e",
+      "url": "https://identifiers.org/grid:grid.4912.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404887120",
+      "url": "https://isni.org/isni/0000000404887120"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1124228",
+      "url": "https://www.wikidata.org/wiki/Q1124228"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012921",
+      "url": "https://doi.org/10.13039/100012921"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RCSI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01c4rxk68",
+      "name": "Advanced Materials and BioEngineering Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01h4bh480",
+      "name": "Royal College of Surgeons in Ireland - Bahrain"
+    }
+  ]
+}

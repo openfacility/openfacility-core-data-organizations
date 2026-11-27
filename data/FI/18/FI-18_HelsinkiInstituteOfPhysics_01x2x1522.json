@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01x2x1522",
+  "name": "Helsinki Institute of Physics",
+  "alternateName": [
+    "HIP",
+    "Forskningsinstitutet för Fysik",
+    "Fysiikan Tutkimuslaitos"
+  ],
+  "url": "https://www.hip.fi/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/658225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/658225/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470106.4",
+      "url": "https://identifiers.org/grid:grid.470106.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000111062387",
+      "url": "https://isni.org/isni/0000000111062387"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11860196",
+      "url": "https://www.wikidata.org/wiki/Q11860196"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031646",
+      "url": "https://doi.org/10.13039/100031646"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HIP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020hwjq30",
+      "name": "Aalto University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0208vgz68",
+      "name": "Lappeenranta-Lahti University of Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040af2s02",
+      "name": "University of Helsinki"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05n3dz165",
+      "name": "University of Jyväskylä"
+    }
+  ]
+}

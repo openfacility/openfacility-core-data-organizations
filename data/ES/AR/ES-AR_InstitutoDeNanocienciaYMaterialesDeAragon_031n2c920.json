@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/031n2c920",
+  "name": "Instituto de Nanociencia y Materiales de Aragón",
+  "alternateName": [
+    "INMA",
+    "Aragón Materials Science Institute",
+    "Institute of Nanoscience and Materials of Aragon",
+    "Institute of Research in Nanoscience of Aragon",
+    "Aragon Nanoscience and Materials Institute"
+  ],
+  "url": "https://inma.unizar-csic.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3104324/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3104324/"
+      }
+    }
+  ],
+  "foundingDate": "2020",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466773.7",
+      "url": "https://identifiers.org/grid:grid.466773.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105762336",
+      "url": "https://isni.org/isni/0000000105762336"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30263811",
+      "url": "https://www.wikidata.org/wiki/Q30263811"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100014559",
+      "url": "https://doi.org/10.13039/501100014559"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INMA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/012a91z28",
+      "name": "Universidad de Zaragoza"
+    }
+  ]
+}

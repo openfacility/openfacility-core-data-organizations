@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04n6qsf08",
+  "name": "Universidad De Santander",
+  "alternateName": [
+    "UDES",
+    "Universidad de Santander UDES",
+    "University of Santander"
+  ],
+  "url": "https://www.udes.edu.co",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3688465/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3688465/"
+      }
+    }
+  ],
+  "foundingDate": "1982",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.442204.4",
+      "url": "https://identifiers.org/grid:grid.442204.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404861035",
+      "url": "https://isni.org/isni/0000000404861035"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6156819",
+      "url": "https://www.wikidata.org/wiki/Q6156819"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019424",
+      "url": "https://doi.org/10.13039/100019424"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UDES"
+    }
+  ]
+}

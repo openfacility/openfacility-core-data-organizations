@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/027jrtw17",
+  "name": "UMI MajuLab",
+  "alternateName": [
+    "IRL 3654",
+    "IRL3654"
+  ],
+  "url": "http://majulab.cnrs.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1880252/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1880252/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.494640.b",
+      "url": "https://identifiers.org/grid:grid.494640.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q47522398",
+      "url": "https://www.wikidata.org/wiki/Q47522398"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02e7b5302",
+      "name": "Nanyang Technological University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tgyzw49",
+      "name": "National University of Singapore"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/019tgvf94",
+      "name": "Université Côte d'Azur"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02en5vm52",
+      "name": "Sorbonne Université"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

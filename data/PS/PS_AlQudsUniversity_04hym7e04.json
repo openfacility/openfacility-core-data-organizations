@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04hym7e04",
+  "name": "Al-Quds University",
+  "alternateName": [
+    "AQU",
+    "אוניברסיטת אל-קודס",
+    "جامعة القدس"
+  ],
+  "url": "https://www.alquds.edu/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7303419/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/7303419/"
+      }
+    }
+  ],
+  "foundingDate": "1984",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.16662.35",
+      "url": "https://identifiers.org/grid:grid.16662.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012298706X",
+      "url": "https://isni.org/isni/000000012298706X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q310564",
+      "url": "https://www.wikidata.org/wiki/Q310564"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AQU"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0394f3t90",
+  "name": "Chemours (United States)",
+  "alternateName": [
+    "Chemours",
+    "The Chemours Company"
+  ],
+  "url": "https://www.chemours.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4145381/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4145381/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446919733",
+      "url": "https://isni.org/isni/0000000446919733"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q20630716",
+      "url": "https://www.wikidata.org/wiki/Q20630716"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03g3m1w62",
+      "name": "DuPont (United States)"
+    }
+  ]
+}

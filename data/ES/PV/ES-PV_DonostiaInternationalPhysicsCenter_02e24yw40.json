@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02e24yw40",
+  "name": "Donostia International Physics Center",
+  "alternateName": [
+    "DIPC"
+  ],
+  "url": "https://dipc.ehu.eus",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3110044/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3110044/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452382.a",
+      "url": "https://identifiers.org/grid:grid.452382.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417683100",
+      "url": "https://isni.org/isni/0000000417683100"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3196104",
+      "url": "https://www.wikidata.org/wiki/Q3196104"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100021105",
+      "url": "https://doi.org/10.13039/100021105"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DIPC"
+    }
+  ]
+}

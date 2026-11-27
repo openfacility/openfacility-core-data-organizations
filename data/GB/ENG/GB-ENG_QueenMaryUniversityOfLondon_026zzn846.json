@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/026zzn846",
+  "name": "Queen Mary University of London",
+  "alternateName": [
+    "QMUL",
+    "Barts and The London School of Medicine and Dentistry",
+    "London Hospital Medical College",
+    "Medical College of St Bartholomew's Hospital",
+    "Queen Mary College",
+    "Westfield College",
+    "Queen Mary, Prifysgol Llundain"
+  ],
+  "url": "https://www.qmul.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "1785",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4868.2",
+      "url": "https://identifiers.org/grid:grid.4868.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121711133",
+      "url": "https://isni.org/isni/0000000121711133"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q195668",
+      "url": "https://www.wikidata.org/wiki/Q195668"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009148",
+      "url": "https://doi.org/10.13039/100009148"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "QMUL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cw6st05",
+      "name": "University of London"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0574dzy90",
+      "name": "William Harvey Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01y7pzx08",
+      "name": "Blizard Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0266wrt04",
+      "name": "Barts Cancer Institute"
+    }
+  ]
+}

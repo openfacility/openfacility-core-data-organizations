@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/027vj4x92",
+  "name": "Sanofi (United States)",
+  "url": "http://www.sanofi.us/l/us/en/index.jsp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8299576/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/8299576/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417555.7",
+      "url": "https://identifiers.org/grid:grid.417555.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000008814392X",
+      "url": "https://isni.org/isni/000000008814392X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29122935",
+      "url": "https://www.wikidata.org/wiki/Q29122935"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100004339",
+      "url": "https://doi.org/10.13039/100004339"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02n6c9837",
+      "name": "Sanofi (France)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05cqhmv85",
+      "name": "SangStat Medical Corporation"
+    }
+  ]
+}

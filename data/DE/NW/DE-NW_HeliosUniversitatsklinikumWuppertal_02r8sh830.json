@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02r8sh830",
+  "name": "Helios Universitätsklinikum Wuppertal",
+  "alternateName": [
+    "Städtische Krankenanstalten"
+  ],
+  "url": "https://www.helios-gesundheit.de/kliniken/wuppertal/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2805753/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2805753/"
+      }
+    }
+  ],
+  "foundingDate": "1856",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.490185.1",
+      "url": "https://identifiers.org/grid:grid.490185.1"
+    }
+  ]
+}

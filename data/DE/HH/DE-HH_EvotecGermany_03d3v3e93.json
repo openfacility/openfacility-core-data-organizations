@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03d3v3e93",
+  "name": "Evotec (Germany)",
+  "url": "https://www.evotec.com/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2911298/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2911298/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428240.8",
+      "url": "https://identifiers.org/grid:grid.428240.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405534650",
+      "url": "https://isni.org/isni/0000000405534650"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1382629",
+      "url": "https://www.wikidata.org/wiki/Q1382629"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rmh4k73",
+      "name": "Evotec (India)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qvy9k41",
+      "name": "Evotec (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01j538c21",
+      "name": "Evotec (United States)"
+    }
+  ]
+}

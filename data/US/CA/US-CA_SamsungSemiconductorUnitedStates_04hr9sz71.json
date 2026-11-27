@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04hr9sz71",
+  "name": "Samsung Semiconductor (United States)",
+  "alternateName": [
+    "Samsung Semiconductor",
+    "Samsung Semiconductor, Inc."
+  ],
+  "url": "https://semiconductor.samsung.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5392171/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5392171/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403671846",
+      "url": "https://isni.org/isni/0000000403671846"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020m7t761",
+      "name": "Samsung Electronics (South Korea)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04jd9pn68",
+      "name": "Samsung Austin Semiconductor (United States)"
+    }
+  ]
+}

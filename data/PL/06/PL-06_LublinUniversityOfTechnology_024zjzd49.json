@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/024zjzd49",
+  "name": "Lublin University of Technology",
+  "alternateName": [
+    "Politechnika Lubelska"
+  ],
+  "url": "https://pollub.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/765876/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/765876/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.41056.36",
+      "url": "https://identifiers.org/grid:grid.41056.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000087694682",
+      "url": "https://isni.org/isni/0000000087694682"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2333801",
+      "url": "https://www.wikidata.org/wiki/Q2333801"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016775",
+      "url": "https://doi.org/10.13039/100016775"
+    }
+  ]
+}

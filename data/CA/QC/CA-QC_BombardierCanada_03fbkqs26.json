@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03fbkqs26",
+  "name": "Bombardier (Canada)",
+  "url": "http://www.bombardier.com/en/home.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6077243/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5941925/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5941925/"
+      }
+    }
+  ],
+  "foundingDate": "1942",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.292496.2",
+      "url": "https://identifiers.org/grid:grid.292496.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405209209",
+      "url": "https://isni.org/isni/0000000405209209"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q333498",
+      "url": "https://www.wikidata.org/wiki/Q333498"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007526",
+      "url": "https://doi.org/10.13039/100007526"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023k1pq97",
+      "name": "Bombardier (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03k5bgb88",
+      "name": "Bombardier (Italy)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030c07a62",
+      "name": "Bombardier (Portugal)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ec4x178",
+      "name": "Bombardier (Sweden)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05h7zf334",
+      "name": "Bombardier (United Kingdom)"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01y3hvq34",
+  "name": "Shanghai Institute of Organic Chemistry",
+  "alternateName": [
+    "SIOC",
+    "中国科学院上海有机化学研究所"
+  ],
+  "url": "http://english.sioc.cas.cn/au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1796236/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.422150.0",
+      "url": "https://identifiers.org/grid:grid.422150.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110154378",
+      "url": "https://isni.org/isni/0000000110154378"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q9384254",
+      "url": "https://www.wikidata.org/wiki/Q9384254"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011195",
+      "url": "https://doi.org/10.13039/501100011195"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SIOC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cwbar59",
+      "name": "Interdisciplinary Research Center of Biology and Chemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038ey3e97",
+      "name": "State Key Laboratory of Synthetic Chemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gg3z807",
+      "name": "State Key Laboratory of Life Organic Chemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kaae654",
+      "name": "State Key Laboratory of Organometallic Chemistry"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02mhbdp94",
+  "name": "Universidad de Los Andes",
+  "alternateName": [
+    "Uniandes",
+    "University of los Andes",
+    "University of Los Andes"
+  ],
+  "url": "https://www.uniandes.edu.co/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3688689/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3688689/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7247.6",
+      "url": "https://identifiers.org/grid:grid.7247.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370714",
+      "url": "https://isni.org/isni/0000000419370714"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1569421",
+      "url": "https://www.wikidata.org/wiki/Q1569421"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006070",
+      "url": "https://doi.org/10.13039/501100006070"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023y7b165",
+      "name": "Centro Interdisciplinario de Estudios sobre Desarrollo"
+    }
+  ]
+}

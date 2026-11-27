@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kk7td41",
+  "name": "Cardiff University",
+  "alternateName": [
+    "UCC",
+    "UWC",
+    "UWCC",
+    "University College Cardiff",
+    "University College, Cardiff",
+    "University of Wales College of Cardiff",
+    "University of Wales, Cardiff",
+    "Prifysgol Caerdydd"
+  ],
+  "url": "http://www.cardiff.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2653822/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2653822/"
+      }
+    }
+  ],
+  "foundingDate": "1883",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5600.3",
+      "url": "https://identifiers.org/grid:grid.5600.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000108075670",
+      "url": "https://isni.org/isni/0000000108075670"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1035745",
+      "url": "https://www.wikidata.org/wiki/Q1035745"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000866",
+      "url": "https://doi.org/10.13039/501100000866"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UWC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UWCC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0526zh358",
+      "name": "Life Sciences Research Network Wales"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01fj67v51",
+      "name": "MRC Centre of Research Excellence in Restorative Neural Dynamics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03bfm0w23",
+      "name": "Wales Cancer Research Centre"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05fct5h31",
+  "name": "Military University of Technology in Warsaw",
+  "alternateName": [
+    "WAT",
+    "Military University of Technology",
+    "Wojskowa Akademia Techniczna",
+    "Wojskowa Akademia Techniczna im. Jarosława Dąbrowskiego w Warszawie"
+  ],
+  "url": "https://www.wojsko-polskie.pl/wat",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.69474.38",
+      "url": "https://identifiers.org/grid:grid.69474.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000115121639",
+      "url": "https://isni.org/isni/0000000115121639"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11837925",
+      "url": "https://www.wikidata.org/wiki/Q11837925"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006141",
+      "url": "https://doi.org/10.13039/501100006141"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WAT"
+    }
+  ]
+}

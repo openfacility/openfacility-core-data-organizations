@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/009st3569",
+  "name": "Tel Hai Academic College",
+  "alternateName": [
+    "המכללה האקדמית תל-חי"
+  ],
+  "url": "http://english.telhai.ac.il/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293825/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/293825/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.443193.8",
+      "url": "https://identifiers.org/grid:grid.443193.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012107842X",
+      "url": "https://isni.org/isni/000000012107842X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7695526",
+      "url": "https://www.wikidata.org/wiki/Q7695526"
+    }
+  ]
+}

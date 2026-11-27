@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01dx1mr58",
+  "name": "Royal Stoke University Hospital",
+  "alternateName": [
+    "University Hospital of North Staffordshire"
+  ],
+  "url": "http://www.uhnm.nhs.uk/aboutus/Creatingmodernhospitalfacilities/RoyalStoke/Pages/default.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2636841/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2636841/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.439344.d",
+      "url": "https://identifiers.org/grid:grid.439344.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406416760",
+      "url": "https://isni.org/isni/0000000406416760"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7894771",
+      "url": "https://www.wikidata.org/wiki/Q7894771"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03g47g866",
+      "name": "University Hospitals of North Midlands NHS Trust"
+    }
+  ]
+}

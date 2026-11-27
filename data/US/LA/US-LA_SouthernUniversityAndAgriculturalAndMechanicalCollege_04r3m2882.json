@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04r3m2882",
+  "name": "Southern University and Agricultural and Mechanical College",
+  "alternateName": [
+    "Southern University A&M College"
+  ],
+  "url": "https://www.subr.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4315588/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4315588/"
+      }
+    }
+  ],
+  "foundingDate": "1880",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.263880.7",
+      "url": "https://identifiers.org/grid:grid.263880.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403860655",
+      "url": "https://isni.org/isni/0000000403860655"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q627271",
+      "url": "https://www.wikidata.org/wiki/Q627271"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03b6sp482",
+      "name": "Southern University System"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04fq9j139",
+  "name": "Max Planck Institute for Intelligent Systems",
+  "alternateName": [
+    "MPI-IS",
+    "Max-Planck-Institut für Intelligente Systeme"
+  ],
+  "url": "http://www.is.mpg.de/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2825297/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2825297/"
+      }
+    }
+  ],
+  "foundingDate": "2011",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419534.e",
+      "url": "https://identifiers.org/grid:grid.419534.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110156533",
+      "url": "https://isni.org/isni/0000000110156533"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1287942",
+      "url": "https://www.wikidata.org/wiki/Q1287942"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MPI-IS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010c2rf19",
+      "name": "Max Planck Institutes for Intelligent Systems & Solid State Research Library"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0107nyd78",
+      "name": "Tübingen AI Center"
+    }
+  ]
+}

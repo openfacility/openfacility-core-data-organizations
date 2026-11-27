@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/009ay5m23",
+  "name": "Institut d'Imagerie Biomédicale",
+  "alternateName": [
+    "I2BM",
+    "UMR 9199",
+    "UMR9199"
+  ],
+  "url": "https://joliot.cea.fr/drf/joliot/Pages/ARCHIVES/I2BM/I2BM/Pr%C3%A9sentation/Presentation.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2989204/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2989204/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457286.a",
+      "url": "https://identifiers.org/grid:grid.457286.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404169567",
+      "url": "https://isni.org/isni/0000000404169567"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30299434",
+      "url": "https://www.wikidata.org/wiki/Q30299434"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "I2BM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/016pnwd02",
+      "name": "Institut des Sciences du Vivant Frédéric Joliot"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rydyx93",
+      "name": "Institut des Sciences Biologiques"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028rypz17",
+      "name": "Université Paris-Sud"
+    }
+  ]
+}

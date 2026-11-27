@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001f39w38",
+  "name": "Clermont Auvergne INP",
+  "alternateName": [
+    "Institut national polytechnique Clermont Auvergne",
+    "Polytechnic Institute of Clermont-Auvergne"
+  ],
+  "url": "https://www.clermont-auvergne-inp.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3036364/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3036364/"
+      }
+    }
+  ],
+  "foundingDate": "2021",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q105809850",
+      "url": "https://www.wikidata.org/wiki/Q105809850"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01a8ajp46",
+      "name": "Université Clermont Auvergne"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02n5evf44",
+      "name": "Sigma Clermont"
+    }
+  ]
+}

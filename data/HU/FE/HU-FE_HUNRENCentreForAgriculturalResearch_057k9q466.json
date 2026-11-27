@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/057k9q466",
+  "name": "HUN-REN Centre for Agricultural Research",
+  "alternateName": [
+    "ATK",
+    "Agrártudományi Kutatóközpont",
+    "Centre for Agricultural Research",
+    "Magyar Tudományos Akadémia Agrártudományi Kutatóközpont",
+    "HUN-REN Agrártudományi Kutatóközpont"
+  ],
+  "url": "https://atk.hun-ren.hu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3048326/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3048326/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425416.0",
+      "url": "https://identifiers.org/grid:grid.425416.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417944673",
+      "url": "https://isni.org/isni/0000000417944673"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ATK"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04w6pnc49",
+      "name": "Hungarian Research Network"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05y1qcf54",
+      "name": "Agricultural Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036eftk49",
+      "name": "Institute for Soil Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052t9a145",
+      "name": "Plant Protection Institute"
+    }
+  ]
+}

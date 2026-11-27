@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mkzax54",
+  "name": "Jiangnan University",
+  "alternateName": [
+    "JU",
+    "Jiāngnán Dàxué",
+    "Southern Yangtze University",
+    "江南大学"
+  ],
+  "url": "https://www.jiangnan.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790923/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790923/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.258151.a",
+      "url": "https://identifiers.org/grid:grid.258151.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107081323",
+      "url": "https://isni.org/isni/0000000107081323"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6191676",
+      "url": "https://www.wikidata.org/wiki/Q6191676"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004028",
+      "url": "https://doi.org/10.13039/501100004028"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zgj7914",
+      "name": "State Key Laboratory of Food Science and Technology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cvdks57",
+      "name": "Collaborative Innovation Center of Food Safety and Quality Control in Jiangsu Province"
+    }
+  ]
+}

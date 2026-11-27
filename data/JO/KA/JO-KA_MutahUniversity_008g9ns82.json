@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/008g9ns82",
+  "name": "Mutah University",
+  "alternateName": [
+    "جامعة مؤتة"
+  ],
+  "url": "https://www.mutah.edu.jo/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6946409/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6946409/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440897.6",
+      "url": "https://identifiers.org/grid:grid.440897.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106866540",
+      "url": "https://isni.org/isni/0000000106866540"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6943648",
+      "url": "https://www.wikidata.org/wiki/Q6943648"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100022866",
+      "url": "https://doi.org/10.13039/100022866"
+    }
+  ]
+}

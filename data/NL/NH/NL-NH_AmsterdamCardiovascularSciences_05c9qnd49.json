@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05c9qnd49",
+  "name": "Amsterdam Cardiovascular Sciences",
+  "alternateName": [
+    "ACS",
+    "ICaR-VU",
+    "Institute for Cardiovascular Research"
+  ],
+  "url": "https://www.amsterdamumc.org/en/research/institutes/amsterdam-cardiovascular-sciences.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759794/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2759794/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000485174260",
+      "url": "https://isni.org/isni/0000000485174260"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019741",
+      "url": "https://doi.org/10.13039/100019741"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ACS"
+    }
+  ]
+}

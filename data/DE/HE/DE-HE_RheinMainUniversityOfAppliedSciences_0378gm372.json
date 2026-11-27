@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0378gm372",
+  "name": "RheinMain University of Applied Sciences",
+  "alternateName": [
+    "Hochschule RheinMain"
+  ],
+  "url": "http://www.hs-rm.de/de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2809346/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2809346/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449475.f",
+      "url": "https://identifiers.org/grid:grid.449475.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106696924",
+      "url": "https://isni.org/isni/0000000106696924"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q542415",
+      "url": "https://www.wikidata.org/wiki/Q542415"
+    }
+  ]
+}

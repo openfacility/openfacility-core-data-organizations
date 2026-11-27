@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03s53g630",
+  "name": "National High Magnetic Field Laboratory",
+  "alternateName": [
+    "MagLab"
+  ],
+  "url": "https://nationalmaglab.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4174715/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4174715/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.481548.4",
+      "url": "https://identifiers.org/grid:grid.481548.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122922549",
+      "url": "https://isni.org/isni/0000000122922549"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6973069",
+      "url": "https://www.wikidata.org/wiki/Q6973069"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012892",
+      "url": "https://doi.org/10.13039/100012892"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05g3dte14",
+      "name": "Florida State University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01e41cf67",
+      "name": "Los Alamos National Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02y3ad647",
+      "name": "University of Florida"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021nxhr62",
+      "name": "U.S. National Science Foundation"
+    }
+  ]
+}

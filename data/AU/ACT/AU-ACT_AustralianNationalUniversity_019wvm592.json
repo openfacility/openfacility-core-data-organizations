@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/019wvm592",
+  "name": "Australian National University",
+  "alternateName": [
+    "ANU"
+  ],
+  "url": "https://www.anu.edu.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2172517/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2172517/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1001.0",
+      "url": "https://identifiers.org/grid:grid.1001.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121807477",
+      "url": "https://isni.org/isni/0000000121807477"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q127990",
+      "url": "https://www.wikidata.org/wiki/Q127990"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000995",
+      "url": "https://doi.org/10.13039/501100000995"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ANU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05sh7tb37",
+      "name": "ARC Centre of Excellence for Transformative Meta-Optical Systems"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01a1mq059",
+      "name": "ARC Centre of Excellence in Plant Energy Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006a4jj40",
+      "name": "Mount Stromlo Observatory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qtfgg81",
+      "name": "Australian Data Archive"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/024jkkf40",
+      "name": "Australian Centre for Excellence in Antarctic Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01s5nqv53",
+      "name": "Centre for Advanced Microscopy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00t8fsp16",
+      "name": "France Australia Mathematical Sciences and Interactions International Research Lab"
+    }
+  ]
+}

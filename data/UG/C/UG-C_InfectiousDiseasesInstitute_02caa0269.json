@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02caa0269",
+  "name": "Infectious Diseases Institute",
+  "alternateName": [
+    "IDI"
+  ],
+  "url": "https://idi.mak.ac.ug/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/232422/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/232422/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509241.b",
+      "url": "https://identifiers.org/grid:grid.509241.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q18351458",
+      "url": "https://www.wikidata.org/wiki/Q18351458"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IDI"
+    }
+  ]
+}

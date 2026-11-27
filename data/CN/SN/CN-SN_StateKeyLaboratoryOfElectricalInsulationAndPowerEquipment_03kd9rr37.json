@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kd9rr37",
+  "name": "State Key Laboratory of Electrical Insulation and Power Equipment",
+  "alternateName": [
+    "State Key Lab of Electrical Insulation and Power Equipment",
+    "电力设备电气绝缘国家重点实验室"
+  ],
+  "url": "http://sklei.xjtu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790630/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790630/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011436",
+      "url": "https://doi.org/10.13039/501100011436"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017zhmm22",
+      "name": "Xi'an Jiaotong University"
+    }
+  ]
+}

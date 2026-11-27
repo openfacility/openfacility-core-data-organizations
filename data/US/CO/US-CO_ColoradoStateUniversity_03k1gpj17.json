@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03k1gpj17",
+  "name": "Colorado State University",
+  "alternateName": [
+    "CSU",
+    "Colorado Agricultural College",
+    "Colorado State College of Agriculture and Mechanic Arts",
+    "Universidad Estatal de Colorado",
+    "Université d'État du colorado"
+  ],
+  "url": "http://www.colostate.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5577147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5577147/"
+      }
+    }
+  ],
+  "foundingDate": "1870",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.47894.36",
+      "url": "https://identifiers.org/grid:grid.47894.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368083",
+      "url": "https://isni.org/isni/0000000419368083"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1111640",
+      "url": "https://www.wikidata.org/wiki/Q1111640"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007235",
+      "url": "https://doi.org/10.13039/100007235"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CSU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xj0x983",
+      "name": "Colorado State University System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03q8c8138",
+      "name": "CSU Ventures"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/021h2hc85",
+      "name": "Colorado Water Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cc25b87",
+      "name": "Colorado Agricultural Experiment Station"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xsh7c04",
+      "name": "Colorado Clinical and Translational Sciences Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01me7wg25",
+      "name": "Center for Risk-Based Community Resilience Planning"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05dsxms80",
+      "name": "Cooperative Institute for Research in the Atmosphere"
+    }
+  ]
+}

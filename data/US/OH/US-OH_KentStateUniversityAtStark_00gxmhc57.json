@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00gxmhc57",
+  "name": "Kent State University at Stark",
+  "alternateName": [
+    "Kent State University Stark"
+  ],
+  "url": "http://www.kent.edu/stark",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4515318/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4515318/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.448737.b",
+      "url": "https://identifiers.org/grid:grid.448737.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446850326",
+      "url": "https://isni.org/isni/0000000446850326"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6391919",
+      "url": "https://www.wikidata.org/wiki/Q6391919"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0561zqn56",
+      "name": "University System of Ohio"
+    }
+  ]
+}

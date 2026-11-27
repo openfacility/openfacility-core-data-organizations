@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05we8km13",
+  "name": "Leeds Dental Hospital",
+  "url": "https://www.nhs.uk/Services/Hospitals/Overview/DefaultView.aspx?id=1907",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2644688/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2644688/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.439932.6",
+      "url": "https://identifiers.org/grid:grid.439932.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406122156",
+      "url": "https://isni.org/isni/0000000406122156"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30293250",
+      "url": "https://www.wikidata.org/wiki/Q30293250"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00v4dac24",
+      "name": "Leeds Teaching Hospitals NHS Trust"
+    }
+  ]
+}

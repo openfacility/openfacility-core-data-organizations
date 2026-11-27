@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05g7knd32",
+  "name": "Czech Academy of Sciences, Institute of Analytical Chemistry",
+  "alternateName": [
+    "ÚIACH AV ČR",
+    "Czech Acad Sci, Inst Anal Chem",
+    "Institute of Analytical Chemistry CAS",
+    "Institute of Analytical Chemistry of the Czech Academy of Sciences",
+    "Ústav analytické chemie AV ČR",
+    "Ústav analytické chemie AV ČR, v. v. i.",
+    "Ústav analytické chemie AV ČR, veřejná výzkumná instituce"
+  ],
+  "url": "http://www.iach.cz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3078610/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3078610/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418791.2",
+      "url": "https://identifiers.org/grid:grid.418791.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406338483",
+      "url": "https://isni.org/isni/0000000406338483"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30281863",
+      "url": "https://www.wikidata.org/wiki/Q30281863"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022573",
+      "url": "https://doi.org/10.13039/501100022573"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ÚIACH AV ČR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053avzc18",
+      "name": "Czech Academy of Sciences"
+    }
+  ]
+}

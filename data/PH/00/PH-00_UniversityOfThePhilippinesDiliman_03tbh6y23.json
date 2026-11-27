@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03tbh6y23",
+  "name": "University of the Philippines Diliman",
+  "alternateName": [
+    "UPD",
+    "Peyups",
+    "UP Diliman"
+  ],
+  "url": "https://upd.edu.ph/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1692192/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1692192/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11134.36",
+      "url": "https://identifiers.org/grid:grid.11134.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406366193",
+      "url": "https://isni.org/isni/0000000406366193"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3176886",
+      "url": "https://www.wikidata.org/wiki/Q3176886"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPD"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02hqkr514",
+      "name": "University of the Philippines System"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05pmj3x43",
+  "name": "Jacobs (United States)",
+  "url": "https://www.jacobs.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4684888/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4684888/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.487016.c",
+      "url": "https://identifiers.org/grid:grid.487016.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q41568532",
+      "url": "https://www.wikidata.org/wiki/Q41568532"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tbxet45",
+      "name": "Jacobs (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047khcd84",
+      "name": "Jacobs (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cq5yc29",
+      "name": "Jacobs (Spain)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0022tw254",
+      "name": "Jacobs (Australia)"
+    }
+  ]
+}

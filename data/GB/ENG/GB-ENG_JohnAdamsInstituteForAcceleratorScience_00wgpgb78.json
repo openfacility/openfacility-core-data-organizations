@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wgpgb78",
+  "name": "John Adams Institute for Accelerator Science",
+  "alternateName": [
+    "JAI"
+  ],
+  "url": "https://adams-institute.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2650188/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4520760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q106485520",
+      "url": "https://www.wikidata.org/wiki/Q106485520"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JAI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052gg0110",
+      "name": "University of Oxford"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04g2vpn86",
+      "name": "Royal Holloway University of London"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/041kmwe10",
+      "name": "Imperial College London"
+    }
+  ]
+}

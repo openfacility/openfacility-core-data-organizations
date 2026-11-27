@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04pmn0e78",
+  "name": "Universidad de Alcalá",
+  "alternateName": [
+    "UAH",
+    "University of Alcalá"
+  ],
+  "url": "https://uah.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3130616/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3130616/"
+      }
+    }
+  ],
+  "foundingDate": "1499",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7159.a",
+      "url": "https://identifiers.org/grid:grid.7159.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370239",
+      "url": "https://isni.org/isni/0000000419370239"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1243904",
+      "url": "https://www.wikidata.org/wiki/Q1243904"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006302",
+      "url": "https://doi.org/10.13039/501100006302"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAH"
+    }
+  ]
+}

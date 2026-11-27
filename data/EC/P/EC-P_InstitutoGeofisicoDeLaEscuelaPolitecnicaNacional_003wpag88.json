@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003wpag88",
+  "name": "Instituto Geofísico de la Escuela Politécnica Nacional",
+  "url": "http://www.igepn.edu.ec/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3652462/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3652462/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.493360.b",
+      "url": "https://identifiers.org/grid:grid.493360.b"
+    }
+  ]
+}

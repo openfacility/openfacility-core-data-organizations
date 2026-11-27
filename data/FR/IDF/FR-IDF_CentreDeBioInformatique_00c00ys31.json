@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00c00ys31",
+  "name": "Centre de Bio-Informatique",
+  "alternateName": [
+    "CBIO",
+    "Centre de bioinformatique",
+    "Centre for computational biology",
+    "Centre de Bio-Informatique (CBIO), Mines Paris, Université PSL",
+    "Centre for computational biology (CBIO), Mines Paris, PSL University"
+  ],
+  "url": "https://cbio.mines-paristech.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CBIO"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04y8cs423",
+      "name": "École Nationale Supérieure des Mines de Paris"
+    }
+  ]
+}

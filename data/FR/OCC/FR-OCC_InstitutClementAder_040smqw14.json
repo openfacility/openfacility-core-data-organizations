@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040smqw14",
+  "name": "Institut Clément Ader",
+  "alternateName": [
+    "ICA",
+    "CNRS UMR 5312",
+    "UMR 5312",
+    "UMR CNRS 5312",
+    "UMR5312",
+    "Clément Ader Institute"
+  ],
+  "url": "https://ica.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2972315/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3038261/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2973385/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2972315/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454117.2",
+      "url": "https://identifiers.org/grid:grid.454117.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459055356",
+      "url": "https://isni.org/isni/0000000459055356"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30297078",
+      "url": "https://www.wikidata.org/wiki/Q30297078"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003192",
+      "url": "https://doi.org/10.13039/501100003192"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01h8pf755",
+      "name": "Institut National des Sciences Appliquées de Toulouse"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04gyj6s21",
+      "name": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00bq8vv83",
+      "name": "IMT Mines Albi"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ahyrz84",
+      "name": "Université de Toulouse"
+    }
+  ]
+}

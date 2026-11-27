@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03d04qg82",
+  "name": "Croatian Academy of Sciences and Arts",
+  "alternateName": [
+    "HAZU",
+    "JAZU",
+    "Yugoslav Academy of Sciences and Arts",
+    "Hrvatska akademija znanosti i umjetnosti"
+  ],
+  "url": "http://info.hazu.hr/hr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6618983/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3186886/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3186886/"
+      }
+    }
+  ],
+  "foundingDate": "1866",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454373.2",
+      "url": "https://identifiers.org/grid:grid.454373.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000108065093",
+      "url": "https://isni.org/isni/0000000108065093"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1264085",
+      "url": "https://www.wikidata.org/wiki/Q1264085"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100022347",
+      "url": "https://doi.org/10.13039/501100022347"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HAZU"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JAZU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052zr0n46",
+      "name": "Institute for Medical Research and Occupational Health"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00tqhym28",
+      "name": "Institute of Croatian Language and Linguistics"
+    }
+  ]
+}

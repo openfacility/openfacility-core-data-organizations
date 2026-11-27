@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/052z2q786",
+  "name": "Universidade do Extremo Sul Catarinense",
+  "alternateName": [
+    "Unesc",
+    "Université de l'extrême sud de santa catarina"
+  ],
+  "url": "http://www.unesc.net/portal/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3465196/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3465196/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412291.d",
+      "url": "https://identifiers.org/grid:grid.412291.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119156046",
+      "url": "https://isni.org/isni/0000000119156046"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2495752",
+      "url": "https://www.wikidata.org/wiki/Q2495752"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013360",
+      "url": "https://doi.org/10.13039/501100013360"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "Unesc"
+    }
+  ]
+}

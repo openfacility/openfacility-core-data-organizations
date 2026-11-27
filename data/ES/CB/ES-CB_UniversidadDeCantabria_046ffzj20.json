@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/046ffzj20",
+  "name": "Universidad de Cantabria",
+  "alternateName": [
+    "UC",
+    "University of Cantabria"
+  ],
+  "url": "https://web.unican.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3109718/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3109718/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7821.c",
+      "url": "https://identifiers.org/grid:grid.7821.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000041770272X",
+      "url": "https://isni.org/isni/000000041770272X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q766962",
+      "url": "https://www.wikidata.org/wiki/Q766962"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006365",
+      "url": "https://doi.org/10.13039/501100006365"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01d963745",
+      "name": "Instituto de Biomedicina y Biotecnología de Cantabria"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040kx1j83",
+      "name": "Instituto de Física de Cantabria"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006ha6n07",
+      "name": "Editorial de la Universidad de Cantabria"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02y384f44",
+      "name": "IHCantabria - Instituto de Hidráulica Ambiental de la Universidad de Cantabria"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/025gxrt12",
+      "name": "Instituto de Investigación Marqués de Valdecilla"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00g656d67",
+  "name": "Leibniz-Institute for New Materials",
+  "alternateName": [
+    "Leibniz-Institut für Neue Materialien"
+  ],
+  "url": "https://www.leibniz-inm.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2842647/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2842647/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425202.3",
+      "url": "https://identifiers.org/grid:grid.425202.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405486732",
+      "url": "https://isni.org/isni/0000000405486732"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01n6r0e97",
+      "name": "Leibniz Association"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jdpyv68",
+      "name": "Saarland University"
+    }
+  ]
+}

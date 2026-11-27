@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/036x5ad56",
+  "name": "University of Luxembourg",
+  "alternateName": [
+    "Universität Luxemburg",
+    "Université du Luxembourg"
+  ],
+  "url": "https://www.uni.lu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2960316/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2960316/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.16008.3f",
+      "url": "https://identifiers.org/grid:grid.16008.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122959843",
+      "url": "https://isni.org/isni/0000000122959843"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q59668",
+      "url": "https://www.wikidata.org/wiki/Q59668"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008665",
+      "url": "https://doi.org/10.13039/100008665"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054b6pr16",
+      "name": "Luxembourg Centre for Contemporary and Digital History"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051tr1y59",
+      "name": "Luxembourg Centre for Systems Biomedicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qav7c04",
+      "name": "Interdisciplinary Centre for Security, Reliability and Trust"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04c6fdf96",
+      "name": "Luxembourg Centre for Socio-Environmental Systems"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cqhc152",
+      "name": "Luxembourg Centre for European Law"
+    }
+  ]
+}

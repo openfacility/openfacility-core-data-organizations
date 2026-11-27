@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03z8dnf91",
+  "name": "Institute of Geology, China Earthquake Administration",
+  "alternateName": [
+    "CEA Institute of Geology",
+    "China Earthquake Administration Institute of Geology",
+    "中国地震局地质研究所"
+  ],
+  "url": "https://www.eq-igl.ac.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q56272239",
+      "url": "https://www.wikidata.org/wiki/Q56272239"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019546",
+      "url": "https://doi.org/10.13039/501100019546"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045sza929",
+      "name": "China Earthquake Administration"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01mc9wk69",
+      "name": "State Key Laboratory of Earthquake Dynamics"
+    }
+  ]
+}

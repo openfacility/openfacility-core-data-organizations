@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01e7v7w47",
+  "name": "University of Calcutta",
+  "alternateName": [
+    "CU",
+    "Université de calcutta",
+    "कोलकाता विश्वविद्यालय",
+    "কলকাতা বিশ্ববিদ্যালয়",
+    "ਕੋਲਕਾਤਾ ਯੂਨੀਵਰਸਿਟੀ",
+    "கொல்கத்தா பல்கலைக்கழகம்",
+    "ಕಲ್ಕತ್ತ ವಿಶ್ವವಿದ್ಯಾಲಯ",
+    "കൊൽക്കത്ത സർവ്വകലാശാല"
+  ],
+  "url": "http://www.caluniv.ac.in/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1275004/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1275004/"
+      }
+    }
+  ],
+  "foundingDate": "1857",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.59056.3f",
+      "url": "https://identifiers.org/grid:grid.59056.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106649773",
+      "url": "https://isni.org/isni/0000000106649773"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1145306",
+      "url": "https://www.wikidata.org/wiki/Q1145306"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002781",
+      "url": "https://doi.org/10.13039/501100002781"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q2x5x62",
+      "name": "Indian Institute of Social Welfare and Business Management"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kn1c182",
+      "name": "Serampore College"
+    }
+  ]
+}

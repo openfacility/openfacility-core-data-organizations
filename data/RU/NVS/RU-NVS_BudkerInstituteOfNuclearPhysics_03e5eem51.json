@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03e5eem51",
+  "name": "Budker Institute of Nuclear Physics",
+  "alternateName": [
+    "BINP",
+    "Federal State Institution of Science Institute of Nuclear Physics. GI Budker, Siberian Branch of the Russian Academy of Sciences",
+    "Институт ядерной физики"
+  ],
+  "url": "http://www.inp.nsk.su/index.en.shtml",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1496747/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1496747/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418495.5",
+      "url": "https://identifiers.org/grid:grid.418495.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107905468",
+      "url": "https://isni.org/isni/0000000107905468"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1063329",
+      "url": "https://www.wikidata.org/wiki/Q1063329"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BINP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ns9pc83",
+      "name": "Physical Sciences Division"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02frkq021",
+      "name": "Siberian Branch of the Russian Academy of Sciences"
+    }
+  ]
+}

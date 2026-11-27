@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01znkr924",
+  "name": "Mahidol University",
+  "alternateName": [
+    "MU",
+    "มหาวิทยาลัยมหิดล"
+  ],
+  "url": "http://www.mahidol.ac.th/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1609350/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1609350/"
+      }
+    }
+  ],
+  "foundingDate": "1943",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10223.32",
+      "url": "https://identifiers.org/grid:grid.10223.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370490",
+      "url": "https://isni.org/isni/0000000419370490"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q626804",
+      "url": "https://www.wikidata.org/wiki/Q626804"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004156",
+      "url": "https://doi.org/10.13039/501100004156"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fs9z545",
+      "name": "Mahidol Oxford Tropical Medicine Research Unit"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00r4taj88",
+      "name": "IRL HealthDEEP"
+    }
+  ]
+}

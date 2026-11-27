@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/052jx3443",
+  "name": "Institute of Nuclear Energy Research",
+  "alternateName": [
+    "INER",
+    "核能研究所"
+  ],
+  "url": "https://www.iner.gov.tw",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6696918/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6696918/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482644.8",
+      "url": "https://identifiers.org/grid:grid.482644.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406387461",
+      "url": "https://isni.org/isni/0000000406387461"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15909333",
+      "url": "https://www.wikidata.org/wiki/Q15909333"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005182",
+      "url": "https://doi.org/10.13039/501100005182"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INER"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jmtdy57",
+      "name": "Atomic Energy Council"
+    }
+  ]
+}

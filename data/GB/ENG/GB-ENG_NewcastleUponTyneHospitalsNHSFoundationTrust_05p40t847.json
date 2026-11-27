@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05p40t847",
+  "name": "Newcastle upon Tyne Hospitals NHS Foundation Trust",
+  "url": "http://www.newcastle-hospitals.org.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2641673/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2641673/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420004.2",
+      "url": "https://identifiers.org/grid:grid.420004.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404442244",
+      "url": "https://isni.org/isni/0000000404442244"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16998837",
+      "url": "https://www.wikidata.org/wiki/Q16998837"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003776",
+      "url": "https://doi.org/10.13039/501100003776"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cdwy346",
+      "name": "Freeman Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0483p1w82",
+      "name": "Great North Children's Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wpr8n40",
+      "name": "Morpeth Cottage Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kss3272",
+      "name": "Newcastle Dental Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051qy7v07",
+      "name": "Newcastle Hospitals - Campus for Ageing and Vitality"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01p19k166",
+      "name": "Royal Victoria Infirmary"
+    }
+  ]
+}

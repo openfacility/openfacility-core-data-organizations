@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/014net767",
+  "name": "Laboratoire de Physico-Chimie de l'Atmosphère",
+  "alternateName": [
+    "LPCA",
+    "EA 4493",
+    "EA4493",
+    "Laboratoire de Physico-Chimie de l’Atmosphère"
+  ],
+  "url": "https://lpca.univ-littoral.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3020686/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3020686/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503319.d",
+      "url": "https://identifiers.org/grid:grid.503319.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403708047",
+      "url": "https://isni.org/isni/0000000403708047"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51781496",
+      "url": "https://www.wikidata.org/wiki/Q51781496"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LPCA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04cxsn644",
+      "name": "Délégation Nord, Pas-de-Calais et Picardie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gdcg342",
+      "name": "Université du littoral côte d'opale"
+    }
+  ]
+}

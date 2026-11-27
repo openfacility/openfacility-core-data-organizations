@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05krs5044",
+  "name": "University of Sheffield",
+  "alternateName": [
+    "Sheffield University",
+    "Prifysgol Sheffield"
+  ],
+  "url": "https://www.sheffield.ac.uk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2638077/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2638077/"
+      }
+    }
+  ],
+  "foundingDate": "1828",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11835.3e",
+      "url": "https://identifiers.org/grid:grid.11835.3e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369262",
+      "url": "https://isni.org/isni/0000000419369262"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q823917",
+      "url": "https://www.wikidata.org/wiki/Q823917"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000858",
+      "url": "https://doi.org/10.13039/501100000858"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tym5d37",
+      "name": "Leverhulme Centre for Climate Change Mitigation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/055k7j239",
+      "name": "Grantham Centre for Sustainable Futures"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036g3b009",
+      "name": "NERC Environmental Omics Facility"
+    }
+  ]
+}

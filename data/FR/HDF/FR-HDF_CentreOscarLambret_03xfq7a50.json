@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03xfq7a50",
+  "name": "Centre Oscar Lambret",
+  "url": "https://www.centreoscarlambret.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2998324/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2998324/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452351.4",
+      "url": "https://identifiers.org/grid:grid.452351.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101316312",
+      "url": "https://isni.org/isni/0000000101316312"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vhgtv41",
+      "name": "UniCancer Group"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05x9zmx47",
+      "name": "Centre de Recherches en Cancérologie de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05dm3m993",
+      "name": "Protéomique, Réponse Inflammatoire et Spectrométrie de Masse"
+    }
+  ]
+}

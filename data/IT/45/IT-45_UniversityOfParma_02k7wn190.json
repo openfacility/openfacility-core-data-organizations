@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02k7wn190",
+  "name": "University of Parma",
+  "alternateName": [
+    "UNIPR",
+    "Università degli Studi di Parma",
+    "Universität Parma",
+    "Université de parme"
+  ],
+  "url": "https://www.unipr.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3171457/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3171457/"
+      }
+    }
+  ],
+  "foundingDate": "1502",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10383.39",
+      "url": "https://identifiers.org/grid:grid.10383.39"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417580937",
+      "url": "https://isni.org/isni/0000000417580937"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1758474",
+      "url": "https://www.wikidata.org/wiki/Q1758474"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004770",
+      "url": "https://doi.org/10.13039/501100004770"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNIPR"
+    }
+  ]
+}

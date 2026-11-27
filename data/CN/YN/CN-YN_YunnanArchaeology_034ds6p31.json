@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/034ds6p31",
+  "name": "Yunnan Archaeology",
+  "alternateName": [
+    "Yunnan Provincial Institute of Cultural Relics and Archaeology",
+    "云南省文物考古研究所成立于"
+  ],
+  "url": "http://www.ynkgs.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1804651/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1804651/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.501246.4",
+      "url": "https://identifiers.org/grid:grid.501246.4"
+    }
+  ]
+}

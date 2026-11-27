@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04dkp9463",
+  "name": "University of Amsterdam",
+  "alternateName": [
+    "UvA",
+    "Universiteit van Amsterdam"
+  ],
+  "url": "https://www.uva.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759794/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2759794/"
+      }
+    }
+  ],
+  "foundingDate": "1632",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7177.6",
+      "url": "https://identifiers.org/grid:grid.7177.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000084992262",
+      "url": "https://isni.org/isni/0000000084992262"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q214341",
+      "url": "https://www.wikidata.org/wiki/Q214341"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001827",
+      "url": "https://doi.org/10.13039/501100001827"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UvA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xe7ws48",
+      "name": "Advanced Research Center for Nanolithography (Netherlands)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022gvqh28",
+      "name": "Amsterdam Institute for Addiction Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01yx4wq53",
+      "name": "Delta Institute for Theoretical Physics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013rctf62",
+      "name": "Van Leeuwenhoek Centre for Advanced Microscopy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hxzy361",
+      "name": "Institute of Physics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04x9ra670",
+      "name": "Digital Communication Methods Lab"
+    }
+  ]
+}

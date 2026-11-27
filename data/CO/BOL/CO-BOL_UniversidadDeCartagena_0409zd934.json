@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0409zd934",
+  "name": "Universidad de Cartagena",
+  "alternateName": [
+    "University of Cartagena"
+  ],
+  "url": "http://www.unicartagena.edu.co/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3687238/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3687238/"
+      }
+    }
+  ],
+  "foundingDate": "1827",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412885.2",
+      "url": "https://identifiers.org/grid:grid.412885.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040486624X",
+      "url": "https://isni.org/isni/000000040486624X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7895227",
+      "url": "https://www.wikidata.org/wiki/Q7895227"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100025244",
+      "url": "https://doi.org/10.13039/501100025244"
+    }
+  ]
+}

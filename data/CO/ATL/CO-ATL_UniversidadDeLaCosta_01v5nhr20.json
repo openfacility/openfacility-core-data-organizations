@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01v5nhr20",
+  "name": "Universidad de la Costa",
+  "alternateName": [
+    "Unicosta",
+    "University of the Coast"
+  ],
+  "url": "https://www.cuc.edu.co/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3689147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3689147/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.441867.8",
+      "url": "https://identifiers.org/grid:grid.441867.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040486085X",
+      "url": "https://isni.org/isni/000000040486085X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6156833",
+      "url": "https://www.wikidata.org/wiki/Q6156833"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "Unicosta"
+    }
+  ]
+}

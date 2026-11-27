@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01pbdzh19",
+  "name": "University of Toledo",
+  "alternateName": [
+    "Université de toledo"
+  ],
+  "url": "https://www.utoledo.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5174035/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5174035/"
+      }
+    }
+  ],
+  "foundingDate": "1872",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267337.4",
+      "url": "https://identifiers.org/grid:grid.267337.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012184944X",
+      "url": "https://isni.org/isni/000000012184944X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2302319",
+      "url": "https://www.wikidata.org/wiki/Q2302319"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012569",
+      "url": "https://doi.org/10.13039/100012569"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0561zqn56",
+      "name": "University System of Ohio"
+    }
+  ]
+}

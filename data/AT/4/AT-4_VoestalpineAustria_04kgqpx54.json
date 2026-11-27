@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04kgqpx54",
+  "name": "Voestalpine (Austria)",
+  "url": "http://www.voestalpine.com/group/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2772400/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2772400/"
+      }
+    }
+  ],
+  "foundingDate": "1938",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.13790.3c",
+      "url": "https://identifiers.org/grid:grid.13790.3c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404487207",
+      "url": "https://isni.org/isni/0000000404487207"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q689750",
+      "url": "https://www.wikidata.org/wiki/Q689750"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009586",
+      "url": "https://doi.org/10.13039/100009586"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00tgp6q68",
+      "name": "Voestalpine (Brazil)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jwef888",
+      "name": "Voestalpine (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/044267y73",
+      "name": "Voestalpine (Sweden)"
+    }
+  ]
+}

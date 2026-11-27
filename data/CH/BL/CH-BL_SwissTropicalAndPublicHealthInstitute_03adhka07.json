@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03adhka07",
+  "name": "Swiss Tropical and Public Health Institute",
+  "alternateName": [
+    "Swiss TPH",
+    "Swiss Tropical Institute"
+  ],
+  "url": "https://www.swisstph.ch",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661810/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661810/"
+      }
+    }
+  ],
+  "foundingDate": "1943",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.416786.a",
+      "url": "https://identifiers.org/grid:grid.416786.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405870574",
+      "url": "https://isni.org/isni/0000000405870574"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4521758",
+      "url": "https://www.wikidata.org/wiki/Q4521758"
+    }
+  ]
+}

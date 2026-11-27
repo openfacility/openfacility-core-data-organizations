@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05n7v5997",
+  "name": "Instituto de Investigación Sanitaria La Fe",
+  "alternateName": [
+    "IIS La Fe"
+  ],
+  "url": "https://www.iislafe.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2509954/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2509954/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.476458.c",
+      "url": "https://identifiers.org/grid:grid.476458.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008057",
+      "url": "https://doi.org/10.13039/100008057"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IIS La Fe"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ar2v535",
+      "name": "Hospital Universitari i Politècnic La Fe"
+    }
+  ]
+}

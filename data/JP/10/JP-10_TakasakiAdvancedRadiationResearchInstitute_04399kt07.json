@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04399kt07",
+  "name": "Takasaki Advanced Radiation Research Institute",
+  "alternateName": [
+    "TARRI",
+    "高崎量子応用研究所"
+  ],
+  "url": "https://www.qst.go.jp/site/taka",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1851002/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1851002/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090459544",
+      "url": "https://isni.org/isni/0000000090459544"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q39652817",
+      "url": "https://www.wikidata.org/wiki/Q39652817"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TARRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020rbyg91",
+      "name": "National Institutes for Quantum Science and Technology"
+    }
+  ]
+}

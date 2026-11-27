@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/036jqmy94",
+  "name": "University of Iowa",
+  "alternateName": [
+    "UI",
+    "Universidad de Iowa",
+    "Université de l'iowa"
+  ],
+  "url": "https://uiowa.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4862034/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4862034/"
+      }
+    }
+  ],
+  "foundingDate": "1847",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.214572.7",
+      "url": "https://identifiers.org/grid:grid.214572.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368294",
+      "url": "https://isni.org/isni/0000000419368294"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q182973",
+      "url": "https://www.wikidata.org/wiki/Q182973"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008893",
+      "url": "https://doi.org/10.13039/100008893"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vjz1d16",
+      "name": "Heartland Center for Occupational Safety and Health"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01jhe7086",
+      "name": "University of Iowa Holden Comprehensive Cancer Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0431j1t39",
+      "name": "University of Iowa Health Care"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01rxedt69",
+      "name": "Iowa Geological Survey"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cq8hj03",
+      "name": "Iowa Consortium for Substance Abuse Research and Evaluation"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0116zj450",
+  "name": "University of Indonesia",
+  "alternateName": [
+    "UI",
+    "School of Medicine for Javanese",
+    "Universitas Indonesia"
+  ],
+  "url": "https://www.ui.ac.id/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1645524/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1645524/"
+      }
+    }
+  ],
+  "foundingDate": "1849",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9581.5",
+      "url": "https://identifiers.org/grid:grid.9581.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120191471",
+      "url": "https://isni.org/isni/0000000120191471"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q534515",
+      "url": "https://www.wikidata.org/wiki/Q534515"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006378",
+      "url": "https://doi.org/10.13039/501100006378"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UI"
+    }
+  ]
+}

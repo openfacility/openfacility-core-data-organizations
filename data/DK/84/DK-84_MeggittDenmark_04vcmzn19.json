@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04vcmzn19",
+  "name": "Meggitt (Denmark)",
+  "url": "https://www.meggitt.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2620473/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2620473/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.433938.6",
+      "url": "https://identifiers.org/grid:grid.433938.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30256290",
+      "url": "https://www.wikidata.org/wiki/Q30256290"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hdcyq69",
+      "name": "Meggitt (United Kingdom)"
+    }
+  ]
+}

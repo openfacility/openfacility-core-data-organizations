@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/037405c78",
+  "name": "Cancer Research UK Manchester Institute",
+  "alternateName": [
+    "Holt Radium Institute",
+    "Paterson Institute for Cancer Research"
+  ],
+  "url": "http://www.cruk.manchester.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643123/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643123/"
+      }
+    }
+  ],
+  "foundingDate": "1932",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482185.2",
+      "url": "https://identifiers.org/grid:grid.482185.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091510233",
+      "url": "https://isni.org/isni/0000000091510233"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054225q67",
+      "name": "Cancer Research UK"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027m9bs27",
+      "name": "University of Manchester"
+    }
+  ]
+}

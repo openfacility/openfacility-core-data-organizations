@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01gckhp53",
+  "name": "Latvian Biomedical Research and Study Centre",
+  "alternateName": [
+    "BMC",
+    "Latvijas Biomedicīnas Pētījumu un Studiju Centrs"
+  ],
+  "url": "http://biomed.lu.lv/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/456172/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/456172/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419210.f",
+      "url": "https://identifiers.org/grid:grid.419210.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446489892",
+      "url": "https://isni.org/isni/0000000446489892"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6497323",
+      "url": "https://www.wikidata.org/wiki/Q6497323"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BMC"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ey8y521",
+  "name": "National Minerals Information Center",
+  "alternateName": [
+    "NMIC",
+    "USGS NMIC",
+    "U.S. Geological Survey National Minerals Information Center",
+    "USGS National Minerals Information Center",
+    "United States Geological Survey National Minerals Information Center"
+  ],
+  "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4781530/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4781530/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NMIC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USGS NMIC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035a68863",
+      "name": "United States Geological Survey"
+    }
+  ]
+}

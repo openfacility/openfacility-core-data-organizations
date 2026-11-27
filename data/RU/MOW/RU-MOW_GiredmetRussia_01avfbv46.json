@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01avfbv46",
+  "name": "Giredmet (Russia)",
+  "alternateName": [
+    "Federal state research and design institue of rare metal industry",
+    "Федеральное государственное научно-исследовательский и проектный институт редких металлургической промышленности"
+  ],
+  "url": "http://giredmet.ru/en/gstruc/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1931",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465432.2",
+      "url": "https://identifiers.org/grid:grid.465432.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404714131",
+      "url": "https://isni.org/isni/0000000404714131"
+    }
+  ]
+}

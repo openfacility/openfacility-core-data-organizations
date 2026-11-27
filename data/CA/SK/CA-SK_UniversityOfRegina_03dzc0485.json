@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03dzc0485",
+  "name": "University of Regina",
+  "alternateName": [
+    "Regina Campus of the University of Saskatchewan",
+    "Regina College",
+    "Université de regina"
+  ],
+  "url": "https://www.uregina.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6119109/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6119109/"
+      }
+    }
+  ],
+  "foundingDate": "1911",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.57926.3f",
+      "url": "https://identifiers.org/grid:grid.57926.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369131",
+      "url": "https://isni.org/isni/0000000419369131"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3104287",
+      "url": "https://www.wikidata.org/wiki/Q3104287"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008580",
+      "url": "https://doi.org/10.13039/100008580"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05jjgym94",
+      "name": "Saskatchewan Population Health and Evaluation Research Unit"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01xdq1k91",
+  "name": "Japan Tobacco (Japan)",
+  "alternateName": [
+    "JT",
+    "Nihon Tabako Sangyō",
+    "日本たばこ産業株式会社"
+  ],
+  "url": "https://www.jti.co.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417743.2",
+      "url": "https://identifiers.org/grid:grid.417743.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404933502",
+      "url": "https://isni.org/isni/0000000404933502"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q898568",
+      "url": "https://www.wikidata.org/wiki/Q898568"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "JT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04f5ks076",
+      "name": "Japan Tobacco (Switzerland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053qwyf63",
+      "name": "Japan Tobacco (United States)"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0388qbr12",
+  "name": "Frontier Research Institute for Interdisciplinary Sciences, Tohoku University",
+  "alternateName": [
+    "FRIS",
+    "Frontier Research Institute for Interdisciplinary Sciences",
+    "東北大学 学際科学フロンティア研究所"
+  ],
+  "url": "https://www.fris.tohoku.ac.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2111149/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2111149/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010797",
+      "url": "https://doi.org/10.13039/501100010797"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FRIS"
+    }
+  ]
+}

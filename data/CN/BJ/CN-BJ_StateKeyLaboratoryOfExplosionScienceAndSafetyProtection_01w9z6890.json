@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01w9z6890",
+  "name": "State Key Laboratory of Explosion Science and Safety Protection",
+  "alternateName": [
+    "SKLEST",
+    "State Key Laboratory of Explosion Science and Technology",
+    "爆炸科学与技术国家重点实验室",
+    "爆炸科学与安全防护全国重点实验室"
+  ],
+  "url": "https://est.bit.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011349",
+      "url": "https://doi.org/10.13039/501100011349"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SKLEST"
+    }
+  ]
+}

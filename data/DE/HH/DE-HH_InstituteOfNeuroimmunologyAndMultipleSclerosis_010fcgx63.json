@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/010fcgx63",
+  "name": "Institute of Neuroimmunology and Multiple Sclerosis",
+  "alternateName": [
+    "INIMS",
+    "Institut für Neuroimmunologie und Multiple Sklerose Forschung",
+    "Institute for Neuroimmunology and Clinical Multiple Sclerosis Research"
+  ],
+  "url": "https://www.inims.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2911298/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2911298/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INIMS"
+    }
+  ]
+}

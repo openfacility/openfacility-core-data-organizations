@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0094tm228",
+  "name": "Wellcome Centre for Cell-Matrix Research",
+  "alternateName": [
+    "WCCMR",
+    "Centre for Cell Matrix Research",
+    "Wellcome Trust Centre for Cell-Matrix Research"
+  ],
+  "url": "http://www.wellcome-matrix.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643123/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643123/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449998.1",
+      "url": "https://identifiers.org/grid:grid.449998.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404501654",
+      "url": "https://isni.org/isni/0000000404501654"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7981194",
+      "url": "https://www.wikidata.org/wiki/Q7981194"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WCCMR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027m9bs27",
+      "name": "University of Manchester"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/029chgv08",
+      "name": "Wellcome Trust"
+    }
+  ]
+}

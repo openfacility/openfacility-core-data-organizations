@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05aa04p38",
+  "name": "Center for Molecular Bioengineering",
+  "alternateName": [
+    "B CUBE",
+    "B CUBE - Center for Molecular Bioengineering",
+    "Center for Molecular Bioengineering (B CUBE)",
+    "Zentrum für Molekulares Bioengineering"
+  ],
+  "url": "https://www.bcube-dresden.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2935022/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2935022/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q109593005",
+      "url": "https://www.wikidata.org/wiki/Q109593005"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/042aqky30",
+      "name": "Technische Universität Dresden"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01y4jnr14",
+      "name": "Center for Molecular and Cellular Bioengineering"
+    }
+  ]
+}

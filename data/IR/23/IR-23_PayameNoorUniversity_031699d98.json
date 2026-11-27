@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/031699d98",
+  "name": "Payame Noor University",
+  "alternateName": [
+    "PNU",
+    "دانشگاه پیام نور"
+  ],
+  "url": "http://en.pnu.ac.ir/Portal/Home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/112931/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/112931/"
+      }
+    }
+  ],
+  "foundingDate": "1987",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412462.7",
+      "url": "https://identifiers.org/grid:grid.412462.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088103346",
+      "url": "https://isni.org/isni/0000000088103346"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10296832",
+      "url": "https://www.wikidata.org/wiki/Q10296832"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004220",
+      "url": "https://doi.org/10.13039/501100004220"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PNU"
+    }
+  ]
+}

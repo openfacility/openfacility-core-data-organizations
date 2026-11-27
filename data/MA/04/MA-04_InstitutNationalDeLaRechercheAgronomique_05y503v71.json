@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05y503v71",
+  "name": "Institut National de la Recherche Agronomique",
+  "alternateName": [
+    "INRA"
+  ],
+  "url": "http://www.inra.org.ma/accueil1.asp?codelangue=23&po=2",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2538475/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2538475/"
+      }
+    }
+  ],
+  "foundingDate": "1946",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424661.3",
+      "url": "https://identifiers.org/grid:grid.424661.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121733068",
+      "url": "https://isni.org/isni/0000000121733068"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INRA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028cef883",
+      "name": "Laboratoire Chrono-Environnement"
+    }
+  ]
+}

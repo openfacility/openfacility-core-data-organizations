@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00jc20583",
+  "name": "University of Colorado System",
+  "alternateName": [
+    "CU",
+    "University of Colorado",
+    "Universidad de Colorado",
+    "Université du Colorado"
+  ],
+  "url": "https://www.cu.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5574991/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5574991/"
+      }
+    }
+  ],
+  "foundingDate": "1876",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266185.e",
+      "url": "https://identifiers.org/grid:grid.266185.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121090824",
+      "url": "https://isni.org/isni/0000000121090824"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1206658",
+      "url": "https://www.wikidata.org/wiki/Q1206658"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010174",
+      "url": "https://doi.org/10.13039/100010174"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ttsq026",
+      "name": "University of Colorado Boulder"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/054spjc55",
+      "name": "University of Colorado Colorado Springs"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02hh7en24",
+      "name": "University of Colorado Denver"
+    }
+  ]
+}

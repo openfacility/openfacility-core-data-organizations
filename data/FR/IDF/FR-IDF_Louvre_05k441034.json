@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05k441034",
+  "name": "Louvre",
+  "alternateName": [
+    "Musée du Louvre"
+  ],
+  "url": "https://www.louvre.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    },
+    {
+      "@type": "Place",
+      "@id": "https://sws.geonames.org/2997319/",
+      "name": "The Louvre",
+      "latitude": 48.86102,
+      "longitude": 2.33587,
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "https://bioregistry.io/registry/geonames",
+        "value": "geonames:2997319",
+        "url": "https://www.geonames.org/2997319"
+      },
+      "containedInPlace": {
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1793",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.500473.5",
+      "url": "https://identifiers.org/grid:grid.500473.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012260177X",
+      "url": "https://isni.org/isni/000000012260177X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q19675",
+      "url": "https://www.wikidata.org/wiki/Q19675"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03r7e7711",
+      "name": "Musée du Louvre-Lens"
+    }
+  ]
+}

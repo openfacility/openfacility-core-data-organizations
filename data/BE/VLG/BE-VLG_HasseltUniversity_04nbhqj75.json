@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04nbhqj75",
+  "name": "Hasselt University",
+  "alternateName": [
+    "UHasselt",
+    "Universiteit Hasselt",
+    "Université de Hasselt"
+  ],
+  "url": "https://www.uhasselt.be",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2796491/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2796491/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12155.32",
+      "url": "https://identifiers.org/grid:grid.12155.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106045662",
+      "url": "https://isni.org/isni/0000000106045662"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1781858",
+      "url": "https://www.wikidata.org/wiki/Q1781858"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009550",
+      "url": "https://doi.org/10.13039/501100009550"
+    }
+  ]
+}

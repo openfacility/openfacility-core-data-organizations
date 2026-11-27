@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kh8rv18",
+  "name": "Instituto de Química de São Carlos",
+  "alternateName": [
+    "IQSC",
+    "IQSC USP",
+    "Instituto de Química de São Carlos - USP",
+    "São Carlos Institute of Chemistry"
+  ],
+  "url": "https://www5.iqsc.usp.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3449319/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3449319/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IQSC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IQSC USP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036rp1748",
+      "name": "Universidade de São Paulo"
+    }
+  ]
+}

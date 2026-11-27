@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00hj8s172",
+  "name": "Columbia University",
+  "alternateName": [
+    "CU",
+    "Columbia College",
+    "Columbia University in the City of New York",
+    "King's College",
+    "Universidad de Columbia"
+  ],
+  "url": "https://www.columbia.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5128581/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5128581/"
+      }
+    }
+  ],
+  "foundingDate": "1754",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21729.3f",
+      "url": "https://identifiers.org/grid:grid.21729.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368729",
+      "url": "https://isni.org/isni/0000000419368729"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q49088",
+      "url": "https://www.wikidata.org/wiki/Q49088"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006474",
+      "url": "https://doi.org/10.13039/100006474"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02e2tgs60",
+      "name": "Lamont-Doherty Earth Observatory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01f0vkh84",
+      "name": "ICAP Global Health"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0263t7p64",
+      "name": "Chan Zuckerberg Biohub New York"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01cyfxe35",
+      "name": "Goddard Institute for Space Studies"
+    }
+  ]
+}

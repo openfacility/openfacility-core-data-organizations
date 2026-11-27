@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049ecjx61",
+  "name": "A.V. Shubnikov Institute of Crystallography",
+  "alternateName": [
+    "IR RAS",
+    "Federal State Institution of Science Institute of Crystallography A.V. Shubnikov",
+    "Institute of Crystallography named after A. Shubnikov RAS",
+    "Федеральное государственное бюджетное учреждение науки Институт кристаллографии им. А.В. Шубникова Российской академии наук"
+  ],
+  "url": "https://www.crys.ras.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1943",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435159.f",
+      "url": "https://identifiers.org/grid:grid.435159.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119417461",
+      "url": "https://isni.org/isni/0000000119417461"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IR RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ns9pc83",
+      "name": "Physical Sciences Division"
+    }
+  ]
+}

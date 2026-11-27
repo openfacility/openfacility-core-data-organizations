@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/012p63287",
+  "name": "University of Groningen",
+  "alternateName": [
+    "Academia Groningana",
+    "Rijksuniversiteit Groningen"
+  ],
+  "url": "https://www.rug.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2755251/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2755251/"
+      }
+    }
+  ],
+  "foundingDate": "1614",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4830.f",
+      "url": "https://identifiers.org/grid:grid.4830.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404071981",
+      "url": "https://isni.org/isni/0000000404071981"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q850730",
+      "url": "https://www.wikidata.org/wiki/Q850730"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001721",
+      "url": "https://doi.org/10.13039/501100001721"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kf5kc54",
+      "name": "Netherlands Interdisciplinary Demographic Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02fc7pq83",
+      "name": "Zernike Institute for Advanced Materials"
+    }
+  ]
+}

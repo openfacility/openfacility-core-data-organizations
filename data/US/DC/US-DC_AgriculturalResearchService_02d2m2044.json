@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02d2m2044",
+  "name": "Agricultural Research Service",
+  "alternateName": [
+    "ARS",
+    "USDA Agricultural Research Service"
+  ],
+  "url": "http://www.ars.usda.gov/main/main.htm",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463419.d",
+      "url": "https://identifiers.org/grid:grid.463419.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000109463608",
+      "url": "https://isni.org/isni/0000000109463608"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2827151",
+      "url": "https://www.wikidata.org/wiki/Q2827151"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007917",
+      "url": "https://doi.org/10.13039/100007917"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ARS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01na82s61",
+      "name": "United States Department of Agriculture"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04d1tk502",
+      "name": "Agricultural Research Service - Midwest Area"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qr9ne10",
+      "name": "Agricultural Research Service - Northeast Area"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00qv2zm13",
+      "name": "Agricultural Research Service - Pacific West Area"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03sqy6516",
+      "name": "Agricultural Research Service - Plains Area"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02pfwxe49",
+      "name": "Agricultural Research Service - Southeast Area"
+    }
+  ]
+}

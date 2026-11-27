@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/025gxrt12",
+  "name": "Instituto de Investigación Marqués de Valdecilla",
+  "alternateName": [
+    "IDIVAL"
+  ],
+  "url": "http://www.idival.org/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3109718/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3109718/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.484299.a",
+      "url": "https://identifiers.org/grid:grid.484299.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000492888771",
+      "url": "https://isni.org/isni/0000000492888771"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100018812",
+      "url": "https://doi.org/10.13039/501100018812"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IDIVAL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/046ffzj20",
+      "name": "Universidad de Cantabria"
+    }
+  ]
+}

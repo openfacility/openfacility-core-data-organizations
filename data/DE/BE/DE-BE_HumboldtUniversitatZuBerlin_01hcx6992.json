@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01hcx6992",
+  "name": "Humboldt-Universität zu Berlin",
+  "alternateName": [
+    "HU",
+    "HU Berlin",
+    "Humboldt University Berlin",
+    "Humboldt University of Berlin",
+    "Humboldt-Universitaet zu Berlin",
+    "Humboldt-Universität Berlin",
+    "Universität zu Berlin"
+  ],
+  "url": "https://www.hu-berlin.de/?set_language=en&cl=en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2950159/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2950159/"
+      }
+    }
+  ],
+  "foundingDate": "1810",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7468.d",
+      "url": "https://identifiers.org/grid:grid.7468.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122487639",
+      "url": "https://isni.org/isni/0000000122487639"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q152087",
+      "url": "https://www.wikidata.org/wiki/Q152087"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006211",
+      "url": "https://doi.org/10.13039/501100006211"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0086bb350",
+      "name": "Einstein Center Digital Future"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01j818n92",
+      "name": "Institute for Bee Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ewdps05",
+      "name": "Bernstein Center for Computational Neuroscience Berlin"
+    }
+  ]
+}

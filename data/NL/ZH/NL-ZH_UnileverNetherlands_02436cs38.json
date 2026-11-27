@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02436cs38",
+  "name": "Unilever (Netherlands)",
+  "url": "https://www.unilever.nl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2747891/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2747891/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10761.31",
+      "url": "https://identifiers.org/grid:grid.10761.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095857701",
+      "url": "https://isni.org/isni/0000000095857701"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28971003",
+      "url": "https://www.wikidata.org/wiki/Q28971003"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05n8ah907",
+      "name": "Unilever (United Kingdom)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04nq8gx07",
+      "name": "Unilever Foods Innovation Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047hzsk31",
+      "name": "Unilever Research and Development Vlaardingen"
+    }
+  ]
+}

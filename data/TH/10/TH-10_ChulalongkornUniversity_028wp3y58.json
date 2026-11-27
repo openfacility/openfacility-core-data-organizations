@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/028wp3y58",
+  "name": "Chulalongkorn University",
+  "alternateName": [
+    "CU",
+    "จุฬาลงกรณ์มหาวิทยาลัย"
+  ],
+  "url": "https://www.chula.ac.th/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1609350/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1609350/"
+      }
+    }
+  ],
+  "foundingDate": "1917",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7922.e",
+      "url": "https://identifiers.org/grid:grid.7922.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000102447875",
+      "url": "https://isni.org/isni/0000000102447875"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q855730",
+      "url": "https://www.wikidata.org/wiki/Q855730"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002873",
+      "url": "https://doi.org/10.13039/501100002873"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CU"
+    }
+  ]
+}

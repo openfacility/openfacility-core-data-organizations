@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02drdmm93",
+  "name": "Chinese Academy of Medical Sciences & Peking Union Medical College",
+  "alternateName": [
+    "CAMS",
+    "CAMS&PUMC",
+    "PUMC",
+    "Chinese Academy of Medical Sciences",
+    "Peking Union Medical College",
+    "中国医学科学院",
+    "北京协和医学院",
+    "中国医学科学院北京协和医学院"
+  ],
+  "url": "https://www.cams.ac.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1956",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.506261.6",
+      "url": "https://identifiers.org/grid:grid.506261.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107067839",
+      "url": "https://isni.org/isni/0000000107067839"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q10873318",
+      "url": "https://www.wikidata.org/wiki/Q10873318"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011176",
+      "url": "https://doi.org/10.13039/501100011176"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CAMS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CAMS&PUMC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PUMC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0311ezn83",
+      "name": "State Key Laboratory of Virus Genetic Engineering"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/055qbch41",
+      "name": "Institute of Basic Medical Sciences of the Chinese Academy of Medical Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04kn56m50",
+      "name": "Institute of Chinese Materia Medica"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01vagp983",
+      "name": "Institute of Biomedical Engineering, Chinese Academy of Medical Sciences"
+    }
+  ]
+}

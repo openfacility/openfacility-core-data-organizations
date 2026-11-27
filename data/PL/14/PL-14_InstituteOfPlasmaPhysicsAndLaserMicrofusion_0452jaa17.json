@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0452jaa17",
+  "name": "Institute of Plasma Physics and Laser Microfusion",
+  "alternateName": [
+    "IPPLM",
+    "Instytut Fizyki Plazmy i Laserowej Mikrosyntezy im. Sylwestra Kaliskiego"
+  ],
+  "url": "http://www.ifpilm.pl/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "foundingDate": "1976",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.435454.7",
+      "url": "https://identifiers.org/grid:grid.435454.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089164060",
+      "url": "https://isni.org/isni/0000000089164060"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPPLM"
+    }
+  ]
+}

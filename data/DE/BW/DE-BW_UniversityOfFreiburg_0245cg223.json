@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0245cg223",
+  "name": "University of Freiburg",
+  "alternateName": [
+    "Albert Ludwig University of Freiburg",
+    "Albert-Ludwigs University Freiburg",
+    "Albert-Ludwigs-Universitaet Freiburg",
+    "Albert-Ludwigs-University Freiburg",
+    "Albert-Ludwigs-University of Freiburg",
+    "Freiburg University",
+    "Albert-Ludwigs-Universität Freiburg"
+  ],
+  "url": "https://www.uni-freiburg.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2925177/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2925177/"
+      }
+    }
+  ],
+  "foundingDate": "1457",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5963.9",
+      "url": "https://identifiers.org/grid:grid.5963.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404917203",
+      "url": "https://isni.org/isni/0000000404917203"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q153987",
+      "url": "https://www.wikidata.org/wiki/Q153987"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002714",
+      "url": "https://doi.org/10.13039/501100002714"
+    }
+  ]
+}

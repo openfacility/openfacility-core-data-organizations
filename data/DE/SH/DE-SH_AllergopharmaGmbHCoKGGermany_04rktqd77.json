@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04rktqd77",
+  "name": "Allergopharma GmbH & Co. KG (Germany)",
+  "alternateName": [
+    "Allergopharma",
+    "Allergopharma GmbH",
+    "Allergopharma Joachim Ganzer KG",
+    "Allergopharma GmbH & Co. KG"
+  ],
+  "url": "https://www.allergopharma.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2848845/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2848845/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q140045274",
+      "url": "https://www.wikidata.org/wiki/Q140045274"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009946",
+      "url": "https://doi.org/10.13039/100009946"
+    }
+  ]
+}

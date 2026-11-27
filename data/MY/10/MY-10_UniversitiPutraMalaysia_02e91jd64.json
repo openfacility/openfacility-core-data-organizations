@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02e91jd64",
+  "name": "Universiti Putra Malaysia",
+  "alternateName": [
+    "UPM",
+    "Universiti Pertanian Malaysia",
+    "மலேசிய புத்ரா பல்கலைக்கழகம்",
+    "博特拉大学"
+  ],
+  "url": "https://upm.edu.my",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1744246/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1744246/"
+      }
+    }
+  ],
+  "foundingDate": "1931",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.11142.37",
+      "url": "https://identifiers.org/grid:grid.11142.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012231800X",
+      "url": "https://isni.org/isni/000000012231800X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1458579",
+      "url": "https://www.wikidata.org/wiki/Q1458579"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004530",
+      "url": "https://doi.org/10.13039/501100004530"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02re7jk37",
+      "name": "Putra Business School"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01z4pnf54",
+      "name": "Institut Nanosains dan Nanoteknologi"
+    }
+  ]
+}

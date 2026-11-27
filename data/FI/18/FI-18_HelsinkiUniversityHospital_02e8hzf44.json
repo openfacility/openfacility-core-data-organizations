@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02e8hzf44",
+  "name": "Helsinki University Hospital",
+  "alternateName": [
+    "HUCH",
+    "HUCS",
+    "HUS",
+    "HYKS",
+    "Helsingfors universitets centralsjukhus",
+    "Helsingin seudun yliopistollinen keskussairaala"
+  ],
+  "url": "http://www.hus.fi/en/Pages/default.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/658225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/658225/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.15485.3d",
+      "url": "https://identifiers.org/grid:grid.15485.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000099505666",
+      "url": "https://isni.org/isni/0000000099505666"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q246315",
+      "url": "https://www.wikidata.org/wiki/Q246315"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003756",
+      "url": "https://doi.org/10.13039/501100003756"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HUCH"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HUCS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HUS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HYKS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020cpqb94",
+      "name": "Hospital District of Helsinki and Uusimaa"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00dqfzf20",
+      "name": "Helsinki Children's Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03kpa7r53",
+      "name": "Herttoniemi Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03y1rev40",
+      "name": "Hyvinkää Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05fscjm95",
+      "name": "Jorvi Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ee58b76",
+      "name": "Kellokoski Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03a1rt493",
+      "name": "Kätilöopisto Maternity Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003qr7703",
+      "name": "Peijas Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058ma0d84",
+      "name": "Töölö Hospital"
+    }
+  ]
+}

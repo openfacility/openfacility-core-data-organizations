@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04a1mvv97",
+  "name": "Norwegian University of Life Sciences",
+  "alternateName": [
+    "NMBU",
+    "Norges miljø- og biovitenskapelige universitet",
+    "Norjan ympäristötieteen ja biologian yliopisto"
+  ],
+  "url": "https://www.nmbu.no",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3162797/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3162797/"
+      }
+    }
+  ],
+  "foundingDate": "1859",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.19477.3c",
+      "url": "https://identifiers.org/grid:grid.19477.3c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040607975X",
+      "url": "https://isni.org/isni/000000040607975X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1725075",
+      "url": "https://www.wikidata.org/wiki/Q1725075"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008119",
+      "url": "https://doi.org/10.13039/501100008119"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NMBU"
+    }
+  ]
+}

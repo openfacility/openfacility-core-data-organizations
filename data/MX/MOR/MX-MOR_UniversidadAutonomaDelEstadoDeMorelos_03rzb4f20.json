@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03rzb4f20",
+  "name": "Universidad Autónoma del Estado de Morelos",
+  "alternateName": [
+    "UAEM"
+  ],
+  "url": "https://www.uaem.mx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3529947/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3529947/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412873.b",
+      "url": "https://identifiers.org/grid:grid.412873.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404841712",
+      "url": "https://isni.org/isni/0000000404841712"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6156367",
+      "url": "https://www.wikidata.org/wiki/Q6156367"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007476",
+      "url": "https://doi.org/10.13039/501100007476"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAEM"
+    }
+  ]
+}

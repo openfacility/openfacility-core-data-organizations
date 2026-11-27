@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02bwkwm60",
+  "name": "Hiroshima Institute of Technology",
+  "alternateName": [
+    "Hiroshima Kōgyō Daigaku",
+    "広島工業大学"
+  ],
+  "url": "https://www.it-hiroshima.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1862415/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1862415/"
+      }
+    }
+  ],
+  "foundingDate": "1961",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417545.6",
+      "url": "https://identifiers.org/grid:grid.417545.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010665883X",
+      "url": "https://isni.org/isni/000000010665883X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5771242",
+      "url": "https://www.wikidata.org/wiki/Q5771242"
+    }
+  ]
+}

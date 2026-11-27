@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02q4res37",
+  "name": "Institut d'Electronique, de Microélectronique et de Nanotechnologie",
+  "alternateName": [
+    "IEMN",
+    "Institut d'électronique de microélectronique et de nanotechnologie",
+    "UMR 8520",
+    "UMR8520",
+    "Institute of Electronics, Microelectronics and Nanotechnology"
+  ],
+  "url": "https://www.iemn.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6543862/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6543862/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461903.9",
+      "url": "https://identifiers.org/grid:grid.461903.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403683863",
+      "url": "https://isni.org/isni/0000000403683863"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3151942",
+      "url": "https://www.wikidata.org/wiki/Q3151942"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IEMN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00s19x989",
+      "name": "CNRS Ingénierie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ezch769",
+      "name": "Université Polytechnique Hauts-de-France"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kzqn938",
+      "name": "Université de Lille"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x441g73",
+      "name": "Centrale Lille Institut"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02evec030",
+      "name": "JUNIA"
+    }
+  ]
+}

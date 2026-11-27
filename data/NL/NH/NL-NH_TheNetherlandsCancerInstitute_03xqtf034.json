@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03xqtf034",
+  "name": "The Netherlands Cancer Institute",
+  "alternateName": [
+    "NKI",
+    "NKI-AVL",
+    "Nederlands Kanker Instituut - Antoni van Leeuwenhoekziekenhuis",
+    "Netherlands Cancer Institute",
+    "Netherlands Cancer Institute - Antoni van Leeuwenhoek Hospital",
+    "Nederlands Kanker Instituut"
+  ],
+  "url": "https://www.nki.nl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759794/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2759794/"
+      }
+    }
+  ],
+  "foundingDate": "1913",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.430814.a",
+      "url": "https://identifiers.org/grid:grid.430814.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106741393",
+      "url": "https://isni.org/isni/0000000106741393"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q97503000",
+      "url": "https://www.wikidata.org/wiki/Q97503000"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NKI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NKI-AVL"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013rctf62",
+      "name": "Van Leeuwenhoek Centre for Advanced Microscopy"
+    }
+  ]
+}

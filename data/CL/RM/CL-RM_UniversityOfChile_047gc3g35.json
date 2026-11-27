@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/047gc3g35",
+  "name": "University of Chile",
+  "alternateName": [
+    "Universidad de Chile"
+  ],
+  "url": "https://uchile.cl/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3871336/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3871336/"
+      }
+    }
+  ],
+  "foundingDate": "1842",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.443909.3",
+      "url": "https://identifiers.org/grid:grid.443909.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403854466",
+      "url": "https://isni.org/isni/0000000403854466"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q232141",
+      "url": "https://www.wikidata.org/wiki/Q232141"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005853",
+      "url": "https://doi.org/10.13039/501100005853"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00gpq1s11",
+      "name": "Center of New Drugs for Hypertension"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02db2t754",
+      "name": "Instituto de Biodiversidad de Ecosistemas Antárticos y Subantárticos"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/042ezq693",
+      "name": "Advanced Mining Technology Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wz2vk41",
+      "name": "Center for Mathematical Modeling"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kqfwm03",
+      "name": "Centro Sismológico Nacional"
+    }
+  ]
+}

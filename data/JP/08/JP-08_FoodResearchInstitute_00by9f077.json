@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00by9f077",
+  "name": "Food Research Institute",
+  "alternateName": [
+    "NFRI",
+    "食品総合研究所"
+  ],
+  "url": "http://www.naro.affrc.go.jp/english/nfri/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110683/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2110683/"
+      }
+    }
+  ],
+  "foundingDate": "1934",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419365.c",
+      "url": "https://identifiers.org/grid:grid.419365.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000102359437",
+      "url": "https://isni.org/isni/0000000102359437"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11666045",
+      "url": "https://www.wikidata.org/wiki/Q11666045"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NFRI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023v4bd62",
+      "name": "National Agriculture and Food Research Organization"
+    }
+  ]
+}

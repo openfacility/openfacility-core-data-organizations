@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04z8jg394",
+  "name": "GFZ Helmholtz Centre for Geosciences",
+  "alternateName": [
+    "GFZ",
+    "Helmholtz Centre Potsdam - GFZ German Research Centre for Geosciences",
+    "Helmholtz-Zentrum Potsdam - Deutsches GeoForschungsZentrum GFZ",
+    "GFZ Helmholtz-Zentrum für Geoforschung"
+  ],
+  "url": "https://www.gfz.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2852458/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2852458/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.23731.34",
+      "url": "https://identifiers.org/grid:grid.23731.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091952461",
+      "url": "https://isni.org/isni/0000000091952461"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1205654",
+      "url": "https://www.wikidata.org/wiki/Q1205654"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010956",
+      "url": "https://doi.org/10.13039/501100010956"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GFZ"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0281dp749",
+      "name": "Helmholtz Association of German Research Centres"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01vvnmw35",
+      "name": "Research Institute for Sustainability at GFZ"
+    }
+  ]
+}

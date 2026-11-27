@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01mq8sh52",
+  "name": "Institute of Biophysics",
+  "alternateName": [
+    "IB SB RAS",
+    "Federal State Institution of Science Institute of Biophysics of the Russian Academy of Sciences cells ( PSC RAS )",
+    "Федеральное государственное бюджетное учреждение науки Институт биофизики клетки Российской академии наук"
+  ],
+  "url": "http://www.ibp.ru/index_eng.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1502026/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1502026/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418863.0",
+      "url": "https://identifiers.org/grid:grid.418863.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406379162",
+      "url": "https://isni.org/isni/0000000406379162"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IB SB RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038rjvd86",
+      "name": "Department of Biological Sciences"
+    }
+  ]
+}

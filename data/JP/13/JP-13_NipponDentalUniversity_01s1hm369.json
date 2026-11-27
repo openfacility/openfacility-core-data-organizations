@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01s1hm369",
+  "name": "Nippon Dental University",
+  "alternateName": [
+    "Nippon shika daigaku",
+    "日本歯科大学"
+  ],
+  "url": "http://www.ndu.ac.jp/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1850147/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1850147/"
+      }
+    }
+  ],
+  "foundingDate": "1907",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412196.9",
+      "url": "https://identifiers.org/grid:grid.412196.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122936406",
+      "url": "https://isni.org/isni/0000000122936406"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7754223",
+      "url": "https://www.wikidata.org/wiki/Q7754223"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100018445",
+      "url": "https://doi.org/10.13039/100018445"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03nygeb08",
+      "name": "The Nippon Dental University College at Niigata"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00q16zn92",
+      "name": "Nippon Dental University College at Tokyo"
+    }
+  ]
+}

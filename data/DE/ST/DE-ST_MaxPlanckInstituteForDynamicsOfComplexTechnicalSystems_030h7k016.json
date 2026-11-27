@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/030h7k016",
+  "name": "Max Planck Institute for Dynamics of Complex Technical Systems",
+  "alternateName": [
+    "Max-Planck-Institut für Dynamik Komplexer Technischer Systeme"
+  ],
+  "url": "http://www.mpi-magdeburg.mpg.de/2316/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2874545/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2874545/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419517.f",
+      "url": "https://identifiers.org/grid:grid.419517.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040491802X",
+      "url": "https://isni.org/isni/000000040491802X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1438623",
+      "url": "https://www.wikidata.org/wiki/Q1438623"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012319",
+      "url": "https://doi.org/10.13039/501100012319"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01hhn8329",
+      "name": "Max Planck Society"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04hazks31",
+      "name": "International Max Planck Research School for Advanced Methods in Process and Systems Engineering"
+    }
+  ]
+}

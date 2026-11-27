@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0197nmd03",
+  "name": "Ritsumeikan University",
+  "alternateName": [
+    "Ritsumeikan Daigaku",
+    "立命館大学"
+  ],
+  "url": "http://www.ritsumei.ac.jp/eng/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1857910/"
+      }
+    }
+  ],
+  "foundingDate": "1900",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.262576.2",
+      "url": "https://identifiers.org/grid:grid.262576.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088639909",
+      "url": "https://isni.org/isni/0000000088639909"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1152190",
+      "url": "https://www.wikidata.org/wiki/Q1152190"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005405",
+      "url": "https://doi.org/10.13039/501100005405"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01v1m2411",
+      "name": "The Ritsumeikan Trust"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02chd3g19",
+      "name": "Art Research Center, Ritsumeikan University"
+    }
+  ]
+}

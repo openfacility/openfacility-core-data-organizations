@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043ehm030",
+  "name": "UNC Lineberger Comprehensive Cancer Center",
+  "alternateName": [
+    "Lineberger Cancer Center",
+    "Lineberger Cancer Research Center",
+    "Lineberger Comprehensive Cancer Center",
+    "UNC Cancer Center",
+    "UNC Comprehensive Cancer Center",
+    "University of North Carolina Cancer Center",
+    "University of North Carolina Cancer Research Center",
+    "University of North Carolina Comprehensive Cancer Center",
+    "University of North Carolina Lineberger Cancer Center",
+    "University of North Carolina Lineberger Cancer Research Center",
+    "University of North Carolina Lineberger Comprehensive Cancer Center",
+    "University of North Carolina at Chapel Hill Lineberger Cancer Center",
+    "University of North Carolina at Chapel Hill Lineberger Comprehensive Cancer Center"
+  ],
+  "url": "https://unclineberger.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4460162/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4460162/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404524880",
+      "url": "https://isni.org/isni/0000000404524880"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7865231",
+      "url": "https://www.wikidata.org/wiki/Q7865231"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008615",
+      "url": "https://doi.org/10.13039/100008615"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0130frc33",
+      "name": "University of North Carolina at Chapel Hill"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02wat9f69",
+  "name": "IBM (United Kingdom)",
+  "alternateName": [
+    "International Business Machines"
+  ],
+  "url": "https://www.ibm.com/in-en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2633858/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2633858/"
+      }
+    }
+  ],
+  "foundingDate": "1911",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.14648.3f",
+      "url": "https://identifiers.org/grid:grid.14648.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121845342",
+      "url": "https://isni.org/isni/0000000121845342"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q19874511",
+      "url": "https://www.wikidata.org/wiki/Q19874511"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hh8d621",
+      "name": "IBM (United States)"
+    }
+  ]
+}

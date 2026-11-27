@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03wvdfp77",
+  "name": "Posiva (Finland)",
+  "url": "http://www.posiva.fi/frontpage",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/660073/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/660073/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425535.0",
+      "url": "https://identifiers.org/grid:grid.425535.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000114358255",
+      "url": "https://isni.org/isni/0000000114358255"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4356674",
+      "url": "https://www.wikidata.org/wiki/Q4356674"
+    }
+  ]
+}

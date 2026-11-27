@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05fj8cf83",
+  "name": "Universidad Autónoma de Ciudad Juárez",
+  "alternateName": [
+    "UACJ"
+  ],
+  "url": "https://www.uacj.mx/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4013708/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4013708/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.441213.1",
+      "url": "https://identifiers.org/grid:grid.441213.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000115269481",
+      "url": "https://isni.org/isni/0000000115269481"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7894239",
+      "url": "https://www.wikidata.org/wiki/Q7894239"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020647",
+      "url": "https://doi.org/10.13039/100020647"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UACJ"
+    }
+  ]
+}

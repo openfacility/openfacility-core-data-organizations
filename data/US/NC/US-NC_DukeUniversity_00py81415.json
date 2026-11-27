@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00py81415",
+  "name": "Duke University",
+  "alternateName": [
+    "Universidad de Duke"
+  ],
+  "url": "https://duke.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4464368/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4464368/"
+      }
+    }
+  ],
+  "foundingDate": "1838",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.26009.3d",
+      "url": "https://identifiers.org/grid:grid.26009.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367961",
+      "url": "https://isni.org/isni/0000000419367961"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q168751",
+      "url": "https://www.wikidata.org/wiki/Q168751"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006510",
+      "url": "https://doi.org/10.13039/100006510"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04sr5ys16",
+      "name": "Duke Kunshan University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02j1m6098",
+      "name": "Duke-NUS Medical School"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02yjqwr70",
+      "name": "Triangle Center for Evolutionary Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01s91ey96",
+      "name": "Renaissance Computing Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052tfza37",
+      "name": "RTI International"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ax83b61",
+      "name": "Triangle Universities Nuclear Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/019mv4g96",
+      "name": "Duke Clinical Research Institute"
+    }
+  ]
+}

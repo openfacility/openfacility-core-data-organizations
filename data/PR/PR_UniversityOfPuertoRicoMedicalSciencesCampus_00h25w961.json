@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00h25w961",
+  "name": "University of Puerto Rico, Medical Sciences Campus",
+  "alternateName": [
+    "UPRCM",
+    "Universidad de Puerto Rico, Recinto de Ciencias Médicas"
+  ],
+  "url": "http://www.rcm.upr.edu/rcmweb/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4568127/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4568127/"
+      }
+    }
+  ],
+  "foundingDate": "1966",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267034.4",
+      "url": "https://identifiers.org/grid:grid.267034.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010153191X",
+      "url": "https://isni.org/isni/000000010153191X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7896165",
+      "url": "https://www.wikidata.org/wiki/Q7896165"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UPRCM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02yg0nm07",
+      "name": "University of Puerto Rico System"
+    }
+  ]
+}

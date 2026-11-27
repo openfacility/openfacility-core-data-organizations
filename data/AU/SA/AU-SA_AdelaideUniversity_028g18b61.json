@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/028g18b61",
+  "name": "Adelaide University",
+  "alternateName": [
+    "AU"
+  ],
+  "url": "https://adelaide.edu.au",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2078025/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2078025/"
+      }
+    }
+  ],
+  "foundingDate": "2024",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000517690009",
+      "url": "https://isni.org/isni/0000000517690009"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q123125135",
+      "url": "https://www.wikidata.org/wiki/Q123125135"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03yg7hz06",
+      "name": "Centre for Cancer Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043t7b640",
+      "name": "Freemasons Centre for Male Health & Wellbeing"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03zvzj377",
+      "name": "SA Genome Editing Facility"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045j5wx38",
+      "name": "French–Australian Laboratory for Human / Autonomous Agents Teaming"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wwwv477",
+      "name": "University of Adelaide Environment Institute"
+    }
+  ]
+}

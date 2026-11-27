@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/011q66e29",
+  "name": "Instituto Nacional de Investigación y Tecnología Agraria y Alimentaria",
+  "alternateName": [
+    "INIA",
+    "Spanish National Institute for Agricultural and Food Research and Technology",
+    "National Institute for Agricultural and Food Research and Technology"
+  ],
+  "url": "https://www.inia.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3117735/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3117735/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419190.4",
+      "url": "https://identifiers.org/grid:grid.419190.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012300669X",
+      "url": "https://isni.org/isni/000000012300669X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5669458",
+      "url": "https://www.wikidata.org/wiki/Q5669458"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007652",
+      "url": "https://doi.org/10.13039/100007652"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INIA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gfc7t72",
+      "name": "Consejo Superior de Investigaciones Científicas"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02nxes898",
+      "name": "Instituto de Ciencias Forestales"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01y7nsd18",
+      "name": "Centro de Recursos Fitogenéticos y Agricultura Sostenible"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05m6hv760",
+      "name": "Centro de Investigación en Sanidad Animal"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03pnv4752",
+  "name": "Queensland University of Technology",
+  "alternateName": [
+    "QUT"
+  ],
+  "url": "https://www.qut.edu.au/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2174003/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2174003/"
+      }
+    }
+  ],
+  "foundingDate": "1989",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.1024.7",
+      "url": "https://identifiers.org/grid:grid.1024.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089150953",
+      "url": "https://isni.org/isni/0000000089150953"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1144750",
+      "url": "https://www.wikidata.org/wiki/Q1144750"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001793",
+      "url": "https://doi.org/10.13039/501100001793"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "QUT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01h55za35",
+      "name": "ARC Centre of Excellence for the Digital Child"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058xdtn86",
+      "name": "ARC Centre of Excellence for Plant Success in Nature and Agriculture"
+    }
+  ]
+}

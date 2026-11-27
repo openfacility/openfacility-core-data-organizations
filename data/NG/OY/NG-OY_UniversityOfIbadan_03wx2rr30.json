@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03wx2rr30",
+  "name": "University of Ibadan",
+  "alternateName": [
+    "UI",
+    "University College Ibadan",
+    "Yunifásítì ìlú Ìbàdàn"
+  ],
+  "url": "https://ui.edu.ng/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2339354/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2339354/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9582.6",
+      "url": "https://identifiers.org/grid:grid.9582.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417945983",
+      "url": "https://isni.org/isni/0000000417945983"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1169487",
+      "url": "https://www.wikidata.org/wiki/Q1169487"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004918",
+      "url": "https://doi.org/10.13039/501100004918"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04e3cb039",
+      "name": "French Institute for Research in Africa"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03r5zvp34",
+      "name": "Pan African University Institute of Life and Earth Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0061ew423",
+      "name": "Institute for Advanced Medical Research and Training"
+    }
+  ]
+}

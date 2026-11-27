@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02vck8g64",
+  "name": "Japan Proton Accelerator Research Complex",
+  "alternateName": [
+    "J-PARC",
+    "大強度陽子加速器施設"
+  ],
+  "url": "http://j-parc.jp/index-e.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110767/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2110767/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.472503.7",
+      "url": "https://identifiers.org/grid:grid.472503.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q843554",
+      "url": "https://www.wikidata.org/wiki/Q843554"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019857",
+      "url": "https://doi.org/10.13039/100019857"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "J-PARC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01g5y5k24",
+      "name": "High Energy Accelerator Research Organization"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05nf86y53",
+      "name": "Japan Atomic Energy Agency"
+    }
+  ]
+}

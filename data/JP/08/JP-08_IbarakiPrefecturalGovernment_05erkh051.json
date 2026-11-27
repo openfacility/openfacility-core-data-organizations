@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05erkh051",
+  "name": "Ibaraki Prefectural Government",
+  "alternateName": [
+    "茨城県庁"
+  ],
+  "url": "https://www.pref.ibaraki.jp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2111901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2111901/"
+      }
+    }
+  ]
+}

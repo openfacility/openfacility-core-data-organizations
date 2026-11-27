@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01d692d57",
+  "name": "University of Sindh",
+  "alternateName": [
+    "Sindh University",
+    "سندھ یونیورسٹی"
+  ],
+  "url": "https://www.usindh.edu.pk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1176229/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1176229/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412795.c",
+      "url": "https://identifiers.org/grid:grid.412795.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106596253",
+      "url": "https://isni.org/isni/0000000106596253"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7523729",
+      "url": "https://www.wikidata.org/wiki/Q7523729"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007838",
+      "url": "https://doi.org/10.13039/501100007838"
+    }
+  ]
+}

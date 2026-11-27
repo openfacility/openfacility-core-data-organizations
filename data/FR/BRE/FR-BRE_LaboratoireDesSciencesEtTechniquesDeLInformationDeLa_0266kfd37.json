@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0266kfd37",
+  "name": "Laboratoire des Sciences et Techniques de l’Information de la Communication et de la Connaissance",
+  "alternateName": [
+    "LAB-STICC",
+    "UMR 6285",
+    "UMR6285"
+  ],
+  "url": "http://www.lab-sticc.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3030300/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3030300/"
+      }
+    }
+  ],
+  "foundingDate": "2008",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463779.8",
+      "url": "https://identifiers.org/grid:grid.463779.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403861754",
+      "url": "https://isni.org/isni/0000000403861754"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262172",
+      "url": "https://www.wikidata.org/wiki/Q30262172"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LAB-STICC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ypw0a72",
+      "name": "École nationale d'ingénieurs de Brest"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030hj3061",
+      "name": "IMT Atlantique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04z22qz54",
+      "name": "Institut des Sciences de l'Information et de leurs Interactions"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04ed7fw48",
+      "name": "Université de Bretagne Sud"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0372th171",
+      "name": "Université de Bretagne Occidentale"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059n54003",
+      "name": "École nationale supérieure de techniques avancées Bretagne"
+    }
+  ]
+}

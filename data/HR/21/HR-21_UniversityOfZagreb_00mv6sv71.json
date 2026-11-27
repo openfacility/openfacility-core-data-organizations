@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00mv6sv71",
+  "name": "University of Zagreb",
+  "alternateName": [
+    "Universitas Studiorum Zagrabiensis",
+    "Sveučilište u Zagrebu"
+  ],
+  "url": "http://www.unizg.hr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3186886/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3186886/"
+      }
+    }
+  ],
+  "foundingDate": "1669",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4808.4",
+      "url": "https://identifiers.org/grid:grid.4808.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106574636",
+      "url": "https://isni.org/isni/0000000106574636"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q675848",
+      "url": "https://www.wikidata.org/wiki/Q675848"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008993",
+      "url": "https://doi.org/10.13039/100008993"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/046g5hb52",
+      "name": "Andrija Stampar Teaching Institute of Public Health"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02fhagp58",
+      "name": "University of Zagreb University Computing Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03pptx217",
+      "name": "Akademija likovnih umjetnosti u Zagrebu"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05g47k202",
+      "name": "Akademija dramske umjetnosti"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hhshb57",
+      "name": "Hrvatski institut za istraživanje mozga"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04h5w0x22",
+      "name": "Muzička akademija"
+    }
+  ]
+}

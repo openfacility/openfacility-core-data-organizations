@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/006wm7015",
+  "name": "Federal Research Center “Computer Science and Control” of the Russian Academy of Sciences",
+  "alternateName": [
+    "FRCCSC",
+    "ФИЦ ИУ РАН",
+    "Федеральный исследовательский центр «Информатика и управление» РАН",
+    "Федеральный исследовательский центр \"Информатика и управление\" Российской Академии Наук"
+  ],
+  "url": "https://frccsc.ru",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000476929844",
+      "url": "https://isni.org/isni/0000000476929844"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FRCCSC"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ФИЦ ИУ РАН"
+    }
+  ]
+}

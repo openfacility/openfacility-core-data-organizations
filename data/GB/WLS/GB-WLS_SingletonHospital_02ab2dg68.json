@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ab2dg68",
+  "name": "Singleton Hospital",
+  "alternateName": [
+    "Ysbyty Singleton"
+  ],
+  "url": "http://www.wales.nhs.uk/sitesplus/863/page/39264",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2636432/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2636432/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.415947.a",
+      "url": "https://identifiers.org/grid:grid.415947.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406490274",
+      "url": "https://isni.org/isni/0000000406490274"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7524102",
+      "url": "https://www.wikidata.org/wiki/Q7524102"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zet5t12",
+      "name": "Swansea Bay University Health Board"
+    }
+  ]
+}

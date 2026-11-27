@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0342y5q78",
+  "name": "Grønlands Naturinstitut",
+  "alternateName": [
+    "Greenland Institute of Natural Resources",
+    "Pinngortitaleriffik"
+  ],
+  "url": "https://natur.gl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3421319/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3421319/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424543.0",
+      "url": "https://identifiers.org/grid:grid.424543.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107415039",
+      "url": "https://isni.org/isni/0000000107415039"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008075",
+      "url": "https://doi.org/10.13039/100008075"
+    }
+  ]
+}

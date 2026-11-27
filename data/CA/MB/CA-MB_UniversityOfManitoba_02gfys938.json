@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02gfys938",
+  "name": "University of Manitoba",
+  "alternateName": [
+    "Université du manitoba"
+  ],
+  "url": "https://umanitoba.ca",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6183235/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6183235/"
+      }
+    }
+  ],
+  "foundingDate": "1877",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21613.37",
+      "url": "https://identifiers.org/grid:grid.21613.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369609",
+      "url": "https://isni.org/isni/0000000419369609"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1191833",
+      "url": "https://www.wikidata.org/wiki/Q1191833"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010318",
+      "url": "https://doi.org/10.13039/100010318"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0117s0n37",
+      "name": "George & Fay Yee Centre for Healthcare Innovation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05qer3y84",
+      "name": "Research Institute in Oncology and Hematology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010tw2j24",
+      "name": "Winnipeg Institute for Theoretical Physics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05pcf2t08",
+      "name": "Centre for Earth Observation Science"
+    }
+  ]
+}

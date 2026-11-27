@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/032vcz886",
+  "name": "Novozymes Japan Ltd. (Japan)",
+  "alternateName": [
+    "Novozymes Japan",
+    "ノボザイムズ ジャパン株式会社",
+    "Novozymes Japan Ltd.",
+    "ノボザイムズ・ジャパン株式会社"
+  ],
+  "url": "https://www.novozymesjapan.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2113015/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2113015/"
+      }
+    }
+  ],
+  "foundingDate": "1977",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010434",
+      "url": "https://doi.org/10.13039/501100010434"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vm0w635",
+      "name": "Novonesis (Denmark)"
+    }
+  ]
+}

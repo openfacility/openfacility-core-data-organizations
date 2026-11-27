@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05f0yaq80",
+  "name": "Stockholm University",
+  "alternateName": [
+    "Stockholms universitet",
+    "Tukholman yliopisto"
+  ],
+  "url": "https://www.su.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673730/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673730/"
+      }
+    }
+  ],
+  "foundingDate": "1878",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10548.38",
+      "url": "https://identifiers.org/grid:grid.10548.38"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369377",
+      "url": "https://isni.org/isni/0000000419369377"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q221645",
+      "url": "https://www.wikidata.org/wiki/Q221645"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009244",
+      "url": "https://doi.org/10.13039/501100009244"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058zxsr17",
+      "name": "Bolin Centre for Climate Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04sx39q13",
+      "name": "Centre for Palaeogenetics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0145rpw38",
+      "name": "Stockholm Resilience Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ndzm185",
+      "name": "Östersjöcentrum"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ztymy03",
+      "name": "Digital Futures"
+    }
+  ]
+}

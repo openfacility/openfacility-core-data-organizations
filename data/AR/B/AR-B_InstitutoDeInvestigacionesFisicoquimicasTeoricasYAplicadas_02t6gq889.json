@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02t6gq889",
+  "name": "Instituto de Investigaciones Fisicoquímicas Teóricas y Aplicadas",
+  "alternateName": [
+    "INIFTA"
+  ],
+  "url": "http://www.inifta.unlp.edu.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3432043/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3432043/"
+      }
+    }
+  ],
+  "foundingDate": "1948",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.501758.e",
+      "url": "https://identifiers.org/grid:grid.501758.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404387708",
+      "url": "https://isni.org/isni/0000000404387708"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q61931518",
+      "url": "https://www.wikidata.org/wiki/Q61931518"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INIFTA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qan4b12",
+      "name": "Centro Científico Tecnológico - La Plata"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tjs6929",
+      "name": "Universidad Nacional de La Plata"
+    }
+  ]
+}

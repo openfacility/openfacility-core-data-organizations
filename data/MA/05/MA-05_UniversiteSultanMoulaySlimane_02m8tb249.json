@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02m8tb249",
+  "name": "Université Sultan Moulay Slimane",
+  "alternateName": [
+    "Moulay Slimane University Beni Mellal",
+    "Sultan Moulay Slimane University",
+    "University Sultan Moulay Slimane",
+    "جامعة السلطان مولاي سليمان"
+  ],
+  "url": "https://www.usms.ac.ma",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2555745/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2555745/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.460100.3",
+      "url": "https://identifiers.org/grid:grid.460100.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404512935",
+      "url": "https://isni.org/isni/0000000404512935"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019591",
+      "url": "https://doi.org/10.13039/501100019591"
+    }
+  ]
+}

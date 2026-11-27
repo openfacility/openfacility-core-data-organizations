@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05j1gs298",
+  "name": "Erasmus Hospital",
+  "alternateName": [
+    "Erasmus Ziekenhuis",
+    "Hôpital Érasme"
+  ],
+  "url": "http://www.erasme.ulb.ac.be/page.asp?id=13338&langue=EN",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2800866/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412157.4",
+      "url": "https://identifiers.org/grid:grid.412157.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000008571829X",
+      "url": "https://isni.org/isni/000000008571829X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2186806",
+      "url": "https://www.wikidata.org/wiki/Q2186806"
+    }
+  ]
+}

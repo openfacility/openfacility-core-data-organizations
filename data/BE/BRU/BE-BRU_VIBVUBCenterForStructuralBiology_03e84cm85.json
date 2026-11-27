@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03e84cm85",
+  "name": "VIB-VUB Center for Structural Biology",
+  "alternateName": [
+    "CSB"
+  ],
+  "url": "https://vib.be/vib-vub-center-structural-biology",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2800866/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511529.b",
+      "url": "https://identifiers.org/grid:grid.511529.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406117947",
+      "url": "https://isni.org/isni/0000000406117947"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CSB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xrhmk39",
+      "name": "Vlaams Instituut voor Biotechnologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006e5kg04",
+      "name": "Vrije Universiteit Brussel"
+    }
+  ]
+}

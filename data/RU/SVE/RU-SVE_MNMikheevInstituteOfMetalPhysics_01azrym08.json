@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01azrym08",
+  "name": "M.N. Mikheev Institute of Metal Physics",
+  "alternateName": [
+    "IMP UB RAS",
+    "Federal State Institution of Science of the Order of the Red Banner Institute of Metal Physics, Ural Branch of the Russian Academy of Sciences",
+    "Ural Physico-Technical Institute",
+    "Институт физики металлов имени М.Н. Михеева Уральского отделения РАН"
+  ],
+  "url": "http://www.imp.uran.ru/?q=en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1486209/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1486209/"
+      }
+    }
+  ],
+  "foundingDate": "1931",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466027.1",
+      "url": "https://identifiers.org/grid:grid.466027.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104378404",
+      "url": "https://isni.org/isni/0000000104378404"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4201784",
+      "url": "https://www.wikidata.org/wiki/Q4201784"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMP UB RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ns9pc83",
+      "name": "Physical Sciences Division"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s4h3z39",
+      "name": "Ural Branch of the Russian Academy of Sciences"
+    }
+  ]
+}

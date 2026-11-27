@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ghjek97",
+  "name": "Orel State University named after I.S. Turgenev",
+  "alternateName": [
+    "OSU",
+    "ОГУ",
+    "Орловский государственный университет имени И. С. Тургенева"
+  ],
+  "url": "http://oreluniver.ru/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/515012/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/515012/"
+      }
+    }
+  ],
+  "foundingDate": "1931",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.203581.d",
+      "url": "https://identifiers.org/grid:grid.203581.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095455411",
+      "url": "https://isni.org/isni/0000000095455411"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7101513",
+      "url": "https://www.wikidata.org/wiki/Q7101513"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OSU"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ОГУ"
+    }
+  ]
+}

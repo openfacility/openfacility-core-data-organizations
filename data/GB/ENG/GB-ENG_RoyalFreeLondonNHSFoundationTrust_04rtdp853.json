@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04rtdp853",
+  "name": "Royal Free London NHS Foundation Trust",
+  "alternateName": [
+    "Royal Free Hampstead NHS Trust"
+  ],
+  "url": "http://www.royalfree.nhs.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643743/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643743/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.437485.9",
+      "url": "https://identifiers.org/grid:grid.437485.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000104393380",
+      "url": "https://isni.org/isni/0000000104393380"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7374195",
+      "url": "https://www.wikidata.org/wiki/Q7374195"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015291",
+      "url": "https://doi.org/10.13039/100015291"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004nhy279",
+      "name": "Barnet Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04j19h351",
+      "name": "Chase Farm Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057trv649",
+      "name": "Edgware Community Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00tq70902",
+      "name": "Finchley Memorial Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ge67z96",
+      "name": "The Royal Free Hospital"
+    }
+  ]
+}

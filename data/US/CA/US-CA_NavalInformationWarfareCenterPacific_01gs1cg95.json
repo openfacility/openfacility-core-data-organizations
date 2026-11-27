@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01gs1cg95",
+  "name": "Naval Information Warfare Center Pacific",
+  "alternateName": [
+    "SPAWAR",
+    "NIWC Pacific",
+    "Naval Command, Control and Ocean Surveillance Center",
+    "Naval Command, Control and Ocean Surveillance Center RDT&E Division",
+    "SPAWAR Systems Center Pacific",
+    "SSC Pacific"
+  ],
+  "url": "https://www.niwcpacific.navy.mil",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5391811/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5391811/"
+      }
+    }
+  ],
+  "foundingDate": "1940",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419445.9",
+      "url": "https://identifiers.org/grid:grid.419445.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000044675318X",
+      "url": "https://isni.org/isni/000000044675318X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7572559",
+      "url": "https://www.wikidata.org/wiki/Q7572559"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016744",
+      "url": "https://doi.org/10.13039/100016744"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SPAWAR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/000ztjy10",
+      "name": "Naval Information Warfare Systems Command"
+    }
+  ]
+}

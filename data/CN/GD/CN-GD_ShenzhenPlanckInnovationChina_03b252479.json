@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03b252479",
+  "name": "Shenzhen Planck Innovation (China)",
+  "alternateName": [
+    "Planck Innovation",
+    "深圳扑浪创新科技"
+  ],
+  "url": "http://www.planckinnovation.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1795565/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1795565/"
+      }
+    }
+  ],
+  "foundingDate": "2016",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.511400.1",
+      "url": "https://identifiers.org/grid:grid.511400.1"
+    }
+  ]
+}

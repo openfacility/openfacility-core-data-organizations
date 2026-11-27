@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03r4g9w46",
+  "name": "Facility for Rare Isotope Beams",
+  "alternateName": [
+    "FRIB",
+    "Facility for Rare Isotope Beams (FRIB)",
+    "Office of Science Facility for Rare Isotope Beams",
+    "United States Department of Energy Office of Science Facility for Rare Isotope Beams"
+  ],
+  "url": "https://frib.msu.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4991640/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4991640/"
+      }
+    }
+  ],
+  "foundingDate": "2022",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5428604",
+      "url": "https://www.wikidata.org/wiki/Q5428604"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FRIB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hs6h993",
+      "name": "Michigan State University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mmn6b08",
+      "name": "Office of Science"
+    }
+  ]
+}

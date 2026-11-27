@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01wspgy28",
+  "name": "University of Hawaiʻi at Mānoa",
+  "alternateName": [
+    "UH",
+    "UH Mānoa",
+    "University of Hawai'i",
+    "University of Hawaii at Manoa",
+    "Université d'hawaï à mānoa"
+  ],
+  "url": "https://manoa.hawaii.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5856195/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5856195/"
+      }
+    }
+  ],
+  "foundingDate": "1907",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410445.0",
+      "url": "https://identifiers.org/grid:grid.410445.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121880957",
+      "url": "https://isni.org/isni/0000000121880957"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2000129",
+      "url": "https://www.wikidata.org/wiki/Q2000129"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008783",
+      "url": "https://doi.org/10.13039/100008783"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UH"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03tzaeb71",
+      "name": "University of Hawaii System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02z0qe787",
+      "name": "Hawaii Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053598c22",
+      "name": "University of Hawaiʻi Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02t0fnd07",
+      "name": "University of Hawai'i Sea Level Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036v7n159",
+      "name": "Cooperative Institute for Marine and Atmospheric Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01pvaba12",
+      "name": "Pacific Islands Climate Adaptation Science Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058d4r062",
+      "name": "Hawaii Institute of Marine Biology"
+    }
+  ]
+}

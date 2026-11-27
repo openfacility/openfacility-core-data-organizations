@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04e5bwf87",
+  "name": "Agricultural University Plovdiv",
+  "alternateName": [
+    "AU",
+    "Аграрен Университет"
+  ],
+  "url": "https://www.au-plovdiv.bg",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/728193/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/728193/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.445349.b",
+      "url": "https://identifiers.org/grid:grid.445349.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011013836X",
+      "url": "https://isni.org/isni/000000011013836X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100020623",
+      "url": "https://doi.org/10.13039/100020623"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "AU"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0076knn86",
+  "name": "Toyota Motor North America (United States)",
+  "alternateName": [
+    "Toyota Jidōsha",
+    "Toyota Motor Corporation (United States)",
+    "トヨタ自動車北米技術製造会社",
+    "Toyota Motor North America"
+  ],
+  "url": "https://www.toyota.com/usa/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5403022/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5403022/"
+      }
+    }
+  ],
+  "foundingDate": "1937",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.467593.a",
+      "url": "https://identifiers.org/grid:grid.467593.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7830837",
+      "url": "https://www.wikidata.org/wiki/Q7830837"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100004362",
+      "url": "https://doi.org/10.13039/100004362"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02zqm6r10",
+      "name": "Toyota Motor Corporation (Japan)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05b5jha84",
+      "name": "Toyota Motor North America Research & Development (United States)"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03xry4v27",
+  "name": "Slovenian National Building and Civil Engineering Institute",
+  "alternateName": [
+    "ZAG",
+    "Zavod za gradbeništvo Slovenije"
+  ],
+  "url": "https://www.zag.si",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3196359/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3196359/"
+      }
+    }
+  ],
+  "foundingDate": "1949",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426233.2",
+      "url": "https://identifiers.org/grid:grid.426233.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403934765",
+      "url": "https://isni.org/isni/0000000403934765"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30285382",
+      "url": "https://www.wikidata.org/wiki/Q30285382"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ZAG"
+    }
+  ]
+}

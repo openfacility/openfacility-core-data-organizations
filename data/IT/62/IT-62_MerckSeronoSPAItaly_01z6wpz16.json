@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01z6wpz16",
+  "name": "Merck Serono S.p.A. (Italy)",
+  "alternateName": [
+    "Merck Serono (Italy)",
+    "Merck Serono S.p.A."
+  ],
+  "url": "https://www.merckgroup.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3169070/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3169070/"
+      }
+    }
+  ],
+  "foundingDate": "1668",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.476476.0",
+      "url": "https://identifiers.org/grid:grid.476476.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417584006",
+      "url": "https://isni.org/isni/0000000417584006"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30269103",
+      "url": "https://www.wikidata.org/wiki/Q30269103"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04b2dty93",
+      "name": "Merck KGaA, Darmstadt (Germany)"
+    }
+  ]
+}

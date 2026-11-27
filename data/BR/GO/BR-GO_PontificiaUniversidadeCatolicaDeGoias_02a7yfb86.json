@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02a7yfb86",
+  "name": "Pontifícia Universidade Católica de Goiás",
+  "alternateName": [
+    "PUC-Goiás",
+    "Pontifical Catholic University of Goiás",
+    "Université pontificale catholique de goiás"
+  ],
+  "url": "https://www.pucgoias.edu.br/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3462377/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3462377/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412263.0",
+      "url": "https://identifiers.org/grid:grid.412263.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123551516",
+      "url": "https://isni.org/isni/0000000123551516"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3551820",
+      "url": "https://www.wikidata.org/wiki/Q3551820"
+    }
+  ]
+}

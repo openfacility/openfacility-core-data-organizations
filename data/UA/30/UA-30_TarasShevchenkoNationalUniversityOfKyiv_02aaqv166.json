@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02aaqv166",
+  "name": "Taras Shevchenko National University of Kyiv",
+  "alternateName": [
+    "KNU",
+    "Taras Shevchenko University",
+    "Kijevi Egyetem",
+    "Uniwersytet Kijowski",
+    "Киевский национальный университет имени Тараса Шевченко",
+    "Київський національний університет імені Тараса Шевченка"
+  ],
+  "url": "https://knu.ua",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/703448/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/703448/"
+      }
+    }
+  ],
+  "foundingDate": "1834",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.34555.32",
+      "url": "https://identifiers.org/grid:grid.34555.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403858248",
+      "url": "https://isni.org/isni/0000000403858248"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q84151",
+      "url": "https://www.wikidata.org/wiki/Q84151"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019731",
+      "url": "https://doi.org/10.13039/501100019731"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KNU"
+    }
+  ]
+}

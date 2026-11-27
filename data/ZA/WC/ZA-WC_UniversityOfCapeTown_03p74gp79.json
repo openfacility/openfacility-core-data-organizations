@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03p74gp79",
+  "name": "University of Cape Town",
+  "alternateName": [
+    "UCT",
+    "South African College",
+    "Universiteit van Kaapstad",
+    "iYunivesithi yaseKapa"
+  ],
+  "url": "https://uct.ac.za",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/7302802/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3369157/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3369157/"
+      }
+    }
+  ],
+  "foundingDate": "1829",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.7836.a",
+      "url": "https://identifiers.org/grid:grid.7836.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419371151",
+      "url": "https://isni.org/isni/0000000419371151"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q951305",
+      "url": "https://www.wikidata.org/wiki/Q951305"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001338",
+      "url": "https://doi.org/10.13039/501100001338"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040b19m18",
+      "name": "Wellcome Centre for Infectious Diseases Research in Africa"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01edhwb26",
+      "name": "Inter-university Institute for Data Intensive Astronomy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qfbkj47",
+      "name": "Alan J Flisher Centre for Public Mental Health"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00900dw59",
+      "name": "Institute of Infectious Disease and Molecular Medicine"
+    }
+  ]
+}

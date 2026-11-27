@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02c2f8975",
+  "name": "University of Ulsan",
+  "alternateName": [
+    "UOU",
+    "울산대학교"
+  ],
+  "url": "http://en.ulsan.ac.kr/contents/main/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1833747/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1833747/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267370.7",
+      "url": "https://identifiers.org/grid:grid.267370.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405334667",
+      "url": "https://isni.org/isni/0000000405334667"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q491717",
+      "url": "https://www.wikidata.org/wiki/Q491717"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002568",
+      "url": "https://doi.org/10.13039/501100002568"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UOU"
+    }
+  ]
+}

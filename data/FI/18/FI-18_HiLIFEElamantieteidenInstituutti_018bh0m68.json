@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/018bh0m68",
+  "name": "HiLIFE – Elämäntieteiden Instituutti",
+  "alternateName": [
+    "Helsinki Institute of Life Science",
+    "HiLIFE",
+    "HiLIFE - Helsinki Institute of Life Science"
+  ],
+  "url": "https://www.helsinki.fi/en/hilife-helsinki-institute-life-science",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/658225/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/658225/"
+      }
+    }
+  ],
+  "foundingDate": "2017",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000461077255",
+      "url": "https://isni.org/isni/0000000461077255"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015735",
+      "url": "https://doi.org/10.13039/100015735"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040af2s02",
+      "name": "University of Helsinki"
+    }
+  ]
+}

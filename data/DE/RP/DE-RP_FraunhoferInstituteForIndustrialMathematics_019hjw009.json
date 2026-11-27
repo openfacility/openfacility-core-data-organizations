@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/019hjw009",
+  "name": "Fraunhofer Institute for Industrial Mathematics",
+  "alternateName": [
+    "ITWM",
+    "Fraunhofer ITWM",
+    "Fraunhofer-Institut für Techno- und Wirtschaftsmathematik"
+  ],
+  "url": "http://www.itwm.fraunhofer.de/en/fraunhofer-itwm.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2894003/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2894003/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461635.3",
+      "url": "https://identifiers.org/grid:grid.461635.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040494640X",
+      "url": "https://isni.org/isni/000000040494640X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1452034",
+      "url": "https://www.wikidata.org/wiki/Q1452034"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ITWM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05hkkdn48",
+      "name": "Fraunhofer-Gesellschaft"
+    }
+  ]
+}

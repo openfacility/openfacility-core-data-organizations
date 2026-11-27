@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/051rhng80",
+  "name": "Soreq Nuclear Research Center",
+  "alternateName": [
+    "המרכז למחקר גרעיני שורק"
+  ],
+  "url": "https://www.gov.il/en/departments/nuclear-research-center",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/293222/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/293222/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090675861",
+      "url": "https://isni.org/isni/0000000090675861"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2092357",
+      "url": "https://www.wikidata.org/wiki/Q2092357"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bh2qr63",
+      "name": "Israel Atomic Energy Commission"
+    }
+  ]
+}

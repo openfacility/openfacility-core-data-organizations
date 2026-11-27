@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02smvmz76",
+  "name": "Research Institute for System Studies",
+  "alternateName": [
+    "Federal State Institution of Science Research Institute for System Studies of the Russian Academy of Sciences",
+    "Федеральный научный центр Научно-исследовательский институт системных исследований Российской академии наук"
+  ],
+  "url": "https://www.niisi.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473247.1",
+      "url": "https://identifiers.org/grid:grid.473247.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4314514",
+      "url": "https://www.wikidata.org/wiki/Q4314514"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/027m9bs27",
+  "name": "University of Manchester",
+  "alternateName": [
+    "Manchester University",
+    "University of Manchester Institute of Science and Technology",
+    "Victoria University of Manchester",
+    "Prifysgol Manceinion"
+  ],
+  "url": "https://www.manchester.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643123/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643123/"
+      }
+    }
+  ],
+  "foundingDate": "1824",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5379.8",
+      "url": "https://identifiers.org/grid:grid.5379.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121662407",
+      "url": "https://isni.org/isni/0000000121662407"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q230899",
+      "url": "https://www.wikidata.org/wiki/Q230899"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100000770",
+      "url": "https://doi.org/10.13039/501100000770"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xxxrq06",
+      "name": "Manchester School of Architecture"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0094tm228",
+      "name": "Wellcome Centre for Cell-Matrix Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05eev2q71",
+      "name": "Centre for Epidemiology Versus Arthritis"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033svsm10",
+      "name": "Cancer Research UK Manchester Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/023a2er20",
+      "name": "Cancer Imaging Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037405c78",
+      "name": "Cancer Research UK Manchester Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03054ga15",
+      "name": "The Productivity Institute"
+    }
+  ]
+}

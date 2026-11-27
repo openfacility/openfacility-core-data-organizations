@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/023b72294",
+  "name": "Huazhong Agricultural University",
+  "alternateName": [
+    "HZAU",
+    "华中农业大学"
+  ],
+  "url": "https://www.hzau.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1791247/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1791247/"
+      }
+    }
+  ],
+  "foundingDate": "1898",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.35155.37",
+      "url": "https://identifiers.org/grid:grid.35155.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417904137",
+      "url": "https://isni.org/isni/0000000417904137"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3429270",
+      "url": "https://www.wikidata.org/wiki/Q3429270"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007925",
+      "url": "https://doi.org/10.13039/501100007925"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HZAU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053a8fn46",
+      "name": "State Key Laboratory of Crop Genetic Improvement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003hwx626",
+      "name": "State Key Laboratory of Agricultural Microbiology"
+    }
+  ]
+}

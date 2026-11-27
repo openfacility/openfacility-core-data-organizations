@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05k323c76",
+  "name": "Swedish Museum of Natural History",
+  "alternateName": [
+    "National Museum of Natural History",
+    "Naturhistoriska riksmuseet",
+    "Valtion luonnonhistoriallinen museo"
+  ],
+  "url": "https://www.nrm.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673730/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673730/"
+      }
+    }
+  ],
+  "foundingDate": "1819",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425591.e",
+      "url": "https://identifiers.org/grid:grid.425591.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406052864",
+      "url": "https://isni.org/isni/0000000406052864"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1420103",
+      "url": "https://www.wikidata.org/wiki/Q1420103"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04sx39q13",
+      "name": "Centre for Palaeogenetics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0221pcv84",
+      "name": "Swedish Biodiversity Data Infrastructure"
+    }
+  ]
+}

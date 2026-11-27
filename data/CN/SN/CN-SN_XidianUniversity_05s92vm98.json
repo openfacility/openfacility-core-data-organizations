@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05s92vm98",
+  "name": "Xidian University",
+  "alternateName": [
+    "University of Electronic Science and Technology at Xi'an",
+    "Xīān Diànzǐ Kējì Dàxué",
+    "西安电子科技大学"
+  ],
+  "url": "https://www.xidian.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790630/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790630/"
+      }
+    }
+  ],
+  "foundingDate": "1931",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440736.2",
+      "url": "https://identifiers.org/grid:grid.440736.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000010707115X",
+      "url": "https://isni.org/isni/000000010707115X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q649906",
+      "url": "https://www.wikidata.org/wiki/Q649906"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005320",
+      "url": "https://doi.org/10.13039/501100005320"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00kysqk08",
+      "name": "State Key Laboratory of Integrated Service Network Theory and Key Technology"
+    }
+  ]
+}

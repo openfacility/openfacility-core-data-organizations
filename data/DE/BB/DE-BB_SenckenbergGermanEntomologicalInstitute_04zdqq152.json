@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04zdqq152",
+  "name": "Senckenberg German Entomological Institute",
+  "alternateName": [
+    "SDEI",
+    "Senckenberg Deutsches Entomologisches Institut"
+  ],
+  "url": "https://www.senckenberg.de/en/institutes/senckenberg-german-entomological-institute-muencheberg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867723/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867723/"
+      }
+    }
+  ],
+  "foundingDate": "1886",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.500071.3",
+      "url": "https://identifiers.org/grid:grid.500071.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000091141714",
+      "url": "https://isni.org/isni/0000000091141714"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q472839",
+      "url": "https://www.wikidata.org/wiki/Q472839"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SDEI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xmqmx64",
+      "name": "Senckenberg - Leibniz Institution for Biodiversity and Earth System Research"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/012tb2g32",
+  "name": "Tianjin University",
+  "alternateName": [
+    "TJU",
+    "Peiyang University",
+    "天津大学"
+  ],
+  "url": "https://www.tju.edu.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1792947/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1792947/"
+      }
+    }
+  ],
+  "foundingDate": "1895",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.33763.32",
+      "url": "https://identifiers.org/grid:grid.33763.32"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417612484",
+      "url": "https://isni.org/isni/0000000417612484"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2031560",
+      "url": "https://www.wikidata.org/wiki/Q2031560"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004517",
+      "url": "https://doi.org/10.13039/501100004517"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TJU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0225a5s12",
+      "name": "Collaborative Innovation Center of Chemical Science and Engineering Tianjin"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/044hd6323",
+      "name": "State Key Laboratory of Hydraulic Engineering Simulation and Safety"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04r1ssz88",
+      "name": "State Key Laboratory of Precision Testing Technology and Instruments"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05nredc16",
+      "name": "State Key Laboratory of Internal Combustion Engines"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02y22ws83",
+  "name": "Institute of Natural Sciences",
+  "alternateName": [
+    "Institut royal des Sciences Naturelles de Belgique",
+    "Koninklijk Belgisch Instituut voor Natuurwetenschappen",
+    "Königliches belgisches Institut für Naturwissenschaften",
+    "Museum of Natural Sciences",
+    "Royal Belgian Institute of Natural Sciences",
+    "Institut des Sciences naturelles",
+    "Institut für Naturwissenschaften"
+  ],
+  "url": "https://www.naturalsciences.be/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2800866/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2800866/"
+      }
+    }
+  ],
+  "foundingDate": "1846",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.20478.39",
+      "url": "https://identifiers.org/grid:grid.20478.39"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121719581",
+      "url": "https://isni.org/isni/0000000121719581"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16665660",
+      "url": "https://www.wikidata.org/wiki/Q16665660"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015628",
+      "url": "https://doi.org/10.13039/501100015628"
+    }
+  ]
+}

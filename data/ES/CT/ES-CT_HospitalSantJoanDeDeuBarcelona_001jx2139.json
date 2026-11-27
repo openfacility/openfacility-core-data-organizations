@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001jx2139",
+  "name": "Hospital Sant Joan de Déu Barcelona",
+  "alternateName": [
+    "Sant Joan de Déu-Barcelona Children’s Hospital"
+  ],
+  "url": "http://www.hsjdbcn.org/portal/en/institut-pediatric/inicio",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3128760/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3128760/"
+      }
+    }
+  ],
+  "foundingDate": "1867",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411160.3",
+      "url": "https://identifiers.org/grid:grid.411160.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106638628",
+      "url": "https://isni.org/isni/0000000106638628"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11926104",
+      "url": "https://www.wikidata.org/wiki/Q11926104"
+    }
+  ]
+}

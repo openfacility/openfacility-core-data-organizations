@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01qrts582",
+  "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+  "alternateName": [
+    "RPTU",
+    "RPTU Kaiserslautern-Landau",
+    "Rhineland-Palatinate Technical University",
+    "University of Kaiserslautern-Landau",
+    "RPTU University Kaiserslautern-Landau"
+  ],
+  "url": "https://rptu.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2881646/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2894003/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2881646/"
+      }
+    }
+  ],
+  "foundingDate": "2023",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q111020102",
+      "url": "https://www.wikidata.org/wiki/Q111020102"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100032841",
+      "url": "https://doi.org/10.13039/100032841"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "RPTU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rw01c09",
+      "name": "Institut für Oberflächen- und Schichtanalytik GmbH"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fp59e94",
+      "name": "Institute of Groundwater Ecology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rsjy864",
+      "name": "Frank-Loeb-Institut der RPTU"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/043mer456",
+  "name": "University of Nebraska–Lincoln",
+  "alternateName": [
+    "NU",
+    "UNL ",
+    "Universidad de Nebraska-Lincoln",
+    "Université du nebraska à lincoln"
+  ],
+  "url": "https://www.unl.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5072006/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5072006/"
+      }
+    }
+  ],
+  "foundingDate": "1869",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.24434.35",
+      "url": "https://identifiers.org/grid:grid.24434.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419370060",
+      "url": "https://isni.org/isni/0000000419370060"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1353679",
+      "url": "https://www.wikidata.org/wiki/Q1353679"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008114",
+      "url": "https://doi.org/10.13039/100008114"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NU"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNL "
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0238rvs44",
+      "name": "University of Nebraska System"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05mqqqg72",
+      "name": "Institute of Agriculture and Natural Resources"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xkhhw36",
+      "name": "University of Nebraska Conservation and Survey Division"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00013q465",
+  "name": "Pontificia Universidad Católica del Perú",
+  "alternateName": [
+    "PUCP",
+    "Pontifical Catholic University of Peru"
+  ],
+  "url": "http://www.pucp.edu.pe/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3936456/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3936456/"
+      }
+    }
+  ],
+  "foundingDate": "1917",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440592.e",
+      "url": "https://identifiers.org/grid:grid.440592.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122883308",
+      "url": "https://isni.org/isni/0000000122883308"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q200601",
+      "url": "https://www.wikidata.org/wiki/Q200601"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011871",
+      "url": "https://doi.org/10.13039/501100011871"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PUCP"
+    }
+  ]
+}

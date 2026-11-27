@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01yqg2h08",
+  "name": "Harbin Institute of Technology",
+  "alternateName": [
+    "HIT",
+    "哈尔滨工业大学"
+  ],
+  "url": "https://www.hit.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2037013/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2037013/"
+      }
+    }
+  ],
+  "foundingDate": "1920",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.19373.3f",
+      "url": "https://identifiers.org/grid:grid.19373.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000101933564",
+      "url": "https://isni.org/isni/0000000101933564"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q632558",
+      "url": "https://www.wikidata.org/wiki/Q632558"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003472",
+      "url": "https://doi.org/10.13039/501100003472"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HIT"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03zxdkx17",
+      "name": "State Key Laboratory of Advanced Welding and Joining"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015m77g16",
+      "name": "State Key Laboratory of Robotics and Systems"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05s6mpv98",
+      "name": "State Key Laboratory of Urban Water Resources and Water Environment"
+    }
+  ]
+}

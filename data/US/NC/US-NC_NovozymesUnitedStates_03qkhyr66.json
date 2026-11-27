@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03qkhyr66",
+  "name": "Novozymes (United States)",
+  "url": "http://www.novozymes.com/us",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4467161/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4467161/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.422756.0",
+      "url": "https://identifiers.org/grid:grid.422756.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404127324",
+      "url": "https://isni.org/isni/0000000404127324"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28971304",
+      "url": "https://www.wikidata.org/wiki/Q28971304"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vm0w635",
+      "name": "Novonesis (Denmark)"
+    }
+  ]
+}

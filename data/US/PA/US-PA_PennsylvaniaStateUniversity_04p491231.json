@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04p491231",
+  "name": "Pennsylvania State University",
+  "alternateName": [
+    "PSU",
+    "Penn State",
+    "Universidad Estatal de Pensilvania",
+    "Université d'État de Pennsylvanie"
+  ],
+  "url": "https://www.psu.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5213681/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5213681/"
+      }
+    }
+  ],
+  "foundingDate": "1855",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.29857.31",
+      "url": "https://identifiers.org/grid:grid.29857.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459075867",
+      "url": "https://isni.org/isni/0000000459075867"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q739627",
+      "url": "https://www.wikidata.org/wiki/Q739627"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008321",
+      "url": "https://doi.org/10.13039/100008321"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PSU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04nv7tt16",
+      "name": "Center for Dielectrics & Piezoelectrics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033r52n02",
+      "name": "Pennsylvania Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0225cwm17",
+      "name": "Pennsylvania Space Grant Consortium"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03jdj0g52",
+      "name": "Applied Research Laboratory at Penn State"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/011apn769",
+      "name": "Pennsylvania State University - Greater Allegheny"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04b181w54",
+  "name": "VTT Technical Research Centre of Finland",
+  "alternateName": [
+    "VTT ",
+    "Valtion Teknillinen Tutkimuskeskus",
+    "Teknologian Tutkimuskeskus VTT"
+  ],
+  "url": "http://www.vttresearch.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/660158/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/660158/"
+      }
+    }
+  ],
+  "foundingDate": "1942",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6324.3",
+      "url": "https://identifiers.org/grid:grid.6324.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404001852",
+      "url": "https://isni.org/isni/0000000404001852"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1791348",
+      "url": "https://www.wikidata.org/wiki/Q1791348"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007167",
+      "url": "https://doi.org/10.13039/501100007167"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VTT "
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/008d1xp69",
+      "name": "Ministry of Economic Affairs and Employment"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0398a1r53",
+      "name": "National metrology institute VTT MIKES"
+    }
+  ]
+}

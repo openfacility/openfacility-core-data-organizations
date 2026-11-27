@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0409dgb37",
+  "name": "Universidade Federal de Viçosa",
+  "alternateName": [
+    "UFV",
+    "Federal University of Viçosa"
+  ],
+  "url": "https://www.ufv.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3445133/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3445133/"
+      }
+    }
+  ],
+  "foundingDate": "1922",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12799.34",
+      "url": "https://identifiers.org/grid:grid.12799.34"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000083386359",
+      "url": "https://isni.org/isni/0000000083386359"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5814528",
+      "url": "https://www.wikidata.org/wiki/Q5814528"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016209",
+      "url": "https://doi.org/10.13039/100016209"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFV"
+    }
+  ]
+}

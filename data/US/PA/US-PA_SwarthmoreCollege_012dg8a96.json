@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/012dg8a96",
+  "name": "Swarthmore College",
+  "alternateName": [
+    "Swat"
+  ],
+  "url": "https://www.swarthmore.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4561628/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4561628/"
+      }
+    }
+  ],
+  "foundingDate": "1864",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.264430.7",
+      "url": "https://identifiers.org/grid:grid.264430.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000109405491",
+      "url": "https://isni.org/isni/0000000109405491"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1378320",
+      "url": "https://www.wikidata.org/wiki/Q1378320"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100012616",
+      "url": "https://doi.org/10.13039/100012616"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/033yb0967",
+  "name": "Hôpitaux Universitaires Henri-Mondor",
+  "alternateName": [
+    "Centre Hospitalier Universitaire Henri-Mondor",
+    "Henri-Mondor University Hospital"
+  ],
+  "url": "http://chu-mondor.aphp.fr/lhopital-henri-mondor/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3022530/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3022530/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412116.1",
+      "url": "https://identifiers.org/grid:grid.412116.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122921474",
+      "url": "https://isni.org/isni/0000000122921474"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30103166",
+      "url": "https://www.wikidata.org/wiki/Q30103166"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pg5jh14",
+      "name": "Assistance Publique – Hôpitaux de Paris"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/053385a79",
+      "name": "Hôpital Dupuytren"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03zry0650",
+      "name": "Hôpital Georges-Clemenceau"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01sr2h546",
+      "name": "Hôpital Émile-Roux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04m61mj84",
+      "name": "Centre Hospitalier Universitaire Henri-Mondor"
+    }
+  ]
+}

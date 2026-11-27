@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02cn3rm21",
+  "name": "Ludwig Cancer Research",
+  "alternateName": [
+    "Ludwig Institute for Cancer Research"
+  ],
+  "url": "https://www.ludwigcancerresearch.org/location/zurich/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2657896/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2657896/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482351.9",
+      "url": "https://identifiers.org/grid:grid.482351.9"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05qdwtz81",
+      "name": "Ludwig Cancer Research"
+    }
+  ]
+}

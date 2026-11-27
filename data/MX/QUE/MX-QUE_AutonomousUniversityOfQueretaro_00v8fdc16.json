@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00v8fdc16",
+  "name": "Autonomous University of Queretaro",
+  "alternateName": [
+    "UAQ",
+    "Universidad de Querétaro",
+    "University of Querétaro",
+    "Universidad Autónoma de Querétaro"
+  ],
+  "url": "http://www.uaq.mx/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3991164/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3991164/"
+      }
+    }
+  ],
+  "foundingDate": "1951",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412861.8",
+      "url": "https://identifiers.org/grid:grid.412861.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122072097",
+      "url": "https://isni.org/isni/0000000122072097"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2879544",
+      "url": "https://www.wikidata.org/wiki/Q2879544"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008989",
+      "url": "https://doi.org/10.13039/100008989"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UAQ"
+    }
+  ]
+}

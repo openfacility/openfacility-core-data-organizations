@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jj4k517",
+  "name": "Physico-Technical Institute",
+  "alternateName": [
+    "PTI UB RAS",
+    "Физико-технический институт Уральского отделения Российской Академии наук"
+  ],
+  "url": "http://ftiudm.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/554840/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/554840/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.465392.f",
+      "url": "https://identifiers.org/grid:grid.465392.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406378944",
+      "url": "https://isni.org/isni/0000000406378944"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30263245",
+      "url": "https://www.wikidata.org/wiki/Q30263245"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PTI UB RAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ns9pc83",
+      "name": "Physical Sciences Division"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02s4h3z39",
+      "name": "Ural Branch of the Russian Academy of Sciences"
+    }
+  ]
+}

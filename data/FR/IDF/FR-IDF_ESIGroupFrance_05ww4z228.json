@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05ww4z228",
+  "name": "ESI Group (France)",
+  "alternateName": [
+    "ESI",
+    "Engineering System International"
+  ],
+  "url": "https://www.esi-group.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2982146/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2982146/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421171.0",
+      "url": "https://identifiers.org/grid:grid.421171.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000092195570",
+      "url": "https://isni.org/isni/0000000092195570"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1275908",
+      "url": "https://www.wikidata.org/wiki/Q1275908"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100021789",
+      "url": "https://doi.org/10.13039/501100021789"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ESI"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03ahhsr90",
+      "name": "ESI Group (Czechia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vmz1g97",
+      "name": "ESI Group (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006gczr33",
+      "name": "ESI Group (Sweden)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/026dvzy54",
+      "name": "ESI Group (Switzerland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xk1b863",
+      "name": "ESI Group (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0326cbt42",
+      "name": "ESI Group (United States)"
+    }
+  ]
+}

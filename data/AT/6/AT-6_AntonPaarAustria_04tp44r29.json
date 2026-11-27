@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04tp44r29",
+  "name": "Anton Paar (Austria)",
+  "url": "https://www.anton-paar.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2778067/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2778067/"
+      }
+    }
+  ],
+  "foundingDate": "1922",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.432655.3",
+      "url": "https://identifiers.org/grid:grid.432655.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404887112",
+      "url": "https://isni.org/isni/0000000404887112"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30255358",
+      "url": "https://www.wikidata.org/wiki/Q30255358"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01ag4vf25",
+      "name": "Anton Paar (Switzerland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037tmrg70",
+      "name": "Anton Paar (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ts5ga89",
+      "name": "Anton Paar (United States)"
+    }
+  ]
+}

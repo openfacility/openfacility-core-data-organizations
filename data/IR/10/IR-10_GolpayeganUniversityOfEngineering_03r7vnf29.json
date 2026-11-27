@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03r7vnf29",
+  "name": "Golpayegan University of Engineering",
+  "alternateName": [
+    "Golpayegan Faculty of Engineering and Technology",
+    "دانشکده فنی و مهندسی گلپايگان"
+  ],
+  "url": "http://www.gut.ac.ir/fa/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/418863/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/418863/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.448900.1",
+      "url": "https://identifiers.org/grid:grid.448900.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5580945",
+      "url": "https://www.wikidata.org/wiki/Q5580945"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017523",
+      "url": "https://doi.org/10.13039/100017523"
+    }
+  ]
+}

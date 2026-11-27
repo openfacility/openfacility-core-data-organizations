@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03x68sb69",
+  "name": "\"VNIINM\" named after AA Bochvar",
+  "alternateName": [
+    "ВНИИНМ",
+    "\"High-tech Scientific Research Institute of Inorganic Materials named after Academician AA Bochvar\"",
+    "\"Высокотехнологический научно-исследовательский институт неорганических материалов имени академика А.А. Бочвара\""
+  ],
+  "url": "http://bochvar.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1945",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.494949.d",
+      "url": "https://identifiers.org/grid:grid.494949.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000089886602",
+      "url": "https://isni.org/isni/0000000089886602"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q52846341",
+      "url": "https://www.wikidata.org/wiki/Q52846341"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ВНИИНМ"
+    }
+  ]
+}

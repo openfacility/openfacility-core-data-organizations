@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00h6set76",
+  "name": "Utah State University",
+  "alternateName": [
+    "USU",
+    "Universidad Estatal de Utah",
+    "Université d'État de l'utah"
+  ],
+  "url": "http://www.usu.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5777544/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5777544/"
+      }
+    }
+  ],
+  "foundingDate": "1888",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.53857.3c",
+      "url": "https://identifiers.org/grid:grid.53857.3c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121858768",
+      "url": "https://isni.org/isni/0000000121858768"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1052614",
+      "url": "https://www.wikidata.org/wiki/Q1052614"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100006630",
+      "url": "https://doi.org/10.13039/100006630"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02mv6r745",
+      "name": "Utah System of Higher Education"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02w403h65",
+      "name": "Utah State University Space Dynamics Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02d5zdh33",
+      "name": "Utah Agricultural Experiment Station"
+    }
+  ]
+}

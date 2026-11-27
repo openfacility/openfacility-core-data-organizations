@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05c1yfj14",
+  "name": "Xiangya Hospital Central South University",
+  "alternateName": [
+    "中南大学湘雅医院"
+  ],
+  "url": "http://www.xiangya.com.cn/web/#",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1815577/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1815577/"
+      }
+    }
+  ],
+  "foundingDate": "1906",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452223.0",
+      "url": "https://identifiers.org/grid:grid.452223.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417577615",
+      "url": "https://isni.org/isni/0000000417577615"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011790",
+      "url": "https://doi.org/10.13039/501100011790"
+    }
+  ]
+}

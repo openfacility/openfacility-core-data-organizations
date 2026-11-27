@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05q0ncs32",
+  "name": "Oniris",
+  "alternateName": [
+    "Nantes-Atlantic National College of Veterinary Medicine, Food Science and Engineering",
+    "École nationale vétérinaire, agroalimentaire et de l'alimentation, Nantes-Atlantique"
+  ],
+  "url": "https://www.oniris-nantes.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2990969/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2990969/"
+      }
+    }
+  ],
+  "foundingDate": "1979",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418682.1",
+      "url": "https://identifiers.org/grid:grid.418682.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121753974",
+      "url": "https://isni.org/isni/0000000121753974"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3578268",
+      "url": "https://www.wikidata.org/wiki/Q3578268"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00kewvc41",
+      "name": "Laboratoire D'étude des Résidus et Contaminants Dans les Aliments"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ngxmx20",
+      "name": "Laboratoire de Génie des Procédés – Environnement – Agro-alimentaire"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02nzb0q40",
+      "name": "SECurité des ALIments et Microbiologie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05vex5m10",
+      "name": "Physiopathologie Animale et bioThérapie du muscle et du système nerveux"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059h64789",
+      "name": "Biologie, Epidémiologie et Analyse de Risque en Santé Animale"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0075gym45",
+      "name": "Immuno-Endocrinologie Cellulaire et Moléculaire"
+    }
+  ]
+}

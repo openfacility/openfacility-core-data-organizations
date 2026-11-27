@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02wgx3e98",
+  "name": "Sohag University",
+  "alternateName": [
+    "جامعة سوهاج"
+  ],
+  "url": "http://www.sohag-univ.edu.eg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/347796/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/347796/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412659.d",
+      "url": "https://identifiers.org/grid:grid.412659.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040621726X",
+      "url": "https://isni.org/isni/000000040621726X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q107209412",
+      "url": "https://www.wikidata.org/wiki/Q107209412"
+    }
+  ]
+}

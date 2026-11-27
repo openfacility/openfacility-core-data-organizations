@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/059sp8j34",
+  "name": "Instituto Politécnico Nacional",
+  "alternateName": [
+    "IPN",
+    "National Polytechnic Institute"
+  ],
+  "url": "https://www.ipn.mx/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3530597/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3530597/"
+      }
+    }
+  ],
+  "foundingDate": "1936",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.418275.d",
+      "url": "https://identifiers.org/grid:grid.418275.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121658782",
+      "url": "https://isni.org/isni/0000000121658782"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1539696",
+      "url": "https://www.wikidata.org/wiki/Q1539696"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003069",
+      "url": "https://doi.org/10.13039/501100003069"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IPN"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/009eqmr18",
+      "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00v1gf193",
+      "name": "Centro de Investigación en Ciencia Aplicada y Tecnología Avanzada, Unidad Altamira"
+    }
+  ]
+}

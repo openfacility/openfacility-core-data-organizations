@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01d36yb27",
+  "name": "Kobe Steel (Japan)",
+  "alternateName": [
+    "Kabushiki-gaisha Kōbe Seikō-sho",
+    "株式会社神戸製鋼所"
+  ],
+  "url": "http://www.kobelco.co.jp/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859171/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1859171/"
+      }
+    }
+  ],
+  "foundingDate": "1905",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.471180.b",
+      "url": "https://identifiers.org/grid:grid.471180.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000011223999X",
+      "url": "https://isni.org/isni/000000011223999X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1730802",
+      "url": "https://www.wikidata.org/wiki/Q1730802"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100030977",
+      "url": "https://doi.org/10.13039/100030977"
+    }
+  ]
+}

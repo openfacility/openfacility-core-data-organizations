@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05tm6j853",
+  "name": "Institute of Zoology of the Slovak Academy of Sciences",
+  "alternateName": [
+    "IZ SAS",
+    "Institute of Zoology",
+    "Institute of Zoology SAS",
+    "Institute of Zoology SAV",
+    "Ústav zoológie SAV",
+    "Ústav zoológie SAV, v. v. i.",
+    "Ústav zoológie Slovenská akadémia vied, v. v. i.",
+    "Ústav zoológie Slovenská akadémia vied, verejná výskumná inštitúcia",
+    "Ústav zoológie Slovenská akadémia vied"
+  ],
+  "url": "https://zoo.sav.sk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3060972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3060972/"
+      }
+    }
+  ],
+  "foundingDate": "1990",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425138.9",
+      "url": "https://identifiers.org/grid:grid.425138.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000446655790",
+      "url": "https://isni.org/isni/0000000446655790"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IZ SAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h7qq074",
+      "name": "Slovak Academy of Sciences"
+    }
+  ]
+}

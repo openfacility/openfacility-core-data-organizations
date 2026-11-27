@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0494tzz73",
+  "name": "Institut du cancer Rosalind & Morris Goodman",
+  "alternateName": [
+    "ICG",
+    "Centre du cancer de McGill",
+    "Institut du cancer Rosalind et Morris Goodman",
+    "Rosalind and Morris Goodman Cancer Institute",
+    "Rosalind & Morris Goodman Cancer Institute"
+  ],
+  "url": "https://www.goodmancancer.ca/fr/accueil",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6077243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6077243/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q17067298",
+      "url": "https://www.wikidata.org/wiki/Q17067298"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICG"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01pxwe438",
+      "name": "McGill University"
+    }
+  ]
+}

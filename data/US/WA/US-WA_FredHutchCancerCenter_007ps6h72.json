@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/007ps6h72",
+  "name": "Fred Hutch Cancer Center",
+  "alternateName": [
+    "FHCRC",
+    "Fred Hutch",
+    "Fred Hutchinson Cancer Center",
+    "The Hutch"
+  ],
+  "url": "https://www.fredhutch.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5809844/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5809844/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.270240.3",
+      "url": "https://identifiers.org/grid:grid.270240.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121801622",
+      "url": "https://isni.org/isni/0000000121801622"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1452369",
+      "url": "https://www.wikidata.org/wiki/Q1452369"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100005895",
+      "url": "https://doi.org/10.13039/100005895"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FHCRC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wdsp051",
+      "name": "Cape Town HVTN Immunology Laboratory / Hutchinson Centre Research Institute of South Africa"
+    }
+  ]
+}

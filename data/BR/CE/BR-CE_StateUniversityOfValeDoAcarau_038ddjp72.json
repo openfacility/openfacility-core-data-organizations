@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038ddjp72",
+  "name": "State University of Vale do Acaraú",
+  "alternateName": [
+    "UVA",
+    "Universidade Estadual Vale do Acaraú"
+  ],
+  "url": "http://www.uvanet.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3387296/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3387296/"
+      }
+    }
+  ],
+  "foundingDate": "1968",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.442232.1",
+      "url": "https://identifiers.org/grid:grid.442232.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093503483",
+      "url": "https://isni.org/isni/0000000093503483"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7894363",
+      "url": "https://www.wikidata.org/wiki/Q7894363"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UVA"
+    }
+  ]
+}

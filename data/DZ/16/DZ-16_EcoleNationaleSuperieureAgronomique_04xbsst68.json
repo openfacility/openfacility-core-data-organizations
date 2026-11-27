@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04xbsst68",
+  "name": "École Nationale Supérieure Agronomique",
+  "alternateName": [
+    "ENSA",
+    "INA",
+    "National Institute of Agronomic",
+    "Higher National Agronomic School",
+    "لمدرسة الوطنية العليا للفلاحة"
+  ],
+  "url": "https://www.ensa.dz/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2507480/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2507480/"
+      }
+    }
+  ],
+  "foundingDate": "1905",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.442329.a",
+      "url": "https://identifiers.org/grid:grid.442329.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q21512516",
+      "url": "https://www.wikidata.org/wiki/Q21512516"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ENSA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "INA"
+    }
+  ]
+}

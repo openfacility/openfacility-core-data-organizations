@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00we3bs91",
+  "name": "DuPont (Netherlands)",
+  "alternateName": [
+    "E. I. du Pont de Nemours and Company"
+  ],
+  "url": "http://www.dupontnederland.nl/?_ga=1.169442465.1079985965.1471857506",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751773/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2751773/"
+      }
+    }
+  ],
+  "foundingDate": "1802",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424962.f",
+      "url": "https://identifiers.org/grid:grid.424962.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q28971330",
+      "url": "https://www.wikidata.org/wiki/Q28971330"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03g3m1w62",
+      "name": "DuPont (United States)"
+    }
+  ]
+}

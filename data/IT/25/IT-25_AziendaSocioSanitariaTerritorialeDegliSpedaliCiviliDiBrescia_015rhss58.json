@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/015rhss58",
+  "name": "Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia",
+  "alternateName": [
+    "ASST Spedali Civili di Brescia",
+    "Azienda Ospedaliera Spedali Civili di Brescia",
+    "Spedali Civili di Brescia",
+    "Regional Health Care and Social Agency Civil Hospitals of Brescia"
+  ],
+  "url": "https://www.asst-spedalicivili.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181554/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3181554/"
+      }
+    }
+  ],
+  "foundingDate": "1427",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412725.7",
+      "url": "https://identifiers.org/grid:grid.412725.7"
+    }
+  ]
+}

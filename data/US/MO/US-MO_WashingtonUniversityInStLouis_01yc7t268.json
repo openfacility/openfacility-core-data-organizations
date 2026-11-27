@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01yc7t268",
+  "name": "Washington University in St. Louis",
+  "alternateName": [
+    "WUSTL",
+    "Washington University",
+    "Universidad Washington en San Luis",
+    "Université Washington à Saint-louis"
+  ],
+  "url": "http://wustl.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4407066/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4407066/"
+      }
+    }
+  ],
+  "foundingDate": "1853",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4367.6",
+      "url": "https://identifiers.org/grid:grid.4367.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369350",
+      "url": "https://isni.org/isni/0000000419369350"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q777403",
+      "url": "https://www.wikidata.org/wiki/Q777403"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007268",
+      "url": "https://doi.org/10.13039/100007268"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "WUSTL"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02swjdp46",
+      "name": "Children’s Discovery Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qn8ky51",
+      "name": "Washington University Physicians"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03x3g5467",
+      "name": "Taylor Family Institute for Innovative Psychiatric Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vrw9r19",
+      "name": "Tyson Research Center"
+    }
+  ]
+}

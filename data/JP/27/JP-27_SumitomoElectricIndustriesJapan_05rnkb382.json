@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05rnkb382",
+  "name": "Sumitomo Electric Industries (Japan)",
+  "alternateName": [
+    "住友電気工業"
+  ],
+  "url": "http://global-sei.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1853909/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1853909/"
+      }
+    }
+  ],
+  "foundingDate": "1897",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410799.2",
+      "url": "https://identifiers.org/grid:grid.410799.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121862177",
+      "url": "https://isni.org/isni/0000000121862177"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1814247",
+      "url": "https://www.wikidata.org/wiki/Q1814247"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016690",
+      "url": "https://doi.org/10.13039/100016690"
+    }
+  ]
+}

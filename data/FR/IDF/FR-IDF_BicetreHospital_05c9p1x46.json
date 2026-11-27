@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05c9p1x46",
+  "name": "Bicêtre Hospital",
+  "alternateName": [
+    "Hospice de la Vieillesse Hommes"
+  ],
+  "url": "http://hopital-bicetre.aphp.fr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3003737/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3003737/"
+      }
+    }
+  ],
+  "foundingDate": "1642",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.413784.d",
+      "url": "https://identifiers.org/grid:grid.413784.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121817253",
+      "url": "https://isni.org/isni/0000000121817253"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15217751",
+      "url": "https://www.wikidata.org/wiki/Q15217751"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pg5jh14",
+      "name": "Assistance Publique – Hôpitaux de Paris"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01s0ssk34",
+      "name": "Hôpitaux universitaires Paris Sud"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052rhgg57",
+      "name": "Institut Biomédical du Val de Bièvre"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04n143x36",
+  "name": "Unidad Ejecutora Lillo",
+  "alternateName": [
+    "UEL"
+  ],
+  "url": "http://lillo.org.ar/uel/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3836873/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3836873/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.507425.1",
+      "url": "https://identifiers.org/grid:grid.507425.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UEL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04krkan79",
+      "name": "Fundación Miguel Lillo"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03cqe8w59",
+      "name": "Consejo Nacional de Investigaciones Científicas y Técnicas"
+    }
+  ]
+}

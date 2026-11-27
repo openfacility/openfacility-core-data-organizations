@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/005w8dd04",
+  "name": "IBM Research - Almaden",
+  "url": "http://research.ibm.com/labs/almaden/index.shtml",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5392171/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5392171/"
+      }
+    }
+  ],
+  "foundingDate": "1986",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.481551.c",
+      "url": "https://identifiers.org/grid:grid.481551.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1653099",
+      "url": "https://www.wikidata.org/wiki/Q1653099"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0265w5591",
+      "name": "IBM Research - Thomas J. Watson Research Center"
+    }
+  ]
+}

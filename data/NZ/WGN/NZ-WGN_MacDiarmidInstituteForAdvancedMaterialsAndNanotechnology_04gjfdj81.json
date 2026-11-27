@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gjfdj81",
+  "name": "MacDiarmid Institute for Advanced Materials and Nanotechnology",
+  "alternateName": [
+    "MacDiarmid Institute"
+  ],
+  "url": "https://www.macdiarmid.ac.nz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2179537/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2179537/"
+      }
+    }
+  ],
+  "foundingDate": "2002",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482895.a",
+      "url": "https://identifiers.org/grid:grid.482895.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6721799",
+      "url": "https://www.wikidata.org/wiki/Q6721799"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013266",
+      "url": "https://doi.org/10.13039/501100013266"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0040r6f76",
+      "name": "Victoria University of Wellington"
+    }
+  ]
+}

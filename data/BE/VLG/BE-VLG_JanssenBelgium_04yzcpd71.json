@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04yzcpd71",
+  "name": "Janssen (Belgium)",
+  "alternateName": [
+    "Janssen Pharmaceutica"
+  ],
+  "url": "https://www.janssen.com/belgium/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2802435/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2802435/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419619.2",
+      "url": "https://identifiers.org/grid:grid.419619.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406230341",
+      "url": "https://isni.org/isni/0000000406230341"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q903523",
+      "url": "https://www.wikidata.org/wiki/Q903523"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qd7mz70",
+      "name": "Johnson & Johnson (United States)"
+    }
+  ]
+}

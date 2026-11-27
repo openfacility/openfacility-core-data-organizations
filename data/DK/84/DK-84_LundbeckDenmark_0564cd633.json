@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0564cd633",
+  "name": "Lundbeck (Denmark)",
+  "url": "http://lundbeck.com/dk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2618425/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2610802/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2610802/"
+      }
+    }
+  ],
+  "foundingDate": "1915",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424580.f",
+      "url": "https://identifiers.org/grid:grid.424580.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404767612",
+      "url": "https://isni.org/isni/0000000404767612"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q902171",
+      "url": "https://www.wikidata.org/wiki/Q902171"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013327",
+      "url": "https://doi.org/10.13039/501100013327"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039skw388",
+      "name": "Lundbeck (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05xqrcz80",
+      "name": "Lundbeck (Italy)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/057hqh897",
+      "name": "Lundbeck (South Korea)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/020dbrn58",
+      "name": "Lundbeck (Spain)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04a2yjk98",
+      "name": "Lundbeck (United States)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036k1r314",
+      "name": "Lundbeck (Portugal)"
+    }
+  ]
+}

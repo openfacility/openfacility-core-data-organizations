@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/029rhq550",
+  "name": "Max Planck Institute for Plasma Physics - Greifswald",
+  "alternateName": [
+    "IPP Greifswald",
+    "Max-Planck-Institut für Plasmaphysik, Teilinstitut Greifswald"
+  ],
+  "url": "https://www.mpg.de/155019/ipp_greifswald?section=all",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2917788/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2917788/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.475228.e",
+      "url": "https://identifiers.org/grid:grid.475228.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q33526667",
+      "url": "https://www.wikidata.org/wiki/Q33526667"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03taest98",
+      "name": "Max Planck Institute for Plasma Physics"
+    }
+  ]
+}

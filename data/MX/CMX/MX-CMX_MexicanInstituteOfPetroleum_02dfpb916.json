@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02dfpb916",
+  "name": "Mexican Institute of Petroleum",
+  "alternateName": [
+    "IMP",
+    "Instituto Mexicano del Petróleo"
+  ],
+  "url": "https://www.gob.mx/imp",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3530597/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3530597/"
+      }
+    }
+  ],
+  "foundingDate": "1965",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419156.e",
+      "url": "https://identifiers.org/grid:grid.419156.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000105983366",
+      "url": "https://isni.org/isni/0000000105983366"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q980969",
+      "url": "https://www.wikidata.org/wiki/Q980969"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009893",
+      "url": "https://doi.org/10.13039/501100009893"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMP"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05hffr360",
+  "name": "Khalifa University of Science and Technology",
+  "alternateName": [
+    "KUSTAR",
+    "Khalifa University",
+    "جامعة خليفة للعلوم والتكنولوجيا والبحوث"
+  ],
+  "url": "https://www.ku.ac.ae/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/292968/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/292968/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440568.b",
+      "url": "https://identifiers.org/grid:grid.440568.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417629729",
+      "url": "https://isni.org/isni/0000000417629729"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6399651",
+      "url": "https://www.wikidata.org/wiki/Q6399651"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004070",
+      "url": "https://doi.org/10.13039/501100004070"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KUSTAR"
+    }
+  ]
+}

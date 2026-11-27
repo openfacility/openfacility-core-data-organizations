@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/026sv7t11",
+  "name": "Qingdao National Laboratory for Marine Science and Technology",
+  "alternateName": [
+    "QNLM",
+    "Pilot National Laboratory for Marine Science and Technology (QNLM)",
+    "青岛海洋科学与技术国家实验室"
+  ],
+  "url": "http://www.qnlm.ac/en/index",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1797929/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1797929/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.484590.4",
+      "url": "https://identifiers.org/grid:grid.484590.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000459983072",
+      "url": "https://isni.org/isni/0000000459983072"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q36875030",
+      "url": "https://www.wikidata.org/wiki/Q36875030"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100010954",
+      "url": "https://doi.org/10.13039/501100010954"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "QNLM"
+    }
+  ]
+}

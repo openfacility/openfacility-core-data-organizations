@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05fd1hd85",
+  "name": "Tbilisi State University",
+  "alternateName": [
+    "TSU",
+    "Ivane Javakhishvili Tbilisi State University",
+    "Ivane Javaxishvilis saxelobis Tbilisis saxelmts'ipo universit'et'i",
+    "Tbilisi Dövlət Universiteti",
+    "Тбилисский государственный университет",
+    "Թբիլիսիի պետական համալսարան",
+    "თბილისის სახელმწიფო უნივერსიტეტი"
+  ],
+  "url": "https://www.tsu.ge/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/611717/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/611717/"
+      }
+    }
+  ],
+  "foundingDate": "1918",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.26193.3f",
+      "url": "https://identifiers.org/grid:grid.26193.3f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120346082",
+      "url": "https://isni.org/isni/0000000120346082"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q37008",
+      "url": "https://www.wikidata.org/wiki/Q37008"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TSU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03e86d016",
+      "name": "Vakhushti Bagrationi Institute of Geography"
+    }
+  ]
+}

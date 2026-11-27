@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01cc3fy72",
+  "name": "Ikerbasque",
+  "alternateName": [
+    "Basque Foundation for Science"
+  ],
+  "url": "https://www.ikerbasque.net",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3128026/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3128026/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.424810.b",
+      "url": "https://identifiers.org/grid:grid.424810.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404672314",
+      "url": "https://isni.org/isni/0000000404672314"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5995880",
+      "url": "https://www.wikidata.org/wiki/Q5995880"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003989",
+      "url": "https://doi.org/10.13039/501100003989"
+    }
+  ]
+}

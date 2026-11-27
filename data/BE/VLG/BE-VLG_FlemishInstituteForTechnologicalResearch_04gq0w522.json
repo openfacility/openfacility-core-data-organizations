@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04gq0w522",
+  "name": "Flemish Institute for Technological Research",
+  "alternateName": [
+    "VITO",
+    "Vlaamse Instelling voor Technologisch Onderzoek"
+  ],
+  "url": "https://vito.be",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2791067/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2791067/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6717.7",
+      "url": "https://identifiers.org/grid:grid.6717.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120341548",
+      "url": "https://isni.org/isni/0000000120341548"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1863267",
+      "url": "https://www.wikidata.org/wiki/Q1863267"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007610",
+      "url": "https://doi.org/10.13039/501100007610"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "VITO"
+    }
+  ]
+}

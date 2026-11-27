@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ayjn504",
+  "name": "Tecnológico de Monterrey",
+  "alternateName": [
+    "ITESM",
+    "Monterrey Institute of Technology",
+    "Monterrey Tech",
+    "Tec de Monterrey",
+    "Instituto Tecnológico y de Estudios Superiores de Monterrey"
+  ],
+  "url": "https://tec.mx/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3995465/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3995465/"
+      }
+    }
+  ],
+  "foundingDate": "1943",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419886.a",
+      "url": "https://identifiers.org/grid:grid.419886.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122034701",
+      "url": "https://isni.org/isni/0000000122034701"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1343885",
+      "url": "https://www.wikidata.org/wiki/Q1343885"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004961",
+      "url": "https://doi.org/10.13039/501100004961"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ITESM"
+    }
+  ]
+}

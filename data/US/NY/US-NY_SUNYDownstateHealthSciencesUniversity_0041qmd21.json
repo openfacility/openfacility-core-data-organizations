@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0041qmd21",
+  "name": "SUNY Downstate Health Sciences University",
+  "alternateName": [
+    "Downstate Health Sciences",
+    "SUNY Downstate Medical Center",
+    "State University of New York Downstate Health Sciences University"
+  ],
+  "url": "https://www.downstate.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5110302/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5110302/"
+      }
+    }
+  ],
+  "foundingDate": "1860",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.262863.b",
+      "url": "https://identifiers.org/grid:grid.262863.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106932202",
+      "url": "https://isni.org/isni/0000000106932202"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3246712",
+      "url": "https://www.wikidata.org/wiki/Q3246712"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009740",
+      "url": "https://doi.org/10.13039/100009740"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q1z8k08",
+      "name": "State University of New York"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kym5p45",
+      "name": "Downstate Health Physicians"
+    }
+  ]
+}

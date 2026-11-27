@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00xpayr72",
+  "name": "Planta Piloto de Ingeniería Química",
+  "alternateName": [
+    "PLAPIQUI"
+  ],
+  "url": "http://www.plapiqui.edu.ar/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3865086/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3865086/"
+      }
+    }
+  ],
+  "foundingDate": "1963",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.502049.a",
+      "url": "https://identifiers.org/grid:grid.502049.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405712322",
+      "url": "https://isni.org/isni/0000000405712322"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PLAPIQUI"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03efzvv60",
+      "name": "Centro Científico Tecnológico - Bahía Blanca"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028crwz56",
+      "name": "Universidad Nacional del Sur"
+    }
+  ]
+}

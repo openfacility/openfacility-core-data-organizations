@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04a711r87",
+  "name": "South African Nuclear Energy Corporation (South Africa)",
+  "alternateName": [
+    "Necsa"
+  ],
+  "url": "https://www.necsa.co.za",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/964137/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/964137/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463569.b",
+      "url": "https://identifiers.org/grid:grid.463569.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088190048",
+      "url": "https://isni.org/isni/0000000088190048"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7565758",
+      "url": "https://www.wikidata.org/wiki/Q7565758"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100023735",
+      "url": "https://doi.org/10.13039/501100023735"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "Necsa"
+    }
+  ]
+}

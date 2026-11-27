@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05qghxh33",
+  "name": "Stony Brook University",
+  "alternateName": [
+    "SBU",
+    "SUNY Stony Brook",
+    "State University of New York Stony Brook",
+    "Universidad de Stony Brook",
+    "Université d'État de new york à stony brook"
+  ],
+  "url": "https://www.stonybrook.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5139865/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5139865/"
+      }
+    }
+  ],
+  "foundingDate": "1957",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.36425.36",
+      "url": "https://identifiers.org/grid:grid.36425.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122169681",
+      "url": "https://isni.org/isni/0000000122169681"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q969850",
+      "url": "https://www.wikidata.org/wiki/Q969850"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007259",
+      "url": "https://doi.org/10.13039/100007259"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SBU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01q1z8k08",
+      "name": "State University of New York"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/031m8s392",
+      "name": "New York Sea Grant"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01882y777",
+      "name": "Stony Brook Medicine"
+    }
+  ]
+}

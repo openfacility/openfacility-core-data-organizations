@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03a64bh57",
+  "name": "University of Catania",
+  "alternateName": [
+    "Università di Catania",
+    "Università degli Studi di Catania",
+    "Universität Catania",
+    "Université de catane"
+  ],
+  "url": "https://www.unict.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2525068/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2525068/"
+      }
+    }
+  ],
+  "foundingDate": "1434",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8158.4",
+      "url": "https://identifiers.org/grid:grid.8158.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417571969",
+      "url": "https://isni.org/isni/0000000417571969"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1248821",
+      "url": "https://www.wikidata.org/wiki/Q1248821"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004505",
+      "url": "https://doi.org/10.13039/501100004505"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02wdzfm91",
+      "name": "Centro Siciliano di Fisica Nucleare e di Struttura della Materia"
+    }
+  ]
+}

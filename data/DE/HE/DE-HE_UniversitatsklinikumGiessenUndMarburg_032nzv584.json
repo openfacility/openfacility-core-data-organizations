@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/032nzv584",
+  "name": "Universitätsklinikum Gießen und Marburg",
+  "alternateName": [
+    "UKGM",
+    "University Hospital of Giessen and Marburg"
+  ],
+  "url": "https://www.ukgm.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2920512/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2920512/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411067.5",
+      "url": "https://identifiers.org/grid:grid.411067.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000085849230",
+      "url": "https://isni.org/isni/0000000085849230"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2496396",
+      "url": "https://www.wikidata.org/wiki/Q2496396"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009560",
+      "url": "https://doi.org/10.13039/501100009560"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UKGM"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0246zee65",
+      "name": "Hals- Nasen- und Ohrenklinik Gießen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/032kej893",
+      "name": "Poliklinik für Zahnärztliche Prothetik"
+    }
+  ]
+}

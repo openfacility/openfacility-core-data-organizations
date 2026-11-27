@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ae7xs76",
+  "name": "Laboratoire énergétique mécanique électromagnétisme",
+  "alternateName": [
+    "LEME",
+    "EA 4416",
+    "EA4416",
+    "Energetics, Mechanics and Electromagnetism Laboratory",
+    "LEME : Laboratoire Energétique Mécanique Electromagnétisme"
+  ],
+  "url": "https://leme.parisnanterre.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2968819/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2968819/"
+      }
+    }
+  ],
+  "foundingDate": "2009",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51784861",
+      "url": "https://www.wikidata.org/wiki/Q51784861"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LEME"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013bkhk48",
+      "name": "Université Paris Nanterre"
+    }
+  ]
+}

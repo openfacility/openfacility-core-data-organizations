@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01scyh794",
+  "name": "Nanjing University of Aeronautics and Astronautics",
+  "alternateName": [
+    "NUAA",
+    "Nanjing Aeronautical Institute",
+    "Nanjing College of Aviation Industry",
+    "南京航空航天大学"
+  ],
+  "url": "https://www.nuaa.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1799962/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1799962/"
+      }
+    }
+  ],
+  "foundingDate": "1952",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.64938.30",
+      "url": "https://identifiers.org/grid:grid.64938.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095589911",
+      "url": "https://isni.org/isni/0000000095589911"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q23110",
+      "url": "https://www.wikidata.org/wiki/Q23110"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004193",
+      "url": "https://doi.org/10.13039/501100004193"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NUAA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059nn3902",
+      "name": "State Key Laboratory of Mechanical Structure Mechanics and Control"
+    }
+  ]
+}

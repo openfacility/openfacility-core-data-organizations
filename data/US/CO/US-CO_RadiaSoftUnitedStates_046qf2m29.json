@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/046qf2m29",
+  "name": "RadiaSoft (United States)",
+  "url": "http://radiasoft.net/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5574991/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5574991/"
+      }
+    }
+  ],
+  "foundingDate": "2013",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470613.7",
+      "url": "https://identifiers.org/grid:grid.470613.7"
+    }
+  ]
+}

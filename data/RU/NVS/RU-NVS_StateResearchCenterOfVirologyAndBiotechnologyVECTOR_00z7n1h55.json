@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00z7n1h55",
+  "name": "State Research Center of Virology and Biotechnology VECTOR",
+  "alternateName": [
+    "Vector Institute",
+    "Федеральное бюджетное учреждение науки Государственный научный центр вирусологии и биотехнологии Вектор"
+  ],
+  "url": "http://www.vector.nsc.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1502847/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1502847/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419755.b",
+      "url": "https://identifiers.org/grid:grid.419755.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4106097",
+      "url": "https://www.wikidata.org/wiki/Q4106097"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03fn1w943",
+      "name": "International Science and Technology Center"
+    }
+  ]
+}

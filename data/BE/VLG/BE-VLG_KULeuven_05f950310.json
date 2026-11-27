@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05f950310",
+  "name": "KU Leuven",
+  "alternateName": [
+    "KUL",
+    "Catholic University of Leuven",
+    "University of Leuven",
+    "Katholieke Universiteit Leuven"
+  ],
+  "url": "https://www.kuleuven.be",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2792482/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2792482/"
+      }
+    }
+  ],
+  "foundingDate": "1425",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5596.f",
+      "url": "https://identifiers.org/grid:grid.5596.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106687884",
+      "url": "https://isni.org/isni/0000000106687884"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q833670",
+      "url": "https://www.wikidata.org/wiki/Q833670"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004040",
+      "url": "https://doi.org/10.13039/501100004040"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KUL"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04sc67422",
+      "name": "Neuroelectronics Research Flanders"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/045c7t348",
+      "name": "VIB-KU Leuven Center for Brain & Disease Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00eyng893",
+      "name": "VIB-KU Leuven Center for Cancer Biology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02bpp8r91",
+      "name": "VIB-KU Leuven Center for Microbiology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01mt46z25",
+      "name": "Leuven Stem Cell Institute"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05k705z76",
+  "name": "Institut de Recherche sur les Lois Fondamentales de l'Univers",
+  "alternateName": [
+    "IRFU",
+    "Institute of Research into the Fundamental Laws of the Universe"
+  ],
+  "url": "https://irfu.cea.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3016078/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3016078/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457342.3",
+      "url": "https://identifiers.org/grid:grid.457342.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q19945100",
+      "url": "https://www.wikidata.org/wiki/Q19945100"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IRFU"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01yvj5k91",
+      "name": "Direction de la Recherche Fondamentale"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05e5ch838",
+      "name": "Département des Accélérateurs, de Cryogénie et de Magnétisme"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0266cgx57",
+      "name": "Département d'Electronique des Détecteurs et d'Informatique pour la Physique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/035xy2s54",
+      "name": "Département d'Ingénierie des Systèmes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00ern2s92",
+      "name": "Département de Physique Nucléaire"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05q5cyp41",
+      "name": "Département de Physique des Particules"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03yz9dq27",
+      "name": "Laboratoire de Recherche sur les Sciences de la Matière"
+    }
+  ]
+}

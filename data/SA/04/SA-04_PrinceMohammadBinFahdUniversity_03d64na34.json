@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03d64na34",
+  "name": "Prince Mohammad bin Fahd University",
+  "alternateName": [
+    "PMU",
+    "جامعة الأمير محمد بن فهد"
+  ],
+  "url": "https://www.pmu.edu.sa/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/109323/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/109323/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.449337.e",
+      "url": "https://identifiers.org/grid:grid.449337.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417566721",
+      "url": "https://isni.org/isni/0000000417566721"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7244166",
+      "url": "https://www.wikidata.org/wiki/Q7244166"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100013781",
+      "url": "https://doi.org/10.13039/501100013781"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PMU"
+    }
+  ]
+}

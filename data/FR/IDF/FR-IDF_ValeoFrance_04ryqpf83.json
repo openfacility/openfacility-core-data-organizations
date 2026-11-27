@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ryqpf83",
+  "name": "Valeo (France)",
+  "url": "http://www.valeo.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988507/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988507/"
+      }
+    }
+  ],
+  "foundingDate": "1923",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.426596.a",
+      "url": "https://identifiers.org/grid:grid.426596.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404284282",
+      "url": "https://isni.org/isni/0000000404284282"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1305281",
+      "url": "https://www.wikidata.org/wiki/Q1305281"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03kx9nw13",
+      "name": "Valeo (Brazil)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rbqz184",
+      "name": "Valeo (Czechia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zkeq752",
+      "name": "Valeo (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/031sgpn76",
+      "name": "Valeo (Ireland)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03z3d5x54",
+      "name": "Valeo (Japan)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05nqd9f14",
+      "name": "Valeo (South Korea)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05x7wqc91",
+      "name": "Valeo (United States)"
+    }
+  ]
+}

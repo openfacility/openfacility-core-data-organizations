@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/003ccjg76",
+  "name": "Centro de Física das Universidades do Minho e do Porto",
+  "alternateName": [
+    "CF-UM-UP"
+  ],
+  "url": "https://cf-um-up.pt",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2742032/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2742032/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000458973462",
+      "url": "https://isni.org/isni/0000000458973462"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CF-UM-UP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/037wpkx04",
+      "name": "University of Minho"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/043pwc612",
+      "name": "Universidade do Porto"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/008zj0x80",
+  "name": "Hackensack University Medical Center",
+  "alternateName": [
+    "HUMC ",
+    "HackensackUMC"
+  ],
+  "url": "http://www.hackensackumc.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5098706/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5098706/"
+      }
+    }
+  ],
+  "foundingDate": "1881",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.239835.6",
+      "url": "https://identifiers.org/grid:grid.239835.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404076328",
+      "url": "https://isni.org/isni/0000000404076328"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5637237",
+      "url": "https://www.wikidata.org/wiki/Q5637237"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "HUMC "
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04dzvew28",
+      "name": "Hackensack University Medical Center Mountainside"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/040s7at76",
+      "name": "Hackensack University Medical Center at Pascack Valley"
+    }
+  ]
+}

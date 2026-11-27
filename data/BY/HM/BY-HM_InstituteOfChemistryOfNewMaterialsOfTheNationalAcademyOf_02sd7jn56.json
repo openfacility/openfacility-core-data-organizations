@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02sd7jn56",
+  "name": "Institute of Chemistry of New Materials of the National Academy of Sciences of Belarus",
+  "alternateName": [
+    "IHNM NAS of Belarus",
+    "State Scientific Institution \"Institute of Chemistry of New Materials of the National Academy of Sciences of Belarus\"",
+    "Институт химии новых материалов НАН Беларуси"
+  ],
+  "url": "http://ichnm.by/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/625144/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/625144/"
+      }
+    }
+  ],
+  "foundingDate": "1998",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.512194.a",
+      "url": "https://identifiers.org/grid:grid.512194.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000475337724",
+      "url": "https://isni.org/isni/0000000475337724"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IHNM NAS of Belarus"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02j8pe645",
+      "name": "National Academy of Sciences of Belarus"
+    }
+  ]
+}

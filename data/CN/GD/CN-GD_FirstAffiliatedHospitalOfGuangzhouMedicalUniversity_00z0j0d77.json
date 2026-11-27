@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00z0j0d77",
+  "name": "First Affiliated Hospital of Guangzhou Medical University",
+  "alternateName": [
+    "广州医科大学附属第一医院"
+  ],
+  "url": "http://www.gyfyy.com/cn/index.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809858/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1809858/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.470124.4",
+      "url": "https://identifiers.org/grid:grid.470124.4"
+    }
+  ]
+}

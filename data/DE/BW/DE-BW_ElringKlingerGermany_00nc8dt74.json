@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00nc8dt74",
+  "name": "ElringKlinger (Germany)",
+  "url": "https://www.elringklinger.de/en/node/149",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2937898/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2937898/"
+      }
+    }
+  ],
+  "foundingDate": "1879",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473942.f",
+      "url": "https://identifiers.org/grid:grid.473942.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000460183654",
+      "url": "https://isni.org/isni/0000000460183654"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1333317",
+      "url": "https://www.wikidata.org/wiki/Q1333317"
+    }
+  ]
+}

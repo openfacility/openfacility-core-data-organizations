@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05h992307",
+  "name": "Pacific Northwest National Laboratory",
+  "alternateName": [
+    "PNNL",
+    "Office of Science Pacific Northwest National Laboratory",
+    "United States Department of Energy Office of Science Pacific Northwest National Laboratory"
+  ],
+  "url": "https://www.pnnl.gov/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5808276/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5808276/"
+      }
+    }
+  ],
+  "foundingDate": "1965",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.451303.0",
+      "url": "https://identifiers.org/grid:grid.451303.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122183491",
+      "url": "https://isni.org/isni/0000000122183491"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1076890",
+      "url": "https://www.wikidata.org/wiki/Q1076890"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011661",
+      "url": "https://doi.org/10.13039/100011661"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PNNL"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01h5tnr73",
+      "name": "Battelle"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00mmn6b08",
+      "name": "Office of Science"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058cmd703",
+      "name": "Joint Global Change Research Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04rc0xn13",
+      "name": "Environmental Molecular Sciences Laboratory"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03wpv8896",
+      "name": "Bioproducts Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039fx6g98",
+      "name": "Nuclear Science and Technology Institute"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/014vdsh37",
+      "name": "Advanced Grid Institute"
+    }
+  ]
+}

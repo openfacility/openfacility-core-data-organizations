@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/059wtn003",
+  "name": "Bavarian Center for Applied Energy Research",
+  "alternateName": [
+    "ZAE Bayern",
+    "Bayerisches Zentrum für Angewandte Energieforschung"
+  ],
+  "url": "https://zae-bayern.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2922582/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2922582/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.432437.5",
+      "url": "https://identifiers.org/grid:grid.432437.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000096536862",
+      "url": "https://isni.org/isni/0000000096536862"
+    }
+  ]
+}

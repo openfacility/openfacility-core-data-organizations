@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00bmzhb16",
+  "name": "Gembloux Agro-Bio Tech",
+  "alternateName": [
+    "Faculté Universitaire des Sciences Agronomiques de Gembloux"
+  ],
+  "url": "http://www.gembloux.ulg.ac.be/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2797713/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2797713/"
+      }
+    }
+  ],
+  "foundingDate": "1860",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410510.1",
+      "url": "https://identifiers.org/grid:grid.410510.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122979043",
+      "url": "https://isni.org/isni/0000000122979043"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1499947",
+      "url": "https://www.wikidata.org/wiki/Q1499947"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00afp2z80",
+      "name": "University of Liège"
+    }
+  ]
+}

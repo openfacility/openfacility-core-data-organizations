@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03qrp6t78",
+  "name": "The Neotia University",
+  "alternateName": [
+    "TNU",
+    "Neotia University",
+    "নেওটিয়া বিশ্ববিদ্যালয়"
+  ],
+  "url": "https://www.tnu.in",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1349012/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1349012/"
+      }
+    }
+  ],
+  "foundingDate": "2014",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000050264144X",
+      "url": "https://isni.org/isni/000000050264144X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q20011838",
+      "url": "https://www.wikidata.org/wiki/Q20011838"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100031399",
+      "url": "https://doi.org/10.13039/100031399"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TNU"
+    }
+  ]
+}

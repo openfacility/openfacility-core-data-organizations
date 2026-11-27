@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01r4hwz76",
+  "name": "Institute for Geological and Geochemical Research",
+  "alternateName": [
+    "Földtani és Geokémiai Intézet"
+  ],
+  "url": "http://www.geochem.hu/index_en.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3054643/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3054643/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.481804.1",
+      "url": "https://identifiers.org/grid:grid.481804.1"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/036wvs663",
+      "name": "HUN-REN Research Centre for Astronomy and Earth Sciences"
+    }
+  ]
+}

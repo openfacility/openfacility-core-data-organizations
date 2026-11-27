@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016kvft77",
+  "name": "Hyundai Motors (South Korea)",
+  "alternateName": [
+    "현대자동차"
+  ],
+  "url": "https://www.hyundai.com/kr/ko/e",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1897000/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1835848/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1835848/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.473140.5",
+      "url": "https://identifiers.org/grid:grid.473140.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119549421",
+      "url": "https://isni.org/isni/0000000119549421"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q55931",
+      "url": "https://www.wikidata.org/wiki/Q55931"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05kxbz959",
+      "name": "Hyundai Motor Group (South Korea)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01s2j5a22",
+      "name": "Hyundai Motors (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028394g81",
+      "name": "Hyundai Motors (United States)"
+    }
+  ]
+}

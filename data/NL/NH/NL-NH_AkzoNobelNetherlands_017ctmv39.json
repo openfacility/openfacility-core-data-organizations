@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/017ctmv39",
+  "name": "AkzoNobel (Netherlands)",
+  "url": "https://www.akzonobel.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2759794/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2759794/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423893.7",
+      "url": "https://identifiers.org/grid:grid.423893.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000123373756",
+      "url": "https://isni.org/isni/0000000123373756"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50912",
+      "url": "https://www.wikidata.org/wiki/Q50912"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003177",
+      "url": "https://doi.org/10.13039/501100003177"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00p3k1n22",
+      "name": "AkzoNobel (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02y4q0y44",
+      "name": "AkzoNobel (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04achrx04",
+      "name": "AkzoNobel (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/003rpah63",
+      "name": "AkzoNobel (Sweden)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05br4cc69",
+      "name": "AkzoNobel (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0579kbh86",
+      "name": "AkzoNobel (United States)"
+    }
+  ]
+}

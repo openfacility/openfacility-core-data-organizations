@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/026vcq606",
+  "name": "KTH Royal Institute of Technology",
+  "alternateName": [
+    "KTH",
+    "Royal Institute of Technology",
+    "Kungliga Tekniska högskolan",
+    "Kuninkaallinen teknillinen korkeakoulu"
+  ],
+  "url": "https://www.kth.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2673730/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2673730/"
+      }
+    }
+  ],
+  "foundingDate": "1827",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5037.1",
+      "url": "https://identifiers.org/grid:grid.5037.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121581746",
+      "url": "https://isni.org/isni/0000000121581746"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q854280",
+      "url": "https://www.wikidata.org/wiki/Q854280"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004270",
+      "url": "https://doi.org/10.13039/501100004270"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KTH"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/058zxsr17",
+      "name": "Bolin Centre for Climate Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/039qvmf95",
+      "name": "Wallenberg Wood Science Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ztymy03",
+      "name": "Digital Futures"
+    }
+  ]
+}

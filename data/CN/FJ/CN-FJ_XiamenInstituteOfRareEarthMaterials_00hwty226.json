@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00hwty226",
+  "name": "Xiamen Institute of Rare-earth Materials",
+  "alternateName": [
+    "XMIREM",
+    "中国科学院海西研究院厦门稀土材料研究所"
+  ],
+  "url": "http://www.xmirem.ac.cn/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1790645/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1790645/"
+      }
+    }
+  ],
+  "foundingDate": "2012",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482760.f",
+      "url": "https://identifiers.org/grid:grid.482760.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "XMIREM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05ev3vr27",
+      "name": "Quanzhou Institute of Equipment Manufacturing Haixi Institute"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001swhm52",
+  "name": "Shimon Peres Negev Nuclear Research Center",
+  "alternateName": [
+    "NRCN",
+    "Negev Nuclear Research Center",
+    "קריה למחקר גרעיני – נגב ע\"ש שמעון פרס"
+  ],
+  "url": "http://nrcn.gov.il",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/294886/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/294886/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404707206",
+      "url": "https://isni.org/isni/0000000404707206"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1752912",
+      "url": "https://www.wikidata.org/wiki/Q1752912"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NRCN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01bh2qr63",
+      "name": "Israel Atomic Energy Commission"
+    }
+  ]
+}

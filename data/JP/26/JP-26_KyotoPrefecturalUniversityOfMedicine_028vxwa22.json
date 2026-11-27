@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/028vxwa22",
+  "name": "Kyoto Prefectural University of Medicine",
+  "alternateName": [
+    "Kyoto Furitsu Ika Daigaku",
+    "京都府立医科大学"
+  ],
+  "url": "http://www.kpu-m.ac.jp/doc/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1857910/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1857910/"
+      }
+    }
+  ],
+  "foundingDate": "1872",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.272458.e",
+      "url": "https://identifiers.org/grid:grid.272458.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106674960",
+      "url": "https://isni.org/isni/0000000106674960"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1325968",
+      "url": "https://www.wikidata.org/wiki/Q1325968"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001fp6m85",
+      "name": "Kyoto Prefectural Public University Corporation"
+    }
+  ]
+}

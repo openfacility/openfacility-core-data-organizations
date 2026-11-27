@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05gz77z03",
+  "name": "Thales Alenia Space (France)",
+  "alternateName": [
+    "Thales Alenia Space"
+  ],
+  "url": "https://www.thalesaleniaspace.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3028808/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3028808/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q128356",
+      "url": "https://www.wikidata.org/wiki/Q128356"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0470vke61",
+      "name": "Leonardo (Italy)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04emwm605",
+      "name": "Thales (France)"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02spbd534",
+      "name": "Thales Alenia Space (Italy)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/034gcgd08",
+  "name": "University of Hartford",
+  "alternateName": [
+    "Université de Hartford"
+  ],
+  "url": "https://www.hartford.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4845411/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4845411/"
+      }
+    }
+  ],
+  "foundingDate": "1877",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266419.e",
+      "url": "https://identifiers.org/grid:grid.266419.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000103529100",
+      "url": "https://isni.org/isni/0000000103529100"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q747053",
+      "url": "https://www.wikidata.org/wiki/Q747053"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011351",
+      "url": "https://doi.org/10.13039/100011351"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01th7sf79",
+      "name": "Connecticut Space Grant Consortium"
+    }
+  ]
+}

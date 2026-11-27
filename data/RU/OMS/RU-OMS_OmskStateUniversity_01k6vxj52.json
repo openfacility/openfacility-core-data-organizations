@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01k6vxj52",
+  "name": "Omsk State University",
+  "alternateName": [
+    "OmSU",
+    "Омский государственный университет имени Ф. М. Достоевского"
+  ],
+  "url": "http://www.omsu.ru/page.php?id=",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1496153/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1496153/"
+      }
+    }
+  ],
+  "foundingDate": "1974",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.77431.36",
+      "url": "https://identifiers.org/grid:grid.77431.36"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110107619",
+      "url": "https://isni.org/isni/0000000110107619"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1664127",
+      "url": "https://www.wikidata.org/wiki/Q1664127"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "OmSU"
+    }
+  ]
+}

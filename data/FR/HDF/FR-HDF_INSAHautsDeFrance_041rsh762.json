@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/041rsh762",
+  "name": "INSA Hauts-de-France",
+  "alternateName": [
+    "Institut national des sciences appliquées Hauts-de-France"
+  ],
+  "url": "https://www.insa-hautsdefrance.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2971041/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2971041/"
+      }
+    }
+  ],
+  "foundingDate": "2019",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q67212715",
+      "url": "https://www.wikidata.org/wiki/Q67212715"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ezch769",
+      "name": "Université Polytechnique Hauts-de-France"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/006z7v557",
+      "name": "Laboratoire d'Automatique, de Mécanique et d'Informatique Industrielles et Humaines"
+    }
+  ]
+}

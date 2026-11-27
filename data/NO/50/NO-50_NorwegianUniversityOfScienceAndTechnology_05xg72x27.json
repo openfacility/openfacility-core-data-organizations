@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05xg72x27",
+  "name": "Norwegian University of Science and Technology",
+  "alternateName": [
+    "NTNU",
+    "NTNU – Norwegian University of Science and Technology",
+    "Norges Teknisk-Naturvitenskapelige Universitet",
+    "Norjan teknis-luonnontieteellinen yliopisto"
+  ],
+  "url": "https://www.ntnu.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3133880/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3133880/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5947.f",
+      "url": "https://identifiers.org/grid:grid.5947.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000115162393",
+      "url": "https://isni.org/isni/0000000115162393"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q314536",
+      "url": "https://www.wikidata.org/wiki/Q314536"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100009123",
+      "url": "https://doi.org/10.13039/100009123"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NTNU"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02eq2w707",
+  "name": "National Academies of Sciences, Engineering, and Medicine",
+  "alternateName": [
+    "NASEM",
+    "NRC",
+    "National Research Council",
+    "the National Academies"
+  ],
+  "url": "https://www.nationalacademies.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4140963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4140963/"
+      }
+    }
+  ],
+  "foundingDate": "1916",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.451487.b",
+      "url": "https://identifiers.org/grid:grid.451487.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3233780",
+      "url": "https://www.wikidata.org/wiki/Q3233780"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100000132",
+      "url": "https://doi.org/10.13039/100000132"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NASEM"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NRC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02a6ztn45",
+      "name": "National Academies Press"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03bdhq605",
+      "name": "National Academy of Engineering"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05bts0a67",
+      "name": "National Academy of Medicine"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/038mfx688",
+      "name": "National Academy of Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02mt26r85",
+      "name": "Transportation Research Board"
+    }
+  ]
+}

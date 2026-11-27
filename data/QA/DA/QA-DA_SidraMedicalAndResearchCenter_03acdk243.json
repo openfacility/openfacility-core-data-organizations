@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03acdk243",
+  "name": "Sidra Medical and Research Center",
+  "url": "http://www.sidra.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/290030/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/290030/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.467063.0",
+      "url": "https://identifiers.org/grid:grid.467063.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403974222",
+      "url": "https://isni.org/isni/0000000403974222"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100019475",
+      "url": "https://doi.org/10.13039/100019475"
+    }
+  ]
+}

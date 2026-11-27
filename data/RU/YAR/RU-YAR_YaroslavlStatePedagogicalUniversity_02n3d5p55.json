@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02n3d5p55",
+  "name": "Yaroslavl State Pedagogical University",
+  "alternateName": [
+    "YAGPU",
+    "федеральное государственное бюджетное образовательное учреждение высшего профессионального образования Ярославский государственный педагогический университет им. К.Д. Ушинского"
+  ],
+  "url": "http://yspu.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/468902/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/468902/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.445128.e",
+      "url": "https://identifiers.org/grid:grid.445128.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404515917",
+      "url": "https://isni.org/isni/0000000404515917"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4538869",
+      "url": "https://www.wikidata.org/wiki/Q4538869"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "YAGPU"
+    }
+  ]
+}

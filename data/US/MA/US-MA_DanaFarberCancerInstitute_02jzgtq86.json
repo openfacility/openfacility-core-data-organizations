@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jzgtq86",
+  "name": "Dana-Farber Cancer Institute",
+  "url": "http://www.dana-farber.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4930956/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4930956/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.65499.37",
+      "url": "https://identifiers.org/grid:grid.65499.37"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121069910",
+      "url": "https://isni.org/isni/0000000121069910"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1159198",
+      "url": "https://www.wikidata.org/wiki/Q1159198"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100007886",
+      "url": "https://doi.org/10.13039/100007886"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05k11pb55",
+      "name": "Dana-Farber/Boston Children's Cancer and Blood Disorders Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05rgrbr06",
+      "name": "Dana-Farber Brigham Cancer Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03pvyf116",
+      "name": "Dana-Farber/Harvard Cancer Center"
+    }
+  ]
+}

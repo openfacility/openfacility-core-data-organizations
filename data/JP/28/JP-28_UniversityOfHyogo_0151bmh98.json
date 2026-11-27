@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0151bmh98",
+  "name": "University of Hyogo",
+  "alternateName": [
+    "UH",
+    "Hyogo Prefectural University",
+    "Hyōgo Kenritsu Daigaku",
+    "兵庫県立大学"
+  ],
+  "url": "http://www.u-hyogo.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859171/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1859171/"
+      }
+    }
+  ],
+  "foundingDate": "2004",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.266453.0",
+      "url": "https://identifiers.org/grid:grid.266453.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107249317",
+      "url": "https://isni.org/isni/0000000107249317"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q830901",
+      "url": "https://www.wikidata.org/wiki/Q830901"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017687",
+      "url": "https://doi.org/10.13039/100017687"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UH"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/033w67221",
+      "name": "Institute of Natural and Environmental Sciences, University of Hyogo"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gn28r77",
+      "name": "Nishi-Harima Astronomical Observatory"
+    }
+  ]
+}

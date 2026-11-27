@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00jbx2e92",
+  "name": "Institute of Organic Chemistry with Centre of Phytochemistry",
+  "alternateName": [
+    "IOCCP",
+    "Ban-Institut PO Organichna Himiya",
+    "Институт по органична химия с Център по фитохимия"
+  ],
+  "url": "http://www.orgchm.bas.bg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/728193/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/728193/"
+      }
+    }
+  ],
+  "foundingDate": "1960",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425060.5",
+      "url": "https://identifiers.org/grid:grid.425060.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IOCCP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01x8hew03",
+      "name": "Bulgarian Academy of Sciences"
+    }
+  ]
+}

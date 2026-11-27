@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02766fw43",
+  "name": "Philippine Nuclear Research Institute",
+  "alternateName": [
+    "DOST-PNRI",
+    "PNRI",
+    "DOST - Philippine Nuclear Research Institute",
+    "Department of Science and Technology - Philippine Nuclear Research Institute"
+  ],
+  "url": "https://pnri.dost.gov.ph",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1692192/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1692192/"
+      }
+    }
+  ],
+  "foundingDate": "1958",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100015410",
+      "url": "https://doi.org/10.13039/100015410"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "DOST-PNRI"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PNRI"
+    }
+  ]
+}

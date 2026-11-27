@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0059h1f24",
+  "name": "Prefectural University of Hiroshima",
+  "alternateName": [
+    "Kenritsu Hiroshima Daigaku",
+    "県立広島大学"
+  ],
+  "url": "https://www.pu-hiroshima.ac.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1862415/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1862415/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412155.6",
+      "url": "https://identifiers.org/grid:grid.412155.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107264429",
+      "url": "https://isni.org/isni/0000000107264429"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q940234",
+      "url": "https://www.wikidata.org/wiki/Q940234"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qyy5256",
+      "name": "Hiroshima Prefectural Public University Corporation"
+    }
+  ]
+}

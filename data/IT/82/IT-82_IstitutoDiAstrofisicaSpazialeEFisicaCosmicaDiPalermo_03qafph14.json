@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03qafph14",
+  "name": "Istituto di Astrofisica Spaziale e Fisica cosmica di Palermo",
+  "url": "http://www.iasf-palermo.inaf.it/cgi-bin/INAF/home.cgi",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2523920/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2523920/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.450006.7",
+      "url": "https://identifiers.org/grid:grid.450006.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000449102737",
+      "url": "https://isni.org/isni/0000000449102737"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3803726",
+      "url": "https://www.wikidata.org/wiki/Q3803726"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02gh4kt33",
+      "name": "National Institute for Astrophysics"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/049px0x49",
+  "name": "Dow Chemical (Netherlands)",
+  "alternateName": [
+    "Dow"
+  ],
+  "url": "http://www.dow.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2746420/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2746420/"
+      }
+    }
+  ],
+  "foundingDate": "1897",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.433683.9",
+      "url": "https://identifiers.org/grid:grid.433683.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406217956",
+      "url": "https://isni.org/isni/0000000406217956"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q29653598",
+      "url": "https://www.wikidata.org/wiki/Q29653598"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/032hx4q18",
+      "name": "Dow Chemical (United States)"
+    }
+  ]
+}

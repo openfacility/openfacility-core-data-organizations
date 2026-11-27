@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02t4tdj67",
+  "name": "Interdisciplinary Centre for Mathematical and Computational Modelling, University of Warsaw",
+  "alternateName": [
+    "ICM UW",
+    "Interdisciplinary Centre for Mathematical and Computational Modelling UW",
+    "Interdyscyplinarne Centrum Modelowania Matematycznego i Komputerowego UW"
+  ],
+  "url": "https://icm.edu.pl",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/756135/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/756135/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015097",
+      "url": "https://doi.org/10.13039/501100015097"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ICM UW"
+    }
+  ]
+}

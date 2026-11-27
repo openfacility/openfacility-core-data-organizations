@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/029fer260",
+  "name": "Institute of Materials Research of the Slovak Academy of Sciences",
+  "alternateName": [
+    "IMR SAS",
+    "UMV SAV",
+    "Institute of Materials Research",
+    "Institute of Materials Research SAS",
+    "Institute of Materials Research SAV",
+    "Ústav materiálového výskumu SAV",
+    "Ústav materiálového výskumu SAV, v. v. i.",
+    "Ústav materiálového výskumu Slovenská akadémia vied, v. v. i.",
+    "Ústav materiálového výskumu Slovenská akadémia vied, verejná výskumná inštitúcia",
+    "Ústav materiálového výskumu Slovenská akadémia vied"
+  ],
+  "url": "https://websrv.saske.sk/imr/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/724443/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/724443/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.443862.f",
+      "url": "https://identifiers.org/grid:grid.443862.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404889898",
+      "url": "https://isni.org/isni/0000000404889898"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMR SAS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UMV SAV"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h7qq074",
+      "name": "Slovak Academy of Sciences"
+    }
+  ]
+}

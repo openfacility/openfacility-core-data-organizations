@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0327y7e25",
+  "name": "Institute of Materials Structure Science",
+  "alternateName": [
+    "IMSS",
+    "KEK IMSS",
+    "Busshitsu Kouzou Kagaku Kenkyuujo",
+    "Busshitsu Kozo Kagaku Kenkyujo",
+    "Busshitsu Kōzō Kagaku Kenkyūjo",
+    "High Energy Accelerator Research Organization Institute of Materials Structure Science",
+    "KEK Institute of Materials Structure Science",
+    "ぶっしつこうぞうかがくけんきゅうじょ",
+    "ブッシツコウゾウカガクケンキュウジョ",
+    "大学共同利用機関法人高エネルギー加速器研究機構物質構造科学研究所",
+    "物質構造科学研究所"
+  ],
+  "url": "https://www2.kek.jp/imss/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2110681/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2110681/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119656171",
+      "url": "https://isni.org/isni/0000000119656171"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11570684",
+      "url": "https://www.wikidata.org/wiki/Q11570684"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100024851",
+      "url": "https://doi.org/10.13039/501100024851"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IMSS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KEK IMSS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01g5y5k24",
+      "name": "High Energy Accelerator Research Organization"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/001xg8t51",
+      "name": "Photon Factory"
+    }
+  ]
+}

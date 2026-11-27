@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05b307002",
+  "name": "Universiti Malaysia Sarawak",
+  "alternateName": [
+    "UNIMAS",
+    "University of Malaysia, Sarawak"
+  ],
+  "url": "https://www.unimas.my",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1735634/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1735634/"
+      }
+    }
+  ],
+  "foundingDate": "1992",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412253.3",
+      "url": "https://identifiers.org/grid:grid.412253.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000095349846",
+      "url": "https://isni.org/isni/0000000095349846"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1141386",
+      "url": "https://www.wikidata.org/wiki/Q1141386"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008127",
+      "url": "https://doi.org/10.13039/501100008127"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNIMAS"
+    }
+  ]
+}

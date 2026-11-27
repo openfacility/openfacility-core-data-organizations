@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00vcnd557",
+  "name": "Hitachi GE Vernova Nuclear Energy (Japan)",
+  "alternateName": [
+    "Hitachi-GE Nuclear Energy",
+    "日立GEニュークリア・エナジー",
+    "日立GEベルノバニュークリアエナジー"
+  ],
+  "url": "https://www.hitachi-hgne.co.jp/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2112708/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2112708/"
+      }
+    }
+  ],
+  "foundingDate": "2007",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q11509961",
+      "url": "https://www.wikidata.org/wiki/Q11509961"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02exqgm79",
+      "name": "Hitachi (Japan)"
+    }
+  ]
+}

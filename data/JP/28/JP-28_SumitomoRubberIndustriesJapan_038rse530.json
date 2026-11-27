@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038rse530",
+  "name": "Sumitomo Rubber Industries (Japan)",
+  "alternateName": [
+    "Sumitomo Gomu Kōgyo Kabushiki-gaisha",
+    "Sumitomo Rubber Industries, Ltd.",
+    "住友ゴム工業株式会社"
+  ],
+  "url": "http://www.srigroup.co.jp/english/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1859171/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1859171/"
+      }
+    }
+  ],
+  "foundingDate": "1909",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.459960.7",
+      "url": "https://identifiers.org/grid:grid.459960.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090298314",
+      "url": "https://isni.org/isni/0000000090298314"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1648148",
+      "url": "https://www.wikidata.org/wiki/Q1648148"
+    }
+  ]
+}

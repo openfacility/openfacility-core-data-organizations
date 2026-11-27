@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00wadf468",
+  "name": "Polymer Institute of the Slovak Academy of Sciences",
+  "alternateName": [
+    "PISAS",
+    "ÚPo SAV",
+    "Polymer Institute",
+    "Polymer Institute SAS",
+    "Polymer Institute SAV",
+    "Ústav polymérov SAV",
+    "Ústav polymérov SAV, v. v. i.",
+    "Ústav polymérov Slovenská akadémia vied, v. v. i.",
+    "Ústav polymérov Slovenská akadémia vied, verejná výskumná inštitúcia",
+    "Ústav polymérov Slovenská akadémia vied"
+  ],
+  "url": "https://polymer.sav.sk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3060972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3060972/"
+      }
+    }
+  ],
+  "foundingDate": "1967",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.429924.0",
+      "url": "https://identifiers.org/grid:grid.429924.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107240339",
+      "url": "https://isni.org/isni/0000000107240339"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PISAS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ÚPo SAV"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h7qq074",
+      "name": "Slovak Academy of Sciences"
+    }
+  ]
+}

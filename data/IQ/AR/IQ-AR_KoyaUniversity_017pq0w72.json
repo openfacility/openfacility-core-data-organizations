@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/017pq0w72",
+  "name": "Koya University",
+  "alternateName": [
+    "KOU",
+    "جامعة كويه"
+  ],
+  "url": "https://koyauniversity.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/95446/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/95446/"
+      }
+    }
+  ],
+  "foundingDate": "2003",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440835.e",
+      "url": "https://identifiers.org/grid:grid.440835.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000040417848X",
+      "url": "https://isni.org/isni/000000040417848X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1450490",
+      "url": "https://www.wikidata.org/wiki/Q1450490"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "KOU"
+    }
+  ]
+}

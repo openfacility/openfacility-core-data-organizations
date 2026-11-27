@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04dbahf95",
+  "name": "Klinik und Poliklinik für Mund-, Kiefer- und Gesichtschirurgie",
+  "url": "https://www.klinikum.uni-heidelberg.de/Mund-Zahn-Kieferklinik.1302.0.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2907911/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2907911/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.491951.1",
+      "url": "https://identifiers.org/grid:grid.491951.1"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013czdx64",
+      "name": "University Hospital Heidelberg"
+    }
+  ]
+}

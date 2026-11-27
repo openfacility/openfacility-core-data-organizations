@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03q0vrn42",
+  "name": "Al-Farabi Kazakh National University",
+  "alternateName": [
+    "Äl Farabï atındağı Qazaq Ulttıq Unïversïteti",
+    "Казахский национальный университет имени аль-Фараби",
+    "Әл-Фараби атындағы Қазақ ұлттық университеті"
+  ],
+  "url": "https://farabi.university",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1526384/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1526384/"
+      }
+    }
+  ],
+  "foundingDate": "1934",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.77184.3d",
+      "url": "https://identifiers.org/grid:grid.77184.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000088875266",
+      "url": "https://isni.org/isni/0000000088875266"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q427677",
+      "url": "https://www.wikidata.org/wiki/Q427677"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016254",
+      "url": "https://doi.org/10.13039/501100016254"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04vkw0685",
+      "name": "Archaeozoological Center for the Study of Central Asia"
+    }
+  ]
+}

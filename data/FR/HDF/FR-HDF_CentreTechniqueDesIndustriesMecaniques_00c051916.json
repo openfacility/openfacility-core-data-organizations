@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00c051916",
+  "name": "Centre Technique des Industries Mécaniques",
+  "alternateName": [
+    "CETIM",
+    "Technical Centre for Mechanical Industry"
+  ],
+  "url": "http://www.cetim.fr/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2975088/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2975088/"
+      }
+    }
+  ],
+  "foundingDate": "1965",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21619.3d",
+      "url": "https://identifiers.org/grid:grid.21619.3d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122946508",
+      "url": "https://isni.org/isni/0000000122946508"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100006521",
+      "url": "https://doi.org/10.13039/501100006521"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CETIM"
+    }
+  ]
+}

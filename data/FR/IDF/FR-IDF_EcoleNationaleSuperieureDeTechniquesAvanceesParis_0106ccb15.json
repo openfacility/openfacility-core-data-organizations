@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0106ccb15",
+  "name": "École Nationale Supérieure de Techniques Avancées Paris",
+  "alternateName": [
+    "ENSTA Paris",
+    "ENSTA ParisTech"
+  ],
+  "url": "https://www.ensta-paris.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988758/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988758/"
+      }
+    }
+  ],
+  "foundingDate": "1970",
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0309cs235",
+      "name": "École Nationale Supérieure de Techniques Avancées"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00nbx9b54",
+      "name": "Institut des Sciences de la Mécanique et Applications Industrielles"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xd1ek73",
+      "name": "Laboratoire Mécanique des Solides"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03czns913",
+      "name": "Laboratoire d'Optique Appliquée"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04qgfge56",
+      "name": "Laboratoire de Synthèse Organique"
+    }
+  ]
+}

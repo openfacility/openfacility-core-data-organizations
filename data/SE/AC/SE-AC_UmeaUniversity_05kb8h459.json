@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05kb8h459",
+  "name": "Umeå University",
+  "alternateName": [
+    "Umeå Universitet",
+    "Uumajan Yliopisto"
+  ],
+  "url": "https://www.umu.se",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/602150/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/602150/"
+      }
+    }
+  ],
+  "foundingDate": "1965",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.12650.30",
+      "url": "https://identifiers.org/grid:grid.12650.30"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110343451",
+      "url": "https://isni.org/isni/0000000110343451"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1144565",
+      "url": "https://www.wikidata.org/wiki/Q1144565"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009984",
+      "url": "https://doi.org/10.13039/501100009984"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/002egtp29",
+      "name": "Arctic Research Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ehp0f77",
+      "name": "Umeå Plant Science Centre"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05b30wy30",
+      "name": "Umeå Marine Sciences Centre"
+    }
+  ]
+}

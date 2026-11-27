@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03zzw1w08",
+  "name": "Mayo Clinic in Florida",
+  "alternateName": [
+    "Mayo Clinic Florida"
+  ],
+  "url": "https://www.mayoclinic.org/patient-visitor-guide/florida",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4160021/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4160021/"
+      }
+    }
+  ],
+  "foundingDate": "1889",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417467.7",
+      "url": "https://identifiers.org/grid:grid.417467.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404439942",
+      "url": "https://isni.org/isni/0000000404439942"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6797499",
+      "url": "https://www.wikidata.org/wiki/Q6797499"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100014535",
+      "url": "https://doi.org/10.13039/100014535"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02qp3tb03",
+      "name": "Mayo Clinic"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/007q04248",
+      "name": "Mayo Clinic Comprehensive Cancer Center (Florida)"
+    }
+  ]
+}

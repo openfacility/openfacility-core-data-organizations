@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03ftcjb67",
+  "name": "Natural History Museum of Geneva",
+  "alternateName": [
+    "Muséum d'Histoire Naturelle de Genève"
+  ],
+  "url": "https://www.ville-ge.ch/mhng/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2660646/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2660646/"
+      }
+    }
+  ],
+  "foundingDate": "1794",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.466902.f",
+      "url": "https://identifiers.org/grid:grid.466902.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122486951",
+      "url": "https://isni.org/isni/0000000122486951"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q663025",
+      "url": "https://www.wikidata.org/wiki/Q663025"
+    }
+  ]
+}

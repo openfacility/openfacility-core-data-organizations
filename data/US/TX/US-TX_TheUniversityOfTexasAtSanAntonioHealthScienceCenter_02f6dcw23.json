@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02f6dcw23",
+  "name": "The University of Texas at San Antonio Health Science Center",
+  "alternateName": [
+    "UTHSCSA",
+    "UT Health San Antonio",
+    "UT Health San Antonio Health San Antonio",
+    "UT San Antonio Health Science Center",
+    "University of Texas Health San Antonio",
+    "University of Texas Health Science Center San Antonio",
+    "University of Texas Health Science Center at San Antonio",
+    "University of Texas Health, San Antonio, Texas"
+  ],
+  "url": "https://uthscsa.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4726206/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4726206/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267309.9",
+      "url": "https://identifiers.org/grid:grid.267309.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106295880",
+      "url": "https://isni.org/isni/0000000106295880"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4005868",
+      "url": "https://www.wikidata.org/wiki/Q4005868"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008635",
+      "url": "https://doi.org/10.13039/100008635"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UTHSCSA"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01kd65564",
+      "name": "The University of Texas at San Antonio"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04aysmc18",
+      "name": "Mays Cancer Center at UT Health San Antonio"
+    }
+  ]
+}

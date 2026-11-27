@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03dg0f179",
+  "name": "EPF - École d'ingénieurs",
+  "alternateName": [
+    "EPF",
+    "EPF - Graduate School of Engineering"
+  ],
+  "url": "http://www.epf.fr/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2975469/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3029276/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3029276/"
+      }
+    }
+  ],
+  "foundingDate": "1925",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.467078.a",
+      "url": "https://identifiers.org/grid:grid.467078.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3046044",
+      "url": "https://www.wikidata.org/wiki/Q3046044"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EPF"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02na8dn90",
+  "name": "Essen University Hospital",
+  "alternateName": [
+    "Universitätsklinikum Essen"
+  ],
+  "url": "https://www.uk-essen.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2928810/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2928810/"
+      }
+    }
+  ],
+  "foundingDate": "1909",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410718.b",
+      "url": "https://identifiers.org/grid:grid.410718.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000102627331",
+      "url": "https://isni.org/isni/0000000102627331"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100017590",
+      "url": "https://doi.org/10.13039/100017590"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05aw6p704",
+      "name": "West German Heart and Vascular Center Essen"
+    }
+  ]
+}

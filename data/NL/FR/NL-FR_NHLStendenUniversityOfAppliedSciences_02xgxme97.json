@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02xgxme97",
+  "name": "NHL Stenden University of Applied Sciences",
+  "alternateName": [
+    "NHL Stenden",
+    "NHL Stenden Hogeschool"
+  ],
+  "url": "https://www.nhlstenden.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2751792/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2751792/"
+      }
+    }
+  ],
+  "foundingDate": "2018",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093499330",
+      "url": "https://isni.org/isni/0000000093499330"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q56682998",
+      "url": "https://www.wikidata.org/wiki/Q56682998"
+    }
+  ]
+}

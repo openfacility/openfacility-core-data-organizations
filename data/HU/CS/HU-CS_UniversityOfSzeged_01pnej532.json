@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01pnej532",
+  "name": "University of Szeged",
+  "alternateName": [
+    "Szegedi Tudományegyetem"
+  ],
+  "url": "https://u-szeged.hu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/715429/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/715429/"
+      }
+    }
+  ],
+  "foundingDate": "1581",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9008.1",
+      "url": "https://identifiers.org/grid:grid.9008.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000110169625",
+      "url": "https://isni.org/isni/0000000110169625"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q369839",
+      "url": "https://www.wikidata.org/wiki/Q369839"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100015763",
+      "url": "https://doi.org/10.13039/501100015763"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0507fk326",
+      "name": "MTA-SZTE Research Group on Artificial Intelligence"
+    }
+  ]
+}

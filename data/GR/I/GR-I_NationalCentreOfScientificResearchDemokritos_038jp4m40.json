@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/038jp4m40",
+  "name": "National Centre of Scientific Research \"Demokritos\"",
+  "alternateName": [
+    "NCSR",
+    "NCSR-D",
+    "Demokritos",
+    "NCSR Demokritos",
+    "National Centre for Scientific Research 'Demokritos'",
+    "ΕΚΕΦΕ \"Δημόκριτος\"",
+    "ΕΚΕΦΕ-Δ, ETHNIKO KENTRO EREVNAS FYSIKON EPISTIMON 'DIMOKRITOS'",
+    "Εθνικό Κέντρο Έρευνας Φυσικών Επιστημών Δημόκριτος"
+  ],
+  "url": "https://www.demokritos.gr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/264371/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/264371/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6083.d",
+      "url": "https://identifiers.org/grid:grid.6083.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406356999",
+      "url": "https://isni.org/isni/0000000406356999"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3559155",
+      "url": "https://www.wikidata.org/wiki/Q3559155"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NCSR"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NCSR-D"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03znpfq81",
+      "name": "Institute of Nuclear and Particle Physics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00rhzk043",
+      "name": "Institute of Biosciences & Applications"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/022j9ve58",
+      "name": "Institute of Nanoscience and Nanotechnology"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00tq5n859",
+      "name": "Institute of Nuclear & Radiological Sciences and Technology, Energy & Safety"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0396t6k89",
+      "name": "Institute of Informatics & Telecommunications"
+    }
+  ]
+}

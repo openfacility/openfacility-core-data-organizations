@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00ez5eh91",
+  "name": "Center for Advanced Biomaterials for Healthcare",
+  "alternateName": [
+    "CABHC"
+  ],
+  "url": "https://www.iit.it/cabhc-crib",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172394/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3172394/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.509941.0",
+      "url": "https://identifiers.org/grid:grid.509941.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CABHC"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/042t93s57",
+      "name": "Italian Institute of Technology"
+    }
+  ]
+}

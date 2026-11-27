@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016jp5b92",
+  "name": "Tanta University",
+  "alternateName": [
+    "Université de Tanta",
+    "جامعة طنطا"
+  ],
+  "url": "http://www.tanta.edu.eg/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/347497/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/347497/"
+      }
+    }
+  ],
+  "foundingDate": "1972",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.412258.8",
+      "url": "https://identifiers.org/grid:grid.412258.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094777793",
+      "url": "https://isni.org/isni/0000000094777793"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2917699",
+      "url": "https://www.wikidata.org/wiki/Q2917699"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007950",
+      "url": "https://doi.org/10.13039/501100007950"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00fpjq451",
+  "name": "Case Comprehensive Cancer Center",
+  "alternateName": [
+    "Case Western Cancer Center",
+    "Case Western Comprehensive Cancer Center",
+    "Case Western Reserve University Cancer Center",
+    "Case Western Reserve University Comprehensive Cancer Center"
+  ],
+  "url": "https://case.edu/cancer/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5150529/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5150529/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404552742",
+      "url": "https://isni.org/isni/0000000404552742"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q39050124",
+      "url": "https://www.wikidata.org/wiki/Q39050124"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008533",
+      "url": "https://doi.org/10.13039/100008533"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/051fd9666",
+      "name": "Case Western Reserve University"
+    }
+  ]
+}

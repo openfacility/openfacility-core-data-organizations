@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/019k4jq75",
+  "name": "Brooklyn College",
+  "alternateName": [
+    "College de Brooklyn de la Universidad de la Ciudad de Nueva York"
+  ],
+  "url": "http://www.brooklyn.cuny.edu/web/home.php",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5110302/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5110302/"
+      }
+    }
+  ],
+  "foundingDate": "1930",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.183006.c",
+      "url": "https://identifiers.org/grid:grid.183006.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106717844",
+      "url": "https://isni.org/isni/0000000106717844"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q371625",
+      "url": "https://www.wikidata.org/wiki/Q371625"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100021895",
+      "url": "https://doi.org/10.13039/100021895"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00453a208",
+      "name": "City University of New York"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00h2vm590",
+  "name": "University of the Western Cape",
+  "alternateName": [
+    "UWC",
+    "Universiteit van Wes-Kaapland"
+  ],
+  "url": "https://www.uwc.ac.za",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3369157/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3369157/"
+      }
+    }
+  ],
+  "foundingDate": "1959",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8974.2",
+      "url": "https://identifiers.org/grid:grid.8974.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121568226",
+      "url": "https://isni.org/isni/0000000121568226"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q475700",
+      "url": "https://www.wikidata.org/wiki/Q475700"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100003504",
+      "url": "https://doi.org/10.13039/501100003504"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UWC"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01edhwb26",
+      "name": "Inter-university Institute for Data Intensive Astronomy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00cgs9e58",
+      "name": "Desmond Tutu Centre for Religion and Social Justice"
+    }
+  ]
+}

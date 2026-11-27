@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01bqnjh41",
+  "name": "North Carolina Museum of Natural Sciences",
+  "alternateName": [
+    "NCMNS"
+  ],
+  "url": "https://naturalsciences.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4487042/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4487042/"
+      }
+    }
+  ],
+  "foundingDate": "1879",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.421582.8",
+      "url": "https://identifiers.org/grid:grid.421582.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012226059X",
+      "url": "https://isni.org/isni/000000012226059X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q2483656",
+      "url": "https://www.wikidata.org/wiki/Q2483656"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100011483",
+      "url": "https://doi.org/10.13039/100011483"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NCMNS"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/009s53a61",
+  "name": "IMDEA Materials",
+  "alternateName": [
+    "Madrid Institute for Advanced Studies of Materials",
+    "Instituto IMDEA Materiales"
+  ],
+  "url": "http://materials.imdea.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3121437/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3121437/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482872.3",
+      "url": "https://identifiers.org/grid:grid.482872.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405005126",
+      "url": "https://isni.org/isni/0000000405005126"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016383",
+      "url": "https://doi.org/10.13039/501100016383"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027pk6j83",
+      "name": "Madrid Institute for Advanced Studies"
+    }
+  ]
+}

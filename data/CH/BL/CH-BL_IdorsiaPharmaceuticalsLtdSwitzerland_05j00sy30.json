@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05j00sy30",
+  "name": "Idorsia Pharmaceuticals Ltd (Switzerland)",
+  "alternateName": [
+    "Idorsia Pharmaceuticals",
+    "Idorsia Pharmaceuticals Ltd"
+  ],
+  "url": "https://www.idorsia.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2661810/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2661810/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000464142411",
+      "url": "https://isni.org/isni/0000000464142411"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100016198",
+      "url": "https://doi.org/10.13039/501100016198"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03va9ng43",
+      "name": "Idorsia (Switzerland)"
+    }
+  ]
+}

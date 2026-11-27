@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/022k4wk35",
+  "name": "Beijing Normal University",
+  "alternateName": [
+    "BNU",
+    "Běijīng Shīfàn Dàxué",
+    "北京师范大学"
+  ],
+  "url": "https://www.bnu.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1902",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.20513.35",
+      "url": "https://identifiers.org/grid:grid.20513.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417899964",
+      "url": "https://isni.org/isni/0000000417899964"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1604022",
+      "url": "https://www.wikidata.org/wiki/Q1604022"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100002726",
+      "url": "https://doi.org/10.13039/501100002726"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "BNU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/059y0zb32",
+      "name": "State Key Laboratory of Cognitive Neuroscience and Learning"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050mxte83",
+      "name": "State Key Laboratory of Earth Surface Processes and Resource Ecology"
+    }
+  ]
+}

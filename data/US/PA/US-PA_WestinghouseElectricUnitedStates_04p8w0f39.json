@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04p8w0f39",
+  "name": "Westinghouse Electric (United States)",
+  "url": "http://www.westinghousenuclear.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/8643098/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/8643098/"
+      }
+    }
+  ],
+  "foundingDate": "1999",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.422645.3",
+      "url": "https://identifiers.org/grid:grid.422645.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403929149",
+      "url": "https://isni.org/isni/0000000403929149"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1133735",
+      "url": "https://www.wikidata.org/wiki/Q1133735"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100024817",
+      "url": "https://doi.org/10.13039/100024817"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03pwzr890",
+      "name": "Westinghouse Electric (Germany)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05h40ds73",
+      "name": "Westinghouse Electric (Japan)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03htten57",
+      "name": "Westinghouse Electric (Sweden)"
+    }
+  ]
+}

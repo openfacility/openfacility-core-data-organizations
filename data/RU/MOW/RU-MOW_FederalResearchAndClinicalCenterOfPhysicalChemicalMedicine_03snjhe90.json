@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03snjhe90",
+  "name": "Federal Research and Clinical Center of Physical-Chemical Medicine named after Y.M. Lopukhin",
+  "alternateName": [
+    "FSBI FRCC PCM FMBA",
+    "SRI PCM",
+    "Lopukhin Federal Research and Clinical Center of Physical-Chemical Medicine",
+    "Research Institute of Physical Chemical Medicine",
+    "Федеральный научно-клинический центр физико-химической медицины им. академика Ю. М. Лопухина Федерального медико-биологического агентства"
+  ],
+  "url": "https://rcpcm.ru/science/home/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.419144.d",
+      "url": "https://identifiers.org/grid:grid.419144.d"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406379904",
+      "url": "https://isni.org/isni/0000000406379904"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "FSBI FRCC PCM FMBA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SRI PCM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/052ay8m85",
+      "name": "Federal Medical-Biological Agency"
+    }
+  ]
+}

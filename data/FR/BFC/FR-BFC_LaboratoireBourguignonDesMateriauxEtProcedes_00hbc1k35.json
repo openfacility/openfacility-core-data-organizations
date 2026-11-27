@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00hbc1k35",
+  "name": "Laboratoire Bourguignon des Matériaux et Procédés",
+  "alternateName": [
+    "LaBoMaP"
+  ],
+  "url": "http://labomap.ensam.eu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3024534/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3024534/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.503272.1",
+      "url": "https://identifiers.org/grid:grid.503272.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q16508575",
+      "url": "https://www.wikidata.org/wiki/Q16508575"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LaBoMaP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/018pp1107",
+      "name": "Arts et Métiers"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zr5ey71",
+      "name": "Institut Carnot ARTS"
+    }
+  ]
+}

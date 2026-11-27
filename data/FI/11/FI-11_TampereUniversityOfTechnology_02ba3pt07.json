@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02ba3pt07",
+  "name": "Tampere University of Technology",
+  "alternateName": [
+    "TUT",
+    "Tammerfors tekniska universitet",
+    "Tampereen teknillinen yliopisto"
+  ],
+  "url": "http://www.tut.fi/en/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/634963/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/634963/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6986.1",
+      "url": "https://identifiers.org/grid:grid.6986.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000093279856",
+      "url": "https://isni.org/isni/0000000093279856"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q277664",
+      "url": "https://www.wikidata.org/wiki/Q277664"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004370",
+      "url": "https://doi.org/10.13039/501100004370"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "TUT"
+    }
+  ]
+}

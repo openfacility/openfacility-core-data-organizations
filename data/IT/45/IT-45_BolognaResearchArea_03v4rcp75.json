@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03v4rcp75",
+  "name": "Bologna Research Area",
+  "alternateName": [
+    "Area Territoriale di Ricerca del CNR di Bologna"
+  ],
+  "url": "http://www.bo.cnr.it/index-eng.html",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181928/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3181928/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.462607.1",
+      "url": "https://identifiers.org/grid:grid.462607.1"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

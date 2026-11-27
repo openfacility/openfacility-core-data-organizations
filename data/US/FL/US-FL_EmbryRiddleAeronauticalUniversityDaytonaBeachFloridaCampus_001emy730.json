@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/001emy730",
+  "name": "Embry-Riddle Aeronautical University Daytona Beach Florida Campus",
+  "alternateName": [
+    "Embry-Riddle Aeronautical University, Daytona Beach Campus",
+    "Embry-Riddle Daytona"
+  ],
+  "url": "https://daytonabeach.erau.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4152872/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4152872/"
+      }
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/010jskt71",
+      "name": "Embry–Riddle Aeronautical University"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0356cst02",
+  "name": "Guangzhou Institute of Geochemistry",
+  "alternateName": [
+    "GIGCAS",
+    "Institute of Geology",
+    "中国科学院广州地球化学研究所"
+  ],
+  "url": "http://english.gig.cas.cn/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1809858/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1809858/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.454798.3",
+      "url": "https://identifiers.org/grid:grid.454798.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406445393",
+      "url": "https://isni.org/isni/0000000406445393"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011140",
+      "url": "https://doi.org/10.13039/501100011140"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "GIGCAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jmf0570",
+      "name": "Changsha Mineral Resources Exploration Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00nycge49",
+      "name": "State Key Laboratory of Isotope Geochemistry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00x9tpk83",
+      "name": "State Key Laboratory of Organic Geochemistry"
+    }
+  ]
+}

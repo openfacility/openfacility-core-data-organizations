@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/040xhth73",
+  "name": "Institute of Cell Biology and Neurobiology",
+  "alternateName": [
+    "Istituto di Biologia Cellulare e Neurobiologia"
+  ],
+  "url": "http://www.ibcn.cnr.it/index.php/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3172768/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3172768/"
+      }
+    }
+  ],
+  "foundingDate": "2010",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428478.5",
+      "url": "https://identifiers.org/grid:grid.428478.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417654289",
+      "url": "https://isni.org/isni/0000000417654289"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zaypm56",
+      "name": "National Research Council"
+    }
+  ]
+}

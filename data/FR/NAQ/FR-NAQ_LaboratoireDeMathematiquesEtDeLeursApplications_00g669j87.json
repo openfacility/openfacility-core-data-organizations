@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00g669j87",
+  "name": "Laboratoire de Mathématiques et de leurs Applications",
+  "alternateName": [
+    "LMAP",
+    "UMR 5142",
+    "UMR5142",
+    "Laboratory of Mathematics and their Applications"
+  ],
+  "url": "http://lma-umr5142.univ-pau.fr/live/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988358/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988358/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463907.f",
+      "url": "https://identifiers.org/grid:grid.463907.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403829607",
+      "url": "https://isni.org/isni/0000000403829607"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LMAP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kvxyf05",
+      "name": "Institut national de recherche en sciences et technologies du numérique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050jcm728",
+      "name": "Institut National des Sciences Mathématiques et de leurs Interactions"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01frn9647",
+      "name": "Université de Pau et des Pays de l'Adour"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

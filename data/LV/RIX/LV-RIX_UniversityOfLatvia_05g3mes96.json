@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05g3mes96",
+  "name": "University of Latvia",
+  "alternateName": [
+    "LU",
+    "Latvijas Universitāte",
+    "Latvijos universitetas",
+    "Латвийский университет"
+  ],
+  "url": "https://www.lu.lv",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/456172/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/456172/"
+      }
+    }
+  ],
+  "foundingDate": "1919",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9845.0",
+      "url": "https://identifiers.org/grid:grid.9845.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107753222",
+      "url": "https://isni.org/isni/0000000107753222"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q498407",
+      "url": "https://www.wikidata.org/wiki/Q498407"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005414",
+      "url": "https://doi.org/10.13039/501100005414"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "LU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03hvvks39",
+      "name": "Institute for Polymer Mechanics"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02ck2y820",
+      "name": "UL Institute of Literature, Folklore and Art"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02q2vrq41",
+      "name": "UL Institute of Mathematics and Computer Science"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04a0bad71",
+      "name": "Institute of Solid State Physics, UL"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xvv6376",
+      "name": "University of Latvia FinTech Business School"
+    }
+  ]
+}

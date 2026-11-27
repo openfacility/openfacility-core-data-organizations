@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05r8dqr10",
+  "name": "University of Rijeka",
+  "alternateName": [
+    "Sveučilište u Rijeci"
+  ],
+  "url": "https://uniri.hr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3191648/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3191648/"
+      }
+    }
+  ],
+  "foundingDate": "1973",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.22939.33",
+      "url": "https://identifiers.org/grid:grid.22939.33"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122361630",
+      "url": "https://isni.org/isni/0000000122361630"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q787388",
+      "url": "https://www.wikidata.org/wiki/Q787388"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100023652",
+      "url": "https://doi.org/10.13039/501100023652"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0425xqc10",
+      "name": "Akademija primijenjenih umjetnosti u Rijeci"
+    }
+  ]
+}

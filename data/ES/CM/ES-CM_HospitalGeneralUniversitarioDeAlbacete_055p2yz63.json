@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/055p2yz63",
+  "name": "Hospital General Universitario de Albacete",
+  "url": "http://www.chospab.es/noticiario/TextoNoticia.php?ID=0642&AN=17",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2522258/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2522258/"
+      }
+    }
+  ],
+  "foundingDate": "1985",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.411094.9",
+      "url": "https://identifiers.org/grid:grid.411094.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405068127",
+      "url": "https://isni.org/isni/0000000405068127"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04a5hr295",
+      "name": "Complejo Hospitalario Universitario de Albacete"
+    }
+  ]
+}

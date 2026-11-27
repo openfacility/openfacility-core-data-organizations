@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04m8m1253",
+  "name": "CSC - IT Center for Science (Finland)",
+  "alternateName": [
+    "CSC",
+    "Finnish IT center for science",
+    "CSC - IT Center for Science",
+    "CSC – Tieteen tietotekniikan keskus oy Yhteystiedot"
+  ],
+  "url": "https://www.csc.fi/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/660158/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/660158/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.20709.3c",
+      "url": "https://identifiers.org/grid:grid.20709.3c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405129137",
+      "url": "https://isni.org/isni/0000000405129137"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5014065",
+      "url": "https://www.wikidata.org/wiki/Q5014065"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019241",
+      "url": "https://doi.org/10.13039/501100019241"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CSC"
+    }
+  ]
+}

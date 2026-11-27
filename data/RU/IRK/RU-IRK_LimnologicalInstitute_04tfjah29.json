@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04tfjah29",
+  "name": "Limnological Institute",
+  "alternateName": [
+    "Baikal Limnological Station",
+    "Federal State Institution of Science Institute of Limnology of the Russian Academy of Sciences ( SPbNTs RAS )",
+    "Федеральное государственное бюджетное учреждение науки Лимнологический институт Сибирского отделения Российской академии наук (ЛИН СО РАН)"
+  ],
+  "url": "http://www.lin.irk.ru/en",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2023469/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2023469/"
+      }
+    }
+  ],
+  "foundingDate": "1928",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425246.3",
+      "url": "https://identifiers.org/grid:grid.425246.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404402197",
+      "url": "https://isni.org/isni/0000000404402197"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4261806",
+      "url": "https://www.wikidata.org/wiki/Q4261806"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0554h7e84",
+      "name": "Department of Earth Sciences"
+    }
+  ]
+}

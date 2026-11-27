@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02j1m6098",
+  "name": "Duke-NUS Medical School",
+  "alternateName": [
+    "Duke-NUS",
+    "Duke-NUS Graduate Medical School",
+    "National University of Singapore (acting through Duke-NUS Medical School)"
+  ],
+  "url": "https://www.duke-nus.edu.sg/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1880252/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1880252/"
+      }
+    }
+  ],
+  "foundingDate": "2005",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428397.3",
+      "url": "https://identifiers.org/grid:grid.428397.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403850924",
+      "url": "https://isni.org/isni/0000000403850924"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5312721",
+      "url": "https://www.wikidata.org/wiki/Q5312721"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016017",
+      "url": "https://doi.org/10.13039/100016017"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00py81415",
+      "name": "Duke University"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01tgyzw49",
+      "name": "National University of Singapore"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00xcwps97",
+      "name": "SingHealth Duke-NUS Academic Medical Centre"
+    }
+  ]
+}

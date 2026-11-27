@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00d0rke27",
+  "name": "Institut d’Optique Graduate School",
+  "alternateName": [
+    "IOGS",
+    "Higher school of optics",
+    "École Supérieure d'Optique, SupOptique",
+    "Institut d'optique théorique et appliquée"
+  ],
+  "url": "https://www.institutoptique.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2989204/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2988758/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2988758/"
+      }
+    }
+  ],
+  "foundingDate": "1917",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425181.b",
+      "url": "https://identifiers.org/grid:grid.425181.b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000102825557",
+      "url": "https://isni.org/isni/0000000102825557"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q898448",
+      "url": "https://www.wikidata.org/wiki/Q898448"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IOGS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03xjwb503",
+      "name": "Université Paris-Saclay"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/046hjmc37",
+      "name": "Laboratoire Charles Fabry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0028p8r67",
+      "name": "Laboratoire Hubert Curien"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03vdg7e33",
+      "name": "Laboratoire Photonique, Numérique et Nanosciences"
+    }
+  ]
+}

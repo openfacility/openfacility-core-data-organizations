@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03pfqk412",
+  "name": "Allergan (United States)",
+  "alternateName": [
+    "Actavis"
+  ],
+  "url": "http://www.allergan.com/home",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/5100748/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/5100748/"
+      }
+    }
+  ],
+  "foundingDate": "1983",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.417882.0",
+      "url": "https://identifiers.org/grid:grid.417882.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404137987",
+      "url": "https://isni.org/isni/0000000404137987"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q505866",
+      "url": "https://www.wikidata.org/wiki/Q505866"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100005632",
+      "url": "https://doi.org/10.13039/100005632"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wthd003",
+      "name": "Allergan (Ireland)"
+    }
+  ]
+}

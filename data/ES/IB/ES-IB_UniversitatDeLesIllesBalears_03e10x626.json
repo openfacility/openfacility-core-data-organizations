@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03e10x626",
+  "name": "Universitat de les Illes Balears",
+  "alternateName": [
+    "UIB",
+    "Universidad de las Islas Baleares",
+    "Universidad de las Illes Balears",
+    "Universidade das Illas Baleares",
+    "University of the Balearic Islands"
+  ],
+  "url": "https://www.uib.cat/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2512989/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2512989/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9563.9",
+      "url": "https://identifiers.org/grid:grid.9563.9"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000119404767",
+      "url": "https://isni.org/isni/0000000119404767"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1811146",
+      "url": "https://www.wikidata.org/wiki/Q1811146"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100008975",
+      "url": "https://doi.org/10.13039/501100008975"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UIB"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pfxsh56",
+      "name": "Institute for Cross-Disciplinary Physics and Complex Systems"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02e9dby02",
+      "name": "Mediterranean Institute for Advanced Studies"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01p38cj84",
+      "name": "Institute of Applied Computing & Community Code"
+    }
+  ]
+}

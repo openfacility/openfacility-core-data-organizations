@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01sps7q28",
+  "name": "The University of Texas Health Science Center at Tyler",
+  "alternateName": [
+    "UTHSCT",
+    "East Texas Tuberculosis Sanitarium",
+    "UT Health Northeast"
+  ],
+  "url": "https://www.utsystem.edu/institutions/university-texas-health-science-center-tyler",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4738214/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4738214/"
+      }
+    }
+  ],
+  "foundingDate": "1947",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.267310.1",
+      "url": "https://identifiers.org/grid:grid.267310.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000097045790",
+      "url": "https://isni.org/isni/0000000097045790"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q7896437",
+      "url": "https://www.wikidata.org/wiki/Q7896437"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UTHSCT"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01gek1696",
+      "name": "The University of Texas System"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04mrrw205",
+  "name": "Autonomous University of Chihuahua",
+  "alternateName": [
+    "UACH",
+    "Universidad de Chihuahua",
+    "University of Chihuahua",
+    "Universidad Autónoma de Chihuahua"
+  ],
+  "url": "https://uach.mx/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4014338/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4014338/"
+      }
+    }
+  ],
+  "foundingDate": "1835",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.440441.1",
+      "url": "https://identifiers.org/grid:grid.440441.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000106953281",
+      "url": "https://isni.org/isni/0000000106953281"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q4826829",
+      "url": "https://www.wikidata.org/wiki/Q4826829"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016215",
+      "url": "https://doi.org/10.13039/100016215"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UACH"
+    }
+  ]
+}

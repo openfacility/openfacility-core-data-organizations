@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ef91678",
+  "name": "Institut de Radiobiologie Cellulaire et Moléculaire",
+  "alternateName": [
+    "IRCM"
+  ],
+  "url": "https://jacob.cea.fr/drf/ifrancoisjacob/Pages/Departements/IRCM/IRCM.aspx",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3017924/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3017924/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.457291.c",
+      "url": "https://identifiers.org/grid:grid.457291.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404129127",
+      "url": "https://isni.org/isni/0000000404129127"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30299438",
+      "url": "https://www.wikidata.org/wiki/Q30299438"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IRCM"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jjx8s55",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/019w82839",
+      "name": "Service Cellules Souches et Radiation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vbhxm52",
+      "name": "Service Développement Radiation et Réparation"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03d07zf92",
+      "name": "Service Instabilité Génétique, Réparation, Recombinaison"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0152dat82",
+      "name": "Service de Radiobiologie Expérimentale et Innovation Technologiques"
+    }
+  ]
+}

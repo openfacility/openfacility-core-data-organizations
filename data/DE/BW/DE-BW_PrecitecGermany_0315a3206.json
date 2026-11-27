@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0315a3206",
+  "name": "Precitec (Germany)",
+  "url": "http://www.precitec.de/en/precitec-group-start-page/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2923362/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2923362/"
+      }
+    }
+  ],
+  "foundingDate": "1971",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.425545.7",
+      "url": "https://identifiers.org/grid:grid.425545.7"
+    }
+  ]
+}

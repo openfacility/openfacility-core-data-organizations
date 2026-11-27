@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00rncr820",
+  "name": "International Institute for Nanotechnology",
+  "alternateName": [
+    "IIN",
+    "International Institute for Nanotechnology at Northwestern University",
+    "Northwestern University International Institute for Nanotechnology"
+  ],
+  "url": "https://www.iinano.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4891382/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4891382/"
+      }
+    }
+  ],
+  "foundingDate": "2000",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000460110850",
+      "url": "https://isni.org/isni/0000000460110850"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q18358210",
+      "url": "https://www.wikidata.org/wiki/Q18358210"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016755",
+      "url": "https://doi.org/10.13039/100016755"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IIN"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/000e0be47",
+      "name": "Northwestern University"
+    }
+  ]
+}

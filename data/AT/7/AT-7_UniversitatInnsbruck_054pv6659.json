@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/054pv6659",
+  "name": "Universität Innsbruck",
+  "alternateName": [
+    "Leopold-Franzens-Universität Innsbruck",
+    "Sveučilište u Innsbrucku",
+    "University of Innsbruck",
+    "Univerza v Innsbrucku"
+  ],
+  "url": "https://www.uibk.ac.at",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2775220/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2775220/"
+      }
+    }
+  ],
+  "foundingDate": "1669",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.5771.4",
+      "url": "https://identifiers.org/grid:grid.5771.4"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121518122",
+      "url": "https://isni.org/isni/0000000121518122"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q875788",
+      "url": "https://www.wikidata.org/wiki/Q875788"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100012163",
+      "url": "https://doi.org/10.13039/501100012163"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05e03wj43",
+      "name": "Austrian Drug Screening Institute (Austria)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01s0je147",
+      "name": "Universitäts- und Landesbibliothek Tirol"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03dm7dd93",
+      "name": "Austrian Centre of Industrial Biotechnology (Austria)"
+    }
+  ]
+}

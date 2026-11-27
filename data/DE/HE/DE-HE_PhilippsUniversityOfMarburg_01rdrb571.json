@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01rdrb571",
+  "name": "Philipps University of Marburg",
+  "alternateName": [
+    "Universität Marburg",
+    "Philipps-Universität Marburg"
+  ],
+  "url": "https://www.uni-marburg.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2873759/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2873759/"
+      }
+    }
+  ],
+  "foundingDate": "1527",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.10253.35",
+      "url": "https://identifiers.org/grid:grid.10253.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419369756",
+      "url": "https://isni.org/isni/0000000419369756"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q155354",
+      "url": "https://www.wikidata.org/wiki/Q155354"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008967",
+      "url": "https://doi.org/10.13039/100008967"
+    }
+  ]
+}

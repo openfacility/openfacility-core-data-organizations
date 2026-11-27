@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05r3f7h03",
+  "name": "Physikalisch-Technische Bundesanstalt",
+  "alternateName": [
+    "PTB",
+    "German National Metrology Institute"
+  ],
+  "url": "https://www.ptb.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2945024/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2950159/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2945024/"
+      }
+    }
+  ],
+  "foundingDate": "1887",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4764.1",
+      "url": "https://identifiers.org/grid:grid.4764.1"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121861887",
+      "url": "https://isni.org/isni/0000000121861887"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q470438",
+      "url": "https://www.wikidata.org/wiki/Q470438"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "PTB"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02vgg2808",
+      "name": "Bundesministerium für Wirtschaft und Energie"
+    }
+  ]
+}

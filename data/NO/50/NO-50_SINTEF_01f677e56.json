@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01f677e56",
+  "name": "SINTEF",
+  "alternateName": [
+    "The Foundation for Scientific and Industrial Research",
+    "Stiftelsen for Industriell og Teknisk Forskning"
+  ],
+  "url": "https://www.sintef.no",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3133880/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3133880/"
+      }
+    }
+  ],
+  "foundingDate": "1950",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.4319.f",
+      "url": "https://identifiers.org/grid:grid.4319.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404483150",
+      "url": "https://isni.org/isni/0000000404483150"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3041255",
+      "url": "https://www.wikidata.org/wiki/Q3041255"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/004wre089",
+      "name": "SINTEF Ocean"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0590dbq33",
+      "name": "SINTEF Energy Research"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01mrcse49",
+      "name": "SINTEF Manufacturing"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/0422tvz87",
+      "name": "SINTEF Industry"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/028m52w57",
+      "name": "SINTEF Digital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01zj15q98",
+      "name": "SINTEF Community"
+    }
+  ]
+}

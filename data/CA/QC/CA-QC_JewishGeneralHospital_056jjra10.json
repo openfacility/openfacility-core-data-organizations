@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/056jjra10",
+  "name": "Jewish General Hospital",
+  "alternateName": [
+    "Centre Intégré Universitaire en Santé et Services Sociaux de Centre-Ouest-de-L'ile-de-Montreal-Jewish General",
+    "Sir Mortimer B. Davis Jewish General Hospital",
+    "Hôpital général juif"
+  ],
+  "url": "https://www.jgh.ca/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/6077243/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/6077243/"
+      }
+    }
+  ],
+  "foundingDate": "1934",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414980.0",
+      "url": "https://identifiers.org/grid:grid.414980.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000094012774",
+      "url": "https://isni.org/isni/0000000094012774"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q3145341",
+      "url": "https://www.wikidata.org/wiki/Q3145341"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004734",
+      "url": "https://doi.org/10.13039/501100004734"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03qbtqz88",
+      "name": "CIUSSS du Centre-Ouest-de-l'Île-de-Montréal"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02c1np254",
+      "name": "Lady Davis Institute for Medical Research"
+    }
+  ]
+}

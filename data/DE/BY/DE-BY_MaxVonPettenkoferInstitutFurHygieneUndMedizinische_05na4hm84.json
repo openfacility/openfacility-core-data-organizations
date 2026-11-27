@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05na4hm84",
+  "name": "Max-von-Pettenkofer-Institut für Hygiene und Medizinische Mikrobiologie",
+  "alternateName": [
+    "MVP",
+    "Max von Pettenkofer Institute at Ludwig-Maximilians-Universität",
+    "Max von Pettenkofer-Institut",
+    "Max von Pettenkofer-Institut der Ludwig-Maximilians-Universität",
+    "Max von Pettenkofer-Institute",
+    "Max von Pettenkofer Institute of Hygiene and Medical Microbiology"
+  ],
+  "url": "https://www.mvp.uni-muenchen.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q15834578",
+      "url": "https://www.wikidata.org/wiki/Q15834578"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "MVP"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05591te55",
+      "name": "Ludwig-Maximilians-Universität München"
+    }
+  ]
+}

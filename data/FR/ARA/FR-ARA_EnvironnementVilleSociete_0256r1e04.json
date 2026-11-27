@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0256r1e04",
+  "name": "Environnement, ville, société",
+  "alternateName": [
+    "EVS",
+    "EVS-EDU",
+    "EVS-ITUS",
+    "EVS ISTHME Laboratoire",
+    "UMR 5600",
+    "UMR5600",
+    "Environment, City, Society"
+  ],
+  "url": "https://umr5600.cnrs.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2996944/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2996944/"
+      }
+    }
+  ],
+  "foundingDate": "1995",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.463960.e",
+      "url": "https://identifiers.org/grid:grid.463960.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000107269000",
+      "url": "https://isni.org/isni/0000000107269000"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30262334",
+      "url": "https://www.wikidata.org/wiki/Q30262334"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EVS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EVS-EDU"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "EVS-ITUS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/050jn9y42",
+      "name": "Institut National des Sciences Appliquées de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05b5c0584",
+      "name": "Université Jean Moulin Lyon III"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03rth4p18",
+      "name": "Université Lumière Lyon 2"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05a1dws80",
+      "name": "Mines Saint-Étienne"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05r0ccb59",
+      "name": "École Nationale des Travaux Publics de l'État"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04zmssz18",
+      "name": "École Normale Supérieure de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05mhx5h16",
+      "name": "École Nationale Supérieure d'Architecture de Lyon"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/030bahv93",
+      "name": "Université Jean Monnet"
+    }
+  ]
+}

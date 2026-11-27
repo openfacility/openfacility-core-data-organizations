@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01v29qb04",
+  "name": "Durham University",
+  "alternateName": [
+    "University of Durham"
+  ],
+  "url": "https://www.dur.ac.uk/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2650628/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2650628/"
+      }
+    }
+  ],
+  "foundingDate": "1832",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.8250.f",
+      "url": "https://identifiers.org/grid:grid.8250.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000087000572",
+      "url": "https://isni.org/isni/0000000087000572"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q458393",
+      "url": "https://www.wikidata.org/wiki/Q458393"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001314",
+      "url": "https://doi.org/10.13039/501100001314"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047d2d387",
+      "name": "Centre for the Observation and Modelling of Earthquakes, Volcanoes and Tectonics"
+    }
+  ]
+}

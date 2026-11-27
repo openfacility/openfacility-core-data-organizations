@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/024pz1v04",
+  "name": "Universidade Federal de Catalão",
+  "alternateName": [
+    "UFCAT",
+    "Federal University of Catalao"
+  ],
+  "url": "https://ufcat.edu.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3466696/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3466696/"
+      }
+    }
+  ],
+  "foundingDate": "2018",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q51882866",
+      "url": "https://www.wikidata.org/wiki/Q51882866"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UFCAT"
+    }
+  ]
+}

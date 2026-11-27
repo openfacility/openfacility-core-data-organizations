@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03g41pw14",
+  "name": "University of Blida",
+  "alternateName": [
+    "USDB",
+    "Blida 1 University",
+    "Saad Dahlab University of Blida 1",
+    "University of Saad Dahleb Blida 1",
+    "Univérsité Saad Dahlab Blida",
+    "جامعة البليدة"
+  ],
+  "url": "https://www.univ-blida.dz",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2503769/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2503769/"
+      }
+    }
+  ],
+  "foundingDate": "1981",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.32139.3a",
+      "url": "https://identifiers.org/grid:grid.32139.3a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406337931",
+      "url": "https://isni.org/isni/0000000406337931"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q787656",
+      "url": "https://www.wikidata.org/wiki/Q787656"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "USDB"
+    }
+  ]
+}

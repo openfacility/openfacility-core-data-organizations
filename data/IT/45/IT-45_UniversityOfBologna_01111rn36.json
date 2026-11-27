@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01111rn36",
+  "name": "University of Bologna",
+  "alternateName": [
+    "UNIBO",
+    "Alma Mater Studiorum - Università di Bologna",
+    "Universitat de Bolonya",
+    "Università di Bologna",
+    "Universität Bologna",
+    "Université de Bologne"
+  ],
+  "url": "https://www.unibo.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3181928/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3181928/"
+      }
+    }
+  ],
+  "foundingDate": "1088",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.6292.f",
+      "url": "https://identifiers.org/grid:grid.6292.f"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417571758",
+      "url": "https://isni.org/isni/0000000417571758"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q131262",
+      "url": "https://www.wikidata.org/wiki/Q131262"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005969",
+      "url": "https://doi.org/10.13039/501100005969"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UNIBO"
+    }
+  ]
+}

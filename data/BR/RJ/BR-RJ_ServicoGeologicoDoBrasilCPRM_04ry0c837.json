@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04ry0c837",
+  "name": "Serviço Geológico do Brasil - CPRM",
+  "alternateName": [
+    "CPRM",
+    "SGB CPRM",
+    "Geological Survey of Brazil",
+    "Serviço Geológico do Brasil",
+    "Companhia de Pesquisa de Recursos Minerais"
+  ],
+  "url": "https://www.sgb.gov.br",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3451190/"
+    },
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3469058/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3469058/"
+      }
+    }
+  ],
+  "foundingDate": "1969",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452625.2",
+      "url": "https://identifiers.org/grid:grid.452625.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121755929",
+      "url": "https://isni.org/isni/0000000121755929"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q18477649",
+      "url": "https://www.wikidata.org/wiki/Q18477649"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "CPRM"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "SGB CPRM"
+    }
+  ]
+}

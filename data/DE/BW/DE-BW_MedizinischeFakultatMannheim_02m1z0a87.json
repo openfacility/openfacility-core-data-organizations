@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02m1z0a87",
+  "name": "Medizinische Fakultät Mannheim",
+  "alternateName": [
+    "Heidelberg University Medical Faculty Mannheim",
+    "Universitat Heidelberg Medizinische Fakultat Mannheim",
+    "Universitatsmedizin Mannheim Medizinische Fakultat Mannheim"
+  ],
+  "url": "https://www.umm.uni-heidelberg.de",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2873891/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2873891/"
+      }
+    }
+  ],
+  "foundingDate": "1600",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q5698722",
+      "url": "https://www.wikidata.org/wiki/Q5698722"
+    }
+  ]
+}

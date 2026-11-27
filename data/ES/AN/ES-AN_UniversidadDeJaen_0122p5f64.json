@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0122p5f64",
+  "name": "Universidad de Jaén",
+  "alternateName": [
+    "UJA",
+    "UJAEN",
+    "University of Jaén"
+  ],
+  "url": "https://www.ujaen.es",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2516395/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2516395/"
+      }
+    }
+  ],
+  "foundingDate": "1993",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.21507.31",
+      "url": "https://identifiers.org/grid:grid.21507.31"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000120969837",
+      "url": "https://isni.org/isni/0000000120969837"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q573144",
+      "url": "https://www.wikidata.org/wiki/Q573144"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100007064",
+      "url": "https://doi.org/10.13039/501100007064"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UJA"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UJAEN"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00d0gs304",
+      "name": "Instituto Interuniversitario de Investigación del Sistema Tierra en Andalucía"
+    }
+  ]
+}

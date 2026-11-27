@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03hab3x36",
+  "name": "Ulster University, Derry-Londonderry Campus",
+  "alternateName": [
+    "Magee College",
+    "Ulster University Magee Campus",
+    "Ulster University at Magee",
+    "Ulster University, Magee Campus"
+  ],
+  "url": "https://www.ulster.ac.uk/campuses/derry-londonderry",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2643735/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2643735/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417804785",
+      "url": "https://isni.org/isni/0000000417804785"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6730059",
+      "url": "https://www.wikidata.org/wiki/Q6730059"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100024043",
+      "url": "https://doi.org/10.13039/501100024043"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01yp9g959",
+      "name": "University of Ulster"
+    }
+  ]
+}

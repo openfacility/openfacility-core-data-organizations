@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04zzwzx41",
+  "name": "Hertie Institute for Clinical Brain Research",
+  "alternateName": [
+    "Hertie-Institut für klinische Hirnforschung"
+  ],
+  "url": "https://www.hih-tuebingen.de/en/?no_cache=1",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2820860/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2820860/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.428620.a",
+      "url": "https://identifiers.org/grid:grid.428620.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30287260",
+      "url": "https://www.wikidata.org/wiki/Q30287260"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03a1kwz48",
+      "name": "University of Tübingen"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00pjgxh97",
+      "name": "Universitätsklinikum Tübingen"
+    }
+  ]
+}

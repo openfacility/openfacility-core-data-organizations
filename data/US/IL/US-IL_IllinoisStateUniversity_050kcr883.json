@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/050kcr883",
+  "name": "Illinois State University",
+  "alternateName": [
+    "ISU",
+    "Universidad del Estado de Illinois",
+    "Université d'État de l'illinois"
+  ],
+  "url": "http://illinoisstate.edu/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4903780/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4903780/"
+      }
+    }
+  ],
+  "foundingDate": "1857",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.257310.2",
+      "url": "https://identifiers.org/grid:grid.257310.2"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419368825",
+      "url": "https://isni.org/isni/0000000419368825"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q558922",
+      "url": "https://www.wikidata.org/wiki/Q558922"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100010926",
+      "url": "https://doi.org/10.13039/100010926"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISU"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00adwkx90",
+  "name": "Institut des Sciences Chimiques de Rennes",
+  "alternateName": [
+    "ISCR",
+    "Institute of Chemical Sciences of Rennes",
+    "UMR 6226",
+    "UMR CNRS 6226",
+    "UMR-6226",
+    "UMR6226",
+    "Rennes Institute of Chemical Sciences"
+  ],
+  "url": "https://iscr.univ-rennes.fr",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2983990/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2983990/"
+      }
+    }
+  ],
+  "foundingDate": "2006",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.461889.a",
+      "url": "https://identifiers.org/grid:grid.461889.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000403856584",
+      "url": "https://isni.org/isni/0000000403856584"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30261343",
+      "url": "https://www.wikidata.org/wiki/Q30261343"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "ISCR"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04xaa4j22",
+      "name": "Institut National des Sciences Appliquées de Rennes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02cte4b68",
+      "name": "Institut de Chimie"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/015m7wh34",
+      "name": "Université de Rennes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01h0ffh48",
+      "name": "École Nationale Supérieure de Chimie de Rennes"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02feahw73",
+      "name": "Centre National de la Recherche Scientifique"
+    }
+  ]
+}

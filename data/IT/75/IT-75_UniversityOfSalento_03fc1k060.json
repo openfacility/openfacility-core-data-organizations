@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03fc1k060",
+  "name": "University of Salento",
+  "alternateName": [
+    "Salento University",
+    "Università del Salento",
+    "Università degli Studi di Lecce",
+    "Universität Salento",
+    "Université du salento"
+  ],
+  "url": "https://unisalento.it",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3174953/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3174953/"
+      }
+    }
+  ],
+  "foundingDate": "1955",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.9906.6",
+      "url": "https://identifiers.org/grid:grid.9906.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122897785",
+      "url": "https://isni.org/isni/0000000122897785"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1230902",
+      "url": "https://www.wikidata.org/wiki/Q1230902"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100005728",
+      "url": "https://doi.org/10.13039/501100005728"
+    }
+  ]
+}

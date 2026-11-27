@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00yp6m473",
+  "name": "Udmurt State University",
+  "alternateName": [
+    "Удмуртский государственный университет"
+  ],
+  "url": "http://v4.udsu.ru/english/index",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/554840/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/554840/"
+      }
+    }
+  ],
+  "foundingDate": "1931",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.77784.3b",
+      "url": "https://identifiers.org/grid:grid.77784.3b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000406457060",
+      "url": "https://isni.org/isni/0000000406457060"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q902189",
+      "url": "https://www.wikidata.org/wiki/Q902189"
+    }
+  ]
+}

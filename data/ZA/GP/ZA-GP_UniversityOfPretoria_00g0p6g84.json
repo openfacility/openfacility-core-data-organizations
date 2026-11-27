@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/00g0p6g84",
+  "name": "University of Pretoria",
+  "alternateName": [
+    "UP",
+    "Universiteit van Pretoria"
+  ],
+  "url": "https://www.up.ac.za",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/964137/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/964137/"
+      }
+    }
+  ],
+  "foundingDate": "1908",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.49697.35",
+      "url": "https://identifiers.org/grid:grid.49697.35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000121072298",
+      "url": "https://isni.org/isni/0000000121072298"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q604444",
+      "url": "https://www.wikidata.org/wiki/Q604444"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001343",
+      "url": "https://doi.org/10.13039/501100001343"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UP"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01edhwb26",
+      "name": "Inter-university Institute for Data Intensive Astronomy"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00nm7mw87",
+      "name": "Forestry and Agricultural Biotechnology Institute"
+    }
+  ]
+}

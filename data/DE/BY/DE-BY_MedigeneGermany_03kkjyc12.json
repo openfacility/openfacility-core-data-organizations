@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/03kkjyc12",
+  "name": "Medigene (Germany)",
+  "url": "http://www.medigene.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2853463/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2853463/"
+      }
+    }
+  ],
+  "foundingDate": "1994",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.487265.a",
+      "url": "https://identifiers.org/grid:grid.487265.a"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000405543944",
+      "url": "https://isni.org/isni/0000000405543944"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1403929",
+      "url": "https://www.wikidata.org/wiki/Q1403929"
+    }
+  ]
+}

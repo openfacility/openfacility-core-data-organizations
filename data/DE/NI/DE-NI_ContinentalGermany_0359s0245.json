@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0359s0245",
+  "name": "Continental (Germany)",
+  "alternateName": [
+    "Continental AG"
+  ],
+  "url": "https://www.continental.com/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2910831/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2910831/"
+      }
+    }
+  ],
+  "foundingDate": "1871",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.423649.e",
+      "url": "https://identifiers.org/grid:grid.423649.e"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000090098793",
+      "url": "https://isni.org/isni/0000000090098793"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q163241",
+      "url": "https://www.wikidata.org/wiki/Q163241"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02jkzvy92",
+      "name": "Continental (Canada)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05p2jqf06",
+      "name": "Continental (Czechia)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00nahqd12",
+      "name": "Continental (France)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/017f0cd82",
+      "name": "Continental (United Kingdom)"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05yhca997",
+      "name": "Continental (United States)"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/037zgn354",
+  "name": "Johns Hopkins Medicine",
+  "url": "https://www.hopkinsmedicine.org",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4347778/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4347778/"
+      }
+    }
+  ],
+  "foundingDate": "1996",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.469474.c",
+      "url": "https://identifiers.org/grid:grid.469474.c"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000086174175",
+      "url": "https://isni.org/isni/0000000086174175"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q50363516",
+      "url": "https://www.wikidata.org/wiki/Q50363516"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100016450",
+      "url": "https://doi.org/10.13039/100016450"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05mgsm482",
+      "name": "Howard County General Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013x5cp73",
+      "name": "Johns Hopkins All Children's Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04pwc8466",
+      "name": "Johns Hopkins Bayview Medical Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05cb1k848",
+      "name": "Johns Hopkins Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02tc4ww71",
+      "name": "Peninsula Regional Medical Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04k820v98",
+      "name": "Saudi Aramco Medical Services Organization"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/056jn9s46",
+      "name": "Sibley Memorial Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05m5b8x20",
+      "name": "Sidney Kimmel Comprehensive Cancer Center"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00jtwsb29",
+      "name": "Suburban Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01359dk79",
+      "name": "Neurofibromatosis Therapeutic Acceleration Program"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04d4pvt78",
+      "name": "Center for Innovative Medicine"
+    }
+  ]
+}

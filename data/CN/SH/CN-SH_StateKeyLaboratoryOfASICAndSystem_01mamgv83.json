@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01mamgv83",
+  "name": "State Key Laboratory of ASIC and System",
+  "alternateName": [
+    "State Key Lab of ASIC and System",
+    "专用集成电路与系统国家重点实验室"
+  ],
+  "url": "https://asic-skl.fudan.edu.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1796236/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1796236/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100019327",
+      "url": "https://doi.org/10.13039/501100019327"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/013q1eq08",
+      "name": "Fudan University"
+    }
+  ]
+}

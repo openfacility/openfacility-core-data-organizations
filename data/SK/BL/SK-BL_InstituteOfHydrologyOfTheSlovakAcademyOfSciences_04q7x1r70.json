@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/04q7x1r70",
+  "name": "Institute of Hydrology of the Slovak Academy of Sciences",
+  "alternateName": [
+    "Institute of Hydrology",
+    "Institute of Hydrology SAS",
+    "Ústav hydrológie SAV",
+    "Ústav hydrológie SAV, v.v.i.",
+    "Ústav hydrológie Slovenskej akadémie vied, verejná výskumná inštitúcia",
+    "Ústav hydrológie Slovenskej akadémie vied"
+  ],
+  "url": "http://www.uh.sav.sk",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3060972/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3060972/"
+      }
+    }
+  ],
+  "foundingDate": "1953",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.483609.0",
+      "url": "https://identifiers.org/grid:grid.483609.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:000000012295708X",
+      "url": "https://isni.org/isni/000000012295708X"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03h7qq074",
+      "name": "Slovak Academy of Sciences"
+    }
+  ]
+}

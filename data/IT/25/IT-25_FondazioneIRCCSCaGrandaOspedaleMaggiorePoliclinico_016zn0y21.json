@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/016zn0y21",
+  "name": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico",
+  "alternateName": [
+    "Ca' Granda",
+    "Ospedale Maggiore"
+  ],
+  "url": "https://www.policlinico.mi.it/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/3173435/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/3173435/"
+      }
+    }
+  ],
+  "foundingDate": "1456",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.414818.0",
+      "url": "https://identifiers.org/grid:grid.414818.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417578749",
+      "url": "https://isni.org/isni/0000000417578749"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q1413761",
+      "url": "https://www.wikidata.org/wiki/Q1413761"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100009702",
+      "url": "https://doi.org/10.13039/501100009702"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04tfzc498",
+      "name": "Istituti di Ricovero e Cura a Carattere Scientifico"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00wjc7c48",
+      "name": "University of Milan"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/047sn6763",
+      "name": "Centre for Multidisciplinary Research in Health Science"
+    }
+  ]
+}

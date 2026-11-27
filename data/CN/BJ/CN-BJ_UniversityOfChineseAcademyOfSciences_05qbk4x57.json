@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05qbk4x57",
+  "name": "University of Chinese Academy of Sciences",
+  "alternateName": [
+    "UCAS",
+    "中国科学院大学"
+  ],
+  "url": "https://www.ucas.ac.cn",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1816670/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1816670/"
+      }
+    }
+  ],
+  "foundingDate": "1978",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.410726.6",
+      "url": "https://identifiers.org/grid:grid.410726.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000417978419",
+      "url": "https://isni.org/isni/0000000417978419"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q6544465",
+      "url": "https://www.wikidata.org/wiki/Q6544465"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100011332",
+      "url": "https://doi.org/10.13039/501100011332"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "UCAS"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/034t30j35",
+      "name": "Chinese Academy of Sciences"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01z2px678",
+      "name": "International Centre for Theoretical Physics Asia-Pacific"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01kv3wg35",
+      "name": "Kavli Institute for Theoretical Sciences"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/01apc5d07",
+      "name": "Ningbo No. 2 Hospital"
+    }
+  ]
+}

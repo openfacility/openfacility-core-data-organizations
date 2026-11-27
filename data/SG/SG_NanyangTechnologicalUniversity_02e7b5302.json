@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02e7b5302",
+  "name": "Nanyang Technological University",
+  "alternateName": [
+    "NTU",
+    "Universiti Teknologi Nanyang",
+    "நன்யாங் தொழில்நுட்பப் பல்கலைக்கழகம்",
+    "南洋理工大学"
+  ],
+  "url": "https://www.ntu.edu.sg",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1880252/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1880252/"
+      }
+    }
+  ],
+  "foundingDate": "1991",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.59025.3b",
+      "url": "https://identifiers.org/grid:grid.59025.3b"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000122240361",
+      "url": "https://isni.org/isni/0000000122240361"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q721064",
+      "url": "https://www.wikidata.org/wiki/Q721064"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100001475",
+      "url": "https://doi.org/10.13039/501100001475"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "NTU"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/027jrtw17",
+      "name": "UMI MajuLab"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02fhgbp51",
+      "name": "National Institute of Education"
+    }
+  ]
+}

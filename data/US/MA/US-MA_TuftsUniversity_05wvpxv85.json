@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/05wvpxv85",
+  "name": "Tufts University",
+  "alternateName": [
+    "Universitatis Tuftensis"
+  ],
+  "url": "https://www.tufts.edu",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/4943629/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/4943629/"
+      }
+    }
+  ],
+  "foundingDate": "1852",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.429997.8",
+      "url": "https://identifiers.org/grid:grid.429997.8"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000419367531",
+      "url": "https://isni.org/isni/0000000419367531"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q49120",
+      "url": "https://www.wikidata.org/wiki/Q49120"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:100008090",
+      "url": "https://doi.org/10.13039/100008090"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04pvzz946",
+      "name": "The NSF AI Institute for Artificial Intelligence and Fundamental Interactions"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04b6nzv94",
+      "name": "Brigham and Women's Hospital"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04z7vxy66",
+      "name": "Center for Information and Research on Civic Learning and Engagement"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05wtc6e18",
+      "name": "Tufts Clinical and Translational Science Institute"
+    }
+  ]
+}

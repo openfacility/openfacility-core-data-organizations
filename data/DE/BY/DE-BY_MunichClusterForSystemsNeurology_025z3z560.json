@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/025z3z560",
+  "name": "Munich Cluster for Systems Neurology",
+  "alternateName": [
+    "SyNergy"
+  ],
+  "url": "https://www.synergy-munich.de/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2867714/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2867714/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.452617.3",
+      "url": "https://identifiers.org/grid:grid.452617.3"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30296303",
+      "url": "https://www.wikidata.org/wiki/Q30296303"
+    }
+  ],
+  "parentOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02kkvpp62",
+      "name": "Technical University of Munich"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/05591te55",
+      "name": "Ludwig-Maximilians-Universität München"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02jheyr43",
+  "name": "Hefei General Machinery Research Institute (China)",
+  "alternateName": [
+    "合肥通用机械研究院"
+  ],
+  "url": "http://www.hgmri.com",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/1808722/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/1808722/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.496814.6",
+      "url": "https://identifiers.org/grid:grid.496814.6"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000460076074",
+      "url": "https://isni.org/isni/0000000460076074"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/04142jt33",
+      "name": "State Key Laboratory of Compressor Technology"
+    }
+  ]
+}

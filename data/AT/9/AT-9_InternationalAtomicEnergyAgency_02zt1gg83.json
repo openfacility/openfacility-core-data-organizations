@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/02zt1gg83",
+  "name": "International Atomic Energy Agency",
+  "alternateName": [
+    "IAEA",
+    "Internationale Atomenergie-Organisation",
+    "Mednarodna agencija za jedrsko energijo",
+    "Međunarodna agencija za atomsku energiju",
+    "Nemzetközi Atomenergia-ügynökség"
+  ],
+  "url": "https://www.iaea.org/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/2761369/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/2761369/"
+      }
+    }
+  ],
+  "foundingDate": "1957",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.420221.7",
+      "url": "https://identifiers.org/grid:grid.420221.7"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/isni",
+      "value": "isni:0000000404038399",
+      "url": "https://isni.org/isni/0000000404038399"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q41984",
+      "url": "https://www.wikidata.org/wiki/Q41984"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/funderregistry",
+      "value": "funderregistry:501100004493",
+      "url": "https://doi.org/10.13039/501100004493"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://www.wikidata.org/wiki/Q101244",
+      "value": "IAEA"
+    }
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/02zty9d43",
+      "name": "FAO/IAEA Agriculture and Biotechnology Laboratories"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/00e50mf91",
+      "name": "International Network of Nuclear Reaction Data Centres"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/01xkgje29",
+  "name": "Helmholtz Moscow Research Institute of Eye Diseases",
+  "alternateName": [
+    "Federal State Institution \"Moscow Research Institute of Eye Diseases Helmholtz\"",
+    "Московский научно-исследовательский институт глазных болезней им. Гельмгольца"
+  ],
+  "url": "http://helmholtzeyeinstitute.ru/",
+  "location": [
+    {
+      "@type": "City",
+      "@id": "https://sws.geonames.org/524901/"
+    },
+    {
+      "@type": "Place",
+      "additionalType": {
+        "@id": "http://www.wikidata.org/entity/Q7540126"
+      },
+      "containedInPlace": {
+        "@type": "City",
+        "@id": "https://sws.geonames.org/524901/"
+      }
+    }
+  ],
+  "foundingDate": "1935",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/grid",
+      "value": "grid:grid.482568.5",
+      "url": "https://identifiers.org/grid:grid.482568.5"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "https://registry.identifiers.org/registry/wikidata",
+      "value": "wikidata:Q30274208",
+      "url": "https://www.wikidata.org/wiki/Q30274208"
+    }
+  ]
+}
